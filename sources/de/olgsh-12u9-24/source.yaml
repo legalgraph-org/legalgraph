@@ -13,29 +13,22 @@
 # 07.02.2025. NOTE: OLG Karlsruhe 19 U 83/22 (27.07.2023) is cited at Rn. 53 for the
 # § 362 point; the reconciliation with its Art. 32 approach is risk-based (Rn. 91).
 #
-# PROVENANCE: the official text lives at the Landesrechtsprechungsdatenbank SH
-# (juris), https://www.gesetze-rechtsprechung.sh.juris.de/bssh/document/NJRE001598708
-# (perma: /perma?d=NJRE001598708). That portal is a JS-only SPA whose robots.txt says
-# "User-agent: * Disallow: /" and its wsrest API rejects unauthenticated programmatic
-# calls, so the official bytes could not be fetched directly; the judgment is
-# nonetheless publicly indexed. Two mirrors of the same official text are kept:
-# (1) a verbatim PDF mirror of the juris document (juris GmbH producer metadata,
-#     Randnummern Rn. 1-109) hosted by the Graf Kerssenbrock law firm — the word source
-#     for the annotated paragraphs (its text layer is compared letter-for-letter);
-# (2) a fragment cut from the openlegaldata.io case page (the judgment body
-#     div.docLayoutText.doktyp-juris-r, anchors rd_1..rd_109) — the word source for
-#     the Tenor and a cross-check mirror for the whole text. Both are mirrors, not
-#     the official publication (official: false); the court decision itself is an
-#     official work under § 5 Abs. 1 UrhG. Content was checked paragraph-by-paragraph
-#     against the openlegaldata.io text and dejure extracts during authoring.
+# PROVENANCE: the official text is in the Landesrechtsprechungsdatenbank SH (juris),
+# https://www.gesetze-rechtsprechung.sh.juris.de/bssh/document/NJRE001598708. The portal is
+# a JavaScript application whose robots.txt bars crawlers, so the page was saved by hand in a
+# browser on 2026-11-27; every paragraph is verified against it (role authentic). Two mirrors
+# stay as cross-checks: a PDF of the juris document hosted by the Graf Kerssenbrock law firm
+# (word source of the Gründe) and a fragment of the openlegaldata.io case page (word source of
+# the Tenor). The official page numbers each Randnummer, so the Rn. 64-68 passage is compared
+# without those labels; its list items carry the official text's dashes.
 id: de/olgsh-12u9-24
 title: "OLG Schleswig-Holstein, Urteil vom 18.12.2024 – 12 U 9/24 (E-Mail-Verschlüsselung)"
 jurisdiction: DE
 language: de
-publisher: Schleswig-Holsteinisches Oberlandesgericht, 12. Zivilsenat; full text via mirrors (grafkerssenbrock.com PDF; openlegaldata.io HTML); official at gesetze-rechtsprechung.sh.juris.de (NJRE001598708)
+publisher: Schleswig-Holsteinisches Oberlandesgericht, 12. Zivilsenat; official text in the Landesrechtsprechungsdatenbank Schleswig-Holstein (NJRE001598708)
 kind: authored-xml
 licence: official-work
-licence_basis: "§ 5 Abs. 1 UrhG: Gerichtsentscheidungen sind amtliche Werke und damit urheberrechtsfrei; PDF is a verbatim mirror of the official juris document (official portal JS-gated + robots Disallow); content verified paragraph-by-paragraph against openlegaldata.io and dejure extracts"
+licence_basis: "§ 5 Abs. 1 UrhG: Gerichtsentscheidungen sind amtliche Werke und damit urheberrechtsfrei; the official text was saved from the court portal in a browser, the mirrors are kept as cross-checks"
 originals:
   - file: olgsh-12u9-24.pdf
     url: "https://grafkerssenbrock.com/wp-content/uploads/2026/10/Schleswig-Holsteinisches_Oberlandesgericht_12_U_9-24_NJRE0015987081.pdf"
@@ -55,4 +48,21 @@ originals:
       - "Fragment cut from the openlegaldata.io case page (API id 416521, slug olgsh-2024-12-18-12-u-924): the judgment body div.docLayoutText.doktyp-juris-r (Tenor + Gründe, Randnummern anchors rd_1..rd_109, Leitsatz/Verfahrensgang not part of this div). openlegaldata.io republishes official German case law; a mirror, not the official publication. Its inline juris markup splits some tokens ('§ §' for '§§', '1288 f.' for '1288f.', spaces before punctuation), so it is the word source for the Tenor only; the Grüne paragraphs are checked against the PDF, whose letter-level comparison is insensitive to that markup."
     retrieved_on: 2026-11-27
     sha256: e760ccaa7cf26948554afc51b83186192f38c93c78d06e90911360b7880b168b
+  - file: olgsh-12u9-24.sh-juris.html
+    url: "https://www.gesetze-rechtsprechung.sh.juris.de/bssh/document/NJRE001598708"
+    # The official text the mirror's words are verified against (role authentic): the portal builds
+    # it with JavaScript, so the page was saved by hand in a browser
+    # and taken with `legalgraph sources fetch --saved`.
+    role: authentic
+    fetch: html-fragment
+    selector: "div.doktyp-juris-r"
+    # Each Randnummer is a hidden label and a number before its paragraph; a passage over several
+    # Randnummern (Rn. 64-68) reads on only without them.
+    text_ignore:
+      - dl.RspDL > dt
+    media_type: text/html
+    notes:
+      - "Official publication in the Landesrechtsprechungsdatenbank Schleswig-Holstein, saved from the portal in a browser on 2026-11-27."
+    retrieved_on: 2026-11-27
+    sha256: 6de1e8baad28f9d2df32bbcc59aa11847ad68e528a948455affcc80bf2a96142
 annotated: olgsh-12u9-24.law.xml

@@ -17,8 +17,8 @@ lg:DE-OLGHE-2022-0621
     lgo:actType lgv:Judgment ;
     lgo:jurisdiction lg:DE ;
     lgo:reviewStatus lgv:SourceChecked ;
-    lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceDocument lg:DE-OLGHE-2022-0621-source , lg:DE-OLGHE-2022-0621-source-official ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-1
     a lgo:Provision ;
@@ -28,7 +28,7 @@ lg:DE-OLGHE-2022-0621-ii-1
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[1]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-1-q1
     a lgo:Quote ;
@@ -37,7 +37,7 @@ lg:DE-OLGHE-2022-0621-ii-1-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[1]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "Die Berufungen der Beklagten und der klagenden Person sind gemäß §§ 511, 517 ff. ZPO jeweils zulässig, insbesondere statthaft sowie form- und fristgerecht eingelegt, und in der Sache jeweils teilweise begründet."@de .
 
 lg:DE-OLGHE-2022-0621-ii-1c-1
@@ -48,7 +48,7 @@ lg:DE-OLGHE-2022-0621-ii-1c-1
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[3]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-1c-1-q1
     a lgo:Quote ;
@@ -57,7 +57,7 @@ lg:DE-OLGHE-2022-0621-ii-1c-1-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[3]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "Soweit das Landgericht die begehrten Unterlassungsansprüche der klagenden Person bejaht hat, ist dies im Ergebnis zutreffend."@de .
 
 lg:DE-OLGHE-2022-0621-ii-1c-2
@@ -68,7 +68,7 @@ lg:DE-OLGHE-2022-0621-ii-1c-2
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[4]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-1c-2-q1
     a lgo:Quote ;
@@ -77,8 +77,8 @@ lg:DE-OLGHE-2022-0621-ii-1c-2-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[4]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
-    lgo:text "Allerdings folgt dieser Anspruch bereits aus § 21 Abs. 1 S. 2 AGG . Vor diesem Hintergrund bedarf es keines Rückgriffs auf den vom Landgericht bejahten Anspruch aus § § 823 Abs. 1, 1004 Abs. 1 S. 2 BGB analog i.V.m. dem allgemeinen Persönlichkeitsrecht nach Art. 2 Abs. 1, Art. 1 Abs. 1 GG , welcher höhere Anforderungen hat. Gleiches gilt für mögliche Unterlassungsansprüche aus datenschutzrechtlichen Anspruchsgrundlagen."@de .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
+    lgo:text "Allerdings folgt dieser Anspruch bereits aus § 21 Abs. 1 S. 2 AGG. Vor diesem Hintergrund bedarf es keines Rückgriffs auf den vom Landgericht bejahten Anspruch aus §§ 823 Abs. 1, 1004 Abs. 1 S. 2 BGB analog i.V.m. dem allgemeinen Persönlichkeitsrecht nach Art. 2 Abs. 1, Art. 1 Abs. 1 GG, welcher höhere Anforderungen hat. Gleiches gilt für mögliche Unterlassungsansprüche aus datenschutzrechtlichen Anspruchsgrundlagen."@de .
 
 lg:DE-OLGHE-2022-0621-ii-1c-3
     a lgo:Provision ;
@@ -88,7 +88,7 @@ lg:DE-OLGHE-2022-0621-ii-1c-3
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[5]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-1c-3-q1
     a lgo:Quote ;
@@ -97,7 +97,7 @@ lg:DE-OLGHE-2022-0621-ii-1c-3-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[5]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "Die Voraussetzungen eines Unterlassungsanspruchs nach § 21 Abs. 1 S. 2 AGG sind gegeben."@de .
 
 lg:DE-OLGHE-2022-0621-ii-1c-4
@@ -108,7 +108,7 @@ lg:DE-OLGHE-2022-0621-ii-1c-4
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[6]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-1c-4-q1
     a lgo:Quote ;
@@ -117,7 +117,7 @@ lg:DE-OLGHE-2022-0621-ii-1c-4-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[6]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "Vorliegend liegt eine Benachteiligung der klagenden Person im Sinne der §§ 3, 19 AGG aus Gründen des Geschlechts und der sexuellen Identität bei der Begründung und Durchführung von zivilrechtlichen Schuldverhältnissen vor, die als sog. Massengeschäfte typischerweise ohne Ansehen der Person zu vergleichbaren Bedingungen in einer Vielzahl von Fällen zustande kommen. Ebenso ist eine Verletzung des allgemeinen Persönlichkeitsrechts der klagenden Partei nach Art. 2 Abs. 1, 1 Abs. 1 GG gegeben."@de .
 
 lg:DE-OLGHE-2022-0621-ii-1c-5
@@ -128,7 +128,7 @@ lg:DE-OLGHE-2022-0621-ii-1c-5
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[7]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-1c-5-q1
     a lgo:Quote ;
@@ -137,7 +137,7 @@ lg:DE-OLGHE-2022-0621-ii-1c-5-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[7]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "Das Vorliegen von Massengeschäften im Sinne des § 19 Abs. 1 Nr. 1 AGG ist hier jeweils zu bejahen, und zwar sowohl bezüglich der im Antrag zu 2a) als auch bezüglich der im Antrag zu 2b) begehrten Unterlassungen wie beispielhaft dem Ticketkauf im Internet, dem Erwerb einer BahnCard einschließlich der diesbezüglichen Korrespondenz und der Versendung von Newslettern durch die Beklagte."@de .
 
 lg:DE-OLGHE-2022-0621-ii-1c-6
@@ -148,7 +148,7 @@ lg:DE-OLGHE-2022-0621-ii-1c-6
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[8]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-1c-6-q1
     a lgo:Quote ;
@@ -157,7 +157,7 @@ lg:DE-OLGHE-2022-0621-ii-1c-6-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[8]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "Nach § 19 Abs. 1 Nr. 1 AGG ist eine Benachteiligung aus Gründen u.a. des Geschlechts und der sexuellen Identität bei der Begründung, Durchführung und Beendigung bei solchen zivilrechtlichen Schuldverhältnissen unzulässig, die als sog. Massengeschäfte typischerweise ohne Ansehen der Person zu vergleichbaren Bedingungen in einer Vielzahl von Fällen zustande kommen."@de .
 
 lg:DE-OLGHE-2022-0621-ii-1c-7
@@ -168,7 +168,7 @@ lg:DE-OLGHE-2022-0621-ii-1c-7
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[9]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-1c-7-q1
     a lgo:Quote ;
@@ -177,8 +177,8 @@ lg:DE-OLGHE-2022-0621-ii-1c-7-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[9]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
-    lgo:text "Eine Benachteiligung der klagenden Person im Sinne der §§ 3, 19 AGG ist im Hinblick auf den mit Klageantrag zu 2a) geltend gemachten Unterlassungsanspruch hinsichtlich der erforderlichen binären Geschlechtsangabe bei der Nutzung von Angeboten der Beklagten in unmittelbarer Weise gegeben. Hierbei besteht diese Benachteiligung bei der Begründung des Schuldverhältnisses. Das Merkmal der Begründung eines Schuldverhältnisses ist weit auszulegen und nicht nur auf konkrete Vertragsanbahnungen zu beziehen. Es umfasst insofern auch die Verhinderung geschäftlicher Kontakte. Insofern reicht das Diskriminierungsverbot nach dem AGG weiter als etwa die Haftung der culpa in contrahendo nach § 311 Abs. 2 BGB und verbietet es auch, geschäftliche Kontakte mit bestimmten Merkmalträgern von vornherein auszuschließen, etwa durch den Zwang für Menschen mit nicht-binärer Geschlechtszugehörigkeit, für einen online-Vertragsschluss zwingend die Anrede „Herr“ oder „Frau“ auszuwählen (OLG Karlsruhe, Urteil vom 14.12.2021, Az. 24 U 19/21 , zitiert nach Beck-online; LG Frankfurt, Urteil vom 26.08.2021, Az. 2- 30 O 154/20 , nicht rechtskräftig; Grüneberg/Grüneberg, BGB, 81. Aufl. 2022, AGG, § 19 Rz. 2; MüKo BGB/Thüsing, 9. Aufl., AGG, § 19 Rz. 137; BeckOGK/Mörsdorf, Stand 15.01.2022, AGG, § 19 Rz. 27, jeweils zitiert nach Beck-online)."@de .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
+    lgo:text "Eine Benachteiligung der klagenden Person im Sinne der §§ 3, 19 AGG ist im Hinblick auf den mit Klageantrag zu 2a) geltend gemachten Unterlassungsanspruch hinsichtlich der erforderlichen binären Geschlechtsangabe bei der Nutzung von Angeboten der Beklagten in unmittelbarer Weise gegeben. Hierbei besteht diese Benachteiligung bei der Begründung des Schuldverhältnisses. Das Merkmal der Begründung eines Schuldverhältnisses ist weit auszulegen und nicht nur auf konkrete Vertragsanbahnungen zu beziehen. Es umfasst insofern auch die Verhinderung geschäftlicher Kontakte. Insofern reicht das Diskriminierungsverbot nach dem AGG weiter als etwa die Haftung der culpa in contrahendo nach § 311 Abs. 2 BGB und verbietet es auch, geschäftliche Kontakte mit bestimmten Merkmalträgern von vornherein auszuschließen, etwa durch den Zwang für Menschen mit nicht-binärer Geschlechtszugehörigkeit, für einen online-Vertragsschluss zwingend die Anrede „Herr“ oder „Frau“ auszuwählen (OLG Karlsruhe, Urteil vom 14.12.2021, Az. 24 U 19/21, zitiert nach Beck-online; LG Frankfurt, Urteil vom 26.08.2021, Az. 2-30 O 154/20, nicht rechtskräftig; Grüneberg/Grüneberg, BGB, 81. Aufl. 2022, AGG, § 19 Rz. 2; MüKo BGB/Thüsing, 9. Aufl., AGG, § 19 Rz. 137; BeckOGK/Mörsdorf, Stand 15.01.2022, AGG, § 19 Rz. 27, jeweils zitiert nach Beck-online)."@de .
 
 lg:DE-OLGHE-2022-0621-ii-1c-8
     a lgo:Provision ;
@@ -188,7 +188,7 @@ lg:DE-OLGHE-2022-0621-ii-1c-8
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[10]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-1c-8-q1
     a lgo:Quote ;
@@ -197,8 +197,8 @@ lg:DE-OLGHE-2022-0621-ii-1c-8-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[10]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
-    lgo:text "Die Tatsache, dass die klagende Person bei der Nutzung von Angeboten der Beklagten, insbesondere dem Erwerb von Online-Tickets der Beklagten, nur zwischen der binären Anrede „Frau“ und „Herr“ wählen kann, stellt eine unmittelbare Benachteiligung im Sinne des § 3 AGG dar (BeckOGK/Mörsdorf, a.a.O. Rn. 26). Zwar liegt keine Ausgrenzung beim Leistungszugang vor, denn das Ticket wird - worauf die Kammer insofern zutreffend hingewiesen hat - zu denselben Bedingungen erworben wie von jeder anderen Person. Allerdings kann - anders als bei Personen mit binärem Geschlecht - der Kaufvertrag von der klagenden Person nicht geschlossen werden, ohne eine falsche Angabe in dem vorgesehenen Eingabefeld zu machen, welche der eigenen geschlechtlichen Identität nicht entspricht. Diese objektive Ungleichbehandlung stellt im Vergleich zu Menschen mit binärer Geschlechtszugehörigkeit eine weniger günstige Behandlung bei der Begründung des Schuldverhältnisses dar, für die allein entscheidend ist, ob die Person irgendwelche Nachteile erleidet oder erlitten hat, gleich ob sie materieller oder immaterieller Natur sind (OLG Karlsruhe, Urteil vom 14.12.2021, Az. 24 U 19/21 , zitiert nach Beck-online; BeckOGK/Baumgärtner, a.a.O., § 3 Rz. 27)."@de .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
+    lgo:text "Die Tatsache, dass die klagende Person bei der Nutzung von Angeboten der Beklagten, insbesondere dem Erwerb von Online-Tickets der Beklagten, nur zwischen der binären Anrede „Frau“ und „Herr“ wählen kann, stellt eine unmittelbare Benachteiligung im Sinne des § 3 AGG dar (BeckOGK/Mörsdorf, a.a.O. Rn. 26). Zwar liegt keine Ausgrenzung beim Leistungszugang vor, denn das Ticket wird - worauf die Kammer insofern zutreffend hingewiesen hat - zu denselben Bedingungen erworben wie von jeder anderen Person. Allerdings kann - anders als bei Personen mit binärem Geschlecht - der Kaufvertrag von der klagenden Person nicht geschlossen werden, ohne eine falsche Angabe in dem vorgesehenen Eingabefeld zu machen, welche der eigenen geschlechtlichen Identität nicht entspricht. Diese objektive Ungleichbehandlung stellt im Vergleich zu Menschen mit binärer Geschlechtszugehörigkeit eine weniger günstige Behandlung bei der Begründung des Schuldverhältnisses dar, für die allein entscheidend ist, ob die Person irgendwelche Nachteile erleidet oder erlitten hat, gleich ob sie materieller oder immaterieller Natur sind (OLG Karlsruhe, Urteil vom 14.12.2021, Az. 24 U 19/21, zitiert nach Beck-online; BeckOGK/Baumgärtner, a.a.O., § 3 Rz. 27)."@de .
 
 lg:DE-OLGHE-2022-0621-ii-1c-9
     a lgo:Provision ;
@@ -208,7 +208,7 @@ lg:DE-OLGHE-2022-0621-ii-1c-9
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[11]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-1c-9-q1
     a lgo:Quote ;
@@ -217,7 +217,7 @@ lg:DE-OLGHE-2022-0621-ii-1c-9-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[11]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "Auch im Hinblick auf das mit dem Antrag zu 2b) verfolgte Unterlassungsbegehren der klagenden Person, insbesondere die von der Beklagten an die klagende Person weiterhin erfolgenden Schreiben im Zusammenhang mit der BahnCard und dem Newsletter, ist eine unmittelbare Benachteiligung zu bejahen. Die - auch auf mehrfaches Verlangen der klagenden Person nicht korrigierte - Anrede mit dem männlichen Geschlecht negiert innerhalb eines laufenden Vertragsverhältnisses und damit bei Durchführung des Schuldverhältnisses im Sinne des § 19 Abs. 1 Nr. 1 AGG deren Geschlechtszugehörigkeit und verletzt die klagende Person zudem in ihrem allgemeinen Persönlichkeitsrecht in der Ausprägung der geschlechtlichen Identität. Auch diesbezüglich sind weitere Beeinträchtigungen seitens der Beklagten zu besorgen, womit eine Wiederholungsgefahr gegeben ist. Dies zeigen insbesondere auch die im Jahr 2022 weiterhin an die klagende Person gerichteten Schreiben, in denen die Beklagte die klagende Person weiterhin mit männlicher Anrede als „Herr“ adressiert."@de .
 
 lg:DE-OLGHE-2022-0621-ii-1d-1
@@ -228,7 +228,7 @@ lg:DE-OLGHE-2022-0621-ii-1d-1
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[12]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-1d-1-q1
     a lgo:Quote ;
@@ -237,8 +237,8 @@ lg:DE-OLGHE-2022-0621-ii-1d-1-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[12]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
-    lgo:text "Soweit ein Unterlassungsanspruch nach den Vorschriften des AGG besteht, gilt allgemein für Unterlassungsansprüche der Grundsatz der Verhältnismäßigkeit und Zumutbarkeit. So ist auch bei Unterlassungsansprüchen nach § 1004 Abs. 1 S. 2 BGB analog dem Störer eine Frist zu gewähren, sofern die Unterlassung vorherige Maßnahmen erforderlich macht (BeckOK-Fritzsche, BGB, Stand 01.05.2022, § 1004 Rz. 71, 104; BayObLG ZMR 2001, 987 ff.). Aufgrund vergleichbarer Interessenlage ist dieser Grundsatz auch auf den Unterlassungsanspruch nach dem AGG übertragbar (so auch bereits LG Frankfurt, Urteil vom 26.08.2021, Az. 2- 30 O 154/20 )."@de .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
+    lgo:text "Soweit ein Unterlassungsanspruch nach den Vorschriften des AGG besteht, gilt allgemein für Unterlassungsansprüche der Grundsatz der Verhältnismäßigkeit und Zumutbarkeit. So ist auch bei Unterlassungsansprüchen nach § 1004 Abs. 1 S. 2 BGB analog dem Störer eine Frist zu gewähren, sofern die Unterlassung vorherige Maßnahmen erforderlich macht (BeckOK-Fritzsche, BGB, Stand 01.05.2022, § 1004 Rz. 71, 104; BayObLG ZMR 2001, 987 ff.). Aufgrund vergleichbarer Interessenlage ist dieser Grundsatz auch auf den Unterlassungsanspruch nach dem AGG übertragbar (so auch bereits LG Frankfurt, Urteil vom 26.08.2021, Az. 2-30 O 154/20)."@de .
 
 lg:DE-OLGHE-2022-0621-ii-1d-2
     a lgo:Provision ;
@@ -248,7 +248,7 @@ lg:DE-OLGHE-2022-0621-ii-1d-2
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[13]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-1d-2-q1
     a lgo:Quote ;
@@ -257,7 +257,7 @@ lg:DE-OLGHE-2022-0621-ii-1d-2-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[13]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "Hinsichtlich des mit dem Antrag zu 2a) geltend gemachten Unterlassungsanspruchs hält der Senat eine Frist von einem guten halben Jahr, also gerundet zum Jahreswechsel 01.01.2023, für angemessen. Der von der klagenden Person formulierte Unterlassungsantrag zu 2a) bezieht sich allgemein auf die Abwicklung von Dienstleistungs- oder Beförderungsverträgen im Hinblick auf eine erfolgende Nutzung von Angeboten der Beklagten. Hierunter fallen insbesondere die Nutzung des von der Beklagten zur Verfügung gestellten Systems zur Buchung von Online-Tickets und die konkrete Ausgestaltung der diesbezüglichen Eingabemaske. Die aufgrund der erfolgenden Benachteiligung der klagenden Person gebotene Umstellung der Angebote der Beklagten umfasst damit nicht nur solche Angebote, die individuell geäußert werden, sondern auch den gesamten Internetauftritt der Beklagten und damit das gesamte Buchungssystem für Online-Fahrkarten. Die Umstellung erfordert erhebliche Maßnahmen auf dem Gebiet der dahinterstehenden IT, da nicht nur eine Änderung der Eingabemaske als solcher, sondern auch eine Anpassung der zugrundeliegenden Verarbeitungsprozesse zu erfolgen hat. Dies beinhaltet unstreitig einen erheblichen Aufwand für die Beklagte. Soweit die Beklagte diesbezüglich Kosten von drei Millionen € ohne nähere Aufschlüsselung nur unter Angebot der Vernehmung einer Zeugin in den Raum stellt, lässt dieser pauschale Vortrag zwar keinen Rückschluss auf den konkreten Umfang erforderlicher Umprogrammierungsmaßnahmen zu. Im Hinblick auf die erfolgende Ausfertigung von Tausenden von Tickets täglich liegt aber ein solcher Schluss nahe und wird von der klagenden Person im Übrigen auch nicht in Zweifel gezogen. Insofern ist zu berücksichtigen, dass es sich bei dem online nutzbaren Buchungssystem der Beklagten um einen Service handelt, der sich an eine unbekannte Vielzahl von Kunden und nicht nur an die klagende Person richtet. Damit erfordert die Umsetzung der Unterlassungsverpflichtung nicht nur einen erheblichen tatsächlichen Aufwand in personeller und finanzieller Hinsicht für die Beklagte, sondern umfasst letztlich den Kernbereich ihres Massengeschäfts. Die klagende Person ist insofern nur Teil einer großen Masse von Kunden, bezüglich derer aufgrund des Anspruchs der klagenden Person denklogisch das Gesamtsystem umzustellen ist. Die Beklagte hat im Übrigen selbst erklärt, eine diesbezügliche Umstellung zu planen. Soweit sie nach den Bekundungen ihrer Vertreterin und ihres Prozessbevollmächtigten im Termin vom 31.05.2022 sich selbst hierfür eine Frist bis zum Ende des Jahres 2023 gesetzt hat, spielt diese interne Planung für die klagende Person keine Rolle. Die Verknüpfung der gebotenen Anpassung der Eingabemaske mit anderen Faktoren aufgrund einer unternehmerischen Entscheidung ist für den hier streitgegenständlichen Unterlassungsanspruch ohne Belang. Es sind auch keinerlei Gesichtspunkte ersichtlich, aus denen eine Umstellung innerhalb eines halben Jahres technisch nicht zu realisieren sein sollte. Insbesondere haben unstreitig andere große Wirtschaftsunternehmen wie etwa die Deutsche Post AG ohne weiteres entsprechende Umstellungen ihrer Internetauftritte im Hinblick auf geschlechtsneutrale Eingabemasken bereits realisiert. Vor diesem Hintergrund ist es - unabhängig vom tatsächlichen Kostenaufwand und möglicher anderweitiger interner Planungen - für die Beklagte möglich und zumutbar, innerhalb der gewährten Frist die rechtlich gebotene Umstellung im Hinblick auf ihre Angebote vorzunehmen."@de .
 
 lg:DE-OLGHE-2022-0621-ii-1d-3
@@ -268,7 +268,7 @@ lg:DE-OLGHE-2022-0621-ii-1d-3
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[14]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-1d-3-q1
     a lgo:Quote ;
@@ -277,7 +277,7 @@ lg:DE-OLGHE-2022-0621-ii-1d-3-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[14]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "Hinsichtlich der mit dem Antrag zu 2b) von der klagenden Person begehrten Unterlassung war der Beklagten hingegen keine Umstellungsfrist einzuräumen."@de .
 
 lg:DE-OLGHE-2022-0621-ii-2
@@ -288,7 +288,7 @@ lg:DE-OLGHE-2022-0621-ii-2
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[2]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-2-q1
     a lgo:Quote ;
@@ -297,7 +297,7 @@ lg:DE-OLGHE-2022-0621-ii-2-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[2]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "Die geltend gemachten Unterlassungsansprüche der klagenden Person sind gegeben, wobei der Beklagten allerdings hinsichtlich des mit dem Klageantrag zu 2a) geltend gemachten Unterlassungsanspruchs eine Umstellungsfrist von gut sechs Monaten, gerundet zum Jahreswechsel, einzuräumen ist. Auch der geltend gemachte Entschädigungsanspruch steht der klagenden Person zu, dies aber lediglich in Höhe von 1.000 €."@de .
 
 lg:DE-OLGHE-2022-0621-ii-2a-1
@@ -308,7 +308,7 @@ lg:DE-OLGHE-2022-0621-ii-2a-1
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[15]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-2a-1-q1
     a lgo:Quote ;
@@ -317,8 +317,8 @@ lg:DE-OLGHE-2022-0621-ii-2a-1-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[15]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
-    lgo:text "Der klagenden Person steht wegen der dargelegten Verletzung des Benachteiligungsverbots aus § 21 Abs. 2 S. 1, 3 i.V.m. § § 249 Abs. 2 S. 1, 253 BGB ein Anspruch auf eine angemessene Entschädigung in Geld zu."@de .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
+    lgo:text "Der klagenden Person steht wegen der dargelegten Verletzung des Benachteiligungsverbots aus § 21 Abs. 2 S. 1, 3 i.V.m. §§ 249 Abs. 2 S. 1, 253 BGB ein Anspruch auf eine angemessene Entschädigung in Geld zu."@de .
 
 lg:DE-OLGHE-2022-0621-ii-2a-2
     a lgo:Provision ;
@@ -328,7 +328,7 @@ lg:DE-OLGHE-2022-0621-ii-2a-2
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[16]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-2a-2-q1
     a lgo:Quote ;
@@ -337,8 +337,8 @@ lg:DE-OLGHE-2022-0621-ii-2a-2-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[16]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
-    lgo:text "Bei einer Verletzung des Benachteiligungsverbots muss der Benachteiligende nicht nur einen hierdurch entstandenen Vermögensschaden ersetzen, wenn er nicht nachweisen kann, dass er die Benachteiligung nicht zu vertreten hat ( § 21 Abs. 1, 2 AGG ; vgl. auch BT-Drucks. 16/1780 S. 46). Der Benachteiligte kann von ihm auch wegen eines Schadens, der nicht Vermögensschaden ist, eine angemessene Entschädigung in Geld verlangen ( § 21 Abs. 2 S. 3 AGG )."@de .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
+    lgo:text "Bei einer Verletzung des Benachteiligungsverbots muss der Benachteiligende nicht nur einen hierdurch entstandenen Vermögensschaden ersetzen, wenn er nicht nachweisen kann, dass er die Benachteiligung nicht zu vertreten hat (§ 21 Abs. 1, 2 AGG; vgl. auch BT-Drucks. 16/1780 S. 46). Der Benachteiligte kann von ihm auch wegen eines Schadens, der nicht Vermögensschaden ist, eine angemessene Entschädigung in Geld verlangen (§ 21 Abs. 2 S. 3 AGG)."@de .
 
 lg:DE-OLGHE-2022-0621-ii-2a-3
     a lgo:Provision ;
@@ -348,7 +348,7 @@ lg:DE-OLGHE-2022-0621-ii-2a-3
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[17]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-2a-3-q1
     a lgo:Quote ;
@@ -357,8 +357,8 @@ lg:DE-OLGHE-2022-0621-ii-2a-3-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[17]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
-    lgo:text "Ebenfalls offenbleiben kann, ob die Gewährung einer Geldentschädigung auch im Anwendungsbereich des § 21 Abs. 2 S. 3 AGG eine besondere oder jedenfalls gewisse Intensität bzw. Schwere voraussetzt (zum Erfordernis einer schwerwiegenden Persönlichkeitsverletzung für die Zuerkennung einer Geldentschädigung vgl. z.B. BGH, Urteil vom 22.02.2022, VI ZR 1175/20 , NJW 2022, 1751 , Rn. 48 f. - Traumfrau gesucht-, zitiert nach juris). Dagegen könnte sprechen, dass Voraussetzung für eine Entschädigung nach dem Gesetzeswortlaut nur ein Nichtvermögensschaden ist. Eine gewisse Schwere der Beeinträchtigung könnte sich insoweit bereits aus dem Erfordernis eines immateriellen Schadens ergeben. Auch ist der Gesetzgeber in der Gesetzesbegründung zwar davon ausgegangen, dass die Grundsätze des Geldentschädigungsanspruchs bei Verletzungen des allgemeinen Persönlichkeitsrechts herangezogen werden könnten und hierbei zu berücksichtigen sei, dass der Geldentschädigungsanspruch bei Verletzungen des allgemeinen Persönlichkeitsrechts nur schwerwiegende und anderweitig nicht auszugleichende Persönlichkeitsverletzungen kompensiere und für die Bemessung der Entschädigungshöhe die Intensität der Persönlichkeitsverletzung erheblich sei. Dies ist allerdings „zur weiteren Konkretisierung“ erfolgt, nachdem der Gesetzgeber ausgeführt hat, die Bemessung der Geldentschädigung nach § 21 Abs. 2 S. 1, 3 AGG sei vordringlich am Gesichtspunkt der Genugtuung auszurichten und die Entschädigung angemessen, wenn sie dem Benachteiligten Genugtuung für die durch die Benachteiligung zugefügte Herabsetzung oder Zurücksetzung verschaffen könne."@de .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
+    lgo:text "Ebenfalls offenbleiben kann, ob die Gewährung einer Geldentschädigung auch im Anwendungsbereich des § 21 Abs. 2 S. 3 AGG eine besondere oder jedenfalls gewisse Intensität bzw. Schwere voraussetzt (zum Erfordernis einer schwerwiegenden Persönlichkeitsverletzung für die Zuerkennung einer Geldentschädigung vgl. z.B. BGH, Urteil vom 22.02.2022, VI ZR 1175/20, NJW 2022, 1751, Rn. 48 f. - Traumfrau gesucht-, zitiert nach juris). Dagegen könnte sprechen, dass Voraussetzung für eine Entschädigung nach dem Gesetzeswortlaut nur ein Nichtvermögensschaden ist. Eine gewisse Schwere der Beeinträchtigung könnte sich insoweit bereits aus dem Erfordernis eines immateriellen Schadens ergeben. Auch ist der Gesetzgeber in der Gesetzesbegründung zwar davon ausgegangen, dass die Grundsätze des Geldentschädigungsanspruchs bei Verletzungen des allgemeinen Persönlichkeitsrechts herangezogen werden könnten und hierbei zu berücksichtigen sei, dass der Geldentschädigungsanspruch bei Verletzungen des allgemeinen Persönlichkeitsrechts nur schwerwiegende und anderweitig nicht auszugleichende Persönlichkeitsverletzungen kompensiere und für die Bemessung der Entschädigungshöhe die Intensität der Persönlichkeitsverletzung erheblich sei. Dies ist allerdings „zur weiteren Konkretisierung“ erfolgt, nachdem der Gesetzgeber ausgeführt hat, die Bemessung der Geldentschädigung nach § 21 Abs. 2 S. 1, 3 AGG sei vordringlich am Gesichtspunkt der Genugtuung auszurichten und die Entschädigung angemessen, wenn sie dem Benachteiligten Genugtuung für die durch die Benachteiligung zugefügte Herabsetzung oder Zurücksetzung verschaffen könne."@de .
 
 lg:DE-OLGHE-2022-0621-ii-2a-4
     a lgo:Provision ;
@@ -368,7 +368,7 @@ lg:DE-OLGHE-2022-0621-ii-2a-4
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[18]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-2a-4-q1
     a lgo:Quote ;
@@ -377,7 +377,7 @@ lg:DE-OLGHE-2022-0621-ii-2a-4-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[18]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "Der insoweit bestehende Meinungsstreit bedarf im Streitfall daher keiner Entscheidung. Selbst ausgehend vom Erfordernis einer gewissen Schwere der Beeinträchtigung rechtfertigen die von der klagenden Person erlittenen psychischen Belastungen eine Geldentschädigung wegen der Verstöße der Beklagten gegen das Benachteiligungsverbot."@de .
 
 lg:DE-OLGHE-2022-0621-ii-2b-1
@@ -388,7 +388,7 @@ lg:DE-OLGHE-2022-0621-ii-2b-1
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[19]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-ii-2b-1-q1
     a lgo:Quote ;
@@ -397,22 +397,36 @@ lg:DE-OLGHE-2022-0621-ii-2b-1-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[2]/paragraph[19]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "Bei Anlegung dieses Maßstabs ist im Streitfall eine Geldentschädigung in Höhe von 1.000 € erforderlich, aber ausreichend, um der klagenden Person Genugtuung zu verschaffen. Für eine Entschädigung in dieser Höhe spricht insbesondere die Intensität der von der klagenden Person erlittenen Beeinträchtigungen."@de .
 
 lg:DE-OLGHE-2022-0621-source
     a lgo:SourceDocument ;
     dcterms:language "de"^^xsd:language ;
     lgo:annotatedFile "sources/de/olghe-9u92-20/olghe-9u92-20.law.xml" ;
-    lgo:authenticity lgv:NotVerified ;
+    lgo:authenticity lgv:VerifiedAgainstOfficial ;
     lgo:legalStatus "A reproduction by openlegaldata.io of the official LaReDa decision text (rv.hessenrecht.hessen.de serves it through a JavaScript app); the verbatim reproduction was checked against a certified-copy scan. Not the court's own publication."@en ;
     lgo:licence lgv:OfficialWork ;
-    lgo:licenceBasis "§ 5 Abs. 1 UrhG: Gerichtsentscheidungen sind amtliche Werke und damit urheberrechtsfrei; text reproduced by openlegaldata.io from the Hessen Landesrechtsprechungsdatenbank (rv.hessenrecht.hessen.de), which is JS-gated" ;
+    lgo:licenceBasis "§ 5 Abs. 1 UrhG: Gerichtsentscheidungen sind amtliche Werke und damit urheberrechtsfrei; the official text was saved from the court portal in a browser, the mirrors are kept as cross-checks" ;
     lgo:mediaType "text/html" ;
     lgo:repositoryPath "sources/de/olghe-9u92-20/olghe-9u92-20.html" ;
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sha256 "12291e36c743367eca51ccd6b809efea28be3623155b449ad75b9590a82a010c" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:verifiedAgainst lg:DE-OLGHE-2022-0621-source-official .
+
+lg:DE-OLGHE-2022-0621-source-official
+    a lgo:SourceDocument ;
+    dcterms:language "de"^^xsd:language ;
+    lgo:authenticity lgv:Official ;
+    lgo:legalStatus "Official publication in the Landesrechtsprechungsdatenbank Hessen (LaReDa), saved from the portal in a browser on 2026-11-27."@en ;
+    lgo:licence lgv:OfficialWork ;
+    lgo:licenceBasis "§ 5 Abs. 1 UrhG: Gerichtsentscheidungen sind amtliche Werke und damit urheberrechtsfrei; the official text was saved from the court portal in a browser, the mirrors are kept as cross-checks" ;
+    lgo:mediaType "text/html" ;
+    lgo:repositoryPath "sources/de/olghe-9u92-20/olghe-9u92-20.lareda.html" ;
+    lgo:retrievedOn "2026-11-27"^^xsd:date ;
+    lgo:sha256 "7191f57a0ca8f852c464d1613b95037fb5c4342de3336884521129ac9d79c9d8" ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-tenor-1
     a lgo:Provision ;
@@ -422,7 +436,7 @@ lg:DE-OLGHE-2022-0621-tenor-1
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[1]/paragraph[1]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-tenor-1-q1
     a lgo:Quote ;
@@ -431,7 +445,7 @@ lg:DE-OLGHE-2022-0621-tenor-1-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[1]/paragraph[1]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "Auf die Berufungen der Beklagten und der klagenden Person werden das Teil-Versäumnisurteil der 13. Zivilkammer des Landgerichts Frankfurt am Main vom 11.08.2020 und das Schlussurteil der 13. Zivilkammer des Landgerichts Frankfurt am Main vom 03.12.2020 teilweise aufgehoben und abgeändert und insgesamt wie folgt neu gefasst:"@de .
 
 lg:DE-OLGHE-2022-0621-tenor-2
@@ -442,7 +456,7 @@ lg:DE-OLGHE-2022-0621-tenor-2
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[1]/paragraph[2]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-tenor-2-q1
     a lgo:Quote ;
@@ -451,7 +465,7 @@ lg:DE-OLGHE-2022-0621-tenor-2-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[1]/paragraph[2]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "1) Die Beklagte wird verurteilt, an die klagende Person 1.000 € zu zahlen nebst Zinsen i.H.v. 5 Prozentpunkten über dem Basiszinssatz seit dem 01.02.2020."@de .
 
 lg:DE-OLGHE-2022-0621-tenor-3
@@ -462,7 +476,7 @@ lg:DE-OLGHE-2022-0621-tenor-3
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[1]/paragraph[3]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-tenor-3-q1
     a lgo:Quote ;
@@ -471,7 +485,7 @@ lg:DE-OLGHE-2022-0621-tenor-3-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[1]/paragraph[3]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "2a) Die Beklagte wird verurteilt, es ab dem 01.01.2023 zu unterlassen, die klagende Person bei der Anbahnung, dem Abschluss und der Abwicklung eines Dienstleistungs- oder Beförderungsvertrags dadurch zu diskriminieren, dass die klagende Person bei der Nutzung von Angeboten der Beklagten zwingend eine Anrede als Herr oder Frau angeben muss."@de .
 
 lg:DE-OLGHE-2022-0621-tenor-4
@@ -482,7 +496,7 @@ lg:DE-OLGHE-2022-0621-tenor-4
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[1]/paragraph[4]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-tenor-4-q1
     a lgo:Quote ;
@@ -491,7 +505,7 @@ lg:DE-OLGHE-2022-0621-tenor-4-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[1]/paragraph[4]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "2b) Die Beklagte wird verurteilt, es zu unterlassen, die klagende Person bei der Anbahnung, dem Abschluss und der Abwicklung eines Dienstleistungs- oder Beförderungsvertrags dadurch zu diskriminieren, dass die klagende Person bei der Ausstellung von Fahrkarten, Schreiben des Kundenservice, Rechnungen sowie begleitender Werbung und in der Verwaltung dafür gespeicherter personenbezogener Daten als Frau oder Herr bezeichnet wird."@de .
 
 lg:DE-OLGHE-2022-0621-tenor-5
@@ -502,7 +516,7 @@ lg:DE-OLGHE-2022-0621-tenor-5
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[1]/paragraph[5]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-tenor-5-q1
     a lgo:Quote ;
@@ -511,7 +525,7 @@ lg:DE-OLGHE-2022-0621-tenor-5-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[1]/paragraph[5]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "3) Der Beklagten wird für jeden Fall der Zuwiderhandlung gegen die in Ziff. 2 enthaltenen Unterlassungsverpflichtungen die Verhängung eines Ordnungsgeldes bis zu 250.000 €, ersatzweise Ordnungshaft bis zu sechs Monaten, oder Ordnungshaft bis zu sechs Monaten angedroht."@de .
 
 lg:DE-OLGHE-2022-0621-tenor-6
@@ -522,7 +536,7 @@ lg:DE-OLGHE-2022-0621-tenor-6
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[1]/paragraph[6]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-tenor-6-q1
     a lgo:Quote ;
@@ -531,7 +545,7 @@ lg:DE-OLGHE-2022-0621-tenor-6-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[1]/paragraph[6]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "4) Die Beklagte wird verurteilt, die klagende Person von den Kosten der außergerichtlichen Rechtsverfolgung der Rechtsanwaltskanzlei A in Stadt1 in Höhe von 492,54 € freizustellen."@de .
 
 lg:DE-OLGHE-2022-0621-tenor-7
@@ -542,7 +556,7 @@ lg:DE-OLGHE-2022-0621-tenor-7
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[1]/paragraph[7]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-tenor-7-q1
     a lgo:Quote ;
@@ -551,7 +565,7 @@ lg:DE-OLGHE-2022-0621-tenor-7-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[1]/paragraph[7]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "5) Im Übrigen wird das Versäumnisurteil der 13. Zivilkammer vom 11.08.2020 aufrechterhalten und die Klage darüber hinaus abgewiesen. 6) Die weitergehende Berufung der Beklagten und die weitergehende Berufung der klagenden Person werden zurückgewiesen."@de .
 
 lg:DE-OLGHE-2022-0621-tenor-8
@@ -562,7 +576,7 @@ lg:DE-OLGHE-2022-0621-tenor-8
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[1]/paragraph[8]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-tenor-8-q1
     a lgo:Quote ;
@@ -571,7 +585,7 @@ lg:DE-OLGHE-2022-0621-tenor-8-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[1]/paragraph[8]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "7) Von den Kosten des Rechtsstreits beider Instanzen haben die Parteien jeweils 50% zu tragen. Hiervon ausgenommen sind die durch die Säumnis der Beklagten verursachten Kosten, die die Beklagte zu tragen hat."@de .
 
 lg:DE-OLGHE-2022-0621-tenor-9
@@ -582,7 +596,7 @@ lg:DE-OLGHE-2022-0621-tenor-9
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[1]/paragraph[9]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI .
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI .
 
 lg:DE-OLGHE-2022-0621-tenor-9-q1
     a lgo:Quote ;
@@ -591,5 +605,5 @@ lg:DE-OLGHE-2022-0621-tenor-9-q1
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:DE-OLGHE-2022-0621-source ;
     lgo:sourceElement "/law/section[1]/paragraph[9]" ;
-    lgo:sourceUrl "https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/"^^xsd:anyURI ;
+    lgo:sourceUrl "https://www.rv.hessenrecht.hessen.de/bshe/document/LARE220003034"^^xsd:anyURI ;
     lgo:text "8) Das Urteil ist vorläufig vollstreckbar. 9) Gegenstandswert für das Berufungsverfahren: 10.000 €"@de .
