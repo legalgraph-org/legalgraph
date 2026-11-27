@@ -11,6 +11,11 @@
 lg:CJEU-C-673-17 lgo:caseNumber "C-673/17" ;
     lgo:illustrates lg:EU-R-cookie-consent , lg:EU-R-consent-conditions .
 
+lg:CJEU-C-654-23 lgo:caseNumber "C-654/23" ;
+    lgo:shortName "Inteligo Media" ;
+    lgo:illustrates lg:DE-R-email-marketing-existing-customers , lg:EU-R-lawful-basis ;
+    rdfs:comment "Art. 13(2) ePrivacy 'in the context of the sale' covers indirect remuneration: a free account unlocking a daily newsletter plus paid content counts, and the newsletter is direct marketing for similar products. Once Art. 13(2) governs, its lex specialis status displaces the GDPR Art. 6(1) analysis via Art. 95. Widens the analogue of Germany's § 7(3) UWG existing-customer exception."@en .
+
 lg:CJEU-C-604-22 lgo:caseNumber "C-604/22" ;
     lgo:illustrates lg:EU-R-consent-conditions .
 

@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Datenschutzgesetz (DSG, BGBl. I Nr. 165/1999, consolidated), the website-relevant
-  provisions of Art. 2 written in schemas/law.xsd from RIS fragments (Fassung vom
+  Datenschutzgesetz (DSG, BGBl. I Nr. 165/1999, consolidated), § 5 (1st Hauptstück, accompanying the GDPR) and
+  §§ 43, 49, 57 (3rd Hauptstück, transposing Directive 2016/680 for police and criminal-justice
+  processing; not GDPR implementations, kept for reference only) written in schemas/law.xsd from RIS fragments (Fassung vom
   15.11.2026). The words are the Federal Chancellery's; only the structure is ours.
   `legalgraph sources verify` checks every paragraph word for word against the fragments.
 -->
@@ -16,8 +17,16 @@
     <date>1999-07-08</date>
   </meta>
 
+  <section num="§ 5" title="Datenschutzbeauftragter" source="dsg-5.fragment.html">
+    <paragraph num="(1)" lga:provision="AT-DSG-s5-1" lga:citation="§ 5 Abs. 1 DSG" lga:regulates="DataProtectionOfficer" lga:implements="EU-2016-679-art38-5">Der Datenschutzbeauftragte und die für ihn tätigen Personen sind unbeschadet sonstiger Verschwiegenheitspflichten bei der Erfüllung der Aufgaben zur Geheimhaltung verpflichtet. Dies gilt insbesondere in Bezug auf die Identität betroffener Personen, die sich an den Datenschutzbeauftragten gewandt haben, sowie über Umstände, die Rückschlüsse auf diese Personen zulassen, es sei denn, es erfolgte eine ausdrückliche Entbindung von der Verschwiegenheit durch die betroffene Person. Der Datenschutzbeauftragte und die für ihn tätigen Personen dürfen die zugänglich gemachten Informationen ausschließlich für die Erfüllung der Aufgaben verwenden und sind auch nach Ende ihrer Tätigkeit zur Geheimhaltung verpflichtet.</paragraph>
+    <paragraph num="(2)" lga:provision="AT-DSG-s5-2" lga:citation="§ 5 Abs. 2 DSG" lga:regulates="DataProtectionOfficer">Erhält ein Datenschutzbeauftragter bei seiner Tätigkeit Kenntnis von Daten, für die einer der Kontrolle des Datenschutzbeauftragten unterliegenden Stelle beschäftigten Person ein gesetzliches Aussageverweigerungsrecht zusteht, steht dieses Recht auch dem Datenschutzbeauftragten und den für ihn tätigen Personen insoweit zu, als die Person, der das gesetzliche Aussageverweigerungsrecht zusteht, davon Gebrauch gemacht hat. Im Umfang des Aussageverweigerungsrechts des Datenschutzbeauftragten unterliegen seine Akten und andere Schriftstücke einem Sicherstellungs- und Beschlagnahmeverbot.</paragraph>
+    <paragraph num="(3)" lga:provision="AT-DSG-s5-3" lga:citation="§ 5 Abs. 3 DSG" lga:regulates="DataProtectionOfficer">Der Datenschutzbeauftragte im öffentlichen Bereich (in Formen des öffentlichen Rechts eingerichtet, insbesondere auch als Organ einer Gebietskörperschaft) ist bezüglich der Ausübung seiner Aufgaben weisungsfrei. Das oberste Organ hat das Recht, sich über die Gegenstände der Geschäftsführung beim Datenschutzbeauftragten im öffentlichen Bereich zu unterrichten. Dem ist vom Datenschutzbeauftragten nur insoweit zu entsprechen, als dies nicht der Unabhängigkeit des Datenschutzbeauftragten im Sinne von Art. 38 Abs. 3 DSGVO widerspricht.</paragraph>
+    <paragraph num="(4)" lga:provision="AT-DSG-s5-4" lga:citation="§ 5 Abs. 4 DSG" lga:regulates="DataProtectionOfficer">Im Wirkungsbereich jedes Bundesministeriums sind unter Bedachtnahme auf Art und Umfang der Datenverarbeitungen sowie je nach Einrichtung des Bundesministeriums ein oder mehrere Datenschutzbeauftragte vorzusehen. Diese müssen dem jeweiligen Bundesministerium oder der jeweiligen nachgeordneten Dienststelle oder sonstigen Einrichtung angehören.</paragraph>
+    <paragraph num="(5)" lga:provision="AT-DSG-s5-5" lga:citation="§ 5 Abs. 5 DSG" lga:regulates="DataProtectionOfficer">Die Datenschutzbeauftragten im öffentlichen Bereich gemäß Abs. 4 pflegen einen regelmäßigen Erfahrungsaustausch, insbesondere im Hinblick auf die Gewährleistung eines einheitlichen Datenschutzstandards.</paragraph>
+  </section>
+
   <section num="§ 43" title="Information der betroffenen Person" source="dsg-43.fragment.html">
-    <paragraph num="(1)" lga:provision="AT-DSG-s43-1" lga:citation="§ 43 Abs. 1 DSG" lga:regulates="PrivacyInformation" lga:implements="EU-2016-679-art13-1">Der Verantwortliche hat der betroffenen Person zumindest die folgenden Informationen zur Verfügung zu stellen:
+    <paragraph num="(1)" lga:provision="AT-DSG-s43-1" lga:citation="§ 43 Abs. 1 DSG" lga:regulates="PrivacyInformation">Der Verantwortliche hat der betroffenen Person zumindest die folgenden Informationen zur Verfügung zu stellen:
       <list>
         <item num="1." lga:requires="ControllerIdentity">den Namen und die Kontaktdaten des Verantwortlichen,</item>
         <item num="2." lga:requires="DataProtectionOfficerContact">gegebenenfalls die Kontaktdaten des Datenschutzbeauftragten,</item>
@@ -34,11 +43,11 @@
         <item num="4.">erforderlichenfalls weitere Informationen, insbesondere wenn die personenbezogenen Daten ohne Wissen der betroffenen Person erhoben werden.</item>
       </list>
     </paragraph>
-    <paragraph num="(3)" lga:provision="AT-DSG-s43-3" lga:citation="§ 43 Abs. 3 DSG" lga:regulates="PrivacyInformation" lga:interprets="EU-2016-679-art13-1 EU-2016-679-art14-1 EU-2016-679-art14-2">Im Fall der Erhebung der personenbezogenen Daten bei der betroffenen Person müssen der betroffenen Person die Informationen nach den Vorgaben des Abs. 1 und 2 zum Zeitpunkt der Erhebung vorliegen. In allen übrigen Fällen findet Art. 14 Abs. 3 DSGVO Anwendung. Die Information gemäß Abs. 1 und 2 kann entfallen, wenn die Daten nicht durch Befragung des Betroffenen, sondern durch Übermittlung von Daten aus anderen Aufgabengebieten desselben Verantwortlichen oder aus Anwendungen anderer Verantwortlicher ermittelt und die Datenverarbeitung durch Gesetz vorgesehen ist.</paragraph>
+    <paragraph num="(3)" lga:provision="AT-DSG-s43-3" lga:citation="§ 43 Abs. 3 DSG" lga:regulates="PrivacyInformation">Im Fall der Erhebung der personenbezogenen Daten bei der betroffenen Person müssen der betroffenen Person die Informationen nach den Vorgaben des Abs. 1 und 2 zum Zeitpunkt der Erhebung vorliegen. In allen übrigen Fällen findet Art. 14 Abs. 3 DSGVO Anwendung. Die Information gemäß Abs. 1 und 2 kann entfallen, wenn die Daten nicht durch Befragung des Betroffenen, sondern durch Übermittlung von Daten aus anderen Aufgabengebieten desselben Verantwortlichen oder aus Anwendungen anderer Verantwortlicher ermittelt und die Datenverarbeitung durch Gesetz vorgesehen ist.</paragraph>
   </section>
 
   <section num="§ 49" title="Verzeichnis von Verarbeitungstätigkeiten" source="dsg-49.fragment.html">
-    <paragraph num="(1)" lga:provision="AT-DSG-s49-1" lga:citation="§ 49 Abs. 1 DSG" lga:regulates="ProcessingRecord" lga:implements="EU-2016-679-art30-1">Jeder Verantwortliche hat sinngemäß nach Maßgabe des Art. 30 Abs. 1 bis 4 DSGVO ein Verzeichnis von Verarbeitungstätigkeiten zu führen, wobei sich die Verweise in Art. 30 Abs. 1 lit. g und Abs. 2 lit. d DSGVO auf § 54 beziehen und die Bezugnahme auf einen Vertreter des Verantwortlichen oder des Auftragsverarbeiters gegenstandslos ist.</paragraph>
+    <paragraph num="(1)" lga:provision="AT-DSG-s49-1" lga:citation="§ 49 Abs. 1 DSG" lga:regulates="ProcessingRecord">Jeder Verantwortliche hat sinngemäß nach Maßgabe des Art. 30 Abs. 1 bis 4 DSGVO ein Verzeichnis von Verarbeitungstätigkeiten zu führen, wobei sich die Verweise in Art. 30 Abs. 1 lit. g und Abs. 2 lit. d DSGVO auf § 54 beziehen und die Bezugnahme auf einen Vertreter des Verantwortlichen oder des Auftragsverarbeiters gegenstandslos ist.</paragraph>
     <paragraph num="(2)" lga:provision="AT-DSG-s49-2" lga:citation="§ 49 Abs. 2 DSG" lga:regulates="ProcessingRecord">Das Verzeichnis gemäß Abs. 1 hat auch Angaben zu enthalten über
       <list>
         <item num="1.">die Verwendung von Profiling, wenn eine solche Verwendung vorgenommen wird, und</item>
@@ -48,7 +57,7 @@
   </section>
 
   <section num="§ 57" title="Benennung, Stellung und Aufgaben des Datenschutzbeauftragten" source="dsg-57.fragment.html">
-    <paragraph num="(1)" lga:provision="AT-DSG-s57-1" lga:citation="§ 57 Abs. 1 DSG" lga:regulates="DataProtectionOfficer" lga:implements="EU-2016-679-art37-7">Jeder Verantwortliche hat nach Maßgabe des Art. 37 Abs. 5 und 7 DSGVO einen Datenschutzbeauftragten zu benennen. Gerichte sind im Rahmen ihrer justiziellen Tätigkeit von der Verpflichtung zur Benennung eines Datenschutzbeauftragten ausgenommen. § 5 gilt im Hinblick auf die Bestimmungen dieses Hauptstücks sinngemäß.</paragraph>
-    <paragraph num="(4)" lga:provision="AT-DSG-s57-4" lga:citation="§ 57 Abs. 4 DSG" lga:regulates="DataProtectionOfficer" lga:implements="EU-2016-679-art37-4" lga:requires="DataProtectionOfficerContact">Der Verantwortliche hat die Kontaktdaten des Datenschutzbeauftragten zu veröffentlichen und der Datenschutzbehörde mitzuteilen.</paragraph>
+    <paragraph num="(1)" lga:provision="AT-DSG-s57-1" lga:citation="§ 57 Abs. 1 DSG" lga:regulates="DataProtectionOfficer">Jeder Verantwortliche hat nach Maßgabe des Art. 37 Abs. 5 und 7 DSGVO einen Datenschutzbeauftragten zu benennen. Gerichte sind im Rahmen ihrer justiziellen Tätigkeit von der Verpflichtung zur Benennung eines Datenschutzbeauftragten ausgenommen. § 5 gilt im Hinblick auf die Bestimmungen dieses Hauptstücks sinngemäß.</paragraph>
+    <paragraph num="(4)" lga:provision="AT-DSG-s57-4" lga:citation="§ 57 Abs. 4 DSG" lga:regulates="DataProtectionOfficer">Der Verantwortliche hat die Kontaktdaten des Datenschutzbeauftragten zu veröffentlichen und der Datenschutzbehörde mitzuteilen.</paragraph>
   </section>
 </law>

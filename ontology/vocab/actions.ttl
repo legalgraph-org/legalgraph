@@ -52,6 +52,18 @@ lgv:ProvideValidUnsubscribeAddress a lgo:Action ;
     skos:inScheme lgv:Actions ;
     skos:prefLabel "Identify the sender and provide a valid address to unsubscribe in every advertising email"@en .
 
+lgv:IdentifySenderInCommercialEmail a lgo:Action ;
+    skos:inScheme lgv:Actions ;
+    skos:prefLabel "Make the sender of a commercial email clearly identifiable, and hide neither sender nor commercial character in the header or subject line"@en .
+
+lgv:StateBusinessLetterParticulars a lgo:Action ;
+    skos:inScheme lgv:Actions ;
+    skos:prefLabel "State the statutory particulars in every business e-mail itself — name, legal form, seat, register court and number, representatives — not by link or attachment"@en .
+
+lgv:EnsureProcessorSafeguards a lgo:Action ;
+    skos:inScheme lgv:Actions ;
+    skos:prefLabel "Make sure each processor can ensure data security, and let it pass the processing on only with prior approval"@en .
+
 lgv:LabelOrderButton a lgo:Action ;
     skos:inScheme lgv:Actions ;
     skos:prefLabel "Label the order button “zahlungspflichtig bestellen” (order with obligation to pay)"@en .

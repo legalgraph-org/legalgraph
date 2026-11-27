@@ -8,6 +8,7 @@
 
 # --- DE: gesetze-im-internet standangabe ---------------------------------------
 DE-AO: {kind: gesetze, arg: ao_1977}
+DE-AktG: {kind: gesetze, arg: aktg}
 DE-BDSG: {kind: gesetze, arg: bdsg_2018}
 DE-BFSG: {kind: gesetze, arg: bfsg}
 DE-BGB: {kind: gesetze, arg: bgb}
@@ -17,6 +18,9 @@ DE-EGBGB: {kind: gesetze, arg: bgbeg}
 DE-EinwV: {kind: gesetze, arg: einwv}
 DE-ElektroG: {kind: gesetze, arg: elektrog_2015}
 DE-GewO: {kind: gesetze, arg: gewo}
+DE-GmbHG: {kind: gesetze, arg: gmbhg}
+DE-GenG: {kind: gesetze, arg: geng}
+DE-HGB: {kind: gesetze, arg: hgb}
 DE-JMStV: {exempt: "gesetze-bayern.de is JavaScript-rendered"}
 DE-MStV: {exempt: "gesetze-bayern.de is JavaScript-rendered"}
 DE-PAngV: {kind: gesetze, arg: pangv_2022}
@@ -37,6 +41,7 @@ EU-2006-123: {kind: cellar, arg: "32006L0123"}
 EU-2007-864: {kind: cellar, arg: "32007R0864"}
 EU-2008-593: {kind: cellar, arg: "32008R0593"}
 EU-2015-1535: {kind: cellar, arg: "32015L1535"}
+EU-2025-0040: {kind: cellar, arg: "32025R0040"}
 EU-2009-136: {kind: cellar, arg: "32009L0136"}
 EU-2011-83: {kind: cellar, arg: "32011L0083"}
 EU-2012-1215: {kind: cellar, arg: "32012R1215"}

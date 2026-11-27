@@ -87,7 +87,7 @@ lg:AT-R-unfair-terms a lgo:Obligation ;
 
 lg:AT-R-media-owner-disclosure a lgo:Obligation ;
     rdfs:label "Media owner disclosure: name, business purpose, residence or seat"@en ;
-    rdfs:comment "Every website of an owner established in Austria, private ones included: § 25 MedienG applies to periodical electronic media, and Abs. 5 keeps the disclosure this short for sites limited to the owner's personal life or self-presentation. It may be published together with the e-Commerce imprint of § 5 ECG (Abs. 1)."@en ;
+    rdfs:comment "Every website of an owner established in Austria, private ones included: § 25 MedienG applies to periodical electronic media, and Abs. 5 keeps the disclosure this short for sites limited to the owner's personal life or self-presentation. It may be published together with the e-Commerce imprint of § 5 ECG (Abs. 1). A recurring e-mail newsletter is a 'wiederkehrendes elektronisches Medium' — a periodical electronic medium under § 1(1) Z 5a lit. c MedienG once it goes out at least four times a calendar year in comparable design — so this disclosure duty reaches the newsletter itself, in or via the medium (§ 25(1) MedienG)."@en ;
     lgo:establishedBy lg:AT-MEDIENG-s25-1 , lg:AT-MEDIENG-s25-5 ;
     lgo:bearer lgv:DigitalServiceProvider ;
     lgo:deonticType lgv:Must ;
@@ -107,6 +107,18 @@ lg:AT-R-media-owner-disclosure-full a lgo:Obligation ;
     lgo:appliesWhen lgv:EstablishedInAustria , lgv:InfluencesPublicOpinion ;
     lgo:partOfDisclosure lgv:MediaOwnerDisclosure ;
     lgo:requiresDisclosureOf lgv:AuthorisedRepresentative , lgv:OwnershipStructure , lgv:EditorialLine ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:AT-R-newsletter-impressum a lgo:Obligation ;
+    rdfs:label "Recurring electronic medium: media owner and publisher name and address in the medium"@en ;
+    rdfs:comment "§ 24(3) MedienG: in every recurring electronic medium the name or firm and the address of both the media owner (Medieninhaber) and the publisher (Herausgeber) must be stated. A recurring e-mail newsletter is a 'wiederkehrendes elektronisches Medium' — a periodical electronic medium under § 1(1) Z 5a lit. c once it goes out at least four times a calendar year in comparable design — The text asks for the details 'in' every such medium. Our reading: they belong in the newsletter itself, not only behind a link. Abs. 4 puts the publication duty on the media owner; where the media owner is a service provider under § 3 Z 2 ECG the imprint may be given together with the § 5 ECG information. This is the § 24 Impressum, distinct from the § 25 Offenlegung that AT-R-media-owner-disclosure models; no Austrian case law applies § 24 to newsletters — the reach rests on the statutory definition alone."@en ;
+    lgo:establishedBy lg:AT-MEDIENG-s24-3 , lg:AT-MEDIENG-s24-4 ;
+    lgo:bearer lgv:DigitalServiceProvider ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:AT ;
+    lgo:appliesWhen lgv:EstablishedInAustria , lgv:SendsRecurringElectronicMedium ;
+    lgo:partOfDisclosure lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:ProviderName , lgv:GeographicAddress , lgv:PublisherName , lgv:PublisherAddress ;
     lgo:reviewStatus lgv:Draft .
 
 # --- Company details on the website (Directive 2017/1132 Art. 26) ---
@@ -201,4 +213,20 @@ lg:AT-R-email-marketing-sender a lgo:Obligation ;
     lgo:appliesIn lg:AT ;
     lgo:appliesWhen lgv:CompetesOnTheAustrianMarket , lgv:SendsMarketingEmails ;
     lgo:requiresAction lgv:ProvideValidUnsubscribeAddress ;
+    lgo:reviewStatus lgv:Draft .
+
+# --- Business letters (§ 14 UGB) ------------------------------------------------
+
+lg:AT-R-business-letter-email a lgo:Obligation ;
+    rdfs:label "Business e-mails: the statutory particulars in the mail itself"@en ;
+    rdfs:comment "Every business letter a Firmenbuch-registered trader directs at a specific addressee must state the firm name, legal form, seat, Firmenbuch number and the Firmenbuch court, plus a liquidation note where applicable; for an OG or KG with no unlimited-liability partner who is a natural person the same particulars must also be given for the unlimited-liability partners, and a sole trader adds their own name where it differs from the firm name. § 14(1) UGB reaches letters 'auf Papier oder in sonstiger Weise', so e-mail counts by the statute's own words. Our reading: as in Germany, the particulars belong in the e-mail itself and a link to the website does not satisfy the duty; no Austrian court decision applies § 14 UGB to e-mail. The mass-mailing question is likewise doctrine-level: WKO reads mail-merge letters (Serienbriefe) to an identified recipient list as 'an einen bestimmten Empfänger gerichtet' and untargeted mass mail as outside. The exemption is narrow: only routine notices and reports in an existing business relationship that usually go on pre-printed forms need no particulars; order forms (Bestellscheine) are always covered (§ 14(4) UGB). The seat is a town, not a street address. Sibling of DE-R-business-letter-email — both rest on national business-letter statutes with no EU parent."@en ;
+    lgo:establishedBy lg:AT-UGB-s14-1 ;
+    lgo:bearer lgv:Trader ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:AT ;
+    lgo:appliesWhen lgv:EstablishedInAustria , lgv:RegisteredInFirmenbuch , lgv:EmailsSpecificRecipients ;
+    lgo:unless lgv:OnlyRoutinePreprintedCorrespondence ;
+    lgo:partOfDisclosure lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:ProviderName , lgv:LegalForm , lgv:RegisterEntry , lgv:LiquidationStatus ;
+    lgo:requiresAction lgv:StateBusinessLetterParticulars ;
     lgo:reviewStatus lgv:Draft .

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  LG München I, Anerkenntnis- und Endurteil vom 10. Oktober 2022 – 42 O 9140/22
+  (published GRUR-RS 2022, N-31651): a comparison and direct-sales platform that showed
+  brand perfumes with strikethrough prices breached § 3a UWG in conjunction with
+  § 11 Abs. 1 PAngV — the strikethrough price must be the lowest total price the trader
+  itself charged to consumers in the last 30 days; prices of other sellers listed on the
+  platform's website may not be used. The defendant acknowledged the claim (Anerkenntnis),
+  so the injunction issued on that basis. Official text: Bayerisches Bürgerservice /
+  gesetze-bayern.de (GRURRS B-2022-N-31651). The paragraphs the graph quotes are
+  transcribed in schemas/law.xsd, checked word for word against the HTML.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-LGM-2022-1010" lga:jurisdiction="DE" lga:act-type="Judgment"
+     lga:url="https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2022-N-31651">
+  <meta>
+    <title>LG München I, Urteil vom 10.10.2022 – 42 O 9140/22</title>
+    <date>2022-10-10</date>
+  </meta>
+
+  <section num="Entscheidungsgründe" title="Entscheidungsgründe" source="lg-muenchen-42o9140-22.html">
+    <paragraph lga:provision="DE-LGM-2022-1010-rn61" lga:citation="LG München I 42 O 9140/22, Rn. 61"
+      lga:interprets="DE-PAngV-s11-1 DE-UWG-s3a" lga:url="https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2022-N-31651">b. Der Verfügungsklägerin steht im Hinblick auf die streitgegenständliche Darstellung der Verkaufsangebote der Verfügungsbeklagten mit Streichpreisen (vgl. Anlage AS 12) der geltend gemachte Unterlassungsanspruch gemäß §§ 8 Abs. 1, 3 Abs. 1, 3 a) UWG i.V.m. § 11 PAngV zu.</paragraph>
+    <paragraph lga:provision="DE-LGM-2022-1010-rn64" lga:citation="LG München I 42 O 9140/22, Rn. 64"
+      lga:interprets="DE-PAngV-s11-1" lga:url="https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2022-N-31651">bb. Bei § 11 Abs. 1 der PangV handelt es sich um eine gesetzliche Vorschrift, die auch dazu bestimmt ist, im Interesse der Marktteilnehmer das Marktverhalten zu regeln (Köhler/Bornkamm, Feddersen/Köhler, 40. Aufl. 2022, UWG § 3a Rn. 1.256 ff.). Wer zur Angabe eines Gesamtpreises verpflichtet ist, hat gegenüber Verbrauchern bei jeder Bekanntgabe einer Preisermäßigung für eine Ware den niedrigsten Gesamtpreis anzugeben, den er innerhalb der letzten 30 Tage vor der Anwendung der Preisermäßigung gegenüber Verbrauchern angewendet hat, § 11 Abs. 1 PangV.</paragraph>
+    <paragraph lga:provision="DE-LGM-2022-1010-rn66" lga:citation="LG München I 42 O 9140/22, Rn. 66"
+      lga:interprets="DE-PAngV-s11-1" lga:url="https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2022-N-31651">Entgegen dem Vortrag der Verfügungsbeklagten ist die Anwendung der PangV im vorliegenden Fall nicht ausgeschlossen, weil lediglich vorgegebene Preise von Händlern dargestellt und verglichen werden würden, und nicht Preisreduzierungen. Wenn die Verfügungsbeklagte im Rahmen ihrer Verkaufsangebote (vgl. Screenshots, Anlage AS 12) bei dem Bezahlvorgang innerhalb der Bestellübersicht einen durchgestrichenen Preis einem Verkaufspreis gegenüberstellt, kann dieser jedoch als nichts anderes als eine Preisermäßigung wahrgenommen werden. Eine etwaige vorgeschaltete Rolle als Vergleichsportal hat die Verfügungsbeklagte hier nicht inne. Sie ist ausschließlich Händlerin, die einen Direktkauf anbietet.</paragraph>
+    <paragraph lga:provision="DE-LGM-2022-1010-rn67" lga:citation="LG München I 42 O 9140/22, Rn. 67"
+      lga:interprets="DE-PAngV-s11-1" lga:url="https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2022-N-31651">cc. In der Sache liegt ein Verstoß gegen § 11 Abs. 1 PangV vor. Nach dem eindeutigen Wortlaut des § 11 Abs. 1 PangV hat derjenige, der zur Angabe eines Gesamtpreises verpflichtet ist (die Verfügungsbeklagte), gegenüber Verbrauchern bei jeder Bekanntgabe einer Preisermäßigung für eine Ware den niedrigsten Gesamtpreis anzugeben, den er (die Verfügungsbeklagte) innerhalb der letzten 30 Tage vor der Anwendung der Preisermäßigung gegenüber Verbrauchern angewendet hat. Auf Preise von anderen auf der Website der Verfügungsbeklagten gelisteten Händlern darf nicht abgestellt werden.</paragraph>
+    <paragraph lga:provision="DE-LGM-2022-1010-rn68a" lga:citation="LG München I 42 O 9140/22, Rn. 68"
+      lga:interprets="DE-PAngV-s11-1 DE-UWG-s3a" lga:url="https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2022-N-31651">Entgegen der Vorschrift bezieht sich der Streichpreis bei der Darstellung der Verkaufsangebote mit Streichpreisen (vgl. Anlage AS 12) nicht auf den günstigsten von der Antragsgegnerin angewandten Preis innerhalb der letzten 30 Tage. In Bezug genommen ist stattdessen eine völlig andere Größe, nämlich der Verkaufspreis des teuersten Angebotes auf der Plattform für das konkrete Produkt.</paragraph>
+    <paragraph lga:provision="DE-LGM-2022-1010-rn68b" lga:citation="LG München I 42 O 9140/22, Rn. 68"
+      lga:interprets="DE-UWG-s3a" lga:url="https://www.gesetze-bayern.de/Content/Document/Y-300-Z-GRURRS-B-2022-N-31651">dd. Der Verstoß gegen § 11 Abs. 1 PangV ist unlauter im Sinne des § 3a UWG, da er geeignet ist die Interessen von Verbrauchern und Mitbewerbern spürbar zu beeinträchtigen. Im streitgegenständlichen Fall ist der Verstoß geeignet, den Verbraucher zu einer geschäftlichen Entscheidung zu veranlassen - den Kauf eines durch die Verfügungsbeklagte vertriebenen Markenparfums - die er andernfalls möglicherweise nicht getroffen hätte. Die streitgegenständliche Streichpreiswerbung verhindert, die Vor- und Nachteile seiner geschäftlichen Entscheidung zu erkennen, abzuwägen und eine „effektive Wahl“ zu treffen (Köhler/Bornkamm/Feddersen/Köhler, 40. Aufl. 2022, UWG § 3a Rn. 1.103). Die Interessen der Mitbewerber sind ebenfalls spürbar beeinträchtigt, da sich die Verfügungsbeklagte durch den Verstoß gegen § 11 Abs. 1 PangV einen nicht unerheblichen Wettbewerbsvorsteil verschaffen kann (Köhler/Bornkamm, Feddersen/Köhler, 40. Aufl. 2022, UWG § 3a Rn. 1.100).</paragraph>
+  </section>
+</law>

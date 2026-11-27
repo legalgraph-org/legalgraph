@@ -84,6 +84,11 @@ lgv:AccessesTerminalEquipment lgo:basedOn lg:DE-TDDDG-s25-1 , lg:EU-2002-58-art5
 lgv:NonEssentialDeviceAccess lgo:basedOn lg:DE-TDDDG-s25-2 .
 lgv:SendsMarketingEmails lgo:basedOn lg:DE-UWG-s7-2 , lg:UA-3153-art18-3 , lg:UA-1089-art120-2 , lg:UA-270-art14-3-2 .
 lgv:EmailsOnlyExistingCustomers lgo:basedOn lg:DE-UWG-s7-3 .
+lgv:EmailsSpecificRecipients lgo:basedOn lg:DE-HGB-s37a-1 , lg:DE-HGB-s125-1 , lg:DE-GmbHG-s35a-1 , lg:DE-AktG-s80-1 , lg:DE-GenG-s25a-1 , lg:AT-UGB-s14-1 .
+lgv:OnlyRoutinePreprintedCorrespondence lgo:basedOn lg:DE-HGB-s37a-2 , lg:DE-HGB-s125-2 , lg:DE-GmbHG-s35a-2 , lg:DE-AktG-s80-2 , lg:DE-GenG-s25a-2 , lg:AT-UGB-s14-4 .
+lgv:RegisteredInCommercialOrCooperativeRegister lgo:basedOn lg:DE-HGB-s37a-1 , lg:DE-HGB-s125-1 , lg:DE-GmbHG-s35a-1 , lg:DE-AktG-s80-1 , lg:DE-GenG-s25a-1 .
+lgv:RegisteredInFirmenbuch lgo:basedOn lg:AT-UGB-s14-1 .
+lgv:SendsRecurringElectronicMedium lgo:basedOn lg:AT-MEDIENG-s1-1-z5a .
 lgv:SellsOnlineToConsumers lgo:basedOn lg:DE-BGB-s312j-2 , lg:DE-BGB-s356a-1 , lg:EU-2011-83-art8-2 .
 lgv:ShowsPricesToConsumers lgo:basedOn lg:DE-PAngV-s3-1 .
 lgv:SellsGoodsByQuantity lgo:basedOn lg:DE-PAngV-s4-1 .
@@ -170,10 +175,12 @@ lgv:SellsToConsumersInCalifornia lgo:offersIn lg:US-CA ;
 lgv:CompetesOnTheSwissMarket lgo:basedOn lg:CH-UWG-art3-1-s .
 lgv:OffersAutomaticRenewal lgo:basedOn lg:US-CA-BPC-s17602-a1 , lg:GB-DMCC-2024-s254-1 .
 lgv:DirectedToChildrenUnder13 lgo:basedOn lg:US-CFR-16-312-4-a .
-lgv:EngagesProcessors lgo:basedOn lg:EU-2016-679-art28-1 , lg:GB-UK-GDPR-art28-1 , lg:US-CA-CCPA-1798-140-ag-1 .
+lgv:EngagesProcessors lgo:basedOn lg:EU-2016-679-art28-1 , lg:GB-UK-GDPR-art28-1 , lg:US-CA-CCPA-1798-140-ag-1 , lg:CH-DSG-art9-1 .
+lgv:OccasionalLowRiskProcessing lgo:basedOn lg:EU-2016-679-art27-2 .
 lgv:ActsAsProcessor lgo:basedOn lg:EU-2016-679-art28-3 .
 lgv:HostsFormsForOthers lgo:basedOn lg:EU-2016-679-art28-3 .
 lgv:Microenterprise lgo:basedOn lg:EU-2019-882-art3-23 .
 
 lgv:LimitedLiabilityCompany lgo:basedOn lg:EU-2017-1132-art26-1 .
 lgv:StatesShareCapital lgo:basedOn lg:EU-2017-1132-art26-1-2 .
+lgv:FirstMakesPackagingAvailable lgo:basedOn lg:EU-2025-0040-art3-1-15 , lg:EU-2025-0040-art44-2 .

@@ -498,6 +498,11 @@ lgv:OnlineMedia a lgo:LegalConcept ;
     skos:prefLabel "Online media"@en ;
     skos:definition "Media disseminated on the internet; websites whose main activity is not the dissemination of mass information connected to the owner's other business stay outside the media law (Article 2(2)(2) of the Media Law)."@en .
 
+lgv:PeriodicalElectronicMedium a lgo:LegalConcept ;
+    skos:inScheme lgv:ConsumerLawConcepts ;
+    skos:prefLabel "Periodical electronic medium"@en , "Periodisches elektronisches Medium"@de ;
+    skos:definition "Under § 1(1) Z 5a Austrian MedienG: an electronic medium that is broadcast (Z 5a lit. a), retrievable on demand — a website — (lit. b), or distributed at least four times a calendar year in comparable design, a recurring electronic medium (lit. c) — the limb that catches recurring e-mail newsletters."@en .
+
 lgv:ConsumerLaw2023InForce a lgo:LegalConcept , lgo:Condition ;
     skos:inScheme lgv:ConsumerLawConcepts ;
     skos:prefLabel "2023 consumer law in force (Ukraine)"@en ;

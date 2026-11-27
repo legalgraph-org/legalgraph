@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Oberlandesgericht Hamm, Urteil vom 11. März 2010 – 4 U 202/09
+  (ECLI:DE:OLGHAM:2010:0311.4U202.09.00), the paragraphs the graph quotes,
+  written in schemas/law.xsd from the official North Rhine-Westphalia
+  decision database (nrwe.justiz.nrw.de). The words are the court's; only the
+  structure is ours. `legalgraph sources verify` checks each paragraph against
+  the page's text. The decision holds that a newsletter e-mail is a
+  Geschäftsbrief under § 35a Abs. 1 GmbHG whose particulars must appear in the
+  e-mail itself — neither an attachment nor a link to the website Impressum
+  suffices.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-OLGHAM-2010-0311" lga:jurisdiction="DE" lga:act-type="Judgment"
+     lga:url="https://nrwe.justiz.nrw.de/olgs/hamm/j2010/4_U_202_09_Urteil_20100311.html">
+  <meta>
+    <title>Oberlandesgericht Hamm, Urteil vom 11. März 2010 – 4 U 202/09</title>
+    <date>2010-03-11</date>
+  </meta>
+
+  <section num="Gründe" title="Entscheidungsgründe (§ 35a GmbHG)" source="olg-hamm-4u202-09.html">
+    <paragraph lga:provision="DE-OLGHAM-2010-0311-rn25" lga:citation="OLG Hamm 4 U 202/09, Rn. 25"
+      lga:url="https://nrwe.justiz.nrw.de/olgs/hamm/j2010/4_U_202_09_Urteil_20100311.html"
+      lga:applies="DE-GmbHG-s35a-1">Ein Verstoß gegen § 4 Nr. 11 UWG i.V.m. § 35 a I GmbHG ist ebenfalls zu bejahen. Danach müssen auf allen Geschäftsbriefen „gleichviel welcher Form“ (eingefügt durch das Gesetz über elektronische Handelsregister und Genossenschaftsregister sowie das Unternehmensregister, EHUG, v. 10.11.2006, Art. 10 Ziff. 3), die an einen bestimmten Empfänger gerichtet werden, u.a. die Rechtsform und der Sitz der Gesellschaft, das Registergericht des Sitzes der Gesellschaft und die Nummer, unter der die Gesellschaft in das Handelsregister eingetragen ist, sowie alle Geschäftsführer angegeben werden. Die Pflichtangaben sind in den eMails ebenso wie auf den Geschäftsbriefen zu tätigen. Die streitgegenständliche Mail der Beklagten gibt indes selbst keine Auskunft über die Vertretungsverhältnisse der GmbH, das Registergericht und die Registernummer.</paragraph>
+    <paragraph lga:provision="DE-OLGHAM-2010-0311-rn26" lga:citation="OLG Hamm 4 U 202/09, Rn. 26"
+      lga:url="https://nrwe.justiz.nrw.de/olgs/hamm/j2010/4_U_202_09_Urteil_20100311.html"
+      lga:applies="DE-GmbHG-s35a-1">Dabei reicht es nicht, wie die Beklagte meint, aus, dass mit dem Anhang zur Mail unverkennbar auch die entsprechenden Briefbögen mit diesen Angaben publik gemacht wurden. Die fraglichen Angaben wurden so letztlich zwar gemacht, so dass der Empfänger erkennen konnte, mit wem er es zu tun hat und wie das Impressum der Beklagten insoweit aussieht. Indes waren die nötigen Angaben nicht auf dem Geschäftsbrief, sprich der eMail selbst vorhanden, wie es das Gesetz vorsieht, sondern erst in einem umfangreichen Anhang, den der Empfänger zuvor erst noch öffnen muss. Gerade diesen Weg soll er aber nicht gehen müssen. Denn damit geht einerseits die weitere Belästigung einher, dass der Empfänger vom Inhalt des Anhangs mit der weiteren Werbebotschaft erst noch Kenntnis nehmen muss, was dieser mitunter überhaupt nicht will. Andererseits können sich in eMail-Anhängen bekanntermaßen auch Viren finden, so dass sich der Empfänger noch genötigt sähe, solche abstrakt gefährdenden Anhänge zu öffnen. Von daher sind die betreffenden Pflichtangaben auf dem Brief bzw. in der Mail selbst zu machen. Der hier 34-seitige Anhang hat mit der eigentlichen Mail zunächst nichts zu tun. Die Angaben sind bereits an dieser früheren Stelle zu machen. Dem Empfänger kann nicht zugemutet werden, erst in den Anhängen hiernach zu forschen. Entsprechendes gilt unter dem Gesichtspunkt, dass der Empfänger die Möglichkeit hätte, über die Verlinkung in der Mail auf das diesbezügliche Impressum des Absenders zu gelangen. Dies ist nicht ausreichend.</paragraph>
+    <paragraph lga:provision="DE-OLGHAM-2010-0311-rn28" lga:citation="OLG Hamm 4 U 202/09, Rn. 28"
+      lga:url="https://nrwe.justiz.nrw.de/olgs/hamm/j2010/4_U_202_09_Urteil_20100311.html"
+      lga:applies="DE-UWG-s3-1">Die Einhaltung der gesetzlichen Informationspflichten stellt auch keineswegs einen bloßen Bagatellverstoß i.S.v. § 3 UWG dar. Das Gericht kann die vom Gesetz geforderten Pflichtangaben nicht unter dem Gesichtspunkt einer Bagatelle wieder als entbehrlich ansehen. Schon deshalb rechtfertigt auch die Entscheidung des Brandenburgischen OLG vom 10.07.2007, 6 U 12/07, zu fehlenden Pflichtangaben auf dem Geschäftsbrief eines Einzelkaufmanns keine andere Beurteilung.</paragraph>
+  </section>
+</law>

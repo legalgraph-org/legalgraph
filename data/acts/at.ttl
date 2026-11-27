@@ -29,7 +29,7 @@ lg:AT-DSG a lgo:LegalAct ;
     eli:transposes lg:EU-2016-679 ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/i/1999/165"^^xsd:anyURI ;
     lgo:reviewStatus lgv:SourceChecked ;
-    rdfs:comment "The GDPR applies directly in Austria; the DSG adds national rules. Website-relevant provisions sourced from the consolidated RIS text: § 43 information duty (privacy policy content and timing), § 49 records of processing (Art. 30 GDPR plus profiling and legal basis), § 57 DPO designation and publication of contact details."@en .
+    rdfs:comment "The GDPR applies directly in Austria; the DSG adds national rules. Sourced from the consolidated RIS text: § 5, in the 1st Hauptstück, which accompanies the GDPR: DPO secrecy and the right to refuse testimony (Art. 38(5) GDPR), and DPOs in the public sector; it sets no designation threshold. §§ 43, 49 and 57 sit in the 3rd Hauptstück (§§ 36–61), which transposes Directive (EU) 2016/680 for police, security and criminal-justice processing; they do not apply to ordinary businesses and implement no GDPR article (§ 57(1): '§ 5 gilt im Hinblick auf die Bestimmungen dieses Hauptstücks sinngemäß'). They are kept for reference only. Our reading: Austria adds no DPO headcount threshold; this rests on the absence of a national rule under Art. 37(4) GDPR, not on any single DSG section."@en .
 
 
 lg:AT-UGB a lgo:LegalAct ;
@@ -39,8 +39,9 @@ lg:AT-UGB a lgo:LegalAct ;
     lgo:jurisdiction lg:AT ;
     eli:transposes lg:EU-2017-1132 ;
     eli:date_document "2005-12-30"^^xsd:date ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/I/2005/120"^^xsd:anyURI ;
     lgo:reviewStatus lgv:SourceChecked ;
-    rdfs:comment "§ 14 is the Austrian imprint duty for companies in the Firmenbuch: Firma, Rechtsform, Sitz, Firmenbuchnummer, winding-up and Firmenbuchgericht on business letters, order forms and websites, and capital details where capital is stated (§ 14(2))."@en .
+    rdfs:comment "§ 14 is the Austrian imprint duty for companies in the Firmenbuch: Firma, Rechtsform, Sitz, Firmenbuchnummer, winding-up and Firmenbuchgericht on business letters, order forms and websites, and capital details where capital is stated (§ 14(2)). Routine notices and reports in an existing business relationship that customarily go on pre-printed forms are exempt (§ 14(4)); order forms never are. Non-compliance is sanctioned by the Firmenbuchgericht with a coercive fine (§ 14(5))."@en .
 
 lg:AT-TKG-2021 a lgo:LegalAct ;
     eli:title "Telekommunikationsgesetz 2021"@de , "Telecommunications Act 2021"@en ;

@@ -17,6 +17,7 @@ facts:
   - NonEssentialDeviceAccess
   - EngagesProcessors
   - RegisteredInPublicRegister
+  - RegisteredInCommercialOrCooperativeRegister
   - HasVatId
 obligations:
   - DE-R-accessibility

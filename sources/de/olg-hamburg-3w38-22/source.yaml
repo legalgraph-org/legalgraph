@@ -1,0 +1,35 @@
+# Hanseatisches Oberlandesgericht Hamburg, Beschluss vom 12.12.2022 – 3 W 38/22
+# (NJRE001533102): on § 11(1) PAngV n.F. (30-day prior price), the court held
+# that a strikethrough price plus percentage saving is a sufficiently clear
+# Preisermäßigung for the average consumer; the consumer reads a
+# through-struck price as the price the trader previously charged, not
+# necessarily as a UVP or competitor price. No express statement that the
+# reference price is the lowest price of the last 30 days is required — the
+# mere indication of the (lowest) reference price meets § 11 PAngV; the
+# provision's wording and purpose (fighting Mondpreise) impose no further
+# substantiation duty, and Art. 6a of Directive 98/6/EC requires only the
+# previously applied price. The other side of the prior-price split:
+# LG München I 42 O 9140/22 (10.10.2022) held the opposite — the
+# strikethrough must be the trader's own lowest 30-day price and may not
+# reference other sellers' offers. Landesrecht Hamburg (juris) is a JS
+# portal; the page is rendered and the article holding the decision text is
+# kept, the paragraphs the graph quotes transcribed in schemas/law.xsd and
+# checked word for word.
+id: de/olg-hamburg-3w38-22
+title: OLG Hamburg, Beschluss vom 12.12.2022 – 3 W 38/22
+jurisdiction: DE
+language: de
+publisher: Hanseatisches Oberlandesgericht Hamburg, Landesrecht Hamburg (landesrecht-hamburg.de, juris)
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: Gerichtsentscheidungen sind amtliche Werke und damit urheberrechtsfrei"
+originals:
+  - file: olg-hamburg-3w38-22.html
+    url: https://www.landesrecht-hamburg.de/bsha/document/NJRE001533102
+    fetch: rendered
+    wait: "dl.RspDL"
+    selector: "article.docbody"
+    media_type: text/html
+    retrieved_on: 2026-11-26
+    sha256: 9ca503d29e9d406679babe00a52ce2e0331566c47a586cfa9c5eacd2d0c37f03
+annotated: olg-hamburg-3w38-22.law.xml

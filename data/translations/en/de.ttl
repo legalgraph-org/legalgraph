@@ -594,6 +594,16 @@ lg:DE-DDG-s6-1-q1-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-DDG-s6-1-q1 .
 
+lg:DE-DDG-s6-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "79fc819166ddff4172725bc5f2c353132723d997aa39b3ca0dcb31e54155342a" ;
+    lgo:text "(2) Where commercial communications are sent by electronic mail, neither the sender nor the commercial character of the message may be disguised or concealed in the header or the subject line. Disguising or concealing exists where the header or the subject line is deliberately designed so that the recipient, before viewing the content of the communication, receives no information or misleading information about the actual identity of the sender or the commercial character of the message."@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DDG-s6-2-q1 .
+
 lg:DE-DDG-source-legalStatus-d18f1e2aac9c-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -1381,6 +1391,16 @@ lg:DE-LGST-2021-0512-rn18-q1-en
     lgo:translatedOn "2026-11-06"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-LGST-2021-0512-rn18-q1 .
+
+lg:DE-LGST-2021-0512-rn20-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "80f66a3968943fc34fd7d9fd809a0f3c65cd036e23220a6420f7cfb2da3c3c43" ;
+    lgo:text "Since the e-mail in dispute constitutes advertising within the meaning of § 7 UWG, the defendant also infringed § 7(2) No. 4 lit. b) UWG in conjunction with § 6(1) No. 2 TMG in an unlawful manner, as there was no sufficient identifiability of the advertising defendant, e.g. through an imprint."@en ;
+    lgo:translatedBy "swe-2-high" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGST-2021-0512-rn20-q1 .
 
 lg:DE-LGST-2021-0512-tenor-1-q1-en
     a lgo:Translation ;
@@ -2266,3 +2286,532 @@ lg:DE-OLGK-2026-0303-title-46e76823ba80-en
     lgo:translatedProperty eli:title ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-OLGK-2026-0303 .
+
+
+lg:DE-LGM-2024-0119-rn21-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "25fbfb4c1203e82d05a870bd3fd97518932dd6f9e36bc9a5781bbbd79f7c9931" ;
+    lgo:text "21 However, Article 7(4) of the GDPR does not contain an absolute prohibition of tying, as is already expressed by the formulation \"to the greatest extent possible\" (Gola/Heckmann/Schulz DS-GVO Art. 7 Rn. 23)."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-25"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGM-2024-0119-rn21-q1 .
+
+lg:DE-LGM-2024-0119-rn22-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "aa313cb415b689d3a0d4d3b71215eb0d888a3309f9c0903a0191cff12b880582" ;
+    lgo:text "22 In particular, contractual arrangements are not covered by the prohibition of tying under Article 7(4) GDPR in which one party 'pays' quasi with its data. It is therefore, according to the unanimous view, permitted, for example, for certain price reductions to be granted only to holders of a customer card. On the one hand, the loss of such an advantage is not a disadvantage within the meaning of the GDPR, but merely an advantage that the customer cannot obtain without disclosing its data or giving a particular consent. On the other hand, it is in principle an expression of every provider's freedom to contract to determine under which conditions it grants certain benefits. As a result, an overall assessment of the contractual model is necessary to assess the coupling in question (Gola/Heckmann/Schulz DS-GVO Art. 7 Rn. 30)."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-25"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGM-2024-0119-rn22-q1 .
+
+lg:DE-LGM-2024-0119-rn23-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d9f78587b5db929117e14418ce03b394d4fe0f9e3572b12f5abc8806683e9866" ;
+    lgo:text "23 Applied to the present case, it follows that coupling membership of the defendant's 'Shopping Club' with consent to receive the newsletter is in principle permissible even measured against Article 7(4) GDPR, especially since consent to receive the newsletter can be withdrawn at any time. For the defendant's business concept consists in granting substantial price reductions in certain sales promotions or also in the course of purchases via its general online shop, which according to the defendant's calculation is possible in particular only because warehousing at the defendant is largely avoided. In this respect, the defendant's customers are granted certain benefits within the framework of the defendant's business model. The fact that the defendant wishes to grant these benefits under its business concept not generally to the public but only to members, because in its estimation the necessary basic turnover can only be achieved with corresponding member loyalty, is comprehensible and in principle unobjectionable both under competition law and data protection law. The constellation of the case corresponds in this respect already to the situation in which certain benefits are linked to the issuance of a membership card."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-25"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGM-2024-0119-rn23-q1 .
+
+lg:DE-OLGM-2026-0423-rn27-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "84e89263a87b7694f5b8acea8799db08a9d9018aa6e3174f61653d710f846be9" ;
+    lgo:text "27 6. The formulation in Article 7(4) GDPR, that the coupling situation must be taken into account \"to the greatest extent possible\", expresses that voluntariness regularly lapses in cases of coupling. Only where special circumstances exist that exclude the coupling having impaired the freedom of decision is the consent valid. Such circumstances may be that the data processing is in the data subject's interest (Stemmer, loc. cit., Art. 7 Rn. 49)."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-25"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGM-2026-0423-rn27-q1 .
+
+lg:DE-OLGM-2026-0423-rn36-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "6363be6be4f37e9cf834fbf51b0ef66d73b4cb8a03fd06493e47fecdc1d9c85d" ;
+    lgo:text "36 Moreover, registration with l. – and thus admission to the Shopping Club – is only possible if the defendant's customer consents to the sending of the newsletter. If, however, according to the case-law of the Court of Justice of the European Union set out above, consent is already invalid where the customer is misled into believing he can conclude a contract even if he refuses to consent to the processing of his data, this must apply all the more where the controller – as here the defendant – does not provide for this possibility at all from the outset and refers the customer from the outset to the possibility of withdrawal. In fact, the defendant's customer has no other choice than (at least initially) to declare consent to receive the newsletter in order to register with the defendant."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-25"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGM-2026-0423-rn36-q1 .
+
+lg:DE-OLGM-2026-0423-rn37-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "1305ad7431d857f5c3fdf04e5f9f6d89fe110c9bb8610ce29dcbc30b97a0200b" ;
+    lgo:text "37 As the defendant rightly argues in its response to the appeal, page 8 (OLG files fol. 28), the central element in assessing voluntariness is the free choice of the data subject regarding the handling of its personal data and thus the decision for or against giving consent. Such free choice does not exist where, as in the e-mail in Annex K 4, the defendant makes confirmation of registration possible only together with simultaneous consent to receive the newsletter."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-25"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGM-2026-0423-rn37-q1 .
+
+lg:DE-LGM-2024-0119-title-215498575aad-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "215498575aadfb8722cec2d573dc2d3e049a3432d14b3b4be3baa8ffeadfcf05" ;
+    lgo:text "Regional Court Munich I, judgment of 19 January 2024 – 37 O 4402/23"@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-25"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGM-2024-0119 .
+
+lg:DE-OLGM-2026-0423-title-3f65f073e8a8-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "3f65f073e8a8d07c142ddd137069b697aecb3d6d3ca5d79dedeae7dc6f9bb749" ;
+    lgo:text "Higher Regional Court Munich, judgment of 23 April 2026 – 29 U 599/24"@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-25"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGM-2026-0423 .
+
+lg:DE-BGH-2025-1007-tenor-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "877da16acc8feea639eb501279b998ff1470dcaf42e1ca479fca33a8bb99e543" ;
+    lgo:text "The plaintiff's complaint against the non-admission of an appeal on points of law in the order of the 20th Civil Senate of the Court of Appeal of 14 August 2024 is dismissed, because the case is of no fundamental importance and neither the development of the law nor the assurance of uniform case law requires a decision by the court of appeal on points of law (§ 543(2) sentence 1 ZPO)."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-1007-tenor-1-q1 .
+
+lg:DE-BGH-2025-1007-gruende-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2866a5b0ebb0dccc92f293cafd8f662462b94dc2d6979f9c42013fd55ef71566" ;
+    lgo:text "The case is not of fundamental importance, in particular, because a preliminary ruling by the Court of Justice of the European Union would be required. The complaint does not sufficiently demonstrate in what respect the questions it raises are unsettled in the Court's case law and cannot be answered without further ado. In particular, it does not engage with the Court's case law according to which employees of the controller are 'persons under its authority' within the meaning of Art. 29 GDPR (CJEU, judgments of 11 April 2024 – C-741/21, VersR 2024, 1147 Rn. 47-53 – juris GmbH; of 22 June 2023 – C-579/21, NJW 2023, 2555 Rn. 72, 73 – Pankki S), so that they cannot generally themselves be regarded as 'controllers' within the meaning of Art. 4(7) GDPR (cf. Jóri in Spiecker gen. Döhmann et al., General Data Protection Regulation, 2023, GDPR Art. 4(7) Rn. 7; Petri/Stief in Simitis et al., Datenschutzrecht, 2nd ed., DSGVO Art. 4 No. 7 Rn. 15, 17; Hartung in Kühling/Buchner, DS-GVO BDSG, 4th ed., DS-GVO Art. 4 No. 7 Rn. 9; Gola in Gola/Heckmann, Datenschutz-Grundverordnung – Bundesdatenschutzgesetz, 3rd ed., DSGVO Art. 4 Rn. 63; European Data Protection Board – EDPB, Guidelines 07/2020 on the concepts of 'controller' and 'processor' in the GDPR, version 2.0, Rn. 18 f.)."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-1007-gruende-1-q1 .
+
+lg:DE-BGH-2025-1007-gruende-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "71f44725e2466c9d3b256a994aa657f8b0c6ac37df633b5002f8b9ed5272cb51" ;
+    lgo:text "Further reasoning is dispensed with pursuant to § 544(6) sentence 2, second alternative, ZPO."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-1007-gruende-2-q1 .
+
+lg:DE-BGH-2025-1007-title-3340b5bb2e63-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "3340b5bb2e635a2b701a0a3f47c43e57022b6a914c71f2720efcbbb190adf005" ;
+    lgo:text "Federal Court of Justice, order of 7 October 2025 – VI ZR 297/24"@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-1007 .
+
+lg:DE-LGM-2022-1010-rn61-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d7d9713316dd465d28309b5e8b4b863aa53a1159cb2a9242e1dea262ecc52636" ;
+    lgo:text "b. With regard to the defendant's presentation at issue of its sales offers with strikethrough prices (cf. Annex AS 12), the applicant is entitled to the asserted claim for injunctive relief pursuant to §§ 8(1), 3(1), 3a) UWG in conjunction with § 11 PAngV."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGM-2022-1010-rn61-q1 .
+
+lg:DE-LGM-2022-1010-rn64-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "337a8bf16ab6ddf0f074f188024ddc9c479b8b7a186504a50f3257643710ae0e" ;
+    lgo:text "bb. § 11(1) PAngV is a statutory provision also intended to regulate market conduct in the interest of market participants. Anyone obliged to indicate a total price must, when announcing a price reduction for goods to consumers, indicate the lowest total price they applied to consumers within the last 30 days before the application of the price reduction, § 11(1) PAngV."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGM-2022-1010-rn64-q1 .
+
+lg:DE-LGM-2022-1010-rn66-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "32fe94dae44591fd08f1bf0c1cde1fbd9694caa254440c5c297af707420742fc" ;
+    lgo:text "Contrary to the defendant's submission, the application of the PAngV is not excluded in the present case merely because prescribed prices of retailers are presented and compared rather than price reductions: if the defendant places a strikethrough price opposite a sales price during the ordering process in the order overview of its sales offers (cf. screenshots, Annex AS 12), this can only be perceived as a price reduction. The defendant does not have a preliminary role as a comparison portal here. It is exclusively a retailer that offers direct purchase."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGM-2022-1010-rn66-q1 .
+
+lg:DE-LGM-2022-1010-rn67-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0c23af203a8ab2b3ccc8f1c1628a3159daa0b5c9460cc226122606499718094c" ;
+    lgo:text "cc. There is in substance a breach of § 11(1) PAngV. According to the clear wording of § 11(1) PAngV, anyone obliged to indicate a total price (the defendant) must, when announcing a price reduction for goods to consumers, indicate the lowest total price they applied to consumers within the last 30 days before the application of the price reduction. Regard may not be had to prices of other retailers listed on the defendant's website."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGM-2022-1010-rn67-q1 .
+
+lg:DE-LGM-2022-1010-rn68a-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c33fc65a70470e73c7fe0a7025df7ea6edb0182fc27ae506f81dd2367cedb105" ;
+    lgo:text "Contrary to the provision, the strikethrough price in the presentation of the sales offers with strikethrough prices at issue (cf. Annex AS 12) does not refer to the cheapest price applied by the defendant within the last 30 days. Instead, reference is made to a completely different figure, namely the sales price of the most expensive offer on the platform for the specific product."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGM-2022-1010-rn68a-q1 .
+
+lg:DE-LGM-2022-1010-rn68b-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "dcac7cea5f0668f5283b1b9a705c226aaefccb88bf9d01bde3d89596e0786a97" ;
+    lgo:text "dd. The breach of § 11(1) PAngV is unfair within the meaning of § 3a UWG, as it is capable of noticeably impairing the interests of consumers and competitors. In the case at hand, the breach is capable of inducing the consumer to make a commercial decision — the purchase of a brand perfume sold by the defendant — which they might not otherwise have made. The strikethrough-price advertising prevents the consumer from recognising, weighing and making an 'effective choice' regarding the advantages and disadvantages of their commercial decision. The interests of competitors are likewise noticeably impaired, since the defendant can gain a not inconsiderable competitive advantage through the breach of § 11(1) PAngV."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGM-2022-1010-rn68b-q1 .
+
+lg:DE-LGM-2022-1010-title-11d0b15caa14-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "11d0b15caa14f4b2ad7487bdd82a1fd64e680f12898861972ee54794375e5bc5" ;
+    lgo:text "Regional Court Munich I, judgment of 10.10.2022 – 42 O 9140/22"@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGM-2022-1010 .
+
+lg:DE-UWG-s3-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "be4e0aec1be195b49a52934a826640587cdf37ded72fba4e28d61f44dc2cd4bc" ;
+    lgo:text "(1) Unfair commercial practices are prohibited."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UWG-s3-1-q1 .
+
+lg:DE-UWG-s5-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "13699e8b856932ddf42fc8958d37d4ef970704e74a78632dbfd0a12815f312bf" ;
+    lgo:text "(1) Anyone who carries out a misleading commercial practice acts unfairly if that practice is capable of inducing the consumer or other market participant to make a commercial decision they would not otherwise have made."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UWG-s5-1-q1 .
+
+lg:DE-UWG-s5a-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "3f25e074ecca66a6c6e369534ba2d1dad44bbe882534da7c4acc827468ceee61" ;
+    lgo:text "(4) Anyone also acts unfairly who does not make the commercial purpose of a commercial practice apparent, insofar as this does not follow directly from the circumstances, and the failure to disclose is capable of inducing the consumer or other market participant to make a commercial decision they would not otherwise have made. In the case of a practice in favour of another undertaking, there is no commercial purpose if the person acting receives or can expect to receive no payment or similar consideration from that undertaking for the practice. The receipt or promise of consideration is presumed unless the person acting credibly demonstrates that they did not receive such consideration."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UWG-s5a-4-q1 .
+
+lg:DE-OLGHE-2021-0128-title-6b9c969e6a9b-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "6b9c969e6a9b13e5d319e2eddde192f98329da2cbaee017ba063a62a0a2e45ed" ;
+    lgo:text "Higher Regional Court Frankfurt am Main, judgment of 28 January 2021 – 6 U 139/20"@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2021-0128 .
+
+lg:DE-OLGHE-2021-0128-i1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "67f548fc92be85202532bf5a4b2b1fc68ccf4572894ff77e90f1db7904d46fb6" ;
+    lgo:text "b) The product and seller reviews generated via the 'Y' internet platform infringe §§ 3, 5a(6) UWG. Under that provision, anyone who does not make the commercial purpose of a commercial practice apparent, insofar as this does not follow directly from the circumstances, acts unfairly, provided that the failure to disclose is capable of inducing the consumer to make a commercial decision they would not otherwise have made."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2021-0128-i1-q1 .
+
+lg:DE-OLGHE-2021-0128-i2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "624ba377d9bd3aa6e6a44c498ef9fb648d8a3955eb005fc1c0fd823766e39ea6" ;
+    lgo:text "bb) With such a business model it is obvious that the corresponding review texts do not mention that the tester received a valuable benefit for this (cf. Higher Regional Court Frankfurt am Main, order of 6 April 2020, 6 W 101/20 and 6 W 102/20). The tester will not give such an indication if only because the Amazon guidelines prohibit both third-party providers and testers with an Amazon customer account from publishing 'bought' reviews. This also applies to reviews in which recommendations are linked to advantages such as free or discounted products (Annex AS 2, 3). Testers and third-party providers would therefore risk suspension of their accounts by disclosing the commercial purpose. In this situation it is not necessary for the applicant to name product reviews on the Amazon platform that were generated via Y without corresponding disclosure. It suffices that a business model aimed at publishing such reviews is operated. The first appearance suggests that reviews corresponding to the offer were also published in the present case. Had the offer on platform Y not been used in a single case, the defendant would have had to demonstrate this concretely. That is lacking. Moreover, the applicant has sufficiently credibly shown that a review commissioned by it for testing purposes via Y and not labelled was published on 9 June 2019 (cf. affidavit, Annex AS 27, fol. 234 of the file). Even though the time of publication is after the issuance of the order, this proves that the offer made available on Y to publish 'bought' reviews led to reviews being published."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2021-0128-i2-q1 .
+
+lg:DE-OLGHE-2021-0128-i3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "1879e9ac1115b783bfe4964f112ac51a300786b2359570504474f839af20541b" ;
+    lgo:text "ee) The defendant's necessary control over the act is given. The principles on managing-director liability are not relevant in this context. The defendant is not the managing director of Y. However, on the basis of the overall circumstances it is to be assumed that he was significantly involved in the business model of Y through positive action or even brought it about himself. It is a business model designed for legal violations that was only formally operated by the Georgian Y. As managing director of the sole shareholder of Y and of Z GmbH, which operates at the same address and runs a portal with partly identical content, the defendant obviously exercised control over the business model of Y aimed at the German market. The defendant is therefore a joint perpetrator (Mittäter) of the testers booked on platform Y who publish paid reviews on platform Amazon."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2021-0128-i3-q1 .
+
+lg:DE-OLGHE-2021-0128-i4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0fd40a9e940150583c69b296eb6f21ecc13f67dc8d714ba922e0a235c46f16e5" ;
+    lgo:text "4. The Regional Court rightly held that the applicant is entitled to a claim for injunctive relief against the defendant pursuant to §§ 8(1), 3, 5(1) UWG in accordance with application no. 2. The offer on Y enables Amazon third-party providers to advertise their products with bought customer reviews. The reviews thus generated deceive consumers searching for products on Amazon about the objectivity of the customer reviews. It is not apparent that the products were reviewed positively only because of the advantage held out to the testers. Since the testers purchase the products via their Amazon account, the reviews are even provided with the 'verified purchase' label. The deception about the objectivity of the reviews is capable of influencing consumers' commercial decisions."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2021-0128-i4-q1 .
+
+lg:DE-OLGHE-2021-0128-i5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "463fd314a71fbb2c6e1205ecf08ef9352491ff07f29effb6fa2dac1a99ac0653" ;
+    lgo:text "5. The Regional Court rightly held that the applicant is entitled to a claim for injunctive relief against the defendant pursuant to §§ 8(1), 3, 5(1) UWG in accordance with application no. 3. Application no. 3 concerns the deception with 'seller reviews'. Traders can also receive reviews for their seller accounts on the 'Amazon' portal. If the product testers booked via Y (also) submit a seller review, they receive a better ranking on the Y platform. The number of offers that testers receive for product tests while obtaining the products free of charge or at a reduced price depends on the ranking system. There is therefore, under Y's business model, an incentive for testers to rate the traders well as well (Annex AS 9, fol. 18, 32 of the file). Customers of the Amazon platform are deceived about the supposed objectivity of the seller review. The deception is also capable of influencing consumers' commercial decisions."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2021-0128-i5-q1 .
+
+lg:DE-OLGHH-2022-1212-title-a314da379123-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a314da379123f4410246d3e7eaa3ef3711c97222e758b3647df9df9299e607db" ;
+    lgo:text "Higher Regional Court Hamburg, order of 12 December 2022 – 3 W 38/22"@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHH-2022-1212 .
+
+lg:DE-OLGHH-2022-1212-rn26-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c55411b8383178b1f1375b6052262ca14c0aef764ee80c5c32ea57febf243402" ;
+    lgo:text "By indicating the strikethrough price and the percentage saving, the defendant announced a price reduction within the meaning of § 11 PAngV. In the Senate's view, the impugned statement of the price reduction is, in the concrete form challenged, sufficiently clear and unambiguous for the average informed, situationally attentive and reasonable consumer. The Senate shares the Regional Court's assessment that, from the consumer's point of view, the strikethrough price is not a manufacturer's suggested retail price or an equally unusual indication of competitor prices for fruit, but the price the defendant demanded before the price reduction. With a strikethrough price, the consumer generally assumes that it is a price the trader demanded from its customers before the price reduction (also: BeckOK UWG/Laoutoumai, 18th ed. 1.10.2022, PAngV § 11 Rn. 19). The consumer is accustomed to advertising with a 'UVP' indication, so that a strikethrough price without such an indication will rather not be understood as an indication of a UVP (cf. BeckOK UWG/Laoutoumai, loc. cit.). This applies all the more — as here — for unpackaged foodstuffs without brand or manufacturer indication (still different for branded goods: BGH, GRUR 1980, 306 - 'Preisgegenüberstellung III')."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHH-2022-1212-rn26-q1 .
+
+lg:DE-OLGHH-2022-1212-rn27-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f276a5c523ba89849d46eebbe20a78d960ca05f9569c666c8e6f304e8e7452b0" ;
+    lgo:text "The Senate also shares the Regional Court's view that an express indication that the reference price is the lowest price demanded within the last 30 days is not required by the wording and purpose of § 11 PAngV. The mere indication of the (lowest) reference price basically satisfies the requirements of § 11 PAngV (also: BeckOK UWG/Laoutoumai, 18th ed. 1.10.2022, PAngV § 11 Rn. 19)."@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHH-2022-1212-rn27-q1 .
+
+lg:DE-OLGHH-2022-1212-rn28-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "fc9790a3131d2e5cba165561aff8d1880e0573f1f2a2ed48fbfdd135dce36550" ;
+    lgo:text "The purpose of § 11 PAngV is to improve consumer information in cases where a price reduction is used for advertising purposes; in particular, para. 1 is intended to prevent base prices from being indicated in price-reduction advertising that were not previously demanded or were raised only shortly beforehand. The provision is the price-indication-law instrument for combating Mondpreise and stands complementary to § 5 UWG (Sosnitza, GRUR 2022, 794, 796). The wording of § 11 PAngV makes no stipulations as to how the reference price is to be indicated. The legislative materials likewise expressly provide for such an additional duty only where further indications (e.g. further prices) make it unclear in the price labelling that the strikethrough price is a reference price (Bundesrat printed paper 669/21 of 25.08.2021, p. 40). Article 6a of Directive 98/6/EC [Price Indication Directive] likewise makes no such stipulation in its wording: '(1) In any announcement of a price reduction, the prior price applied by the trader for a specified period prior to the reduction shall be indicated.[...].'"@en ;
+    lgo:translatedBy "SWE-2 Flash" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHH-2022-1212-rn28-q1 .
+
+lg:DE-HGB-s37a-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "ec0b55e3d16f451860073285a96bf4548508672efdf4acbb396e4e05fbf5fb20" ;
+    lgo:text "(1) On all business letters of the merchant, of whatever form, addressed to a specific addressee, the merchant’s firm name, the designation under § 19(1) no. 1, the place of his commercial establishment, the register court and the number under which the firm is entered in the commercial register must be stated."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-HGB-s37a-1-q1 .
+
+lg:DE-HGB-s37a-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "89a30993d53b80e9087747cc4d366fa426659c1e4bcd8eebc77178b5e913dbc6" ;
+    lgo:text "(2) The particulars under paragraph 1 are not required for communications or reports issued within the framework of an existing business relationship for which forms are customarily used in which only the special particulars required in the individual case need to be inserted."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-HGB-s37a-2-q1 .
+
+lg:DE-HGB-s37a-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f47c8531228bd7d0adcf5a204b49c15d403def839b8e60b04bb6b2370c3fc6a4" ;
+    lgo:text "(3) Order forms are deemed to be business letters within the meaning of paragraph 1. Paragraph 2 does not apply to them."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-HGB-s37a-3-q1 .
+
+lg:DE-GmbHG-s35a-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "fd1b8ca31c92ef58c0ceb3ff01ac368214a8131d714d56678a803ca83928cd1f" ;
+    lgo:text "(1) On all business letters, of whatever form, addressed to a specific addressee, the legal form and registered office of the company, the register court of the company’s registered office and the number under which the company is entered in the commercial register, as well as all managing directors and, if the company has formed a supervisory board and that board has a chairman, the chairman of the supervisory board must be stated with the surname and at least one full first name. If information about the company’s capital is given, the share capital must in any case be stated, together with the total amount of outstanding contributions if not all contributions payable in cash have been paid in."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-GmbHG-s35a-1-q1 .
+
+lg:DE-GmbHG-s35a-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "82695dd29bed8775930446c3a7192864ca9f53f55f1f93664028e1aa2cc230b6" ;
+    lgo:text "(2) The particulars under paragraph 1 sentence 1 are not required for communications or reports issued within the framework of an existing business relationship for which forms are customarily used in which only the special particulars required in the individual case need to be inserted."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-GmbHG-s35a-2-q1 .
+
+lg:DE-GmbHG-s35a-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f47c8531228bd7d0adcf5a204b49c15d403def839b8e60b04bb6b2370c3fc6a4" ;
+    lgo:text "(3) Order forms are deemed to be business letters within the meaning of paragraph 1. Paragraph 2 does not apply to them."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-GmbHG-s35a-3-q1 .
+
+lg:DE-AktG-s80-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7eb1b4dc51edc1e9591a3360cdf4bbed03fad46879ad23dcbe6613b77aca62d3" ;
+    lgo:text "(1) On all business letters, of whatever form, addressed to a specific addressee, the legal form and registered office of the company, the register court of the company’s registered office and the number under which the company is entered in the commercial register, as well as all members of the management board and the chairman of the supervisory board must be stated with the surname and at least one full first name. The chairman of the management board must be designated as such. If information about the company’s capital is given, the share capital must in any case be stated, together with the total amount of outstanding contributions if the issue amount on the shares has not been fully paid in."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-AktG-s80-1-q1 .
+
+lg:DE-AktG-s80-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "bc952b5d70757550b1ef1241c2743eba768f5d03431605e494ae3f7f69c60a28" ;
+    lgo:text "(2) The particulars under paragraph 1 sentences 1 and 2 are not required for communications or reports issued within the framework of an existing business relationship for which forms are customarily used in which only the special particulars required in the individual case need to be inserted."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-AktG-s80-2-q1 .
+
+lg:DE-AktG-s80-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f47c8531228bd7d0adcf5a204b49c15d403def839b8e60b04bb6b2370c3fc6a4" ;
+    lgo:text "(3) Order forms are deemed to be business letters within the meaning of paragraph 1. Paragraph 2 does not apply to them."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-AktG-s80-3-q1 .
+
+lg:DE-OLGHAM-2010-0311-rn25-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "775b5cc44d4d3830de7543724349bb76c5d2cb5fefdc07a6d2b1d4596326237e" ;
+    lgo:text "A violation of § 4 no. 11 UWG in conjunction with § 35a(1) GmbHG must likewise be affirmed. Under that provision, all business letters “of whatever form” (inserted by the Act on Electronic Commercial Registers and Cooperative Registers and the Companies Register, EHUG, of 10.11.2006, Art. 10 no. 3) addressed to a specific addressee must state, inter alia, the legal form and registered office of the company, the register court of the company’s registered office and the number under which the company is entered in the commercial register, as well as all managing directors. The mandatory particulars must be made on the e-mails just as on business letters. The e-mail of the defendant at issue, however, itself gives no information about the representation arrangements of the GmbH, the register court or the register number."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHAM-2010-0311-rn25-q1 .
+
+lg:DE-OLGHAM-2010-0311-rn26-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "3a5acdf2911753b0dd43dc7aa67aded593c511e9ecb6a50cbaaeadc0e2cafbc1" ;
+    lgo:text "It is not sufficient, as the defendant believes, that the corresponding letterheads with these particulars were also recognisably published with the attachment to the e-mail. The required particulars were thus ultimately provided, so that the recipient could see with whom he was dealing and what the defendant’s imprint looked like in this respect. However, the necessary particulars were not contained on the business letter, that is, the e-mail itself, as the law provides, but only in an extensive attachment that the recipient first has to open. Precisely this path, however, he should not have to take. For this entails, on the one hand, further harassment in that the recipient must first take note of the content of the attachment with the further advertising message, which he may not want at all. On the other hand, e-mail attachments are known to be able to contain viruses, so that the recipient would see himself compelled to open such potentially dangerous attachments. The relevant mandatory particulars must therefore be made on the letter or in the e-mail itself. The 34-page attachment here initially has nothing to do with the actual e-mail. The particulars must already be made at this earlier point. It cannot be expected of the recipient to search for them only in the attachments. The same applies from the point of view that the recipient could reach the sender’s imprint via the link in the e-mail. This is not sufficient."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHAM-2010-0311-rn26-q1 .
+
+lg:DE-OLGHAM-2010-0311-rn28-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7a93a08ee6af5b5855da8d173fcbea29de3ed76e43b77f7e5eb12a3c45bca547" ;
+    lgo:text "The observance of the statutory information duties is by no means a mere trivial infringement within the meaning of § 3 UWG. The court cannot regard the mandatory particulars required by the law as dispensable on the ground of triviality. For that reason alone, the decision of the Brandenburg Higher Regional Court of 10.07.2007, 6 U 12/07, on missing mandatory particulars on the business letter of a sole trader does not justify a different assessment either."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHAM-2010-0311-rn28-q1 .
+
+lg:DE-LGBN-2017-0524-rn17-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f2ace308381b3ca04d2b04cd5cf029fbd5cb4d777b3086b901e8e6cf2044a64b" ;
+    lgo:text "The plaintiff has, against the defendant in particular, no claim for injunctive relief under §§ 8(1), 3, 3a UWG in conjunction with § 5(1) TMG. The defendant’s impugned e-mails, as commercial individual communications, are not subject to the imprint obligation under § 5(1) TMG, since they are not telemedia within the meaning of §§ 5(1), 1(1) sentence 1 TMG. Under the statutory definition of § 1(1) sentence 1 TMG, telemedia within the meaning of the TMG are all electronic information and communication services, insofar as they are not telecommunications services within the meaning of § 3 no. 24 TKG that consist entirely in the transmission of signals, telecommunications-supported services within the meaning of § 3 no. 25 TKG, or broadcasting within the meaning of § 2 RStV. The e-mails sent by the defendant in the course of commercial individual communications lack the element of a “service”. E-mails that serve individual communication are — unlike, for example, the provision of an e-mail service or the commercial dissemination of information about goods/services offers by means of advertising e-mails — as such pure telecommunications without service character within the meaning of the TMG (cf. BT-Drs. 16/3078, 13 f.; Kitz, DB 2007, 385 [387]; jurisPK-Internetrecht/Heckmann, Kapitel 1, § 1 TMG Rn. 61, 93). The defendant is therefore also not a service provider within the meaning of § 2 sentence 1 no. 1 TMG when sending these e-mails (cf. jurisPK-Internetrecht/Heckmann, Kapitel I, § 1 TMG Rn. 93). Insofar as the plaintiff further relies on § 6 TMG, this is already of no avail because the claim does not relate to a violation of that provision; moreover, the defendant’s objected-to e-mails also do not fall under § 6 TMG, since they are not commercial communication within the meaning of § 2 sentence 1 no. 5 HGB, to which, for example, classic advertising messages, product information, newsletters or event information belong (cf. Kitz, DB 2007, 385 [387]). Nor does the plaintiff’s reference to § 2 DL-InfoV lead anywhere, inter alia already because the defendant was not a service provider in relation to the plaintiff as service recipient in the case of the e-mails."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGBN-2017-0524-rn17-q1 .
+
+lg:DE-OLGHAM-2010-0311-title-914d81d29cdf-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "914d81d29cdfb8d3aafe960b6f83bde55e4636a0d861a0a7973902067d8291b3" ;
+    lgo:text "Higher Regional Court of Hamm, judgment of 11 March 2010 – 4 U 202/09"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHAM-2010-0311 .
+
+lg:DE-LGBN-2017-0524-title-f0b93c7af1d8-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f0b93c7af1d8d127a2954494f28f08d30374c09ecc8535abdd676575a899e32e" ;
+    lgo:text "Regional Court of Bonn, judgment of 24 May 2017 – 1 O 369/16"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGBN-2017-0524 .
+
+lg:DE-HGB-s125-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4796aa469217a684f3c5d8f4edd4053a29a8bcd33003c4315d50f9168a87b8d6" ;
+    lgo:text "(1) On all business letters of the company, of whatever form, addressed to a specific addressee, the company's firm name and seat, the register court and the number under which the company is entered in the commercial register must be stated. Where no partner is a natural person, the business letters must additionally state the partners' firm names or names and, for the partners, the particulars prescribed for business letters under § 35a of the Act on Limited Liability Companies or § 80 of the Stock Corporation Act. The particulars under sentence 2 are not required where a partner of the company is a partnership with legal capacity in which at least one personally liable partner is a natural person."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-HGB-s125-1-q1 .
+
+lg:DE-HGB-s125-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5687937c43bbcf233be7bad805bfb1438b8e729d7de0df14acbea8527e61ab70" ;
+    lgo:text "(2) § 37a paragraphs 2 and 3 apply mutatis mutandis to printed forms and order forms. § 37a paragraph 4 applies mutatis mutandis to coercive fines against the partners authorised to represent the company, their corporate officers and the liquidators."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-HGB-s125-2-q1 .
+
+lg:DE-GenG-s25a-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "3ba2268c7b741e2fa83946c4d360610bb743ea211554cd4a0a88a4f866ab089c" ;
+    lgo:text "(1) On all business letters, of whatever form, addressed to a specific addressee, the cooperative's legal form and seat, the register court of the cooperative's seat and the number under which the cooperative is entered in the cooperative register must be stated, together with all managing directors and, where the supervisory board has a chair, the chair by surname and at least one full first name."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-GenG-s25a-1-q1 .
+
+lg:DE-GenG-s25a-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "89a30993d53b80e9087747cc4d366fa426659c1e4bcd8eebc77178b5e913dbc6" ;
+    lgo:text "(2) The particulars under paragraph 1 are not required for communications or reports issued within the framework of an existing business relationship for which forms are customarily used in which only the special particulars required in the individual case need to be inserted."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-GenG-s25a-2-q1 .
+
+lg:DE-GenG-s25a-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f47c8531228bd7d0adcf5a204b49c15d403def839b8e60b04bb6b2370c3fc6a4" ;
+    lgo:text "(3) Order forms are deemed to be business letters within the meaning of paragraph 1. Paragraph 2 does not apply to them."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-GenG-s25a-3-q1 .

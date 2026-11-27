@@ -1,0 +1,25 @@
+# Genossenschaftsgesetz § 25a (Angaben auf Geschäftsbriefen): every business
+# letter a cooperative directs at a specific addressee, in any form, must state
+# the legal form and seat, the register court and the register number, and all
+# managing directors (plus the supervisory-board chair where one exists).
+# Notices on pre-printed forms in an existing business relationship are exempt,
+# order forms always count. Only § 25a is modelled — the rest of the GenG is not
+# part of this source. Original: the official XML from
+# gesetze-im-internet.de (Federal Ministry of Justice).
+id: de/geng-25a
+title: Genossenschaftsgesetz § 25a – Angaben auf Geschäftsbriefen
+jurisdiction: DE
+language: de
+publisher: Bundesministerium der Justiz, gesetze-im-internet.de
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: laws, ordinances and official decrees are official works without copyright"
+originals:
+  - file: BJNR000550889.xml
+    url: https://www.gesetze-im-internet.de/geng/xml.zip
+    fetch: zip-member
+    member: BJNR000550889.xml
+    media_type: application/xml
+    retrieved_on: 2026-11-27
+    sha256: 5da78d65b237047a09ffb725ad3eb71be5ce883b254e29fb44fda77c35bfdfbd
+annotated: geng-25a.law.xml

@@ -15,6 +15,7 @@ facts:
   - LegalPerson
   - LimitedLiabilityCompany
   - RegisteredInPublicRegister
+  - RegisteredInFirmenbuch
   - HasVatId
   - SellsToConsumers
   - SellsOnlineToConsumers
@@ -22,6 +23,7 @@ facts:
   - ProcessesPersonalData
   - ReliesOnConsent
   - NonEssentialDeviceAccess
+  - EmailsSpecificRecipients
 obligations:
   - AT-R-impressum
   - EU-R-service-provider-information-register
@@ -29,6 +31,7 @@ obligations:
   - AT-R-pre-contract-information
   - AT-R-withdrawal-function
   - AT-R-company-website
+  - AT-R-business-letter-email
   - EU-R-privacy-information
   - EU-R-privacy-information-consent
   - EU-R-lawful-basis

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  OLG Frankfurt am Main, Urteil vom 28. Januar 2021 – 6 U 139/20
+  (ECLI:DE:OLGHE:2021:0128.6U139.20.00), the paragraphs the graph quotes,
+  written in schemas/law.xsd from the LaReDa document page. The words are
+  the court's; only the structure is ours. `legalgraph sources verify`
+  checks each paragraph against the page's text. The judgment cites the
+  commercial-purpose rule as "§ 5a Abs. 6 UWG"; the provision's text is
+  § 5a Abs. 4 UWG (the graph annotates it as DE-UWG-s5a-4).
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-OLGHE-2021-0128" lga:jurisdiction="DE" lga:act-type="Judgment"
+     lga:url="https://www.rv.hessenrecht.hessen.de/bshe/document/LARE210000699">
+  <meta>
+    <title>Oberlandesgericht Frankfurt am Main, Urteil vom 28. Januar 2021 – 6 U 139/20</title>
+    <date>2021-01-28</date>
+  </meta>
+
+  <section num="Entscheidungsgründe" title="Entscheidungsgründe (gekaufte Kundenbewertungen)" source="olg-frankfurt-6u139-20.html">
+    <paragraph lga:provision="DE-OLGHE-2021-0128-i1" lga:citation="OLG Frankfurt 6 U 139/20, Entscheidungsgründe"
+      lga:url="https://www.rv.hessenrecht.hessen.de/bshe/document/LARE210000699"
+      lga:applies="DE-UWG-s5a-4">b) Die über die Internetplattform „Y“ generierten Produkt- und Verkäuferbewertungen verstoßen gegen §§ 3, 5a Abs. 6 UWG. Danach handelt unlauter, wer den kommerziellen Zweck einer geschäftlichen Handlung nicht kenntlich macht, sofern sich dieser nicht unmittelbar aus den Umständen ergibt, und das Nichtkenntlichmachen geeignet ist, den Verbraucher zu einer geschäftlichen Entscheidung zu veranlassen, die er andernfalls nicht getroffen hätte.</paragraph>
+    <paragraph lga:provision="DE-OLGHE-2021-0128-i2" lga:citation="OLG Frankfurt 6 U 139/20, Entscheidungsgründe"
+      lga:url="https://www.rv.hessenrecht.hessen.de/bshe/document/LARE210000699"
+      lga:applies="DE-UWG-s5a-4">bb) Es liegt bei einem solchen Geschäftsmodell auf der Hand, dass in den entsprechenden Bewertungstexten nicht erwähnt wird, dass der Tester hierfür einen vermögenswerten Vorteil erhalten hat (vgl. OLG Frankfurt am Main, Beschluss vom 6.4.2020, 6 W 101/20 und 6 W 102/20). Einen entsprechenden Hinweis wird der Tester schon deshalb nicht geben, da es nach den Amazon-Richtlinien sowohl Drittanbietern als auch Testern, die über ein Amazon-Kundenkonto verfügen, verboten ist, „gekaufte“ Bewertungen zu veröffentlichen. Dies gilt auch für Bewertungen, bei denen Rezensionen an Vorzüge wie kostenlose oder vergünstigte Produkte geknüpft sind (Anlage Ast 2, 3). Tester und Drittanbieter würden daher mit der Offenlegung des kommerziellen Zwecks die Sperrung ihres Accounts riskieren. Bei dieser Sachlage ist es nicht erforderlich, dass die Antragstellerin Produktbewertungen auf der Plattform Amazon benennt, die über Y ohne entsprechende Kenntlichmachung generiert wurden. Es genügt, dass ein auf die Veröffentlichung solcher Bewertungen gerichtetes Geschäftsmodell betrieben wird. Es spricht der erste Anschein dafür, dass es vorliegend auch zu Bewertungen kam, die dem Angebot entsprachen. Wäre von dem Angebot auf der Plattform Y in keinem einzigen Fall Gebrauch gemacht worden, hätte der Antragsgegner dies konkret darlegen müssen. Daran fehlt es. Im Übrigen hat die Antragstellerin hinreichend glaubhaft gemacht, dass eine von ihr zu Testzwecken über Y beauftragte, nicht gekennzeichnete Rezension am 9.6.2019 veröffentlicht wurde (vgl. eidesstattliche Versicherung, Anlage Ast27, Bl. 234 d.A.). Auch wenn der Zeitpunkt der Veröffentlichung nach dem Erlass der Beschlussverfügung liegt, ist damit belegt, dass das auf Y vorgehaltene Angebot zur Veröffentlichung von „gekauften“ Bewertungen führte.</paragraph>
+    <paragraph lga:provision="DE-OLGHE-2021-0128-i3" lga:citation="OLG Frankfurt 6 U 139/20, Entscheidungsgründe"
+      lga:url="https://www.rv.hessenrecht.hessen.de/bshe/document/LARE210000699"
+      lga:applies="DE-UWG-s3-1">ee) Die notwendige Tatherrschaft des Antragsgegners ist gegeben. Auf die Grundsätze zur Geschäftsführerhaftung kommt es in diesem Zusammenhang nicht an. Der Antragsgegner ist nicht Geschäftsführer der Y. Es ist jedoch nach den Gesamtumständen davon auszugehen, dass er an dem Geschäftsmodell der Y durch positives Tun maßgeblich beteiligt ist oder es sogar selbst ins Werk gesetzt hat. Es handelt sich um ein auf Rechtsverletzungen angelegtes Geschäftsmodell, das nur formal von der georgischen Y betrieben wurde. Als Geschäftsführer der Alleingesellschafterin der Y und der unter der gleichen Anschrift tätigen Z GmbH, die ein Portal mit teilweise identischen Inhalten betreibt, übte der Antragsgegner offensichtlich Kontrolle über das auf den deutschen Markt ausgerichtete Geschäftsmodell der Y aus. Der Antragsgegner ist daher Mittäter der Tester, die auf der Plattform Y gebucht werden auf der Plattform Amazon bezahlte Bewertungen veröffentlichen.</paragraph>
+    <paragraph lga:provision="DE-OLGHE-2021-0128-i4" lga:citation="OLG Frankfurt 6 U 139/20, Entscheidungsgründe"
+      lga:url="https://www.rv.hessenrecht.hessen.de/bshe/document/LARE210000699"
+      lga:applies="DE-UWG-s5-1">4. Das Landgericht hat zu Recht angenommen, dass dem Antragsteller gegen den Antragsgegner ein Anspruch auf Unterlassung aus §§ 8 Abs. 1, 3, 5 Abs. 1 UWG entsprechend dem Antrag zu 2. zusteht. Durch das Angebot auf Y wird Amazon-Drittanbietern ermöglicht, ihre Produkte mit gekauften Kundenbewertungen zu bewerben. Die so generierten Rezensionen täuschen Verbraucher, die auf Amazon nach Produkten suchen, über die Objektivität der Kundenbewertungen. Es ist nicht erkennbar, dass die Produkte nur aufgrund des den Testern in Aussicht gestellten Vorteils positiv rezensiert wurden. Da die Tester die Produkte über ihr Amazon-Konto erwerben, werden die Bewertungen stattdessen sogar mit dem Hinweis „verifizierter Kauf“ versehen. Die Täuschung über die Objektivität der Bewertungen ist geeignet, geschäftliche Entscheidungen der Verbraucher zu beeinflussen.</paragraph>
+    <paragraph lga:provision="DE-OLGHE-2021-0128-i5" lga:citation="OLG Frankfurt 6 U 139/20, Entscheidungsgründe"
+      lga:url="https://www.rv.hessenrecht.hessen.de/bshe/document/LARE210000699"
+      lga:applies="DE-UWG-s5-1">5. Das Landgericht hat zu Recht angenommen, dass dem Antragsteller gegen den Antragsgegner ein Anspruch auf Unterlassung aus §§ 8 Abs. 1, 3, 5 Abs. 1 UWG entsprechend dem Antrag zu 3. zusteht. Bei dem Antrag zu 3. geht es um die Irreführung mit „Verkäufer-Rezensionen“. Händler können auf dem Portal „Amazon“ auch Bewertungen für ihre Verkäufer-Accounts erhalten. Geben die bei Y gebuchten Produkttester (auch) eine Verkäuferbewertung ab, erhalten sie ein besseres Ranking auf der Y-Plattform. Von dem Rankingsystem hängt die Anzahl der Angebote ab, die Tester für Produkttests bei gleichzeitigem kostenlosen oder vergünstigten Bezug der Produkte erhalten. Es besteht daher nach dem Geschäftsmodell von Y ein Anreiz für Tester, auch die Händler gut zu bewerten (Anlage Ast9, Bl. 18, 32 d.A.). Kunden der Plattform Amazon werden über die vermeintliche Objektivität der Verkäuferbewertung getäuscht. Die Täuschung ist auch geeignet, geschäftliche Entscheidungen der Verbraucher zu beeinflussen.</paragraph>
+  </section>
+</law>

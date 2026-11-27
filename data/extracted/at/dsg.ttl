@@ -18,19 +18,18 @@ lg:AT-DSG
     lgo:jurisdiction lg:AT ;
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:shortName "DSG" ;
-    lgo:sourceDocument lg:AT-DSG-source-1 , lg:AT-DSG-source-2 , lg:AT-DSG-source-3 ;
+    lgo:sourceDocument lg:AT-DSG-source-1 , lg:AT-DSG-source-2 , lg:AT-DSG-source-3 , lg:AT-DSG-source-4 ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI .
 
 lg:AT-DSG-s43-1
     a lgo:Provision ;
     eli:is_part_of lg:AT-DSG ;
     lgo:citation "§ 43 Abs. 1 DSG" ;
-    lgo:implements lg:EU-2016-679-art13-1 ;
     lgo:regulates lgv:PrivacyInformation ;
     lgo:requiresDisclosureOf lgv:ComplaintRight , lgv:ControllerIdentity , lgv:DataProtectionOfficerContact , lgv:DataSubjectRights , lgv:ProcessingPurposes ;
     lgo:reviewStatus lgv:SourceChecked ;
-    lgo:sourceDocument lg:AT-DSG-source-1 ;
-    lgo:sourceElement "/law/section[1]/paragraph[1]" ;
+    lgo:sourceDocument lg:AT-DSG-source-2 ;
+    lgo:sourceElement "/law/section[2]/paragraph[1]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI .
 
 lg:AT-DSG-s43-1-q1
@@ -38,8 +37,8 @@ lg:AT-DSG-s43-1-q1
     lgo:officialLanguageVersion true ;
     lgo:quoteOf lg:AT-DSG-s43-1 ;
     lgo:retrievedOn "2026-11-14"^^xsd:date ;
-    lgo:sourceDocument lg:AT-DSG-source-1 ;
-    lgo:sourceElement "/law/section[1]/paragraph[1]" ;
+    lgo:sourceDocument lg:AT-DSG-source-2 ;
+    lgo:sourceElement "/law/section[2]/paragraph[1]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI ;
     lgo:text """(1) Der Verantwortliche hat der betroffenen Person zumindest die folgenden Informationen zur Verfügung zu stellen:
 1. den Namen und die Kontaktdaten des Verantwortlichen,
@@ -54,8 +53,8 @@ lg:AT-DSG-s43-2
     lgo:citation "§ 43 Abs. 2 DSG" ;
     lgo:regulates lgv:PrivacyInformation ;
     lgo:reviewStatus lgv:SourceChecked ;
-    lgo:sourceDocument lg:AT-DSG-source-1 ;
-    lgo:sourceElement "/law/section[1]/paragraph[2]" ;
+    lgo:sourceDocument lg:AT-DSG-source-2 ;
+    lgo:sourceElement "/law/section[2]/paragraph[2]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI .
 
 lg:AT-DSG-s43-2-q1
@@ -63,8 +62,8 @@ lg:AT-DSG-s43-2-q1
     lgo:officialLanguageVersion true ;
     lgo:quoteOf lg:AT-DSG-s43-2 ;
     lgo:retrievedOn "2026-11-14"^^xsd:date ;
-    lgo:sourceDocument lg:AT-DSG-source-1 ;
-    lgo:sourceElement "/law/section[1]/paragraph[2]" ;
+    lgo:sourceDocument lg:AT-DSG-source-2 ;
+    lgo:sourceElement "/law/section[2]/paragraph[2]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI ;
     lgo:text """(2) Zusätzlich zu den in Abs. 1 genannten Informationen hat der Verantwortliche der betroffenen Person in besonderen Fällen die folgenden zusätzlichen Informationen zu erteilen, um die Ausübung der Rechte der betroffenen Person zu ermöglichen:
 1. die Rechtsgrundlage der Verarbeitung,
@@ -76,11 +75,10 @@ lg:AT-DSG-s43-3
     a lgo:Provision ;
     eli:is_part_of lg:AT-DSG ;
     lgo:citation "§ 43 Abs. 3 DSG" ;
-    lgo:interprets lg:EU-2016-679-art13-1 , lg:EU-2016-679-art14-1 , lg:EU-2016-679-art14-2 ;
     lgo:regulates lgv:PrivacyInformation ;
     lgo:reviewStatus lgv:SourceChecked ;
-    lgo:sourceDocument lg:AT-DSG-source-1 ;
-    lgo:sourceElement "/law/section[1]/paragraph[3]" ;
+    lgo:sourceDocument lg:AT-DSG-source-2 ;
+    lgo:sourceElement "/law/section[2]/paragraph[3]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI .
 
 lg:AT-DSG-s43-3-q1
@@ -88,8 +86,8 @@ lg:AT-DSG-s43-3-q1
     lgo:officialLanguageVersion true ;
     lgo:quoteOf lg:AT-DSG-s43-3 ;
     lgo:retrievedOn "2026-11-14"^^xsd:date ;
-    lgo:sourceDocument lg:AT-DSG-source-1 ;
-    lgo:sourceElement "/law/section[1]/paragraph[3]" ;
+    lgo:sourceDocument lg:AT-DSG-source-2 ;
+    lgo:sourceElement "/law/section[2]/paragraph[3]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI ;
     lgo:text "(3) Im Fall der Erhebung der personenbezogenen Daten bei der betroffenen Person müssen der betroffenen Person die Informationen nach den Vorgaben des Abs. 1 und 2 zum Zeitpunkt der Erhebung vorliegen. In allen übrigen Fällen findet Art. 14 Abs. 3 DSGVO Anwendung. Die Information gemäß Abs. 1 und 2 kann entfallen, wenn die Daten nicht durch Befragung des Betroffenen, sondern durch Übermittlung von Daten aus anderen Aufgabengebieten desselben Verantwortlichen oder aus Anwendungen anderer Verantwortlicher ermittelt und die Datenverarbeitung durch Gesetz vorgesehen ist."@de .
 
@@ -97,11 +95,10 @@ lg:AT-DSG-s49-1
     a lgo:Provision ;
     eli:is_part_of lg:AT-DSG ;
     lgo:citation "§ 49 Abs. 1 DSG" ;
-    lgo:implements lg:EU-2016-679-art30-1 ;
     lgo:regulates lgv:ProcessingRecord ;
     lgo:reviewStatus lgv:SourceChecked ;
-    lgo:sourceDocument lg:AT-DSG-source-2 ;
-    lgo:sourceElement "/law/section[2]/paragraph[1]" ;
+    lgo:sourceDocument lg:AT-DSG-source-3 ;
+    lgo:sourceElement "/law/section[3]/paragraph[1]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI .
 
 lg:AT-DSG-s49-1-q1
@@ -109,8 +106,8 @@ lg:AT-DSG-s49-1-q1
     lgo:officialLanguageVersion true ;
     lgo:quoteOf lg:AT-DSG-s49-1 ;
     lgo:retrievedOn "2026-11-14"^^xsd:date ;
-    lgo:sourceDocument lg:AT-DSG-source-2 ;
-    lgo:sourceElement "/law/section[2]/paragraph[1]" ;
+    lgo:sourceDocument lg:AT-DSG-source-3 ;
+    lgo:sourceElement "/law/section[3]/paragraph[1]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI ;
     lgo:text "(1) Jeder Verantwortliche hat sinngemäß nach Maßgabe des Art. 30 Abs. 1 bis 4 DSGVO ein Verzeichnis von Verarbeitungstätigkeiten zu führen, wobei sich die Verweise in Art. 30 Abs. 1 lit. g und Abs. 2 lit. d DSGVO auf § 54 beziehen und die Bezugnahme auf einen Vertreter des Verantwortlichen oder des Auftragsverarbeiters gegenstandslos ist."@de .
 
@@ -120,8 +117,8 @@ lg:AT-DSG-s49-2
     lgo:citation "§ 49 Abs. 2 DSG" ;
     lgo:regulates lgv:ProcessingRecord ;
     lgo:reviewStatus lgv:SourceChecked ;
-    lgo:sourceDocument lg:AT-DSG-source-2 ;
-    lgo:sourceElement "/law/section[2]/paragraph[2]" ;
+    lgo:sourceDocument lg:AT-DSG-source-3 ;
+    lgo:sourceElement "/law/section[3]/paragraph[2]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI .
 
 lg:AT-DSG-s49-2-q1
@@ -129,22 +126,122 @@ lg:AT-DSG-s49-2-q1
     lgo:officialLanguageVersion true ;
     lgo:quoteOf lg:AT-DSG-s49-2 ;
     lgo:retrievedOn "2026-11-14"^^xsd:date ;
-    lgo:sourceDocument lg:AT-DSG-source-2 ;
-    lgo:sourceElement "/law/section[2]/paragraph[2]" ;
+    lgo:sourceDocument lg:AT-DSG-source-3 ;
+    lgo:sourceElement "/law/section[3]/paragraph[2]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI ;
     lgo:text """(2) Das Verzeichnis gemäß Abs. 1 hat auch Angaben zu enthalten über
 1. die Verwendung von Profiling, wenn eine solche Verwendung vorgenommen wird, und
 2. die Rechtsgrundlage der Verarbeitung, einschließlich der Übermittlungen, für die die personenbezogenen Daten bestimmt sind."""@de .
 
+lg:AT-DSG-s5-1
+    a lgo:Provision ;
+    eli:is_part_of lg:AT-DSG ;
+    lgo:citation "§ 5 Abs. 1 DSG" ;
+    lgo:implements lg:EU-2016-679-art38-5 ;
+    lgo:regulates lgv:DataProtectionOfficer ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:AT-DSG-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI .
+
+lg:AT-DSG-s5-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:AT-DSG-s5-1 ;
+    lgo:retrievedOn "2026-11-26"^^xsd:date ;
+    lgo:sourceDocument lg:AT-DSG-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI ;
+    lgo:text "(1) Der Datenschutzbeauftragte und die für ihn tätigen Personen sind unbeschadet sonstiger Verschwiegenheitspflichten bei der Erfüllung der Aufgaben zur Geheimhaltung verpflichtet. Dies gilt insbesondere in Bezug auf die Identität betroffener Personen, die sich an den Datenschutzbeauftragten gewandt haben, sowie über Umstände, die Rückschlüsse auf diese Personen zulassen, es sei denn, es erfolgte eine ausdrückliche Entbindung von der Verschwiegenheit durch die betroffene Person. Der Datenschutzbeauftragte und die für ihn tätigen Personen dürfen die zugänglich gemachten Informationen ausschließlich für die Erfüllung der Aufgaben verwenden und sind auch nach Ende ihrer Tätigkeit zur Geheimhaltung verpflichtet."@de .
+
+lg:AT-DSG-s5-2
+    a lgo:Provision ;
+    eli:is_part_of lg:AT-DSG ;
+    lgo:citation "§ 5 Abs. 2 DSG" ;
+    lgo:regulates lgv:DataProtectionOfficer ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:AT-DSG-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI .
+
+lg:AT-DSG-s5-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:AT-DSG-s5-2 ;
+    lgo:retrievedOn "2026-11-26"^^xsd:date ;
+    lgo:sourceDocument lg:AT-DSG-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI ;
+    lgo:text "(2) Erhält ein Datenschutzbeauftragter bei seiner Tätigkeit Kenntnis von Daten, für die einer der Kontrolle des Datenschutzbeauftragten unterliegenden Stelle beschäftigten Person ein gesetzliches Aussageverweigerungsrecht zusteht, steht dieses Recht auch dem Datenschutzbeauftragten und den für ihn tätigen Personen insoweit zu, als die Person, der das gesetzliche Aussageverweigerungsrecht zusteht, davon Gebrauch gemacht hat. Im Umfang des Aussageverweigerungsrechts des Datenschutzbeauftragten unterliegen seine Akten und andere Schriftstücke einem Sicherstellungs- und Beschlagnahmeverbot."@de .
+
+lg:AT-DSG-s5-3
+    a lgo:Provision ;
+    eli:is_part_of lg:AT-DSG ;
+    lgo:citation "§ 5 Abs. 3 DSG" ;
+    lgo:regulates lgv:DataProtectionOfficer ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:AT-DSG-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI .
+
+lg:AT-DSG-s5-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:AT-DSG-s5-3 ;
+    lgo:retrievedOn "2026-11-26"^^xsd:date ;
+    lgo:sourceDocument lg:AT-DSG-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI ;
+    lgo:text "(3) Der Datenschutzbeauftragte im öffentlichen Bereich (in Formen des öffentlichen Rechts eingerichtet, insbesondere auch als Organ einer Gebietskörperschaft) ist bezüglich der Ausübung seiner Aufgaben weisungsfrei. Das oberste Organ hat das Recht, sich über die Gegenstände der Geschäftsführung beim Datenschutzbeauftragten im öffentlichen Bereich zu unterrichten. Dem ist vom Datenschutzbeauftragten nur insoweit zu entsprechen, als dies nicht der Unabhängigkeit des Datenschutzbeauftragten im Sinne von Art. 38 Abs. 3 DSGVO widerspricht."@de .
+
+lg:AT-DSG-s5-4
+    a lgo:Provision ;
+    eli:is_part_of lg:AT-DSG ;
+    lgo:citation "§ 5 Abs. 4 DSG" ;
+    lgo:regulates lgv:DataProtectionOfficer ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:AT-DSG-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[4]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI .
+
+lg:AT-DSG-s5-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:AT-DSG-s5-4 ;
+    lgo:retrievedOn "2026-11-26"^^xsd:date ;
+    lgo:sourceDocument lg:AT-DSG-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[4]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI ;
+    lgo:text "(4) Im Wirkungsbereich jedes Bundesministeriums sind unter Bedachtnahme auf Art und Umfang der Datenverarbeitungen sowie je nach Einrichtung des Bundesministeriums ein oder mehrere Datenschutzbeauftragte vorzusehen. Diese müssen dem jeweiligen Bundesministerium oder der jeweiligen nachgeordneten Dienststelle oder sonstigen Einrichtung angehören."@de .
+
+lg:AT-DSG-s5-5
+    a lgo:Provision ;
+    eli:is_part_of lg:AT-DSG ;
+    lgo:citation "§ 5 Abs. 5 DSG" ;
+    lgo:regulates lgv:DataProtectionOfficer ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:AT-DSG-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[5]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI .
+
+lg:AT-DSG-s5-5-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:AT-DSG-s5-5 ;
+    lgo:retrievedOn "2026-11-26"^^xsd:date ;
+    lgo:sourceDocument lg:AT-DSG-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[5]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI ;
+    lgo:text "(5) Die Datenschutzbeauftragten im öffentlichen Bereich gemäß Abs. 4 pflegen einen regelmäßigen Erfahrungsaustausch, insbesondere im Hinblick auf die Gewährleistung eines einheitlichen Datenschutzstandards."@de .
+
 lg:AT-DSG-s57-1
     a lgo:Provision ;
     eli:is_part_of lg:AT-DSG ;
     lgo:citation "§ 57 Abs. 1 DSG" ;
-    lgo:implements lg:EU-2016-679-art37-7 ;
     lgo:regulates lgv:DataProtectionOfficer ;
     lgo:reviewStatus lgv:SourceChecked ;
-    lgo:sourceDocument lg:AT-DSG-source-3 ;
-    lgo:sourceElement "/law/section[3]/paragraph[1]" ;
+    lgo:sourceDocument lg:AT-DSG-source-4 ;
+    lgo:sourceElement "/law/section[4]/paragraph[1]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI .
 
 lg:AT-DSG-s57-1-q1
@@ -152,8 +249,8 @@ lg:AT-DSG-s57-1-q1
     lgo:officialLanguageVersion true ;
     lgo:quoteOf lg:AT-DSG-s57-1 ;
     lgo:retrievedOn "2026-11-14"^^xsd:date ;
-    lgo:sourceDocument lg:AT-DSG-source-3 ;
-    lgo:sourceElement "/law/section[3]/paragraph[1]" ;
+    lgo:sourceDocument lg:AT-DSG-source-4 ;
+    lgo:sourceElement "/law/section[4]/paragraph[1]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI ;
     lgo:text "(1) Jeder Verantwortliche hat nach Maßgabe des Art. 37 Abs. 5 und 7 DSGVO einen Datenschutzbeauftragten zu benennen. Gerichte sind im Rahmen ihrer justiziellen Tätigkeit von der Verpflichtung zur Benennung eines Datenschutzbeauftragten ausgenommen. § 5 gilt im Hinblick auf die Bestimmungen dieses Hauptstücks sinngemäß."@de .
 
@@ -161,12 +258,10 @@ lg:AT-DSG-s57-4
     a lgo:Provision ;
     eli:is_part_of lg:AT-DSG ;
     lgo:citation "§ 57 Abs. 4 DSG" ;
-    lgo:implements lg:EU-2016-679-art37-4 ;
     lgo:regulates lgv:DataProtectionOfficer ;
-    lgo:requiresDisclosureOf lgv:DataProtectionOfficerContact ;
     lgo:reviewStatus lgv:SourceChecked ;
-    lgo:sourceDocument lg:AT-DSG-source-3 ;
-    lgo:sourceElement "/law/section[3]/paragraph[2]" ;
+    lgo:sourceDocument lg:AT-DSG-source-4 ;
+    lgo:sourceElement "/law/section[4]/paragraph[2]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI .
 
 lg:AT-DSG-s57-4-q1
@@ -174,12 +269,26 @@ lg:AT-DSG-s57-4-q1
     lgo:officialLanguageVersion true ;
     lgo:quoteOf lg:AT-DSG-s57-4 ;
     lgo:retrievedOn "2026-11-14"^^xsd:date ;
-    lgo:sourceDocument lg:AT-DSG-source-3 ;
-    lgo:sourceElement "/law/section[3]/paragraph[2]" ;
+    lgo:sourceDocument lg:AT-DSG-source-4 ;
+    lgo:sourceElement "/law/section[4]/paragraph[2]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI ;
     lgo:text "(4) Der Verantwortliche hat die Kontaktdaten des Datenschutzbeauftragten zu veröffentlichen und der Datenschutzbehörde mitzuteilen."@de .
 
 lg:AT-DSG-source-1
+    a lgo:SourceDocument ;
+    dcterms:language "de"^^xsd:language ;
+    lgo:annotatedFile "sources/at/dsg/dsg.law.xml" ;
+    lgo:authenticity lgv:Official ;
+    lgo:legalStatus "Same consolidated page; TextContainer_3 holds § 5 (Datenschutzbeauftragter: secrecy duty, no designation threshold)."@en ;
+    lgo:licence lgv:OfficialWork ;
+    lgo:licenceBasis "§ 7 Abs. 1 UrhG (Austria): laws, ordinances and official decrees are free works" ;
+    lgo:mediaType "text/html" ;
+    lgo:repositoryPath "sources/at/dsg/dsg-5.fragment.html" ;
+    lgo:retrievedOn "2026-11-26"^^xsd:date ;
+    lgo:sha256 "7fb172f24cae6479f44cdaadb333a4a3a1998a0dce37696d246ff451f32669e0" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI .
+
+lg:AT-DSG-source-2
     a lgo:SourceDocument ;
     dcterms:language "de"^^xsd:language ;
     lgo:annotatedFile "sources/at/dsg/dsg.law.xml" ;
@@ -193,7 +302,7 @@ lg:AT-DSG-source-1
     lgo:sha256 "3eb668689428178b87fa71380b6c48113768d0000d01ac0b9409872761218457" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI .
 
-lg:AT-DSG-source-2
+lg:AT-DSG-source-3
     a lgo:SourceDocument ;
     dcterms:language "de"^^xsd:language ;
     lgo:annotatedFile "sources/at/dsg/dsg.law.xml" ;
@@ -207,7 +316,7 @@ lg:AT-DSG-source-2
     lgo:sha256 "275a7c9b95ede96639706545fb9eec1a2e7ac8e3cdbd487ab1d46ca03d3ebe5b" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"^^xsd:anyURI .
 
-lg:AT-DSG-source-3
+lg:AT-DSG-source-4
     a lgo:SourceDocument ;
     dcterms:language "de"^^xsd:language ;
     lgo:annotatedFile "sources/at/dsg/dsg.law.xml" ;

@@ -1,0 +1,26 @@
+# Bundesverwaltungsgericht, Entscheidung W171 2303402-1/7E vom 23.04.2026
+# (ECLI:AT:BVWG:2026:W171.2303402.1.00; Beschwerde against DSB GZ 2024-0.633.166
+# of 28.10.2024, ORF; complaint against Spruchpunkt 2 a) only): the BVwG dismissed the website operator's complaint and
+# upheld the DSB order — a cookie banner whose "Alle Cookies akzeptieren" button
+# is visually highlighted over the equally-sized but low-contrast reject options
+# is nudging; the consent is no longer unmissverständlich (Art. 4 Z 11, ErwGr 32
+# DSGVO) and contradicts the transparency principle (Art. 5 Abs. 1 lit. a DSGVO).
+# Revision to the VwGH was admitted (Art. 133 Abs. 4 B-VG). Official text: RIS
+# (ris.bka.gv.at); paragraphs transcribed word for word.
+id: at/bvwg-w171-2303402-26
+title: BVwG, Entscheidung vom 23.04.2026 – W171 2303402-1/7E (Cookie-Banner)
+jurisdiction: AT
+language: de
+publisher: Bundesverwaltungsgericht, RIS Justiz (ris.bka.gv.at)
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG (Austria): court decisions are official works without copyright"
+originals:
+  - file: bvwg-w171-2303402-26.html
+    url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20260423_W171_2303402_1_00"
+    fetch: file
+    media_type: text/html
+    text_ignore: [".sr-only", ".onlyScreenreader"]
+    retrieved_on: 2026-11-26
+    sha256: 1d9aa276d1c766c6e49e4c2dcc6151684edb5ceb0eb69e35a5423b286ecd3d30
+annotated: bvwg-w171-2303402-26.law.xml

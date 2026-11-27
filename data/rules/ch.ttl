@@ -76,6 +76,19 @@ lg:CH-R-representative a lgo:Obligation ;
     lgo:requiresDisclosureOf lgv:ControllerRepresentative ;
     lgo:reviewStatus lgv:Draft .
 
+# --- Processors (Art. 9 DSG) ---
+
+lg:CH-R-processing-agreement a lgo:Obligation ;
+    rdfs:label "Processors: only as the controller may, with data security and approved sub-processors (Swiss DSG)"@en ;
+    rdfs:comment "Processing can be assigned to a processor by contract or by law, if the processor processes the data only as the controller itself may and no secrecy duty forbids the assignment (Art. 9 Abs. 1 DSG). The controller must in particular make sure the processor can ensure data security (Abs. 2), and the processor may pass the processing on to a third party only with the controller's prior approval (Abs. 3). Unlike Art. 28(3) GDPR, the DSG prescribes neither a written form nor a list of contract terms."@en ;
+    lgo:establishedBy lg:CH-DSG-art9-1 , lg:CH-DSG-art9-2 , lg:CH-DSG-art9-3 ;
+    lgo:bearer lgv:Controller ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:CH ;
+    lgo:appliesWhen lgv:EffectsInSwitzerland , lgv:EngagesProcessors ;
+    lgo:requiresAction lgv:EnsureProcessorSafeguards ;
+    lgo:reviewStatus lgv:Draft .
+
 # --- Cookies and similar (Art. 45c FMG) ---
 
 lg:CH-R-device-access-information a lgo:Obligation ;

@@ -45,7 +45,7 @@ lg:DE-LGM-2022-0120-outcome-2 a lgo:Outcome ;
 
 lg:DE-LGM-2023-0330 lgo:caseNumber "4 O 13063/22" ;
     lgo:illustrates lg:EU-R-lawful-basis ;
-    rdfs:comment "The other side of the service-address question: a US LLC's Impressum gave an address where, the plaintiff said, there was only a letterbox (Briefkastenadresse), and the court held § 5 Abs. 1 Nr. 1 TMG (the predecessor of § 5 DDG) satisfied. The provision asks for the address where the provider is established, not for physical business premises: unlike the anti-deception rule of § 5a(3) No. 2 UWG, it is meant only to enable contact. Contrast BGH V ZR 210/22, where an address that merely forwards mail was not a ladungsfähige Anschrift for bringing an action. On appeal the Regional Court's judgment was amended and the action dismissed; the defendant's counterclaim succeeded in part; no appeal on points of law (Revision) was allowed."@en .
+    rdfs:comment "The other side of the Google Fonts wave: a website operator who had received a warning letter (Abmahnung) demanding €170 sued for a declaration that the sender had no claim, and won. The court left open whether loading Google Fonts from Google's servers breached the GDPR, and accepted that an unconsented transfer of a visitor's IP address to Google in the US can infringe the right to informational self-determination. But the sender had used a crawler, not visited the site in person: with no personal affectedness there was no injunction claim under § 823(1) BGB, no damage under Article 82 GDPR, and any claim would anyway fail as an abuse of rights (§ 242 BGB), since the visits were provoked to earn money from them. Contrast 3 O 17493/20, where a real visitor was awarded €100."@en .
 
 lg:DE-BGH-2020-0528 lgo:caseNumber "I ZR 7/16" ;
     lgo:ecli "ECLI:DE:BGH:2020:280520UIZR7.16.0" ;
@@ -81,8 +81,8 @@ lg:DE-LGST-2021-0512 lgo:caseNumber "22 S 87/20" ;
     lgo:ecli "ECLI:DE:LGSTEND:2021:0512.22S87.20.00" ;
     lgo:follows lg:DE-BGH-2011-0210 ;
     lgo:hasOutcome lg:DE-LGST-2021-0512-outcome-1 , lg:DE-LGST-2021-0512-outcome-2 ;
-    lgo:illustrates lg:DE-R-email-marketing-consent ;
-    rdfs:comment "The limit of the confirmation mail: a double-opt-in confirmation is lawful because it verifies the address owner's consent (BGH I ZR 164/09), but only as long as it carries nothing but the confirmation request. A logo, a 'Welcome to' greeting and a contact prompt already made it advertising — sent without express consent it was an unlawful interference with the recipient's business."@en .
+    lgo:illustrates lg:DE-R-email-marketing-consent , lg:DE-R-commercial-email-identity ;
+    rdfs:comment "The limit of the confirmation mail: a double-opt-in confirmation is lawful because it verifies the address owner's consent (BGH I ZR 164/09), but only as long as it carries nothing but the confirmation request. A logo, a 'Welcome to' greeting and a contact prompt already made it advertising — sent without express consent it was an unlawful interference with the recipient's business. The court also held the sender not sufficiently identifiable under § 6(1) Nr. 2 TMG, e.g. through an Impressum, so the mail additionally breached § 7(2) Nr. 4 lit. b UWG read with that provision (Rn. 20)."@en .
 
 lg:DE-LGST-2021-0512-outcome-1 a lgo:Outcome ;
     lgo:outcomeType lgv:Injunction ;
@@ -107,6 +107,14 @@ lg:DE-LGST-2021-0512-outcome-2 a lgo:Outcome ;
 lg:DE-OLGHH-2026-0521 lgo:caseNumber "15 U 99/24" ;
     lgo:illustrates lg:DE-R-impressum ;
     rdfs:comment "The link-in-bio Impressum ruling: a business Instagram account is a geschäftsmäßiger digitaler Dienst under § 5 Abs. 1 DDG, and a highlighted link directly below the 'Bio' to a webpage holding the complete Impressum satisfies the duty — the average Instagram user expects to find it there, following BGH I ZR 228/03 (Rn. 3). A merely temporary technical outage of the linked page is no breach of the 'ständig verfügbar' duty (OLG Düsseldorf I-20 U 125/08) (Rn. 4). The commercial purpose of a post promoting the influencer's own products was evident from the account's context without a separate label (UWG § 5a, DDG § 6) (Rn. 9). The consumer association's appeal was dismissed; the Instagram account stayed compliant as operated."@en .
+
+lg:DE-LGM-2024-0119 lgo:caseNumber "37 O 4402/23" ;
+    lgo:illustrates lg:EU-R-consent-no-tying ;
+    rdfs:comment "First-instance ruling (reversed on appeal): Art. 7(4) GDPR is no absolute Koppelungsverbot — 'in größtmöglichem Umfang' plus the customer-card analogy ('one side pays with its data') and an overall assessment of the business model can make coupled newsletter consent voluntary (Rn. 21-23). The action was dismissed. Keep alongside OLG München 29 U 599/24, which took the stricter line."@en .
+
+lg:DE-OLGM-2026-0423 lgo:caseNumber "29 U 599/24" ;
+    lgo:illustrates lg:EU-R-consent-no-tying , lg:DE-R-email-marketing-consent ;
+    rdfs:comment "Reversing LG München I 37 O 4402/23: voluntariness regularly fails in coupling cases under Art. 7(4) GDPR absent special circumstances (Rn. 27), and registration offered only together with newsletter consent leaves no free choice — the confirmation mail could not make an otherwise missing choice (Rn. 36-37). The injunction was granted, under threat of a fine of up to €250,000 per breach. The court did not allow an appeal on points of law (Rn. 59); the portal lists a further appeal at the Federal Court of Justice (I ZR 427/26), so the question is not settled."@en .
 
 lg:DE-BGH-2006-0720 lgo:caseNumber "I ZR 228/03" ;
     lgo:ecli "ECLI:DE:BGH:2006:20060720UIZR228.03.0" ;
@@ -146,3 +154,31 @@ lg:DE-OLGK-2026-0303-outcome-2 a lgo:Outcome ;
     lgo:forBreachOf lg:DE-DDG-s6-1 ;
     lgo:reviewStatus lgv:SourceChecked ;
     rdfs:comment "Damages of €374.50 plus interest at five percentage points above the base rate from 26 January 2025 (Tenor § 2)."@en .
+
+lg:DE-BGH-2025-1007 lgo:caseNumber "VI ZR 297/24" ;
+    lgo:ecli "ECLI:DE:BGH:2025:071025BVIZR297.24.0" ;
+    lgo:illustrates lg:EU-R-processing-on-instructions ;
+    rdfs:comment "A Beschluss rejecting the complaint against non-admission of revision in an employee data-protection liability case (Vorinstanzen: LG Berlin II 5 O 379/20; KG Berlin 20 U 73/23). It approves the CJEU line that employees of the controller are 'unterstellte Personen' within Art. 29 GDPR (C-741/21; C-579/21 Pankki S) and therefore generally not controllers themselves under Art. 4(7) — so the instruction duty runs through the controller–processor chain and the controller's authority over its own staff, not through individuals as controllers. The Federal Court saw no need for a reference to the CJEU and no fundamental importance."@en .
+
+lg:DE-LGM-2022-1010 lgo:caseNumber "42 O 9140/22" ;
+    lgo:illustrates lg:DE-R-prior-price ;
+    rdfs:comment "Anerkenntnis- und Endurteil: a comparison and direct-sales platform's strikethrough-price advertising breached § 3a UWG i.V.m. § 11 Abs. 1 PAngV (Rn. 61, 67). The strikethrough price must be the lowest total price the trader itself charged consumers in the last 30 days — 'Auf Preise von anderen auf der Website der Verfügungsbeklagten gelisteten Händlern darf nicht abgestellt werden' (Rn. 67): a platform cannot base the strikethrough on the most expensive offer listed by other sellers. Showing a strikethrough next to the checkout price is a Preisermäßigung even for a platform that also compares offers, because it acted as seller with direct purchase, not as a mere comparison portal (Rn. 66). It decides whose price counts; OLG Hamburg 3 W 38/22 decides whether the advertisement must say what the struck-through price is (no). The two fit together: the reference price is the trader's own lowest price of the last 30 days, and stating it is enough."@en .
+
+lg:DE-OLGHE-2021-0128 lgo:caseNumber "6 U 139/20" ;
+    lgo:ecli "ECLI:DE:OLGHE:2021:0128.6U139.20.00" ;
+    lgo:illustrates lg:DE-R-fake-reviews ;
+    rdfs:comment "Urteil: a German-language platform run by a Georgian company sold 'bought' Amazon Marketplace reviews — testers got products free or at a discount and published reviews without disclosing the benefit. The court held this breached §§ 3, 5a UWG: the reviews' commercial purpose was not apparent (testers and sellers would risk account suspension by disclosing it), and the deception about the reviews' objectivity — including the 'verifizierter Kauf' badge — also breached § 5(1) UWG for product and seller reviews. The managing director of the German GmbH that solely owned the Georgian operator was liable as Mittäter on the basis of indicia (control over a model aimed at the German market), not under the rules on managing-director liability. The judgment cites the commercial-purpose rule as '§ 5a Abs. 6 UWG'; the provision's text is § 5a Abs. 4 UWG, which the graph annotates as DE-UWG-s5a-4."@en .
+
+lg:DE-OLGHH-2022-1212 lgo:caseNumber "3 W 38/22" ;
+    lgo:illustrates lg:DE-R-prior-price ;
+    rdfs:comment "Beschluss on § 11(1) PAngV n.F.: a strikethrough price with percentage saving is a sufficiently clear Preisermäßigung — the consumer reads a struck-through price as the price the trader previously charged, not as a UVP or competitor price (Rn. 26). No express statement that the reference price is the lowest price of the last 30 days is required; the mere indication of the (lowest) reference price meets § 11 PAngV, whose wording and purpose (fighting Mondpreise, complementing § 5 UWG) impose no further substantiation duty, and Art. 6a of Directive 98/6/EC requires only the previously applied price (Rn. 27-28). Read with LG München I 42 O 9140/22 (10.10.2022), which decides whose price counts: the trader's own lowest 30-day price, never other sellers' offers. The two fit together; neither contradicts the other. The OLG Hamburg order affirmed the Landgericht's dismissal of the § 11 PAngV claim in part; the Grundpreis and 'ohne Zucker' claims were decided on other grounds."@en .
+
+lg:DE-OLGHAM-2010-0311 lgo:caseNumber "4 U 202/09" ;
+    lgo:ecli "ECLI:DE:OLGHAM:2010:0311.4U202.09.00" ;
+    lgo:illustrates lg:DE-R-business-letter-email ;
+    rdfs:comment "Urteil (Vorinstanz LG Arnsberg 8 O 99/09): a newsletter e-mail with product offers, sent to a business without consent and without any prior business relationship, is a Geschäftsbrief under § 35a(1) GmbHG, and the breach is unfair under § 4 Nr. 11 UWG (today § 3a UWG), so the business-letter particulars — legal form, seat, register court, register number, managing directors — must appear in the e-mail itself (Rn. 25); neither an attachment nor a link to the website Impressum suffices (Rn. 26). Missing particulars are no Bagatellverstoß under § 3 UWG. The court decided the business-letter duty only and did not consider § 5 TMG. Our reading: the business-letter duty does not depend on the e-mail being a newsletter; any e-mail a registered trader directs at a specific recipient can be a Geschäftsbrief, person-to-person mail included. LG Bonn 1 O 369/16 (no Impressum duty for individual e-mails) concerns a different duty and does not exempt such mail from § 35a GmbHG."@en .
+
+lg:DE-LGBN-2017-0524 lgo:caseNumber "1 O 369/16" ;
+    lgo:ecli "ECLI:DE:LGBN:2017:0524.1O369.16.00" ;
+    lgo:illustrates lg:DE-R-impressum ;
+    rdfs:comment "Urteil: e-mails serving individual communication (Individualkommunikation) are not Telemedien under § 5 TMG — they lack the 'service' element, being pure telecommunications — so they carry no Impressum duty (Rn. 17). In passing the court contrasts the commercial distribution of offers by advertising e-mails, and, on § 6 TMG, counts newsletters among commercial communications (Rn. 17); it does not decide whether a newsletter carries the § 5 Impressum duty. Decided under the TMG; our reading is that the boundary carries over to digital services under § 5 DDG."@en .

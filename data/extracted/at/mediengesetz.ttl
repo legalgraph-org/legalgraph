@@ -17,8 +17,72 @@ lg:AT-MEDIENG
     lgo:actType lgv:Statute ;
     lgo:jurisdiction lg:AT ;
     lgo:reviewStatus lgv:SourceChecked ;
-    lgo:sourceDocument lg:AT-MEDIENG-source ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-1 , lg:AT-MEDIENG-source-2 , lg:AT-MEDIENG-source-3 ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314"^^xsd:anyURI .
+
+lg:AT-MEDIENG-s1-1-z5a
+    a lgo:Provision ;
+    eli:is_part_of lg:AT-MEDIENG ;
+    lgo:citation "§ 1 Abs. 1 Z 5a MedienG" ;
+    lgo:defines lgv:PeriodicalElectronicMedium ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-2 ;
+    lgo:sourceElement "/law/section[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P1"^^xsd:anyURI .
+
+lg:AT-MEDIENG-s1-1-z5a-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:AT-MEDIENG-s1-1-z5a ;
+    lgo:retrievedOn "2026-11-27"^^xsd:date ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-2 ;
+    lgo:sourceElement "/law/section[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P1"^^xsd:anyURI ;
+    lgo:text """5a. „periodisches elektronisches Medium“: ein Medium, das auf elektronischem Wege
+a) ausgestrahlt wird (Rundfunkprogramm) oder
+b) abrufbar ist (Website) oder
+c) wenigstens vier Mal im Kalenderjahr in vergleichbarer Gestaltung verbreitet wird (wiederkehrendes elektronisches Medium);"""@de .
+
+lg:AT-MEDIENG-s24-3
+    a lgo:Provision ;
+    eli:is_part_of lg:AT-MEDIENG ;
+    lgo:citation "§ 24 Abs. 3 MedienG" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:GeographicAddress , lgv:ProviderName , lgv:PublisherAddress , lgv:PublisherName ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-3 ;
+    lgo:sourceElement "/law/section[2]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P24"^^xsd:anyURI .
+
+lg:AT-MEDIENG-s24-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:AT-MEDIENG-s24-3 ;
+    lgo:retrievedOn "2026-11-27"^^xsd:date ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-3 ;
+    lgo:sourceElement "/law/section[2]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P24"^^xsd:anyURI ;
+    lgo:text "(3) In jedem wiederkehrenden elektronischen Medium sind der Name oder die Firma sowie die Anschrift des Medieninhabers und des Herausgebers anzugeben."@de .
+
+lg:AT-MEDIENG-s24-4
+    a lgo:Provision ;
+    eli:is_part_of lg:AT-MEDIENG ;
+    lgo:citation "§ 24 Abs. 4 MedienG" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-3 ;
+    lgo:sourceElement "/law/section[2]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P24"^^xsd:anyURI .
+
+lg:AT-MEDIENG-s24-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:AT-MEDIENG-s24-4 ;
+    lgo:retrievedOn "2026-11-27"^^xsd:date ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-3 ;
+    lgo:sourceElement "/law/section[2]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P24"^^xsd:anyURI ;
+    lgo:text "(4) Die Pflicht zur Veröffentlichung trifft den Medieninhaber. Handelt es sich bei dem Medieninhaber um einen Diensteanbieter im Sinne des § 3 Z 2 ECG, BGBl. I Nr. 152/2001 , so können die Angaben zum Impressum gemeinsam mit den Angaben zu § 5 ECG zur Verfügung gestellt werden."@de .
 
 lg:AT-MEDIENG-s25-1
     a lgo:Provision ;
@@ -26,8 +90,8 @@ lg:AT-MEDIENG-s25-1
     lgo:citation "§ 25 Abs. 1 MedienG" ;
     lgo:regulates lgv:MediaOwnerDisclosure ;
     lgo:reviewStatus lgv:SourceChecked ;
-    lgo:sourceDocument lg:AT-MEDIENG-source ;
-    lgo:sourceElement "/law/section[1]/paragraph[1]" ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-1 ;
+    lgo:sourceElement "/law/section[3]/paragraph[1]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P25"^^xsd:anyURI .
 
 lg:AT-MEDIENG-s25-1-q1
@@ -35,8 +99,8 @@ lg:AT-MEDIENG-s25-1-q1
     lgo:officialLanguageVersion true ;
     lgo:quoteOf lg:AT-MEDIENG-s25-1 ;
     lgo:retrievedOn "2026-11-11"^^xsd:date ;
-    lgo:sourceDocument lg:AT-MEDIENG-source ;
-    lgo:sourceElement "/law/section[1]/paragraph[1]" ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-1 ;
+    lgo:sourceElement "/law/section[3]/paragraph[1]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P25"^^xsd:anyURI ;
     lgo:text "(1) Der Medieninhaber jedes periodischen Mediums hat die in den Abs. 2 bis 4 bezeichneten Angaben zu veröffentlichen. Bei periodischen Medienwerken ist dazu im Impressum auch darüber zu informieren, unter welcher Web-Adresse diese Angaben ständig leicht und unmittelbar auffindbar sind oder es sind diese Angaben jeweils dem Medium anzufügen. Bei Rundfunkprogrammen sind alle diese Angaben entweder ständig auf einer leicht auffindbaren Teletextseite zur Verfügung zu stellen oder im Amtsblatt zur „Wiener Zeitung“ binnen eines Monats nach Beginn der Ausstrahlung und im ersten Monat jedes Kalenderjahres zu verlautbaren. Auf einer Website sind diese Angaben ständig leicht und unmittelbar auffindbar zur Verfügung zu stellen. Bei wiederkehrenden elektronischen Medien ist entweder anzugeben, unter welcher Web-Adresse diese Angaben ständig leicht und unmittelbar auffindbar sind, oder es sind diese Angaben jeweils dem Medium anzufügen. Handelt es sich bei dem Medieninhaber um einen Diensteanbieter im Sinne des § 3 Z 2 ECG, BGBl. I Nr. 152/2001 , so können die Angaben zur Offenlegung gemeinsam mit den Angaben zu § 5 ECG zur Verfügung gestellt werden."@de .
 
@@ -47,8 +111,8 @@ lg:AT-MEDIENG-s25-2
     lgo:regulates lgv:MediaOwnerDisclosure ;
     lgo:requiresDisclosureOf lgv:AuthorisedRepresentative , lgv:BusinessPurpose , lgv:GeographicAddress , lgv:OwnershipStructure , lgv:ProviderName ;
     lgo:reviewStatus lgv:SourceChecked ;
-    lgo:sourceDocument lg:AT-MEDIENG-source ;
-    lgo:sourceElement "/law/section[1]/paragraph[2]" ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-1 ;
+    lgo:sourceElement "/law/section[3]/paragraph[2]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P25"^^xsd:anyURI .
 
 lg:AT-MEDIENG-s25-2-q1
@@ -56,8 +120,8 @@ lg:AT-MEDIENG-s25-2-q1
     lgo:officialLanguageVersion true ;
     lgo:quoteOf lg:AT-MEDIENG-s25-2 ;
     lgo:retrievedOn "2026-11-11"^^xsd:date ;
-    lgo:sourceDocument lg:AT-MEDIENG-source ;
-    lgo:sourceElement "/law/section[1]/paragraph[2]" ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-1 ;
+    lgo:sourceElement "/law/section[3]/paragraph[2]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P25"^^xsd:anyURI ;
     lgo:text "(2) Anzugeben sind der Medieninhaber mit Namen oder Firma, Unternehmensgegenstand, Wohnort oder Sitz (Niederlassung) und den Namen der vertretungsbefugten Organe des Medieninhabers, im Falle des Bestehens eines Aufsichtsrates auch dessen Mitglieder. Darüber hinaus sind für sämtliche der an einem Medieninhaber direkt oder indirekt beteiligten Personen die jeweiligen Eigentums-, Beteiligungs-, Anteils-, und Stimmrechtsverhältnisse anzugeben. Ferner sind allfällige stille Beteiligungen am Medieninhaber und an den an diesem direkt oder indirekt im Sinne des vorstehenden Satzes beteiligten Personen anzugeben und Treuhandverhältnisse für jede Stufe offenzulegen. Im Fall der direkten oder indirekten Beteiligung von Stiftungen sind auch der Stifter und die jeweiligen Begünstigten der Stiftung offenzulegen. Ist der Medieninhaber ein Verein oder ist am Medieninhaber direkt oder indirekt ein Verein beteiligt, so sind für den Verein dessen Vorstand und der Vereinszweck anzugeben. Direkt oder indirekt beteiligte Personen, Treugeber, Stifter und Begünstigte einer Stiftung sind verpflichtet, nach Aufforderung durch den Medieninhaber diesem die zur Erfüllung seiner Offenlegungspflicht erforderlichen Angaben mitzuteilen."@de .
 
@@ -68,8 +132,8 @@ lg:AT-MEDIENG-s25-4
     lgo:regulates lgv:MediaOwnerDisclosure ;
     lgo:requiresDisclosureOf lgv:EditorialLine ;
     lgo:reviewStatus lgv:SourceChecked ;
-    lgo:sourceDocument lg:AT-MEDIENG-source ;
-    lgo:sourceElement "/law/section[1]/paragraph[3]" ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-1 ;
+    lgo:sourceElement "/law/section[3]/paragraph[3]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P25"^^xsd:anyURI .
 
 lg:AT-MEDIENG-s25-4-q1
@@ -77,8 +141,8 @@ lg:AT-MEDIENG-s25-4-q1
     lgo:officialLanguageVersion true ;
     lgo:quoteOf lg:AT-MEDIENG-s25-4 ;
     lgo:retrievedOn "2026-11-11"^^xsd:date ;
-    lgo:sourceDocument lg:AT-MEDIENG-source ;
-    lgo:sourceElement "/law/section[1]/paragraph[3]" ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-1 ;
+    lgo:sourceElement "/law/section[3]/paragraph[3]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P25"^^xsd:anyURI ;
     lgo:text "(4) Zu veröffentlichen ist ferner eine Erklärung über die grundlegende Richtung eines periodischen Druckwerks (Blattlinie) oder sonst eines periodischen Mediums. Im Sinne des § 2 werden Änderungen und Ergänzungen der grundlegenden Richtung erst wirksam, sobald sie veröffentlicht sind."@de .
 
@@ -89,8 +153,8 @@ lg:AT-MEDIENG-s25-5
     lgo:regulates lgv:MediaOwnerDisclosure ;
     lgo:requiresDisclosureOf lgv:BusinessPurpose , lgv:GeographicAddress , lgv:ProviderName ;
     lgo:reviewStatus lgv:SourceChecked ;
-    lgo:sourceDocument lg:AT-MEDIENG-source ;
-    lgo:sourceElement "/law/section[1]/paragraph[4]" ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-1 ;
+    lgo:sourceElement "/law/section[3]/paragraph[4]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P25"^^xsd:anyURI .
 
 lg:AT-MEDIENG-s25-5-q1
@@ -98,12 +162,12 @@ lg:AT-MEDIENG-s25-5-q1
     lgo:officialLanguageVersion true ;
     lgo:quoteOf lg:AT-MEDIENG-s25-5 ;
     lgo:retrievedOn "2026-11-11"^^xsd:date ;
-    lgo:sourceDocument lg:AT-MEDIENG-source ;
-    lgo:sourceElement "/law/section[1]/paragraph[4]" ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-1 ;
+    lgo:sourceElement "/law/section[3]/paragraph[4]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P25"^^xsd:anyURI ;
     lgo:text "(5) Für ein Medium im Sinne von § 1 Abs. 1 Z 5a lit. b und c, das keinen über die Darstellung des persönlichen Lebensbereichs oder die Präsentation des Medieninhabers hinausgehenden Informationsgehalt aufweist, der geeignet ist, die öffentliche Meinungsbildung zu beeinflussen, sind nur der Name oder die Firma, gegebenenfalls der Unternehmensgegenstand, sowie der Wohnort oder der Sitz des Medieninhabers anzugeben. Abs. 3 und 4 finden auf solche Medien keine Anwendung."@de .
 
-lg:AT-MEDIENG-source
+lg:AT-MEDIENG-source-1
     a lgo:SourceDocument ;
     dcterms:language "de"^^xsd:language ;
     lgo:annotatedFile "sources/at/mediengesetz/mediengesetz.law.xml" ;
@@ -115,4 +179,32 @@ lg:AT-MEDIENG-source
     lgo:repositoryPath "sources/at/mediengesetz/medieng-25.fragment.html" ;
     lgo:retrievedOn "2026-11-11"^^xsd:date ;
     lgo:sha256 "1400b2a3d4a97469f63f35ffc63a91f53a88ebe95083b5cf233b680a9fef7584" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000719"^^xsd:anyURI .
+
+lg:AT-MEDIENG-source-2
+    a lgo:SourceDocument ;
+    dcterms:language "de"^^xsd:language ;
+    lgo:annotatedFile "sources/at/mediengesetz/mediengesetz.law.xml" ;
+    lgo:authenticity lgv:Official ;
+    lgo:legalStatus "Same consolidated page; this fragment holds § 1 (Begriffsbestimmungen). Only Z 5a is transcribed — the definition of a periodical electronic medium that catches recurring e-mail newsletters (lit. c: at least four issues a year in comparable design)."@en , "The repeater id indexes the document's position; the consolidated page may add or reorder sections, so the hash check guards this fragment as well."@en ;
+    lgo:licence lgv:OfficialWork ;
+    lgo:licenceBasis "§ 7 Abs. 1 UrhG (Austria): laws, ordinances and official decrees are free works" ;
+    lgo:mediaType "text/html" ;
+    lgo:repositoryPath "sources/at/mediengesetz/medieng-1.fragment.html" ;
+    lgo:retrievedOn "2026-11-27"^^xsd:date ;
+    lgo:sha256 "6996e660c6e56a8bf23f57d725809dc61f2df75c39b5cdf8b869b8344c3dbf70" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000719"^^xsd:anyURI .
+
+lg:AT-MEDIENG-source-3
+    a lgo:SourceDocument ;
+    dcterms:language "de"^^xsd:language ;
+    lgo:annotatedFile "sources/at/mediengesetz/mediengesetz.law.xml" ;
+    lgo:authenticity lgv:Official ;
+    lgo:legalStatus "Same consolidated page; this fragment holds § 24 (Impressum). Only Abs. 3 (wiederkehrende elektronische Medien — the recurring e-mail newsletter) and Abs. 4 (duty falls on the Medieninhaber; ECG merger) are transcribed."@en ;
+    lgo:licence lgv:OfficialWork ;
+    lgo:licenceBasis "§ 7 Abs. 1 UrhG (Austria): laws, ordinances and official decrees are free works" ;
+    lgo:mediaType "text/html" ;
+    lgo:repositoryPath "sources/at/mediengesetz/medieng-24.fragment.html" ;
+    lgo:retrievedOn "2026-11-27"^^xsd:date ;
+    lgo:sha256 "3c000ce027b957978d5c01031a6536ae30bafa4d992f0528b5a8471abaf9927b" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000719"^^xsd:anyURI .

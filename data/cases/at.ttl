@@ -32,3 +32,21 @@ lg:AT-OGH-2013-1217 lgo:caseNumber "4 Ob 211/13b" ;
     lgo:ecli "ECLI:AT:OGH0002:2013:0040OB00211.13B.1217.000" ;
     lgo:illustrates lg:AT-R-impressum ;
     rdfs:comment "Whether § 5(1) ECG is satisfied is a question of the individual case: the user must be able to obtain the data needed to identify the provider and to make contact constantly, easily and directly. Abbreviations — common ones and even individual ones — are harmless if the full wording is apparent from the overall presentation, and the data need not be collected under an 'Impressum' heading. The claimant's bid to stop a travel agency's website failed: no proven breach of the disclosure provisions, and the revision was dismissed."@en .
+
+lg:AT-BVwG-2026-0423 lgo:caseNumber "W171 2303402-1/7E" ;
+    lgo:ecli "ECLI:AT:BVWG:2026:W171.2303402.1.00" ;
+    lgo:illustrates lg:AT-R-cookie-consent ;
+    rdfs:comment "BVwG, on a complaint against Spruchpunkt 2 a) only, upholding the DSB's amtswegige Anordnung of 28.10.2024 (GZ 2024-0.633.166, ORF): a cookie banner whose 'Alle Cookies akzeptieren' button is highlighted in colour while the equal-sized reject options ('Nur notwendige Cookies', 'Cookie-Präferenzen') sit in low contrast is nudging — the consent is no longer unmissverständlich within the meaning of Art. 4(11) and recital 32 GDPR and contradicts the transparency principle, so no valid consent was obtained. The BVwG stressed that no specific cookie-banner design rules are needed: the question is whether the design leaves a genuinely free, uninfluenced choice (Rn. 3.3.4). Revision to the VwGH was admitted under Art. 133(4) B-VG."@en .
+
+lg:AT-DSB-2024-633166 lgo:caseNumber "2024-0.633.166, DSB-D124.0507/24" ;
+    lgo:hasOutcome lg:AT-DSB-2024-633166-outcome-1 ;
+    lgo:illustrates lg:AT-R-cookie-consent ;
+    rdfs:comment "The DSB's amtswegige Anordnung against ORF: on the first level of the cookie banner the data subject must be offered an equal choice between 'Alle Cookies akzeptieren' and 'Nur notwendige Cookies', both options designed equally in colour, size, contrast, placement and emphasis; a disproportionately conspicuous accept design is impermissible (Art. 58(2)(d) GDPR; Art. 4(11), Art. 7 GDPR). Reasoning (D.8): a valid consent presupposes that no unfair practices push the person towards consenting — a reject option rendered less prominent is no unmissverständliche Willensbekundung, and the controller bears the burden of proving consent (C-252/21). Upheld by BVwG W171 2303402-1/7E of 23.04.2026."@en .
+
+lg:AT-DSB-2024-633166-outcome-1 a lgo:Outcome ;
+    lgo:outcomeType lgv:ComplianceOrder ;
+    lgo:against "ORF (broadcaster; pseudonymised in the published decision)" ;
+    lgo:statedIn lg:AT-DSB-2024-633166-spruch-2 ;
+    lgo:forBreachOf lg:EU-2016-679-art4-11 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "Within six weeks: redesign the first level of the cookie banner so accept and reject-all offer an equal choice with equal visual weighting (colour, size, contrast, placement, emphasis), and stop setting the listed non-essential cookies before consent."@en .

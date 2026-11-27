@@ -11,6 +11,7 @@ facts:
   - LegalPerson
   - LimitedLiabilityCompany
   - RegisteredInPublicRegister
+  - RegisteredInCommercialOrCooperativeRegister
   - HasVatId
   - SellsToConsumers
   - SellsOnlineToConsumers
@@ -24,6 +25,7 @@ facts:
   - TwentyOrMoreProcessPersonalData
   - SendsMarketingEmails
   - EmailsOnlyExistingCustomers
+  - EmailsSpecificRecipients
 obligations:
   - DE-R-impressum
   - DE-R-impressum-legal-person
@@ -35,6 +37,8 @@ obligations:
   - DE-R-dispute-resolution-after-complaint
   - DE-R-email-marketing-existing-customers
   - DE-R-email-marketing-sender
+  - DE-R-commercial-email-identity
+  - DE-R-business-letter-email
   - DE-R-data-protection-officer
   - DE-R-pre-contract-information
   - DE-R-checkout-summary

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Handelsgesetzbuch § 125 (Angaben auf Geschäftsbriefen), the paragraphs the
+  graph quotes, written in schemas/law.xsd from the official XML of
+  gesetze-im-internet.de (BJNR002190897). The words are the statute's; only the
+  structure is ours. `legalgraph sources verify` checks each paragraph against
+  the act text. Only § 125 is modelled here — the rest of the HGB is not part
+  of this source. § 125 applies the business-letter duty to partnerships
+  (OHG/KG); § 125a HGB does not exist.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-HGB" lga:jurisdiction="DE" lga:act-type="Statute"
+     lga:url="https://www.gesetze-im-internet.de/hgb/__125.html">
+  <meta>
+    <title>Handelsgesetzbuch § 125 – Angaben auf Geschäftsbriefen</title>
+  </meta>
+
+  <section num="§ 125" title="Angaben auf Geschäftsbriefen" source="BJNR002190897.xml">
+    <paragraph num="(1)" lga:provision="DE-HGB-s125-1" lga:citation="§ 125 Abs. 1 HGB" lga:regulates="ProviderIdentification" lga:requires="ProviderName GeographicAddress RegisterEntry AuthorisedRepresentative" lga:url="https://www.gesetze-im-internet.de/hgb/__125.html">Auf allen Geschäftsbriefen der Gesellschaft, gleichviel welcher Form, die an einen bestimmten Empfänger gerichtet werden, müssen die Firma und der Sitz der Gesellschaft, das Registergericht und die Nummer, unter der die Gesellschaft in das Handelsregister eingetragen ist, angegeben werden. Bei einer Gesellschaft, bei der kein Gesellschafter eine natürliche Person ist, sind auf den Geschäftsbriefen der Gesellschaft ferner die Firmen oder Namen der Gesellschafter anzugeben sowie für die Gesellschafter die nach § 35a des Gesetzes betreffend die Gesellschaften mit beschränkter Haftung oder § 80 des Aktiengesetzes für Geschäftsbriefe vorgeschriebenen Angaben zu machen. Die Angaben nach Satz 2 sind nicht erforderlich, wenn zu den Gesellschaftern der Gesellschaft eine rechtsfähige Personengesellschaft gehört, bei der mindestens ein persönlich haftender Gesellschafter eine natürliche Person ist.</paragraph>
+    <paragraph num="(2)" lga:provision="DE-HGB-s125-2" lga:citation="§ 125 Abs. 2 HGB" lga:regulates="ProviderIdentification" lga:url="https://www.gesetze-im-internet.de/hgb/__125.html">Für Vordrucke und Bestellscheine ist § 37a Absatz 2 und 3 entsprechend anzuwenden. Für Zwangsgelder gegen die zur Vertretung der Gesellschaft befugten Gesellschafter oder deren organschaftliche Vertreter und die Liquidatoren ist § 37a Absatz 4 entsprechend anzuwenden.</paragraph>
+  </section>
+</law>

@@ -441,6 +441,39 @@ lg:AT-KSCHG-title-ac92bd9b0018-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:AT-KSCHG .
 
+lg:AT-MEDIENG-s1-1-z5a-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a3535264fa54789bf0860c8e1e7c8ce61934a44a983ee034311edd94830ec546" ;
+    lgo:text """5a. "periodical electronic medium": a medium that is distributed by electronic means
+a) broadcast (broadcasting programme) or
+b) retrievable on demand (website) or
+c) distributed at least four times in a calendar year in comparable design (recurring electronic medium);"""@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-MEDIENG-s1-1-z5a-q1 .
+
+lg:AT-MEDIENG-s24-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "6fb8e4be767eb76940f8093495aab205ea156cbb335f8ea18cc252eb1c925aae" ;
+    lgo:text "(3) In every recurring electronic medium, the name or firm and the address of the media owner and of the publisher must be stated."@en ;
+    lgo:translatedBy "swe-2-high" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-MEDIENG-s24-3-q1 .
+
+lg:AT-MEDIENG-s24-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "ddd06e295cefbe2234a5ce0724711bc5e263d30fbac58428f1d0883f7fa85958" ;
+    lgo:text "(4) The duty of publication falls on the media owner. Where the media owner is a service provider within the meaning of § 3 no. 2 ECG, BGBl. I No. 152/2001, the imprint information may be made available together with the information under § 5 ECG."@en ;
+    lgo:translatedBy "swe-2-high" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-MEDIENG-s24-4-q1 .
+
 lg:AT-MEDIENG-s25-1-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -653,3 +686,181 @@ lg:AT-UGB-s14-3-q1-en
     lgo:translatedOn "2026-11-02"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:AT-UGB-s14-3-q1 .
+
+lg:AT-UGB-s14-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c6a431d0af95f8102a9eea3a1532d0a5b51e4d1e8407a92b9cc2de69c898f07c" ;
+    lgo:text "(4) The particulars under paragraphs 1 and 2 are not required in communications or reports issued in the course of an existing business relationship for which pre-printed forms are customarily used, into which only the special particulars required in the individual case need be inserted. This rule does not apply to order forms."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-UGB-s14-4-q1 .
+
+lg:AT-UGB-s14-5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "034ea5eb92196f9e3c95e766811610c7b5f56319c59120da2e2b6e4cf16a80a5" ;
+    lgo:text "(5) An entrepreneur who fails to comply with these obligations is to be ordered to do so by the companies-register court by means of a coercive fine. Section 24 FBG applies mutatis mutandis. Where the entrepreneur is not a natural person, the coercive fine is directed at the members of the body authorised to represent it; in the case of a domestic branch of an entrepreneur whose principal establishment or seat is abroad, at the persons authorised to represent that branch."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-UGB-s14-5-q1 .
+
+lg:AT-BVwG-2026-0423-spruch-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "fa748620fbe4e6a35d625cdede57ce4635b733667f615ef1fb360c48d59c9d3f" ;
+    lgo:text "A) The complaint is dismissed as unfounded. B) A revision (appeal on points of law) is admissible pursuant to Art. 133(4) of the Federal Constitutional Law (B-VG)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-BVwG-2026-0423-spruch-q1 .
+
+lg:AT-BVwG-2026-0423-f1-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e10b4a47f2cc07210ea53101142719c57a5ffe94159c6cff2eed8b5e7c4ec3bf" ;
+    lgo:text "Below them are three buttons: “Cookie preferences”, “Only necessary cookies” and “Accept all cookies”. While the first two buttons show blue text on a white background, the “Accept all cookies” button shows white text on a blue background and thus stands out in terms of colour. All the buttons are the same size; apart from the colour component, the areas do not differ. The cookie banner has not been changed since the administrative decision at issue. Users cannot navigate the website without selecting one of the options."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-BVwG-2026-0423-f1-1-q1 .
+
+lg:AT-BVwG-2026-0423-rn331-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "ebee8e806248a9c46c741852a7f8ec3f16ef9b3c0284f37a3149412804b174a6" ;
+    lgo:text "3.3.1. In point 2a of the administrative decision at issue, the authority concerned ordered the complainant to amend the request for consent to data processing when visiting the website XXXX in such a way that valid consent is obtained for the processing of personal data. To this end, the complainant had in any case to amend the cookie banner so that the data subject is offered an equivalent choice between “Accept all cookies” and “Only necessary cookies” at the first level of the cookie banner. In doing so, it must be ensured that both options are designed as equivalent with regard to visual design, including colour, size, contrast, placement and emphasis. It is impermissible to highlight one of the options through an excessively conspicuous design, such as preferred colouring, a larger font size or more prominent placement. The complainant essentially argues, in response, that the authority is based, on the one hand, on legal bases that contain no provisions on the design of cookie banners and, on the other hand, on bases that are not legally binding. It must therefore be examined specifically whether, in view of the cookie banner, proper consent to data processing within the meaning of the GDPR can be given."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-BVwG-2026-0423-rn331-q1 .
+
+lg:AT-BVwG-2026-0423-rn333-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "89d305167c28c3898588fdaa8da3dee714eb21440cfd9eb46938e3f975625130" ;
+    lgo:text "3.3.3. “Consent” within the meaning of Art. 4(11) GDPR means any freely given, specific, informed and unambiguous indication of the data subject’s wishes in the form of a statement or another clear affirmative action, by which the data subject signifies that he or she agrees to the processing of the personal data relating to him or her. Pursuant to Art. 6(1)(a) GDPR, the processing of personal data is, inter alia, lawful if the data subject has given consent to the processing. Pursuant to Art. 7(1) GDPR, where processing is based on consent, the controller must demonstrate that the data subject has consented to the processing of his or her personal data. The data subject’s consent as a legal basis for the lawful processing of personal data is an expression of the data subject’s private-autonomous self-determination under data protection law, by which he or she decides on the “whether” and “how” of the data processing. The giving of consent (proceeding from the fundamental right to data protection) has so far in Austria been qualified as the exercise of a highly personal right (not amenable to representation). (Kastelitz/Hötzendorfer/Tschohl in Knyrim, DatKomm Art. 6 GDPR Rz. 20 (as at 1.10.2025, rdb.at)) The central validity requirements of consent within the meaning of the GDPR are voluntariness, specificity, informedness and consent awareness. (Hödl in Knyrim, DatKomm Art. 4 GDPR Rz. 114 (as at 1.12.2018)) Consent should be given by a clear affirmative action by which, freely for the specific case, in an informed manner and unambiguously, it is indicated that the data subject agrees to the processing of the personal data relating to him or her. (Recital 32) A clearly recognisable and unambiguous objective of Art. 7 GDPR, read together with the associated recitals, is that a data subject does not inadvertently consent to the processing of personal data. (cf. here with regard to Art. 7(2) GDPR: Kastelitz in Knyrim, DatKomm Art. 7 GDPR Rz. 17 (as at 7.5.2020, rdb.at)) That this applies not only to cases under Art. 7(2) GDPR is, however, shown by the further formulations chosen by the legislator and the requirements placed on consent, according to which it must be given in an informed manner, unambiguously and unequivocally (cf. Recital 32 GDPR), and by the principle of transparency in Art. 5(1)(a) GDPR, which requires transparency already at the collection of data. (cf. Recital 39, sentence 2 GDPR)"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-BVwG-2026-0423-rn333-q1 .
+
+lg:AT-BVwG-2026-0423-rn334-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5d2dcadae9c05b882db07343401bcf4d1616bdeb99e7543ec2ef9e817fa843dc" ;
+    lgo:text "3.3.4. As established, the complainant’s cookie banner including the consent request is designed in such a way that the “Accept all cookies” button is highlighted with a strong contrast. The rejection option, by contrast, is kept in low contrast (white on a light-grey background); the “Cookie preferences” and “Only necessary cookies” buttons are strikingly relegated to the background in comparison. It must be conceded to the complainant that the text on each button is easy to read; however, in view of the cookie banner as a whole, it cannot reasonably be claimed that the “Accept all cookies” button does not stand out through its colour design. Rather, judging by the design of the consent button, it must be assumed that users unthinkingly merely want to close the cookie banner — after all, it is not possible to navigate the website without interacting with the banner. It can therefore no longer be said with sufficient certainty whether users actually consent to the collection of personal data or merely choose the path of least resistance in order to use the content of the website. In this respect, the design specifically used by the complainant clearly steers website visitors towards consent (also known as “nudging”). Consequently, however, the “consent” asserted by the complainant is no longer unambiguous within the meaning of Recital 32 GDPR. Moreover, a design that steers users towards an option that is more intrusive from a data protection perspective contradicts the principle of transparency. The complainant’s argument that the relevant data protection provisions prescribe no particular design for cookie banners and that the banner at issue is therefore permissible cannot be followed. The authority concerned also never claimed that there are concrete provisions on the design of an online presence. Nor can such an understanding be inferred from the CJEU case law cited by the complainant on case C-249/21. In this regard, the CJEU does indeed state that, in the absence of concrete specifications, the design of ordering processes on the Internet is left to the individual undertakings. Nevertheless, undertakings are bound by certain principles. (cf. CJEU 07.04.2022, case C-249/21 [Fuhrmann-2-GmbH] Rz. 27) It would be unrealistic to prescribe in concrete terms every permissible or impermissible form of consent to data processing. The authority concerned is therefore to be agreed with in its approach — the interpretation of the GDPR through case law, recourse to literature and the recitals, and recourse to non-binding statements of the European Data Protection Board — and in its conclusion that no valid consent is present. The complainant fails to recognise that the issue is not statutory provisions on visual online presence or the cookie banner, but the question of whether consent to data processing can still be regarded as “freely given” within the meaning of the GDPR, given the colour composition of the cookie banner, which unambiguously highlights consent to data processing optically. Insofar as the complainant argues that the colour composition is irrelevant and in this regard also refers to a statement of the European Data Protection Board (Report of the work undertaken by the Cookie Banner Taskforce, 17.01.2023), it must be noted that precisely there it is stated that the colour composition does play a very significant role. While no concrete design of their online presence or of cookie banners can be prescribed for undertakings, it must be assumed that buttons for consenting to or refusing data processing are impermissible where the text is practically illegible due to a lack of contrast. In this respect, visual design is also relevant — even without concrete provisions — when assessing whether an uninfluenced consent is given. The performance mandate of the authority concerned was rightly issued in view of the powers conferred on it by Art. 58 GDPR. Nor was it further claimed that the authority lacks such a power."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-BVwG-2026-0423-rn334-q1 .
+
+lg:AT-DSB-2024-633166-spruch-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0051178d878a2b9e113a367ea75f54d17e2a1c03b6161e23a30f7848dce83211" ;
+    lgo:text """2) The respondent is ordered ex officio, within a period of six weeks,
+a) to amend the request for consent (the cookie banner, see findings of fact C.6.) on the website www.orf.at in such a way that valid consent is obtained when the website is visited. To this end, the respondent must in any case amend the cookie banner so that the data subject is offered an equivalent choice between “Accept all cookies” and “Only necessary cookies” at the first level of the cookie banner. It must be ensured that both options are designed as equivalent with regard to visual design, including colour, size, contrast, placement and emphasis. It is impermissible to highlight one of the options by means of an excessively conspicuous design, such as preferred colouring, a larger font size or more prominent placement.
+b) to amend the website www.orf.at in such a way that, when the website is visited, the following cookies are not set before consent is given:
+i) j***cak2019 (see findings of fact C.7.);
+ii) k*9 (see findings of fact C.7.);
+iii) UserID1 (see findings of fact C.7.);
+iv) autouserid2 (see findings of fact C.7.)."""@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-DSB-2024-633166-spruch-2-q1 .
+
+lg:AT-DSB-2024-633166-d8-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7bbf009998ec907d20e2788a88ab6d775e00119323ad606b2fc2b591106972cc" ;
+    lgo:text "The standard for valid consent moreover requires that no unfair practices are used. The data subject may therefore be neither directly nor subtly pressured into giving consent. It is thus impermissible to design the “Reject” option (e.g. colour differences, different contrast ratios or positioning) in such a way that it is less prominent than the “Accept” option (cf. the “FAQ on Cookies and Data Protection”, available at www.dsb.gv.at, in particular questions 7 and 8; cf. also fundamentally the EDPB Report of the work undertaken by the Cookie Banner Taskforce, p. 6, available at https://edpb.europa.eu/our-work-tools/our-documents/report/report-work-undertaken-cookie-bannertaskforce_en)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-DSB-2024-633166-d8-1-q1 .
+
+lg:AT-DSB-2024-633166-d8-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "20b836aae97a046797b16e53bcc335ff2e59efc06b9fc5be94cdd91d964d089b" ;
+    lgo:text "Taking all these considerations into account, it must therefore be stated that, in the case of the cookie banner of www.orf.at at issue (the request for consent), no unambiguous indication of intent within the meaning of Art. 4(11) GDPR can be assumed. In particular, it cannot be ruled out that data subjects selected the “Accept all cookies” option merely because, due to the design, they did not even realise that other options were available. This result is also supported by the fact that the DSB, as the controller, bears the burden of proof for the validity of each consent (cf. the judgment of the CJEU of 4 July 2023, C-252/21, Rz. 95). However, this burden of proof cannot be discharged with such a design of a request for consent or such a colour choice."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-DSB-2024-633166-d8-2-q1 .
+
+lg:AT-DSG-s5-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "08ff11160b4fff8c57013c537b071f3c1ac285ba8de94294890fbb7cb98ec99a" ;
+    lgo:text "(1) The data protection officer and the persons working for him or her are obliged to maintain secrecy in the performance of their tasks, without prejudice to other duties of confidentiality. This applies in particular with regard to the identity of data subjects who have turned to the data protection officer, as well as to circumstances that allow conclusions to be drawn about such persons, unless the data subject has expressly released them from the duty of secrecy. The data protection officer and the persons working for him or her may use the information made accessible exclusively for the performance of their tasks and are also obliged to maintain secrecy after the end of their activity."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-DSG-s5-1-q1 .
+
+lg:AT-DSG-s5-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "cda2cf90d9b9c2037576715722f0cff253e0ebc786c386313c9b6c214cab16d2" ;
+    lgo:text "(2) If, in the course of his or her activity, a data protection officer becomes aware of data in respect of which a person employed by a body subject to the supervision of the data protection officer has a statutory right to refuse to give evidence, that right also extends to the data protection officer and the persons working for him or her insofar as the person entitled to the statutory right to refuse to give evidence has made use of it. To the extent of the data protection officer’s right to refuse to give evidence, his or her files and other documents are subject to a prohibition on securing and seizure."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-DSG-s5-2-q1 .
+
+lg:AT-DSG-s5-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7cdd129051c0196f0d4e67976a1f82a085d6a8b4a213a12e487dedbfddade2aa" ;
+    lgo:text "(3) The data protection officer in the public sector (established in forms of public law, in particular also as an organ of a territorial authority) is not subject to instructions in the exercise of his or her tasks. The supreme body has the right to be informed by the data protection officer in the public sector about the subjects of his or her management. This must only be complied with by the data protection officer insofar as it does not conflict with the independence of the data protection officer within the meaning of Art. 38(3) GDPR."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-DSG-s5-3-q1 .
+
+lg:AT-DSG-s5-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7012ab2c4e9415df25a778d3acffbcf6c8eb7b671251006145b437914c884794" ;
+    lgo:text "(4) Within the sphere of activity of each Federal Ministry, one or more data protection officers must be provided for, taking into account the nature and extent of the data processing and depending on the structure of the Federal Ministry. These must belong to the respective Federal Ministry or the subordinate office or other institution."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-DSG-s5-4-q1 .
+
+lg:AT-DSG-s5-5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e7b4188fda76e795513984a02fe6929aad16fb36c16c20d84a540ae65ae7f65a" ;
+    lgo:text "(5) The data protection officers in the public sector pursuant to paragraph 4 maintain a regular exchange of experience, in particular with regard to ensuring a uniform standard of data protection."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-DSG-s5-5-q1 .
+
+lg:AT-BVwG-2026-0423-title-f2011c580db1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f2011c580db177bd8594fbfccec870cf8f9da2ace0e97263851b7f11e84ccbdc" ;
+    lgo:text "Federal Administrative Court, decision of 23 April 2026 – W171 2303402-1/7E (cookie banner)"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-BVwG-2026-0423 .
+
+lg:AT-DSB-2024-633166-title-a5e72c5abdea-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a5e72c5abdeac52bb0adb318095ab8614cf0a427e8b8ac383834b0af9603b371" ;
+    lgo:text "Data Protection Authority, decision GZ 2024-0.633.166 of 28 October 2024 (cookie banner ORF)"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-26"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-DSB-2024-633166 .

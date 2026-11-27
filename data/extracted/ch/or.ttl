@@ -168,10 +168,10 @@ lg:CH-OR-art40b-q1
     lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[1]/title[1]/chapter[1]/level[8]/level[2]/article[1]/paragraph[1]" ;
     lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_40_b"^^xsd:anyURI ;
     lgo:text """Der Kunde kann seinen Antrag zum Vertragsabschluss oder seine Annahmeerklärung widerrufen, wenn ihm das Angebot gemacht wurde:
-a. Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1994 (AS 1993 3120; BBl 1993 I 805). an seinem Arbeitsplatz, in Wohnräumen oder in deren unmittelbaren Umgebung;
+a. an seinem Arbeitsplatz, in Wohnräumen oder in deren unmittelbaren Umgebung;
 b. in öffentlichen Verkehrsmitteln oder auf öffentlichen Strassen und Plätzen;
 c. an einer Werbeveranstaltung, die mit einer Ausflugsfahrt oder einem ähnlichen Anlass verbunden war;
-d. Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Revision des Widerrufsrechts), in Kraft seit 1. Jan. 2016 (AS 2015 4107; BBl 2014 921 2993). am Telefon oder über vergleichbare Mittel der gleichzeitigen mündlichen Telekommunikation."""@de .
+d. am Telefon oder über vergleichbare Mittel der gleichzeitigen mündlichen Telekommunikation."""@de .
 
 lg:CH-OR-art40b-q1-en
     a lgo:Quote ;
@@ -183,10 +183,10 @@ lg:CH-OR-art40b-q1-en
     lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[1]/title[1]/chapter[1]/level[8]/level[2]/article[1]/paragraph[1]" ;
     lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_40_b"^^xsd:anyURI ;
     lgo:text """A customer may revoke his offer to enter into a contract or his acceptance of such an offer if the transaction was proposed:
-a. Amended by No I of the FA of 18 June 1993, in force since 1 Jan. 1994 (AS 1993 3120; BBl 1993 I 757). at his place of work, on residential premises or in their immediate vicinity;
+a. at his place of work, on residential premises or in their immediate vicinity;
 b. on public transport or on a public thoroughfare;
 c. during a promotional event held in connection with an excursion or similar event;
-d. Inserted by No I of the FA of 19 June 2015 (Revision of the right of revocation), in force since 1 Jan. 2016 (AS 2015 4107; BBl 2014 921 2993). by telephone or by a comparable means of simultaneous verbal communication."""@en .
+d. by telephone or by a comparable means of simultaneous verbal communication."""@en .
 
 lg:CH-OR-art40c
     a lgo:Provision ;
@@ -568,6 +568,69 @@ lg:CH-OR-art40f-4-q1-en
     lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[1]/title[1]/chapter[1]/level[8]/level[5]/level[2]/article[1]/paragraph[4]" ;
     lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_40_f"^^xsd:anyURI ;
     lgo:text "4 The customer does not owe the supplier any further compensation."@en .
+
+lg:CH-OR-art954a-1
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-OR ;
+    lgo:citation "Art. 954a Abs. 1 OR" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:ProviderName ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[2]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_954_a"^^xsd:anyURI .
+
+lg:CH-OR-art954a-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-OR-art954a-1 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[2]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_954_a"^^xsd:anyURI ;
+    lgo:text "1 In der Korrespondenz, auf Bestellscheinen und Rechnungen sowie in Bekanntmachungen muss die im Handelsregister eingetragene Firma oder der im Handelsregister eingetragene Name vollständig und unverändert angegeben werden."@de .
+
+lg:CH-OR-art954a-1-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-OR-art954a-1-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-OR-art954a-1 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[2]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_954_a"^^xsd:anyURI ;
+    lgo:text "1 In correspondence, on order forms and invoices and in official communications, the business or other name entered in the commercial register must be given in full and unamended."@en .
+
+lg:CH-OR-art954a-2
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-OR ;
+    lgo:citation "Art. 954a Abs. 2 OR" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[2]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_954_a"^^xsd:anyURI .
+
+lg:CH-OR-art954a-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-OR-art954a-2 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[2]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_954_a"^^xsd:anyURI ;
+    lgo:text "2 Zusätzlich können Kurzbezeichnungen, Logos, Geschäftsbezeichnungen, Enseignes und ähnliche Angaben verwendet werden."@de .
+
+lg:CH-OR-art954a-2-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-OR-art954a-2-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-OR-art954a-2 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[2]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_954_a"^^xsd:anyURI ;
+    lgo:text "2 Shortened names, logos, trade names, brand names and similar may also be used."@en .
 
 lg:CH-OR-source
     a lgo:SourceDocument ;

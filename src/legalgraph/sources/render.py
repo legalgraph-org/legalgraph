@@ -50,8 +50,18 @@ def starts_block(name: str, parent: str) -> bool:
     )
 
 
+def own_text(node: ET.Element) -> str:
+    """The text of an element without skipped descendants, such as a Fedlex amendment note in <num>."""
+    parts = [node.text or ""]
+    for child in node:
+        if local(child.tag) not in SKIPPED:
+            parts.append(own_text(child))
+        parts.append(child.tail or "")
+    return "".join(parts)
+
+
 def number_text(node: ET.Element, name: str, parent: str) -> str:
-    value = collapse("".join(node.itertext()))
+    value = collapse(own_text(node))
     if name != "Pnumber":
         return value
     return f"{value}." if parent == "P1" else f"({value})"

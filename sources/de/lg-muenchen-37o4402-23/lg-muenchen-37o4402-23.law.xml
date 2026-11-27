@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Landgericht München I, Urteil vom 19. Januar 2024 – 37 O 4402/23 (LG München I,
+  newsletter consent coupled to online-shop membership), the paragraphs the graph
+  quotes, written in schemas/law.xsd from the official Bürgersservice text on
+  gesetze-bayern.de (Y-300-Z-BECKRS-B-2024-N-54808). The words are the court's; only
+  the structure is ours. Rn. 21-24 decide that Art. 7(4) GDPR is no absolute
+  Koppelungsverbot: consent "paid for" with data (the customer-card analogy) and an
+  overall assessment of the business model can make coupled consent voluntary — and
+  the court dismissed the action. NOTE: reversed on appeal by OLG München, Urteil vom
+  23.04.2026 – 29 U 599/24 (see sources/de/olg-muenchen-29u599-24), which held
+  voluntariness regularly fails in coupling cases.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-LGM-2024-0119" lga:jurisdiction="DE" lga:act-type="Judgment"
+     lga:url="https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2024-N-54808">
+  <meta>
+    <title>LG München I, Urteil vom 19. Januar 2024 – 37 O 4402/23</title>
+    <date>2024-01-19</date>
+  </meta>
+
+  <section num="Entscheidungsgründe" title="Entscheidungsgründe" source="lg-muenchen-37o4402-23.html">
+    <paragraph lga:provision="DE-LGM-2024-0119-rn21" lga:citation="LG München I 37 O 4402/23, Rn. 21"
+      lga:url="https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2024-N-54808" lga:interprets="EU-2016-679-art7-4">21 Allerdings enthält Art. 7 Abs. 4 Datenschutz Grundverordnung kein absolutes Koppelungsverbot, wie schon die Formulierung „im größtmöglichen Umfang“ zum Ausdruck bringt (Gola/Heckmann/Schulz DS-GVO Art. 7 Rn. 23).</paragraph>
+    <paragraph lga:provision="DE-LGM-2024-0119-rn22" lga:citation="LG München I 37 O 4402/23, Rn. 22"
+      lga:url="https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2024-N-54808" lga:interprets="EU-2016-679-art7-4">22 Insbesondere unterfallen solche Vertragsgestaltungen nicht dem Koppelungsverbot nach Art. 7 Abs. 4 DS-GVO, in denen der eine Vertragsteil quasi mit seinen Daten „bezahlt“. Daher ist es nach einhelliger Meinung zum Beispiel gestattet, dass bestimmte Preisnachlässe nur Inhabern einer Kundenkarte gewährt wird. Zum einen ist der Verlust eines solchen Vorteils schon keinen Nachteil im Sinne der DS-GVO, sondern lediglich ein Vorteil, den der Kunde ohne Herausgabe seiner Daten oder einer bestimmten Einwilligung nicht erlangen kann. Zum anderen ist es grundsätzlich Ausdruck der unternehmerischen Freiheit jedes Anbieters, unter welchen Voraussetzungen er bestimmte Vergünstigungen gewähren will. Im Ergebnis ist daher zur Beurteilung der jeweiligen Koppelung eine Gesamtschau des Vertragsmodells notwendig (Gola/Heckmann/Schulz DS-GVO Art. 7 Rn. 30).</paragraph>
+    <paragraph lga:provision="DE-LGM-2024-0119-rn23" lga:citation="LG München I 37 O 4402/23, Rn. 23"
+      lga:url="https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2024-N-54808" lga:interprets="EU-2016-679-art7-4">23 Bezogen auf den vorliegenden Fall ergibt sich hieraus, dass grundsätzlich eine Koppelung der Mitgliedschaft im „Shopping Club“ der Beklagten mit der Einwilligung in den Erhalt des Newsletters auch gemessen an Art. 7 Abs. 4 DS-GVO zulässig ist, zumal die Einwilligung in den Erhalt des Newsletters jederzeit widerrufen werden kann. Denn das Geschäftskonzept der Beklagten besteht darin, in bestimmten Verkaufsaktionen oder auch im Rahmen des Erwerbs über ihren allgemeinen Onlineshop erhebliche Preisnachlässe zu gewähren, die nach der Kalkulation der Beklagten insbesondere nur deshalb möglich ist, weil eine Lagerhaltung bei der Beklagten größtenteils vermieden werden kann. Insofern werden den Kunden der Beklagten bestimmte Vergünstigungen im Rahmen des Geschäftsmodells der Beklagten zugebilligt. Dass die Beklagte diese Vergünstigungen nach ihrem Geschäftskonzept nicht allgemein öffentlich, sondern nur gegenüber Mitgliedern gewähren will, weil nach ihrer Einschätzung der für sie notwendige Grundumsatz nur bei entsprechender Mitgliederbindung erzielt werden kann, ist nachvollziehbar und wettbewerbsrechtlich wie auch datenschutzrechtlich grundsätzlich nicht zu beanstanden. Die Fallgestaltung entspricht insoweit schon derjenigen, dass bestimmte Vergünstigungen an die Ausstellung einer Mitgliedskarte gebunden sind.</paragraph>
+  </section>
+</law>

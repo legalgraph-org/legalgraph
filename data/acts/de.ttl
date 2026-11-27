@@ -125,3 +125,27 @@ lg:DE-OLGK-2024-0119 a lgo:CourtDecision ;
     lgo:sourceUrl "https://nrwe.justiz.nrw.de/olgs/koeln/j2024/6_U_80_23_Urteil_20240119.html"^^xsd:anyURI ;
     lgo:reviewStatus lgv:SourceChecked ;
     rdfs:comment "§ 25(1) TTDSG requires an equivalent reject option: a banner whose first level has no reject option and whose second level offers only 'Alles Akzeptieren' and 'Speichern' steers users into consent, so the consent is neither voluntary nor informed. An 'Akzeptieren & Schließen X' button that merges the close symbol with consent is deceptive; consent given through it is invalid."@en .
+
+lg:DE-HGB
+    eli:title "Handelsgesetzbuch"@de , "German Commercial Code"@en ;
+    lgo:shortName "HGB" ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "§ 37a requires the merchant's name, legal-form designation, place of business, register court and register number on every business letter directed at a specific addressee, in any form. Abs. 2 exempts only notices and reports in an existing business relationship for which pre-printed forms are usually used, with just the case-specific details filled in; it is no general exemption for mail to existing customers. Order forms always count (Abs. 3). § 125 applies the same duty to partnerships (OHG/KG), with the partners' particulars where no partner is a natural person; there is no § 125a HGB. OLG Hamm 4 U 202/09 applied the parallel § 35a GmbHG to a newsletter e-mail."@en .
+
+lg:DE-GmbHG
+    eli:title "Gesetz betreffend die Gesellschaften mit beschränkter Haftung"@de , "Limited Liability Companies Act"@en ;
+    lgo:shortName "GmbHG" ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "§ 35a requires the GmbH's legal form, seat, register court and number and all managing directors (plus the supervisory-board chair where one exists) on every business letter directed at a specific addressee, in any form; capital details are mandatory whenever capital is mentioned. The Abs. 2 exemption (pre-printed forms in an existing business relationship only) and the Abs. 3 order-form rule mirror § 37a HGB."@en .
+
+lg:DE-AktG
+    eli:title "Aktiengesetz"@de , "Stock Corporation Act"@en ;
+    lgo:shortName "AktG" ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "§ 80 requires the AG's legal form, seat, register court and number and all board members plus the supervisory-board chair on every business letter directed at a specific addressee, in any form; the board chair is designated as such and capital details are mandatory whenever capital is mentioned. Mirrors § 37a HGB and § 35a GmbHG."@en .
+
+lg:DE-GenG
+    eli:title "Gesetz betreffend die Erwerbs- und Wirtschaftsgenossenschaften"@de , "Act on Cooperatives"@en ;
+    lgo:shortName "GenG" ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "§ 25a requires the cooperative's legal form and seat, the register court of its seat and the cooperative-register number, and all managing directors (plus the supervisory-board chair where one exists) on every business letter directed at a specific addressee, in any form; capital details are mandatory whenever capital is mentioned. The Abs. 2 exemption (pre-printed forms in an existing business relationship only) and the Abs. 3 order-form rule mirror § 37a HGB."@en .

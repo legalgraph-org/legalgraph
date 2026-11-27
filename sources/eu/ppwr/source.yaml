@@ -1,0 +1,37 @@
+# Packaging and Packaging Waste Regulation (Regulation (EU) 2025/40): official XML (Formex) of the Official Journal.
+# English is annotated (Art. 3(1)(15) producer definition; Art. 44 register provisions),
+# German is a parallel language version.
+id: eu/ppwr
+title: Packaging and Packaging Waste Regulation (Regulation (EU) 2025/40)
+jurisdiction: EU
+language: en
+publisher: Publications Office of the European Union (Cellar, EUR-Lex)
+kind: official-xml
+licence: reuse-with-attribution
+licence_basis: "Commission Decision 2011/833/EU and the EUR-Lex legal notice: reuse is authorised provided the source is acknowledged"
+originals:
+  - file: L_202500040EN.01000101.xml
+    page: https://eur-lex.europa.eu/eli/reg/2025/40/oj/eng
+    url: https://publications.europa.eu/resource/celex/32025R0040
+    fetch: zip-member
+    member: L_202500040EN.01000101.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: eng
+    media_type: application/xml
+    retrieved_on: 2026-11-26
+    sha256: 75bfa4569ab105a6db2cdfc7f6b28d6261a11f0602e85a13a607acafbd8c8abb
+  - file: L_202500040DE.01000101.xml
+    role: parallel
+    language: de
+    page: https://eur-lex.europa.eu/eli/reg/2025/40/oj/deu
+    url: https://publications.europa.eu/resource/celex/32025R0040
+    fetch: zip-member
+    member: L_202500040DE.01000101.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: deu
+    media_type: application/xml
+    retrieved_on: 2026-11-26
+    sha256: 6a9fbad54308a2ac9a24238f0c9715994feb9fc4bd1aeadae10738560d1869e4
+annotated: L_202500040EN.01000101.annotated.xml

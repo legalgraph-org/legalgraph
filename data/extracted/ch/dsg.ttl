@@ -21,6 +21,76 @@ lg:CH-DSG
     lgo:sourceDocument lg:CH-DSG-source , lg:CH-DSG-source-en ;
     lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de"^^xsd:anyURI .
 
+lg:CH-DSG-art10-1
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-DSG ;
+    lgo:citation "Art. 10 Abs. 1 DSG" ;
+    lgo:regulates lgv:DataProtectionOfficer ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-DSG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[6]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_10"^^xsd:anyURI .
+
+lg:CH-DSG-art10-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-DSG-art10-1 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:CH-DSG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[6]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_10"^^xsd:anyURI ;
+    lgo:text "1 Private Verantwortliche können eine Datenschutzberaterin oder einen Datenschutzberater ernennen."@de .
+
+lg:CH-DSG-art10-1-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-DSG-art10-1-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-DSG-art10-1 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:CH-DSG-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[6]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_10"^^xsd:anyURI ;
+    lgo:text "1 Private controllers may appoint a data protection officer."@en .
+
+lg:CH-DSG-art10-3
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-DSG ;
+    lgo:citation "Art. 10 Abs. 3 DSG" ;
+    lgo:regulates lgv:DataProtectionOfficer ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-DSG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[6]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_10"^^xsd:anyURI .
+
+lg:CH-DSG-art10-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-DSG-art10-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:CH-DSG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[6]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_10"^^xsd:anyURI ;
+    lgo:text """3 Private Verantwortliche können von der Ausnahme nach Artikel 23 Absatz 4 Gebrauch machen, wenn die folgenden Voraussetzungen erfüllt sind:
+a. Die Datenschutzberaterin oder der Datenschutzberater übt ihre oder seine Funktion gegenüber dem Verantwortlichen fachlich unabhängig und weisungsungebunden aus.
+b. Sie oder er übt keine Tätigkeiten aus, die mit ihren oder seinen Aufgaben als Datenschutzberaterin oder -berater unvereinbar sind.
+c. Sie oder er verfügt über die erforderlichen Fachkenntnisse.
+d. Der Verantwortliche veröffentlicht die Kontaktdaten der Datenschutzberaterin oder des Datenschutzberaters und teilt diese dem EDÖB mit."""@de .
+
+lg:CH-DSG-art10-3-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-DSG-art10-3-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-DSG-art10-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:CH-DSG-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[6]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_10"^^xsd:anyURI ;
+    lgo:text """3 Private controllers may invoke the exception in Article 23 paragraph 4 if the following requirements are satisfied:
+a. The data protection officer exercises his or her function towards the controller in a professionally independent manner and is not bound by any instructions.
+b. He or she does not carry out any activities that are incompatible with his or her tasks as a data protection officer.
+c. He or she has the required expertise.
+d. The controller publishes the contact details of the data protection officer and notifies the FDPIC thereof."""@en .
+
 lg:CH-DSG-art14-1
     a lgo:Provision ;
     eli:is_part_of lg:CH-DSG ;
@@ -411,6 +481,103 @@ lg:CH-DSG-art6-6-q1-en
     lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[2]/paragraph[6]" ;
     lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_6"^^xsd:anyURI ;
     lgo:text "6 If the consent of the data subject is required, such consent is only valid if given voluntarily for one or more specific instances of processing based on appropriate information."@en .
+
+lg:CH-DSG-art9-1
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-DSG ;
+    lgo:citation "Art. 9 Abs. 1 DSG" ;
+    lgo:regulates lgv:Processor ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-DSG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[5]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_9"^^xsd:anyURI .
+
+lg:CH-DSG-art9-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-DSG-art9-1 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:CH-DSG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[5]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_9"^^xsd:anyURI ;
+    lgo:text """1 Die Bearbeitung von Personendaten kann vertraglich oder durch die Gesetzgebung einem Auftragsbearbeiter übertragen werden, wenn:
+a. die Daten so bearbeitet werden, wie der Verantwortliche selbst es tun dürfte; und
+b. keine gesetzliche oder vertragliche Geheimhaltungspflicht die Übertragung verbietet."""@de .
+
+lg:CH-DSG-art9-1-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-DSG-art9-1-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-DSG-art9-1 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:CH-DSG-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[5]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_9"^^xsd:anyURI ;
+    lgo:text """1 The processing of personal data may be assigned by contract or by the legislation to a processor if:
+a. the data is processed only in the manner in which the controller itself is permitted to do it; and
+b. no statutory or contractual duty of confidentiality prohibits assignment."""@en .
+
+lg:CH-DSG-art9-2
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-DSG ;
+    lgo:citation "Art. 9 Abs. 2 DSG" ;
+    lgo:regulates lgv:Processor ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-DSG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[5]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_9"^^xsd:anyURI .
+
+lg:CH-DSG-art9-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-DSG-art9-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:CH-DSG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[5]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_9"^^xsd:anyURI ;
+    lgo:text "2 Der Verantwortliche muss sich insbesondere vergewissern, dass der Auftragsbearbeiter in der Lage ist, die Datensicherheit zu gewährleisten."@de .
+
+lg:CH-DSG-art9-2-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-DSG-art9-2-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-DSG-art9-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:CH-DSG-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[5]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_9"^^xsd:anyURI ;
+    lgo:text "2 The controller must satisfy itself in particular that the processor is able to guarantee data security."@en .
+
+lg:CH-DSG-art9-3
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-DSG ;
+    lgo:citation "Art. 9 Abs. 3 DSG" ;
+    lgo:regulates lgv:Processor ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-DSG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[5]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_9"^^xsd:anyURI .
+
+lg:CH-DSG-art9-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-DSG-art9-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:CH-DSG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[5]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_9"^^xsd:anyURI ;
+    lgo:text "3 Der Auftragsbearbeiter darf die Bearbeitung nur mit vorgängiger Genehmigung des Verantwortlichen einem Dritten übertragen."@de .
+
+lg:CH-DSG-art9-3-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-DSG-art9-3-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-DSG-art9-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:CH-DSG-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[5]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_9"^^xsd:anyURI ;
+    lgo:text "3 The processor may only assign processing to a third party with prior approval from the controller."@en .
 
 lg:CH-DSG-source
     a lgo:SourceDocument ;

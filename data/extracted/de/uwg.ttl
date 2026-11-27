@@ -83,6 +83,26 @@ lg:DE-UWG-s11-1-q1
     lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/"^^xsd:anyURI ;
     lgo:text "(1) Die Ansprüche aus den §§ 8, 9 Absatz 1 und § 13 Absatz 3 verjähren in sechs Monaten und der Anspruch aus § 9 Absatz 2 Satz 1 verjährt in einem Jahr."@de .
 
+lg:DE-UWG-s3-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UWG ;
+    lgo:citation "§ 3 Abs. 1 UWG" ;
+    lgo:regulates lgv:UnfairCommercialPractices ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[5]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__3.html"^^xsd:anyURI .
+
+lg:DE-UWG-s3-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UWG-s3-1 ;
+    lgo:retrievedOn "2026-11-07"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[5]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__3.html"^^xsd:anyURI ;
+    lgo:text "(1) Unlautere geschäftliche Handlungen sind unzulässig."@de .
+
 lg:DE-UWG-s3a
     a lgo:Provision ;
     eli:is_part_of lg:DE-UWG ;
@@ -102,6 +122,26 @@ lg:DE-UWG-s3a-q1
     lgo:sourceElement "/dokumente/norm[6]/textdaten[1]/text[1]/Content[1]/P[1]" ;
     lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__3a.html"^^xsd:anyURI ;
     lgo:text "Unlauter handelt, wer einer gesetzlichen Vorschrift zuwiderhandelt, die auch dazu bestimmt ist, im Interesse der Marktteilnehmer das Marktverhalten zu regeln, und der Verstoß geeignet ist, die Interessen von Verbrauchern, sonstigen Marktteilnehmern oder Mitbewerbern spürbar zu beeinträchtigen."@de .
+
+lg:DE-UWG-s5-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UWG ;
+    lgo:citation "§ 5 Abs. 1 UWG" ;
+    lgo:regulates lgv:UnfairCommercialPractices ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[9]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__5.html"^^xsd:anyURI .
+
+lg:DE-UWG-s5-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UWG-s5-1 ;
+    lgo:retrievedOn "2026-11-07"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[9]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__5.html"^^xsd:anyURI ;
+    lgo:text "(1) Unlauter handelt, wer eine irreführende geschäftliche Handlung vornimmt, die geeignet ist, den Verbraucher oder sonstigen Marktteilnehmer zu einer geschäftlichen Entscheidung zu veranlassen, die er andernfalls nicht getroffen hätte."@de .
 
 lg:DE-UWG-s5a-1
     a lgo:Provision ;
@@ -124,6 +164,26 @@ lg:DE-UWG-s5a-1-q1
     lgo:text """(1) Unlauter handelt auch, wer einen Verbraucher oder sonstigen Marktteilnehmer irreführt, indem er ihm eine wesentliche Information vorenthält,
 1. die der Verbraucher oder der sonstige Marktteilnehmer nach den jeweiligen Umständen benötigt, um eine informierte geschäftliche Entscheidung zu treffen, und
 2. deren Vorenthalten dazu geeignet ist, den Verbraucher oder den sonstigen Marktteilnehmer zu einer geschäftlichen Entscheidung zu veranlassen, die er andernfalls nicht getroffen hätte."""@de .
+
+lg:DE-UWG-s5a-4
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UWG ;
+    lgo:citation "§ 5a Abs. 4 UWG" ;
+    lgo:regulates lgv:UnfairCommercialPractices ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[10]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__5a.html"^^xsd:anyURI .
+
+lg:DE-UWG-s5a-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UWG-s5a-4 ;
+    lgo:retrievedOn "2026-11-07"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[10]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__5a.html"^^xsd:anyURI ;
+    lgo:text "(4) Unlauter handelt auch, wer den kommerziellen Zweck einer geschäftlichen Handlung nicht kenntlich macht, sofern sich dieser nicht unmittelbar aus den Umständen ergibt, und das Nichtkenntlichmachen geeignet ist, den Verbraucher oder sonstigen Marktteilnehmer zu einer geschäftlichen Entscheidung zu veranlassen, die er andernfalls nicht getroffen hätte. Ein kommerzieller Zweck liegt bei einer Handlung zugunsten eines fremden Unternehmens nicht vor, wenn der Handelnde kein Entgelt oder keine ähnliche Gegenleistung für die Handlung von dem fremden Unternehmen erhält oder sich versprechen lässt. Der Erhalt oder das Versprechen einer Gegenleistung wird vermutet, es sei denn der Handelnde macht glaubhaft, dass er eine solche nicht erhalten hat."@de .
 
 lg:DE-UWG-s5b-1
     a lgo:Provision ;

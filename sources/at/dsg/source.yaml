@@ -1,11 +1,12 @@
-# Datenschutzgesetz (DSG, BGBl. I Nr. 165/1999): website-relevant provisions of Art. 2
-# (information duty, records of processing, DPO designation/contact). §§ 11 and 62
+# Datenschutzgesetz (DSG, BGBl. I Nr. 165/1999): § 5 (DPO secrecy; 1st Hauptstück, accompanying
+# the GDPR) and §§ 43, 49, 57 (3rd Hauptstück, transposing Directive 2016/680 for police and
+# criminal-justice processing; not GDPR implementations, kept for reference only). §§ 11 and 62
 # (enforcement/fines) are not modelled: they create no disclosure duty and have no
 # graph provisions to link to.
 # RIS serves the consolidated text as HTML only; each section's TextContainer fragment is kept
 # and the text is transcribed in schemas/law.xsd, checked word for word against it.
 id: at/dsg
-title: Datenschutzgesetz (§§ 43, 49, 57)
+title: Datenschutzgesetz (§§ 5, 43, 49, 57)
 jurisdiction: AT
 language: de
 publisher: Rechtsinformationssystem des Bundes (ris.bka.gv.at)
@@ -13,6 +14,16 @@ kind: authored-xml
 licence: official-work
 licence_basis: "§ 7 Abs. 1 UrhG (Austria): laws, ordinances and official decrees are free works"
 originals:
+  - file: dsg-5.fragment.html
+    url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"
+    fetch: html-fragment
+    selector: "#MainContent_DocumentRepeater_BundesnormenCompleteNormDocumentData_3_TextContainer_3"
+    text_ignore: [".sr-only", ".onlyScreenreader"]
+    media_type: text/html
+    notes:
+      - "Same consolidated page; TextContainer_3 holds § 5 (Datenschutzbeauftragter: secrecy duty, no designation threshold)."
+    retrieved_on: 2026-11-26
+    sha256: 7fb172f24cae6479f44cdaadb333a4a3a1998a0dce37696d246ff451f32669e0
   - file: dsg-43.fragment.html
     url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597"
     fetch: html-fragment

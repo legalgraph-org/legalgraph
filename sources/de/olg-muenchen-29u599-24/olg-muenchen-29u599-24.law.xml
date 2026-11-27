@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Oberlandesgericht München, Urteil vom 23. April 2026 – 29 U 599/24 (reversing
+  LG München I 37 O 4402/23), the paragraphs the graph quotes, written in
+  schemas/law.xsd from the official Bürgersservice text on gesetze-bayern.de
+  (Y-300-Z-BECKRS-B-2026-N-19321). The words are the court's; only the structure is
+  ours. Rn. 27 holds that voluntariness regularly fails in coupling cases under
+  Art. 7(4) GDPR absent special circumstances; Rn. 36-37 hold that offering
+  registration only together with newsletter consent leaves no free choice — the
+  first-instance dismissal was reversed and an injunction granted.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-OLGM-2026-0423" lga:jurisdiction="DE" lga:act-type="Judgment"
+     lga:url="https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2026-N-19321">
+  <meta>
+    <title>OLG München, Urteil vom 23. April 2026 – 29 U 599/24</title>
+    <date>2026-04-23</date>
+  </meta>
+
+  <section num="Entscheidungsgründe" title="Entscheidungsgründe" source="olg-muenchen-29u599-24.html">
+    <paragraph lga:provision="DE-OLGM-2026-0423-rn27" lga:citation="OLG München 29 U 599/24, Rn. 27"
+      lga:url="https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2026-N-19321" lga:interprets="EU-2016-679-art7-4">27 6. Die Formulierung in Art. 7 Abs. 4 DS-GVO, dass dem Koppelungstatbestand „in größtmöglichem Umfang Rechnung getragen werden“ muss, bringt zum Ausdruck, dass die Freiwilligkeit in Koppelungsfällen regelmäßig entfällt. Nur wenn besondere Umstände vorliegen, die ausschließen, dass die Koppelung die Entschließungsfreiheit beeinträchtigt hat, ist die Einwilligung wirksam. Solche Umstände können sein, dass die Datenverarbeitung im Interesse des Betroffenen liegt (Stemmer, a.a.O., Art. 7 Rn. 49).</paragraph>
+    <paragraph lga:provision="DE-OLGM-2026-0423-rn36" lga:citation="OLG München 29 U 599/24, Rn. 36"
+      lga:url="https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2026-N-19321" lga:interprets="EU-2016-679-art7-4">36 Zudem ist die Anmeldung bei l. – und damit die Aufnahme in den Shopping-Club – nur dann möglich, wenn der Kunde der Beklagten der Zusendung des Newsletters zustimmt. Ist eine Einwilligung nach der oben wiedergegebenen Rechtsprechung des Gerichtshofs der Europäischen Union aber bereits dann unwirksam, wenn der Kunde darüber in die Irre geführt wird, einen Vertrag abschließen zu können, auch wenn er sich weigert, in die Verarbeitung seiner Daten einzuwilligen, muss dies erst recht gelten, wenn der Verantwortliche – wie hier die Beklagte – diese Möglichkeit von vorneherein überhaupt nicht vorsieht und den Kunden von vorneherein auf die Möglichkeit des Widerrufs verweist. Faktisch hat der Kunde der Beklagten keine andere Wahl als (zumindest zunächst) die Einwilligung für den Erhalt des Newsletters zu erklären, um sich bei der Beklagten anzumelden.</paragraph>
+    <paragraph lga:provision="DE-OLGM-2026-0423-rn37" lga:citation="OLG München 29 U 599/24, Rn. 37"
+      lga:url="https://www.gesetze-bayern.de/Content/Document/Y-300-Z-BECKRS-B-2026-N-19321" lga:interprets="EU-2016-679-art7-4">37 Wie die Beklagte in der Berufungserwiderung, Seite 8 (Bl. 28. d. OLGeA), zu Recht ausführt, ist zentrales Element für die Beurteilung der Freiwilligkeit die freie Wahlmöglichkeit der betroffenen Person hinsichtlich des Umgangs mit ihren personenbezogenen Daten und mithin der Entscheidung für oder gegen die Erteilung der Einwilligung. Eine solche freie Wahlmöglichkeit besteht gerade nicht, wenn die Beklagte – wie in der E-Mail Anlage K 4 – die Bestätigung der Anmeldung nur unter gleichzeitiger Einwilligung zum Erhalt des Newsletters ermöglicht.</paragraph>
+  </section>
+</law>

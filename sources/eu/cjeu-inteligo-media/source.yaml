@@ -1,0 +1,46 @@
+# Judgment of the Court of Justice of the EU, Case C-654/23 (Inteligo Media), 13 November 2025:
+# Article 13(2) ePrivacy "in the context of the sale" covers a free account that unlocks a
+# daily newsletter plus paid content — indirect remuneration counts, and once Art. 13(2)
+# applies its lex specialis status displaces the GDPR Art. 6(1) analysis via Art. 95.
+# ECLI:EU:C:2025:871. The language of the case is Romanian; English and German are the
+# Court's translations, annotated for the operative part.
+id: eu/cjeu-inteligo-media
+title: Judgment in Case C-654/23, Inteligo Media
+jurisdiction: EU
+language: en
+publisher: Court of Justice of the European Union, via the Publications Office (Cellar, EUR-Lex)
+kind: official-xml
+licence: reuse-with-attribution
+licence_basis: "EU court decision, republished under the EU reuse framework (Commission Decision 2011/833/EU; curia/EUR-Lex reuse notice)"
+originals:
+  - file: ECR_62023CJ0654_EN_01.xml
+    page: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0654
+    url: https://publications.europa.eu/resource/celex/62023CJ0654
+    fetch: zip-member
+    member: ECR_62023CJ0654_EN_01.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: eng
+    media_type: application/xml
+    authentic: false
+    notes:
+      - "Language of the case: Romanian. This English text is the Court's translation; the authentic version is the Romanian one."
+    retrieved_on: 2026-11-25
+    sha256: 3864a5dc0686af262310b87e2a1d6a8814afd2f3726627675d26848e98b8cd74
+  - file: ECR_62023CJ0654_DE_01.xml
+    role: parallel
+    language: de
+    page: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62023CJ0654
+    url: https://publications.europa.eu/resource/celex/62023CJ0654
+    fetch: zip-member
+    member: ECR_62023CJ0654_DE_01.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: deu
+    media_type: application/xml
+    authentic: false
+    notes:
+      - "Court translation (language of the case: Romanian), like the English text."
+    retrieved_on: 2026-11-25
+    sha256: e9a834b35b8516580d9c6de53545bb4c527698c5a68d64e567e1cbdd6997f532
+annotated: ECR_62023CJ0654_EN_01.annotated.xml

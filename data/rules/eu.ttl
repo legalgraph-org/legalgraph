@@ -305,7 +305,7 @@ lg:EU-R-consent-separate a lgo:Obligation ;
 
 lg:EU-R-consent-no-tying a lgo:Obligation ;
     rdfs:label "No service conditioned on unnecessary consent"@en ;
-    rdfs:comment "Consent is not freely given when the contract or service is made to depend on processing the service does not need (Art. 7(4); Recital 43; the EDPB reads the bundling prohibition against cookie walls in its consent guidelines)."@en ;
+    rdfs:comment "Art. 7(4) asks that utmost account be taken of whether a contract or service is made to depend on consent to processing it does not need, and Recital 43 presumes such consent not freely given. Our reading: a strong presumption, not an absolute ban, so special circumstances can rebut it. German courts differ on what suffices: LG München I 37 O 4402/23 let an overall look at a members-only discount model justify coupled newsletter consent; OLG München 29 U 599/24 reversed it, holding that voluntariness regularly fails when consent is coupled, and a further appeal is pending. The EDPB reads the provision against cookie walls in its consent guidelines."@en ;
     lgo:establishedBy lg:EU-2016-679-art7-4 , lg:EU-2016-679-rec43 ;
     lgo:bearer lgv:Controller ;
     lgo:deonticType lgv:MustNot ;
@@ -339,13 +339,13 @@ lg:EU-R-data-protection-officer-contact a lgo:Obligation ;
 
 lg:EU-R-representative a lgo:Obligation ;
     rdfs:label "Designate a representative in the EU"@en ;
-    rdfs:comment "For businesses outside the EU that target or monitor people in it. Article 27(2) exempts occasional, low-risk processing; not modelled yet."@en ;
+    rdfs:comment "For businesses outside the EU that target or monitor people in it. Article 27(2)(a) exempts processing that is occasional, does not include large-scale processing of special categories or criminal-offence data, and is unlikely to result in a risk to people's rights; (b) exempts public authorities and bodies."@en ;
     lgo:establishedBy lg:EU-2016-679-art27-1 ;
     lgo:bearer lgv:Controller ;
     lgo:deonticType lgv:Must ;
     lgo:appliesIn lg:EU ;
     lgo:appliesWhen lgv:GdprApplies ;
-    lgo:unless lgv:EstablishedInTheUnion ;
+    lgo:unless lgv:EstablishedInTheUnion , lgv:OccasionalLowRiskProcessing ;
     lgo:requiresAction lgv:DesignateRepresentativeInTheUnion ;
     lgo:reviewStatus lgv:Draft .
 
@@ -745,4 +745,17 @@ lg:EU-R-data-protection-officer-support a lgo:Obligation ;
     lgo:appliesIn lg:EU ;
     lgo:appliesWhen lgv:GdprApplies, lgv:HasDataProtectionOfficer ;
     lgo:requiresAction lgv:SupportDataProtectionOfficer ;
+    lgo:reviewStatus lgv:Draft .
+
+# --- Packaging (Regulation (EU) 2025/40) -----------------------------------------------------
+
+lg:EU-R-packaging-registration a lgo:Obligation ;
+    rdfs:label "Register as a packaging producer in each member state before first making packaging available there"@en ;
+    rdfs:comment "From 12 August 2026, a producer (the manufacturer, importer or distributor who first makes packaging or packaged products available in a member state, including by distance selling, Art. 3(1)(15)) registers in that state's producer register, or has its authorised representative do so (Art. 44(2)); unregistered, it may not make them available there (Art. 44(4)). National registers implement it, in Germany LUCID under the VerpackDG."@en ;
+    lgo:establishedBy lg:EU-2025-0040-art44-2 , lg:EU-2025-0040-art44-4 ;
+    lgo:bearer lgv:Trader ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:EU ;
+    lgo:appliesWhen lgv:FirstMakesPackagingAvailable ;
+    lgo:requiresAction lgv:RegisterAsProducer ;
     lgo:reviewStatus lgv:Draft .

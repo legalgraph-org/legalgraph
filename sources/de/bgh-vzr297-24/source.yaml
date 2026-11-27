@@ -1,0 +1,25 @@
+# BGH, Beschluss vom 7. Oktober 2025 – VI ZR 297/24 (ECLI:DE:BGH:2025:071025BVIZR297.24.0):
+# rejects the complaint against non-admission of revision (KG Berlin, 20. U 73/23).
+# Approvingly cites the CJEU line that employees of the controller are "unterstellte
+# Personen" within Art. 29 GDPR (C-741/21, C-579/21 Pankki S) and therefore generally
+# not controllers themselves under Art. 4(7). Bears on lg:EU-R-processing-on-instructions:
+# the controller–processor instruction duty runs through the controller–processor chain,
+# not through employees acting for the controller. The BGH publishes the decision as a
+# PDF only; the file is kept whole and the paragraphs the graph quotes are transcribed
+# in schemas/law.xsd, checked word for word.
+id: de/bgh-vzr297-24
+title: BGH, Beschluss vom 07.10.2025 – VI ZR 297/24
+jurisdiction: DE
+language: de
+publisher: Bundesgerichtshof, bundesgerichtshof.de
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: court decisions are official works without copyright"
+originals:
+  - file: bgh-vzr297-24.pdf
+    url: https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VI_ZS/2024/VI_ZR_297-24.pdf?__blob=publicationFile&v=1
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-11-26
+    sha256: 3934ae152dcb38488cf116005622c7da94d00bc51ae503466db23deb8b3a8004
+annotated: bgh-vzr297-24.law.xml

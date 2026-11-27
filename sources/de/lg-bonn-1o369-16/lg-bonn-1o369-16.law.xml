@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Landgericht Bonn, Urteil vom 24. Mai 2017 – 1 O 369/16
+  (ECLI:DE:LGBN:2017:0524.1O369.16.00), the paragraph the graph quotes,
+  written in schemas/law.xsd from the official North Rhine-Westphalia
+  decision database (nrwe.justiz.nrw.de). The words are the court's; only the
+  structure is ours. `legalgraph sources verify` checks the paragraph against
+  the page's text. The decision draws the boundary of the Telemedien
+  Impressum duty: e-mails serving individual communication are pure
+  telecommunications without service character, so no § 5 TMG duty applies —
+  unlike advertising e-mails and newsletters, which count as commercial
+  communication.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-LGBN-2017-0524" lga:jurisdiction="DE" lga:act-type="Judgment"
+     lga:url="https://nrwe.justiz.nrw.de/lgs/bonn/lg_bonn/j2017/1_O_369_16_Urteil_20170524.html">
+  <meta>
+    <title>Landgericht Bonn, Urteil vom 24. Mai 2017 – 1 O 369/16</title>
+    <date>2017-05-24</date>
+  </meta>
+
+  <section num="Entscheidungsgründe" title="Entscheidungsgründe (§ 5 TMG)" source="lg-bonn-1o369-16.html">
+    <paragraph lga:provision="DE-LGBN-2017-0524-rn17" lga:citation="LG Bonn 1 O 369/16, Rn. 17"
+      lga:url="https://nrwe.justiz.nrw.de/lgs/bonn/lg_bonn/j2017/1_O_369_16_Urteil_20170524.html"
+      lga:interprets="DE-DDG-s5-1">Der Kläger hat gegen den Beklagten insbesondere keinen Unterlassungsanspruch aus §§ 8 Abs. 1, 3, 3a UWG i.V.m. § 5 Abs. 1 TMG. Die inkriminierten Emails des Beklagten sind als geschäftliche Individualkommunikation nicht nach § 5 Abs. 1 TMG impressumspflichtig, da es sich nicht um Telemedien im Sinne von §§ 5 Abs. 1, 1 Abs. 1 Satz 1 TMG handelt. Nach der Legaldefinition des § 1 Abs. 1 Satz 1 TMG sind Telemedien im Sinne des TMG alle elektronischen Informations- und Kommunikationsdienste, soweit sie nicht Telekommunikationsdienste nach § 3 Nr. 24 TKG, die ganz in der Übertragung von Signalen bestehen, telekommunikationsgestützte Dienste nach § 3 Nr. 25 TKG oder Rundfunk nach § 2 RStV sind. Bei den von dem Beklagten im Wege der geschäftlichen Individualkommunikation versandten Emails fehlt es am Tatbestandsmerkmal des „Dienstes“. Emails, die der Individualkommunikation dienen, sind – anders als etwa die Bereitstellung eines Email-Dienstes oder die kommerzielle Verbreitung von Informationen über Waren-/Dienstleistungsangebote mittels Werbe-Mails – als solche reine Telekommunikation ohne Dienstcharakter im Sinne des TMG (vgl. BT-Drs. 16/3078, 13 f.; Kitz, DB 2007, 385 [387]; jurisPK-Internetrecht/Heckmann, Kapitel 1, § 1 TMG Rn. 61, 93). Der Beklagte ist bei dem Versenden dieser Emails daher auch kein Diensteanbieter im Sinne von §§ 2 Satz 1 Nr. 1 TMG (vgl. jurisPK-Internetrecht/Heckmann, Kapitel I, § 1 TMG Rn. 93). Soweit der Kläger sich ferner auf § 6 TMG beruft, ist dies bereits deshalb unbehelflich, da der Klageantrag sich nicht auf einen Verstoß gegen diese Vorschrift bezieht; im Übrigen fallen die monierten Emails des Beklagten auch nicht unter § 6 TMG, da es sich dabei nicht um kommerzielle Kommunikation im Sinne von § 2 Satz 1 Nr. 5 HGB, wozu etwa klassische Werbenachrichten, Produkthinweise, Newsletter oder Veranstaltungsinformationen zählen (vgl. Kitz, DB 2007, 385 [387]), handelt. Auch der Verweis des Klägers auf § 2 DL-InfoV führt u.a. schon deshalb nicht weiter, weil der Beklagte bei den Emails nicht Dienstleistungserbringer im Verhältnis zum Kläger als Dienstleistungsempfänger war.</paragraph>
+  </section>
+</law>

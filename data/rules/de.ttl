@@ -11,7 +11,7 @@
 
 lg:DE-R-impressum a lgo:Obligation ;
     rdfs:label "Impressum: name, address and fast electronic contact"@en ;
-    rdfs:comment "Every business-like website or app run from Germany. Advertising, affiliate links or promoting a business are enough; payment by the visitor is not required."@en ;
+    rdfs:comment "Every business-like website or app run from Germany. Advertising, affiliate links or promoting a business are enough; payment by the visitor is not required. Where an e-mail or newsletter is also a digital service, the Impressum may be reached by a clearly visible link (BGH I ZR 228/03: two clicks are enough on a website; applying it to e-mail is our reading); the business-letter particulars of DE-R-business-letter-email are a separate duty that may not be linked away (OLG Hamm 4 U 202/09, Rn. 25-26)."@en ;
     lgo:refines lg:EU-R-service-provider-information ;
     lgo:establishedBy lg:DE-DDG-s5-1 ;
     lgo:bearer lgv:DigitalServiceProvider ;
@@ -345,6 +345,7 @@ lg:DE-R-accessibility a lgo:Obligation ;
 
 lg:DE-R-prior-price a lgo:Obligation ;
     rdfs:label "Show the lowest price of the last 30 days with every price reduction"@en ;
+    rdfs:comment "The reference price is the trader's own lowest total price to consumers in the 30 days before the reduction; prices of other sellers on the same platform do not count (LG München I 42 O 9140/22, Rn. 67). Stating that price is enough: the advertisement need not say that the struck-through price is the lowest of the last 30 days (OLG Hamburg 3 W 38/22, Rn. 27-28). For percentages and 'up to' claims, the reduction is measured from that price (CJEU C-330/23 Aldi Süd)."@en ;
     lgo:establishedBy lg:DE-PAngV-s11-1 ;
     lgo:bearer lgv:Trader ;
     lgo:deonticType lgv:Must ;
@@ -418,6 +419,7 @@ lg:DE-R-weee-take-back-information a lgo:Obligation ;
 lg:DE-R-packaging-registration a lgo:Obligation ;
     rdfs:label "Register packaging with the Zentrale Stelle Verpackungsregister before selling"@en ;
     rdfs:comment "Not a website disclosure: marketplaces and fulfilment providers check the registration."@en ;
+    lgo:refines lg:EU-R-packaging-registration ;
     lgo:establishedBy lg:DE-VerpackDG-s6-1 ;
     lgo:bearer lgv:Trader ;
     lgo:deonticType lgv:Must ;
@@ -451,4 +453,29 @@ lg:DE-R-advertising-disclosure a lgo:Obligation ;
     lgo:appliesIn lg:DE ;
     lgo:appliesWhen lgv:CompetesOnTheGermanMarket , lgv:PublishesCommercialContent ;
     lgo:requiresAction lgv:LabelCommercialCommunication ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-R-commercial-email-identity a lgo:Obligation ;
+    rdfs:label "Commercial emails: a clearly identifiable sender, not hidden in header or subject"@en ;
+    rdfs:comment "Newsletters and other advertising emails are commercial communications: the person on whose behalf they are sent must be clearly identifiable (§ 6 Abs. 1 Nr. 2 DDG), and neither the sender nor the commercial character may be concealed in the header or the subject line, meaning deliberately designed so that the recipient learns nothing, or something misleading, about them before opening the email (§ 6 Abs. 2 DDG). The provisions name no list of details; the § 5 DDG Impressum list is the website duty. Our reading: for senders not entered in a register (freelancers, GbR partnerships, sole traders) identifiability asks that the person or firm be recognisable by name, not the register particulars of DE-R-business-letter-email. LG Stendal 22 S 87/20 (Rn. 20) held a confirmation mail without sufficient identifiability — e.g. through an Impressum — breached § 7(2) Nr. 4 lit. b UWG read with § 6(1) Nr. 2 TMG; other decisions reported on this point have no official text yet and are held as leads."@en ;
+    lgo:establishedBy lg:DE-DDG-s6-1 , lg:DE-DDG-s6-2 ;
+    lgo:bearer lgv:Advertiser ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:DE ;
+    lgo:appliesWhen lgv:CompetesOnTheGermanMarket , lgv:SendsMarketingEmails ;
+    lgo:requiresAction lgv:IdentifySenderInCommercialEmail ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-R-business-letter-email a lgo:Obligation ;
+    rdfs:label "Business e-mails: the statutory particulars in the mail itself"@en ;
+    rdfs:comment "Every Geschäftsbrief a merchant, partnership, GmbH, AG or cooperative directs at a specific addressee must state the identifying particulars — in any form, so an e-mail counts and the particulars must appear in the mail itself: neither an attachment nor a link to the website Impressum suffices (OLG Hamm 4 U 202/09, Rn. 25-26, applying § 35a GmbHG to a newsletter e-mail sent to a business with no prior relationship; the breach was unfair under § 4 Nr. 11 UWG, today § 3a UWG). The duty is not limited to newsletters: any e-mail a registered trader directs at a specific recipient can be a Geschäftsbrief, person-to-person mail included (our reading; the court decided only the business-letter duty and did not consider § 5 TMG/DDG). Whether a mass mailing is 'an einen bestimmten Empfänger gerichtet' stays open: OLG Hamm treated an unsolicited newsletter as a Geschäftsbrief, while commentators such as e-recht24 read advertising to an undetermined public as outside the duty. The exemption is narrow — only routine notices and reports in an existing business relationship that usually go on pre-printed forms need no particulars; the statutes ask for the seat or place of business (a town), not a street address; order forms (Bestellscheine) are always Geschäftsbriefe (§§ 37a(2)-(3) HGB, § 125(2) HGB, § 35a(2)-(3) GmbHG, § 80(2)-(3) AktG, § 25a(2)-(3) GenG)."@en ;
+    lgo:establishedBy lg:DE-HGB-s37a-1 , lg:DE-HGB-s125-1 , lg:DE-GmbHG-s35a-1 , lg:DE-AktG-s80-1 , lg:DE-GenG-s25a-1 ;
+    lgo:bearer lgv:Trader ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:DE ;
+    lgo:appliesWhen lgv:RegisteredInCommercialOrCooperativeRegister , lgv:EmailsSpecificRecipients ;
+    lgo:unless lgv:OnlyRoutinePreprintedCorrespondence ;
+    lgo:partOfDisclosure lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:ProviderName , lgv:LegalForm , lgv:RegisterEntry , lgv:AuthorisedRepresentative ;
+    lgo:requiresAction lgv:StateBusinessLetterParticulars ;
     lgo:reviewStatus lgv:Draft .

@@ -21,4 +21,25 @@ originals:
       - "Consolidated version (Fassung vom 11.11.2026). The repeater id indexes the document's position in the section list, not the section number; if RIS reorders sections the hash check flags it and the selector must be re-picked."
     retrieved_on: 2026-11-11
     sha256: 1400b2a3d4a97469f63f35ffc63a91f53a88ebe95083b5cf233b680a9fef7584
+  - file: medieng-1.fragment.html
+    url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000719"
+    fetch: html-fragment
+    selector: "#MainContent_DocumentRepeater_BundesnormenCompleteNormDocumentData_1_TextContainer_1"
+    text_ignore: [".sr-only", ".onlyScreenreader"]
+    media_type: text/html
+    notes:
+      - "Same consolidated page; this fragment holds § 1 (Begriffsbestimmungen). Only Z 5a is transcribed — the definition of a periodical electronic medium that catches recurring e-mail newsletters (lit. c: at least four issues a year in comparable design)."
+      - "The repeater id indexes the document's position; the consolidated page may add or reorder sections, so the hash check guards this fragment as well."
+    retrieved_on: 2026-11-27
+    sha256: 6996e660c6e56a8bf23f57d725809dc61f2df75c39b5cdf8b869b8344c3dbf70
+  - file: medieng-24.fragment.html
+    url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000719"
+    fetch: html-fragment
+    selector: "#MainContent_DocumentRepeater_BundesnormenCompleteNormDocumentData_28_TextContainer_28"
+    text_ignore: [".sr-only", ".onlyScreenreader"]
+    media_type: text/html
+    notes:
+      - "Same consolidated page; this fragment holds § 24 (Impressum). Only Abs. 3 (wiederkehrende elektronische Medien — the recurring e-mail newsletter) and Abs. 4 (duty falls on the Medieninhaber; ECG merger) are transcribed."
+    retrieved_on: 2026-11-27
+    sha256: 3c000ce027b957978d5c01031a6536ae30bafa4d992f0528b5a8471abaf9927b
 annotated: mediengesetz.law.xml

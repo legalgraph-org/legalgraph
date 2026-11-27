@@ -109,6 +109,16 @@ lgv:EditorialLine a lgo:InformationItem ;
     skos:prefLabel "Editorial line"@en , "Blattlinie"@de ;
     skos:definition "A statement of the basic direction of a periodical medium."@en .
 
+lgv:PublisherName a lgo:InformationItem ;
+    skos:inScheme lgv:InformationItems ;
+    skos:prefLabel "Publisher name"@en , "Name des Herausgebers"@de ;
+    skos:definition "The name or firm of the publisher (Herausgeber) of a medium, as distinct from its media owner (Medieninhaber)."@en .
+
+lgv:PublisherAddress a lgo:InformationItem ;
+    skos:inScheme lgv:InformationItems ;
+    skos:prefLabel "Publisher address"@en , "Anschrift des Herausgebers"@de ;
+    skos:definition "The address of the publisher (Herausgeber) of a medium."@en .
+
 lgv:HostingProvider a lgo:InformationItem ;
     skos:inScheme lgv:InformationItems ;
     skos:prefLabel "Hosting provider"@en , "Hébergeur"@fr , "Hosting-Anbieter"@de .

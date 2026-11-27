@@ -17,6 +17,7 @@ facts:
   - NonEssentialDeviceAccess
   - EngagesProcessors
   - RegisteredInPublicRegister
+  - RegisteredInCommercialOrCooperativeRegister
   - HasVatId
   - OffersAutomaticRenewal
   - SendsMarketingEmails
@@ -38,6 +39,7 @@ obligations:
   - DE-R-cookie-consent
   - DE-R-email-marketing-consent
   - DE-R-email-marketing-sender
+  - DE-R-commercial-email-identity
   - DE-R-unfair-terms
   - DE-R-withdrawal-function
   - EU-R-privacy-information

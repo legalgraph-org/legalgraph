@@ -47,6 +47,14 @@ lg:EU-2024-1689
     rdfs:seeAlso <http://data.europa.eu/eli/reg/2024/1689/oj> ;
     rdfs:comment "Article 50 (transparency for chatbots and AI-generated content) applies from 2 August 2026; for marking AI outputs of systems already on the market, a grace period runs to 2 December 2026."@en .
 
+# --- Regulation (EU) 2025/40 (packaging; additions to data/extracted/eu/ppwr.ttl) ------------
+
+lg:EU-2025-0040
+    lgo:shortName "Packaging and Packaging Waste Regulation" ;
+    eli:id_local "32025R0040" ;
+    rdfs:seeAlso <http://data.europa.eu/eli/reg/2025/40/oj> ;
+    rdfs:comment "Applies from 12 August 2026 and repeals the Packaging Directive 94/62/EC. Article 44 requires every Member State to run a producer register and producers to register in each Member State where they first make packaging or packaged products available; Germany implements it through the VerpackDG, which replaced the VerpackG. The definition of 'producer' in Article 3(1)(15) decides who must register."@en .
+
 # --- Directive 2013/11/EU (consumer ADR; additions to data/extracted/eu/adr.ttl) -----------
 
 lg:EU-2013-11

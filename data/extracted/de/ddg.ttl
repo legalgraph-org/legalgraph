@@ -165,6 +165,26 @@ lg:DE-DDG-s6-1-q1
 3. Angebote zur Verkaufsförderung wie Preisnachlässe, Zugaben und Geschenke klar als solche erkennbar sein müssen und die Bedingungen für ihre Inanspruchnahme leicht zugänglich sein sowie klar und unzweideutig angegeben werden müssen und
 4. Preisausschreiben oder Gewinnspiele mit Werbecharakter klar als solche erkennbar sein müssen und die Teilnahmebedingungen leicht zugänglich sein sowie klar und unzweideutig angegeben werden müssen."""@de .
 
+lg:DE-DDG-s6-2
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 6 Abs. 2 DDG" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[9]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__6.html"^^xsd:anyURI .
+
+lg:DE-DDG-s6-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s6-2 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[9]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__6.html"^^xsd:anyURI ;
+    lgo:text "(2) Werden kommerzielle Kommunikationen per elektronischer Post versandt, darf in der Kopf- und in der Betreffzeile weder der Absender noch der kommerzielle Charakter der Nachricht verschleiert oder verheimlicht werden. Ein Verschleiern oder Verheimlichen liegt dann vor, wenn die Kopf- oder die Betreffzeile absichtlich so gestaltet ist, dass der Empfänger vor Einsichtnahme in den Inhalt der Kommunikation keine oder irreführende Informationen über die tatsächliche Identität des Absenders oder den kommerziellen Charakter der Nachricht erhält."@de .
+
 lg:DE-DDG-source
     a lgo:SourceDocument ;
     dcterms:language "de"^^xsd:language ;

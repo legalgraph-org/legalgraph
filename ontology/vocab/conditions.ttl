@@ -170,6 +170,21 @@ lgv:RegisteredInPublicRegister a lgo:Condition ;
     skos:prefLabel "Entered in a public register"@en ;
     lgo:question "Is the business entered in a commercial, partnership, cooperative or association register?"@en .
 
+lgv:RegisteredInCommercialOrCooperativeRegister a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Entered in the commercial or cooperative register"@en ;
+    lgo:question "Is the business entered in the commercial register (Handelsregister: merchants, GmbH, AG, OHG, KG) or the cooperative register (Genossenschaftsregister)?"@en .
+
+lgv:RegisteredInFirmenbuch a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Entered in the Austrian Firmenbuch"@en ;
+    lgo:question "Is the business entered in the Austrian Firmenbuch (the commercial register for traders and companies)?"@en .
+
+lgv:SendsRecurringElectronicMedium a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Sends a recurring electronic medium (newsletter at least four times a year)"@en ;
+    lgo:question "Does the business send an electronic newsletter or a similar recurring electronic medium at least four times a calendar year in comparable design (§ 1(1) Z 5a lit. c MedienG)?"@en .
+
 lgv:ActivityRequiresAuthorisation a lgo:Condition ;
     skos:inScheme lgv:Conditions ;
     skos:prefLabel "Activity requires official authorisation"@en ;
@@ -331,6 +346,16 @@ lgv:EmailsOnlyExistingCustomers a lgo:Condition ;
     skos:inScheme lgv:Conditions ;
     skos:prefLabel "Emails only existing customers about similar products"@en ;
     lgo:question "Are advertising emails sent only to customers who bought from the business, about its own similar products, without their objection?"@en .
+
+lgv:EmailsSpecificRecipients a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Sends e-mails addressed to an identified recipient"@en ;
+    lgo:question "Does the business send e-mails addressed to an identified recipient — order confirmations, invoices, correspondence with a named customer, supplier or partner — rather than only to an undetermined mailing list?"@en .
+
+lgv:OnlyRoutinePreprintedCorrespondence a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Sends only routine notices or reports on pre-printed forms in existing relationships"@en ;
+    lgo:question "Are the only e-mails sent routine notices or reports in existing business relationships that usually go on pre-printed forms — with no order forms and no other business letters?"@en .
 
 # --- Selling online, accessibility, platforms, AI ----------------------------------
 
@@ -548,6 +573,13 @@ lgv:LargeElectricalSeller a lgo:Condition ;
     skos:prefLabel "Seller obliged to take back old devices"@en ;
     lgo:question "Does the business sell electrical devices with at least 400 m² of storage and dispatch area for them (or 800 m² total for food retailers), or sell e-cigarettes?"@en .
 
+lgv:FirstMakesPackagingAvailable a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "First makes packaging available in an EU member state"@en ;
+    skos:definition "Makes packaging or packaged products available for the first time on the territory of a member state, including by distance selling, or unpacks packaged products without being the end user (Art. 3(1)(15) and 44(2) of Regulation (EU) 2025/40)."@en ;
+    lgo:holdsWhenAny lgv:PlacesPackagingOnMarket ;
+    lgo:question "Does the business ship goods in packaging to customers in an EU country, as the first to make that packaging available there?"@en .
+
 lgv:PlacesPackagingOnMarket a lgo:Condition ;
     skos:inScheme lgv:Conditions ;
     skos:prefLabel "Places packaging on the German market"@en ;
@@ -744,6 +776,12 @@ lgv:DirectedToChildrenUnder13 a lgo:Condition ;
     skos:inScheme lgv:Conditions ;
     skos:prefLabel "Directed to children under 13"@en ;
     lgo:question "Is the website or service directed to children under 13, or does the business knowingly collect personal information from them?"@en .
+
+lgv:OccasionalLowRiskProcessing a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Occasional, low-risk processing"@en ;
+    skos:definition "Processing that is occasional, does not include large-scale processing of special categories of data (Art. 9(1) GDPR) or of data on criminal convictions and offences (Art. 10), and is unlikely to result in a risk to the rights and freedoms of natural persons (Art. 27(2)(a) GDPR)."@en ;
+    lgo:question "Is the processing of people's data in the EU only occasional, without large-scale sensitive or criminal-offence data, and unlikely to put their rights at risk?"@en .
 
 lgv:EngagesProcessors a lgo:Condition ;
     skos:inScheme lgv:Conditions ;

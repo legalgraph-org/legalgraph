@@ -81,6 +81,26 @@ lg:DE-LGST-2021-0512-rn18-q1
     lgo:sourceUrl "https://www.landesrecht.sachsen-anhalt.de/bsst/document/NJRE001485771"^^xsd:anyURI ;
     lgo:text "Das Logo und der einladende Spruch „Welcome to ZzZzZzZzZ“ sind geeignet, anders als durch eine bloße Absenderangabe auf die Marke „ZzZzZzZzZ“ einprägsam aufmerksam zu machen und ein Absatz förderndes Kundeninteresse zu erzeugen. Dies hat der Geschäftsführer der Beklagten persönlich angehört indirekt bestätigt, indem er erklärt hat, durch das Weglassen des Logos und des Spruchs „Welcome to ZzZzZzZzZ“ sei die Nachfrage nach den Newslettern zurückgegangen. Aber auch der Zusatz „Hast Du Fragen zum Newsletter? Kontaktiere uns über info@ ZzZzZzZzZ.de “ wirkt mittelbar Absatz fördernd, da mit ihm ein Service, der das Ziel der Kundengewinnung hat, angeboten wird."@de .
 
+lg:DE-LGST-2021-0512-rn20
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-LGST-2021-0512 ;
+    lgo:citation "LG Stendal 22 S 87/20, Rn. 20" ;
+    lgo:interprets lg:DE-UWG-s7-2 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-LGST-2021-0512-source ;
+    lgo:sourceElement "/law/section[3]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.landesrecht.sachsen-anhalt.de/bsst/document/NJRE001485771"^^xsd:anyURI .
+
+lg:DE-LGST-2021-0512-rn20-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-LGST-2021-0512-rn20 ;
+    lgo:retrievedOn "2026-11-06"^^xsd:date ;
+    lgo:sourceDocument lg:DE-LGST-2021-0512-source ;
+    lgo:sourceElement "/law/section[3]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.landesrecht.sachsen-anhalt.de/bsst/document/NJRE001485771"^^xsd:anyURI ;
+    lgo:text "Da es sich bei der streitgegenständlichen E-Mail um Werbung im Sinne von § 7 UWG handelt, hat die Beklagte ferner in rechtswidriger Weise gegen § 7 Abs. 2 Nr. 4 b) UWG iVm § 6 Abs. 1 Nr. 2 TMG verstoßen, da keine ausreichende Identifizierbarkeit der werbenden Beklagten z.B. durch ein Impressum gegeben war."@de .
+
 lg:DE-LGST-2021-0512-source
     a lgo:SourceDocument ;
     dcterms:language "de"^^xsd:language ;

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Hanseatisches Oberlandesgericht Hamburg, Beschluss vom 12. Dezember 2022 –
+  3 W 38/22, the paragraphs the graph quotes, written in schemas/law.xsd from
+  the Landesrecht Hamburg document page. The words are the court's; only the
+  structure is ours. `legalgraph sources verify` checks each paragraph
+  against the page's text. The decision applies § 11 PAngV n.F. — the
+  prior-price provision the graph annotates as DE-PAngV-s11-1.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-OLGHH-2022-1212" lga:jurisdiction="DE" lga:act-type="Judgment"
+     lga:url="https://www.landesrecht-hamburg.de/bsha/document/NJRE001533102">
+  <meta>
+    <title>Hanseatisches Oberlandesgericht Hamburg, Beschluss vom 12. Dezember 2022 – 3 W 38/22</title>
+    <date>2022-12-12</date>
+  </meta>
+
+  <section num="Gründe" title="Gründe (§ 11 PAngV)" source="olg-hamburg-3w38-22.html">
+    <paragraph lga:provision="DE-OLGHH-2022-1212-rn26" lga:citation="OLG Hamburg 3 W 38/22, Rn. 26"
+      lga:url="https://www.landesrecht-hamburg.de/bsha/document/NJRE001533102"
+      lga:applies="DE-PAngV-s11-1">Durch die Angabe des Streichpreises und der prozentualen Ersparnis hat die Antragsgegnerin eine Preisermäßigung i. S. v. § 11 PAngV bekannt gegeben. Die angegriffene Angabe der Preisherabsetzung ist nach Auffassung des Senats in der konkret angegriffenen Form nach dem Verständnis des durchschnittlich informierten, situationsadäquat aufmerksamen und verständigen Verbrauchers hinreichend klar und eindeutig. Der Senat teilt die Einschätzung des Landgerichts, dass der durchgestrichene Preis aus Sicht des Verbrauchers keine bei Früchten gänzlich unübliche UVP oder gleichermaßen unübliche Angabe von Konkurrenzpreisen darstellt, sondern den vor der Preissenkung von der Antragsgegnerin geforderten Preis. Bei einem durchgestrichenen Preis geht der Verbraucher in der Regel davon aus, dass es sich hierbei um einen Preis handelt, den der Händler vor der Preisermäßigung von seinen Kunden verlangt hat (so auch: BeckOK UWG/ Laoutoumai , 18. Ed. 1.10.2022, PAngV § 11 Rn. 19). Der Verbraucher ist an eine Werbung mit dem Hinweis auf eine „UVP“ gewöhnt, sodass er einen durchgestrichenen Preis ohne einen solchen Hinweis eher nicht als einen Hinweis auf eine UVP verstehen wird (vgl. BeckOK UWG/ Laoutoumai , a.a.O.). Dies gilt erst Recht - wie hier - bei unverpackt angebotenen Lebensmitteln ohne Marken- oder Herstellerangabe (anders noch bei Markenartikeln: BGH, GRUR 1980, 306 - "Preisgegenüberstellung III").</paragraph>
+    <paragraph lga:provision="DE-OLGHH-2022-1212-rn27" lga:citation="OLG Hamburg 3 W 38/22, Rn. 27"
+      lga:url="https://www.landesrecht-hamburg.de/bsha/document/NJRE001533102"
+      lga:applies="DE-PAngV-s11-1">Der Senat teilt auch die Auffassung des Landgerichts, dass ein ausdrücklicher Hinweis, dass es sich bei dem Referenzpreis um den niedrigsten, innerhalb der letzten 30 Tage geforderten Preis handelt, nach Wortlaut und Zweck des § 11 PAngV nicht erforderlich ist. Die bloße Angabe des (niedrigsten) Referenzpreises genügt grundsätzlich den Anforderungen des § 11 PAngV (so auch: BeckOK UWG/ Laoutoumai , 18. Ed. 1.10.2022, PAngV § 11 Rn. 19).</paragraph>
+    <paragraph lga:provision="DE-OLGHH-2022-1212-rn28" lga:citation="OLG Hamburg 3 W 38/22, Rn. 28"
+      lga:url="https://www.landesrecht-hamburg.de/bsha/document/NJRE001533102"
+      lga:interprets="DE-PAngV-s11-1">Zweck des § 11 PAngV ist die Verbesserung der Verbraucherinformation in den Fällen, in denen eine Preisermäßigung zu Werbezwecken genutzt wird; insbesondere Abs. 1 soll verhindern, dass bei der Werbung mit Preisermäßigungen Grundpreise angegeben werden, die so zuvor nicht verlangt oder kurzzeitig zuvor angehoben wurden. Die Vorschrift bildet das preisangaberechtliche Instrument zur Bekämpfung von Mondpreisen und steht komplementär neben § 5 UWG (Sosnitza, GRUR 2022, 794, 796). Der Wortlaut von § 11 PAngV macht keine Vorgaben, wie der Referenzpreis angegeben werden soll. Auch die Gesetzesbegründung sieht eine solche zusätzliche Pflicht ausdrücklich nur vor, wenn durch weitere Angaben (z. B. weitere Preise) bei der Preisauszeichnung unklar wird, dass es sich bei dem durchgestrichenen Preis um einen Referenzpreis handelt (BR-Drucksache 669/21 v. 25.08.2021, S. 40). Artikel 6a RL 98/6/EG [Preisangaben-Richtlinie] macht nach dem Wortlaut ebenfalls keine solche Vorgabe: „ (1)Bei jeder Bekanntgabe einer Preisermäßigung ist der vorherige Preis anzugeben, den der Händler vor der Preisermäßigung über einen bestimmten Zeitraum angewandt hat.[...].“</paragraph>
+  </section>
+</law>
