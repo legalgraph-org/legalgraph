@@ -131,26 +131,26 @@ lg:DE-BGH-2021-0909b lgo:caseNumber "I ZR 125/20" ;
     lgo:illustrates lg:DE-R-advertising-disclosure ;
     rdfs:comment "Influencer II: § 6(1) no. 1 TMG on commercial communication in telemedia and § 58(1) sentence 1 RStV / § 22(1) sentence 1 MStV on advertising in telemedia are sector-specific market-conduct rules whose media-law assessments may not be undermined by the general unfair-competition provision § 5a(6) UWG (Leitsatz a; predecessors of today's § 6 DDG and § 18 MStV). Their 'Gegenleistung' element applies only to advertising for third-party companies, not to an influencer's own promotion (Eigenwerbung) (Leitsatz b). The plaintiff's revision was dismissed."@en .
 
-lg:DE-OLGK-2026-0303 lgo:caseNumber "14 UKl 2/24" ;
+lg:DE-OLGKARL-2026-0303 lgo:caseNumber "14 UKl 2/24" ;
     lgo:ecli "ECLI:DE:OLGKARL:2026:0303.14UKL2.24.00" ;
-    lgo:hasOutcome lg:DE-OLGK-2026-0303-outcome-1 , lg:DE-OLGK-2026-0303-outcome-2 ;
+    lgo:hasOutcome lg:DE-OLGKARL-2026-0303-outcome-1 , lg:DE-OLGKARL-2026-0303-outcome-2 ;
     lgo:illustrates lg:DE-R-advertising-disclosure ;
     rdfs:comment "An automotive influencer's Instagram Reels are commercial communication for the car makers when vehicles were provided free for press events and travel costs (plus catering) reimbursed — consideration need not be a cash payment, no obligation to post is required, and there is no de minimis threshold for the benefit (Rn. 45, 48; BGH I ZR 90/20, I ZR 9/21, I ZR 35/21). The posts were not clearly recognisable as advertising: the relevant audience is not only the influencer's followers but also Instagram users reached through the platform's recommendation algorithms, for whom the account's verification, follower count and post history are not known (Rn. 51–54). The commercial purpose did not appear from the neutral product-demonstration design either. Injunction under the UKlaG plus €374.50 damages."@en .
 
-lg:DE-OLGK-2026-0303-outcome-1 a lgo:Outcome ;
+lg:DE-OLGKARL-2026-0303-outcome-1 a lgo:Outcome ;
     lgo:outcomeType lgv:Injunction ;
     lgo:against "An automotive influencer (the defendant)" ;
-    lgo:statedIn lg:DE-OLGK-2026-0303-tenor-1 ;
+    lgo:statedIn lg:DE-OLGKARL-2026-0303-tenor-1 ;
     lgo:forBreachOf lg:DE-DDG-s6-1 ;
     lgo:reviewStatus lgv:SourceChecked ;
     rdfs:comment "Cease-and-desist under the Unterlassungsklagengesetz: no unlabelled advertising for third-party products as an influencer, on pain of a coercive fine up to €250,000 or coercive detention up to six months (Tenor § 1)."@en .
 
-lg:DE-OLGK-2026-0303-outcome-2 a lgo:Outcome ;
+lg:DE-OLGKARL-2026-0303-outcome-2 a lgo:Outcome ;
     lgo:outcomeType lgv:Damages ;
     lgo:against "An automotive influencer (the defendant)" ;
     lgo:amount 374.50 ;
     lgo:currency "EUR" ;
-    lgo:statedIn lg:DE-OLGK-2026-0303-tenor-1 ;
+    lgo:statedIn lg:DE-OLGKARL-2026-0303-tenor-1 ;
     lgo:forBreachOf lg:DE-DDG-s6-1 ;
     lgo:reviewStatus lgv:SourceChecked ;
     rdfs:comment "Damages of €374.50 plus interest at five percentage points above the base rate from 26 January 2025 (Tenor § 2)."@en .
@@ -182,3 +182,99 @@ lg:DE-LGBN-2017-0524 lgo:caseNumber "1 O 369/16" ;
     lgo:ecli "ECLI:DE:LGBN:2017:0524.1O369.16.00" ;
     lgo:illustrates lg:DE-R-impressum ;
     rdfs:comment "Urteil: e-mails serving individual communication (Individualkommunikation) are not Telemedien under § 5 TMG — they lack the 'service' element, being pure telecommunications — so they carry no Impressum duty (Rn. 17). In passing the court contrasts the commercial distribution of offers by advertising e-mails, and, on § 6 TMG, counts newsletters among commercial communications (Rn. 17); it does not decide whether a newsletter carries the § 5 Impressum duty. Decided under the TMG; our reading is that the boundary carries over to digital services under § 5 DDG."@en .
+
+lg:DE-OLGK-2016-0311 lgo:caseNumber "6 U 121/15" ;
+    lgo:ecli "ECLI:DE:OLGK:2016:0311.6U121.15.00" ;
+    lgo:hasOutcome lg:DE-OLGK-2016-0311-outcome-1 ;
+    lgo:illustrates lg:EU-R-privacy-information ;
+    rdfs:comment "Two tax advisers; the respondent's website offered a contact form but nowhere informed about the type, extent and purpose of the data processing. The Oberlandesgericht dismissed the respondent's appeal against the LG Köln interim injunction: § 13 TMG is a rule on market conduct under § 4 Nr. 11 UWG a.F. (today § 3a UWG), following OLG Hamburg 3 U 26/12 (Rn. 33, 39); the notice was not dispensable because the user could guess from the form itself what the data were for (Rn. 47); and the breach was spürbar for consumers and competitors, since contacting a provider through its form is a commercial decision (Rn. 49–51). Decided in March 2016 under § 13 TMG, before the GDPR applied. Our reading: the information duty it enforced is today the Art. 13 GDPR duty."@en .
+
+lg:DE-OLGK-2016-0311-outcome-1 a lgo:Outcome ;
+    lgo:outcomeType lgv:Injunction ;
+    lgo:against "The tax adviser operating the website with the contact form (respondent and appellant; Antragsgegnerin)" ;
+    lgo:statedIn lg:DE-OLGK-2016-0311-tenor-1 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "The appeal against the LG Köln interim injunction (31 O 126/15) was dismissed: the website with its contact form may not be operated without the § 13 TMG notice. No breached provision is linked: § 13 TMG is not in the graph, and the GDPR did not yet apply."@en .
+
+lg:DE-BGH-2025-0327 lgo:caseNumber "I ZR 223/19" ;
+    lgo:ecli "ECLI:DE:BGH:2025:270325UIZR223.19.0" ;
+    lgo:hasOutcome lg:DE-BGH-2025-0327-outcome-1 ;
+    lgo:illustrates lg:EU-R-special-categories , lg:EU-R-lawful-basis ;
+    rdfs:comment "Arzneimittelbestelldaten II, 27 March 2025 — the first BGH ruling after CJEU C-21/23 Lindenapotheke settling whether the GDPR is a Marktverhaltensgesetz: processing health data (a pharmacist selling pharmacy-only medicines through a seller account on Amazon Marketplace) without the explicit consent of Art. 9(2)(a) GDPR breaches a rule on market conduct under § 3a UWG, because the consent requirements protect consumers' participation in the market and competitors may enforce them (Leitsatz, Rn. 69–76). The revision against the OLG Naumburg judgment was dismissed."@en .
+
+lg:DE-BGH-2025-0327-outcome-1 a lgo:Outcome ;
+    lgo:outcomeType lgv:Injunction ;
+    lgo:against "A pharmacist selling pharmacy-only medicines on Amazon Marketplace (defendant; customers' order data processed without Art. 9(2)(a) consent); the claimant was a competing pharmacist" ;
+    lgo:statedIn lg:DE-BGH-2025-0327-tenor-1 ;
+    lgo:forBreachOf lg:EU-2016-679-art9-1 ;
+    lgo:sanctionedUnder lg:DE-UWG-s3a ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "The Federal Court dismissed the revision, leaving the injunction standing: the unconsented processing of health data breached Art. 9 GDPR in a way competitors could pursue under § 3a UWG."@en .
+
+lg:DE-BGH-2025-0327b lgo:caseNumber "I ZR 186/17" ;
+    lgo:ecli "ECLI:DE:BGH:2025:270325UIZR186.17.0" ;
+    lgo:hasOutcome lg:DE-BGH-2025-0327b-outcome-1 ;
+    lgo:illustrates lg:EU-R-privacy-information ;
+    rdfs:comment "App-Zentrum III, 27 March 2025 — the second post-Lindenapotheke BGH ruling: qualified entities may sue over violations of the GDPR information duties (Art. 12(1) with Art. 13(1)(c), (e)) under § 8(3) Nr. 3 UWG and § 3(1) UKlaG, without a mandate from a data subject (Leitsatz a), and such a violation also withholds an essential piece of information under § 5a(1) UWG — the Senat gave up its earlier § 3a reading and assesses it under § 5a only (Leitsatz b, Rn. 61). The claimant was the Federal Association of Consumer Organisations (vzbv); the revision against the Kammergericht judgment was dismissed."@en .
+
+lg:DE-BGH-2025-0327b-outcome-1 a lgo:Outcome ;
+    lgo:outcomeType lgv:Injunction ;
+    lgo:against "Meta Platforms Ireland, operator of the Facebook App-Zentrum (defendant; GDPR controller-information duties under Art. 12(1)/13(1) breached)" ;
+    lgo:statedIn lg:DE-BGH-2025-0327b-tenor-1 ;
+    lgo:forBreachOf lg:EU-2016-679-art13-1 ;
+    lgo:sanctionedUnder lg:DE-UWG-s5a-1 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "The Federal Court dismissed the revision, leaving the injunction standing: missing GDPR controller information was an essential-information breach under § 5a(1) UWG, actionable by the claimant."@en .
+
+lg:DE-BGH-2024-0827 lgo:caseNumber "X ZR 71/22" ;
+    lgo:ecli "ECLI:DE:BGH:2024:270824BXZR71.22.0" ;
+    rdfs:comment "Beschluss of 27 August 2024 (X. Zivilsenat): the Federal Court dismissed the railway sales company's complaint against non-admission of revision in OLG Frankfurt 9 U 92/20. The Beschluss gives no reasons on the merits — Rn. 9 is the formulaic § 543(2)/§ 544(6) ZPO dismissal for lack of fundamental significance — so the decision itself establishes nothing on the salutation question; the OLG judgment it leaves final is held as lg:DE-OLGHE-2022-0621. That judgment rests on the AGG (§§ 3, 19(1) Nr. 1, 21) and the general right of personality, not on the GDPR, so no data-protection rule is illustrated here: the graph has no equal-treatment rule and we do not force a link. It is unrelated to lg:CJEU-C-394-23, which postdates it and which the OLG text does not cite."@en .
+
+lg:DE-OLGKARL-2023-0727 lgo:caseNumber "19 U 83/22" ;
+    lgo:ecli "ECLI:DE:OLGKARL:2023:0727.19U83.22.00" ;
+    rdfs:comment "Urteil of 27 July 2023 (Vorinstanz LG Mosbach 1 O 271/21): in a B2B used-vehicle sale the seller's invoice e-mail was manipulated by a forged follow-up mail carrying the attacker's bank details, and the buyer paid the attacker. The Oberlandesgericht held the GDPR inapplicable — B2B invoice data are not personal data (Rn. 33, Art. 2(1), 4(1) DSGVO) — so Article 32 was never the standard. Under the general-contract measure of the 'berechtigten Sicherheitserwartungen des Verkehrs' the court found that no specific protective measures — not even transport encryption — could be expected where neither party had agreed on any and the data were not secret: the AK-TTDS orientation aid is not determinative (Rn. 34), the BSI's end-to-end recommendation is too rarely used to ground a general expectation (Rn. 41), and the defendant never even argued transport encryption was expected (Rn. 43–46); password rotation, firewall and antivirus sufficed and there is no duty to exclude every misuse (Rn. 47–48). No digital signature is mentioned anywhere. Even assuming a breach, causation (Rn. 49) and the buyer's heavy contributory negligence under § 254 BGB — wrong salutation, gibberish sentence, two IBANs, private individual as payee (Rn. 50) — would defeat damages. Payment to the attacker's account is no performance (§ 362 BGB), so the buyer must pay the price again. Revision not admitted (Tenor Ziff. 4). Contrast lg:DE-OLGSH-2024-1218 (OLG Schleswig 12 U 9/24), which applied Art. 32 GDPR and demanded end-to-end encryption for a high-risk B2C invoice: the cases differ in customer type, applicable law and outcome — our reading: they are reconcilable through the risk-based approach, not a true conflict. No rule is illustrated: the decision applies general contract law, not GDPR Article 32; the graph has no rule for contract-law e-mail security."@en .
+
+lg:DE-OLGHE-2022-0621 lgo:caseNumber "9 U 92/20" ;
+    lgo:ecli "ECLI:DE:OLGHE:2022:0621.9U92.20.00" ;
+    lgo:hasOutcome lg:DE-OLGHE-2022-0621-outcome-1 , lg:DE-OLGHE-2022-0621-outcome-2 , lg:DE-OLGHE-2022-0621-outcome-3 ;
+    rdfs:comment "Urteil of 21 June 2022 (Vorinstanzen LG Frankfurt 13. ZK, Teil-Versäumnisurteil 11.08.2020 and Schlussurteil 03.12.2020): a non-binary passenger could not buy a ticket online from the sales subsidiary of Germany's largest railway group without choosing 'Herr' or 'Frau', and was addressed as Herr/Frau on tickets, customer-service letters, invoices, advertising and in stored data. The Oberlandesgericht held this a Benachteiligung under §§ 3, 19(1) Nr. 1 AGG (forced binary choice prevents contract formation — an 'unmittelbare' discrimination at the 'Begründung' of the Massengeschäft) plus a violation of the general personality right (Art. 2(1), 1(1) GG); the AGG claim under § 21(1) S. 2 AGG sufficed, so the stricter BGB-analog §§ 823(1)/1004 route was not needed. Injunctions: the forced salutation choice must end from 01.01.2023 (six-month transition, Tenor Ziff. 2a); the Herr/Frau designation on tickets, letters, invoices, ads and stored data must end without delay (Ziff. 2b) — but no positive right to a specific salutation was granted. Damages: €1,000 Entschädigung under § 21(2) S. 1, 3 AGG i.V.m. §§ 249(2) S. 1, 253 BGB — no fault required (§ 21(1), (2) AGG), and no particular severity of the immaterial harm is required, a question the court left open (II.2.a). Revision not admitted by the OLG; the BGH dismissed the Nichtzulassungsbeschwerde without merits reasoning (lg:DE-BGH-2024-0827). Basis is the AGG and personality right — the GDPR plays no role, so no data-protection rule is illustrated and lg:EU-R-data-minimisation is deliberately not linked: that link belongs to CJEU C-394/23 (Mousse), a different case the OLG text does not cite."@en .
+
+lg:DE-OLGHE-2022-0621-outcome-1 a lgo:Outcome ;
+    lgo:outcomeType lgv:Injunction ;
+    lgo:against "The sales subsidiary of Germany's largest railway group (defendant; forced 'Herr'/'Frau' salutation choice for non-binary customers)" ;
+    lgo:statedIn lg:DE-OLGHE-2022-0621-tenor-3 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "From 01.01.2023 the defendant must stop discriminating the claimant in initiating, concluding and performing service or transport contracts by forcing a 'Herr' or 'Frau' salutation when using its offers, on pain of a coercive fine up to €250,000 or coercive detention up to six months (Tenor Ziff. 2a, 3)."@en .
+
+lg:DE-OLGHE-2022-0621-outcome-2 a lgo:Outcome ;
+    lgo:outcomeType lgv:Injunction ;
+    lgo:against "The sales subsidiary of Germany's largest railway group (defendant; addressing non-binary customers as Frau or Herr)" ;
+    lgo:statedIn lg:DE-OLGHE-2022-0621-tenor-4 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "The defendant must stop designating the claimant as Frau or Herr on tickets, customer-service letters, invoices, accompanying advertising and in the personal data stored for that purpose — without a transition period (Tenor Ziff. 2b, 3)."@en .
+
+lg:DE-OLGHE-2022-0621-outcome-3 a lgo:Outcome ;
+    lgo:outcomeType lgv:Damages ;
+    lgo:against "The sales subsidiary of Germany's largest railway group (defendant; Benachteiligung under §§ 3, 19(1) Nr. 1 AGG)" ;
+    lgo:amount 1000.0 ;
+    lgo:currency "EUR" ;
+    lgo:statedIn lg:DE-OLGHE-2022-0621-tenor-2 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "€1,000 plus interest at five percentage points above the base rate from 01.02.2020 as an appropriate Entschädigung for the non-pecuniary damage of the discrimination — the court held €1,000 required but sufficient for Genugtuung (II.2.b); the claimed minimum of €5,000 was not awarded. No breached provision is linked: the basis is § 21(2) AGG, which is not in the graph."@en .
+
+lg:DE-OLGSH-2024-1218 lgo:caseNumber "12 U 9/24" ;
+    lgo:ecli "ECLI:DE:OLGSH:2024:1218.12U9.24.00" ;
+    lgo:hasOutcome lg:DE-OLGSH-2024-1218-outcome-1 ;
+    lgo:illustrates lg:EU-R-data-security ;
+    rdfs:comment "Urteil of 18 December 2024 (Vorinstanz LG Kiel 9 O 110/23, 29.12.2023): a craft business (Werkvertrag) sent its invoice PDF by e-mail with transport-layer (TLS) encryption only; the mail was manipulated and the skonto-reduced €14,924.20 was paid to a third-party account, which is no performance (§ 362 BGB; the court cites OLG Karlsruhe 19 U 83/22 on this point). The buyer established an Article 82(1)/(2) GDPR damages claim for the amount actually transferred, which it could raise as a § 242 BGB defence (dolo-agit): the claim results from Art. 82 GDPR (Rn. 56), fault is presumed with only the Art. 82(3) escape (Rn. 96), causation follows the CJEU C-340/21 standard (Rn. 98–100), and the buyer bore no contributory negligence under § 254 BGB (Rn. 103–104). On Article 32: transport encryption alone was not 'geeignet' for this case — the decisive factor was the high financial risk to a private customer from a falsified invoice (Rn. 90); end-to-end encryption is 'das Mittel der Wahl', and even small craft firms must inform and advise customers or use post (Rn. 92–93). The test is risk-based, not formally limited to B2C, but the private-customer invoice context is what made the risk high. Revision admitted under § 544(2) Nr. 1 ZPO because the required protection level for business e-mail with invoices is not settled at supreme-court level (Rn. 109). Contrast lg:DE-OLGKARL-2023-0727 (OLG Karlsruhe 19 U 83/22): B2B context, GDPR held inapplicable, no encryption required — our reading: reconcilable through risk and applicable law, not a true conflict."@en .
+
+lg:DE-OLGSH-2024-1218-outcome-1 a lgo:Outcome ;
+    lgo:outcomeType lgv:Damages ;
+    lgo:against "The craft business that sent the invoice by e-mail with transport encryption only (claimant; liable to the customer, who transferred €14,924.20 to a third-party account after the e-mail was manipulated)" ;
+    lgo:amount 14924.20 ;
+    lgo:currency "EUR" ;
+    lgo:statedIn lg:DE-OLGSH-2024-1218-rn55 ;
+    lgo:forBreachOf lg:EU-2016-679-art32-1 ;
+    lgo:sanctionedUnder lg:EU-2016-679-art82-1 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "The buyer's Article 82(1)/(2) GDPR damages claim for the amount actually transferred to the third-party account — not the gross invoice — established in the reasons and raisable as a § 242 BGB defence; it is not a payment order in the tenor (the seller's price claim was dismissed). No fault needed: presumed, Art. 82(3) only (Rn. 96); causation per CJEU C-340/21 (Rn. 98–100)."@en .

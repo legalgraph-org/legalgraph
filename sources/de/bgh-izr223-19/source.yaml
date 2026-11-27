@@ -1,0 +1,25 @@
+# BGH, Urteil vom 27.03.2025 – I ZR 223/19 (ECLI:DE:BGH:2025:270325UIZR223.19.0;
+# "Arzneimittelbestelldaten II", on OLG Naumburg 9 U 6/19): processing health data
+# (orders of pharmacy-only medicines via Amazon) without the explicit consent of
+# Art. 9(2)(a) GDPR breaches a Marktverhaltensregel under § 3a UWG — the consent
+# requirements protect consumers' market participation, so a competitor may obtain
+# an injunction. First BGH ruling after CJEU C-21/23 Lindenapotheke settling the
+# "is the GDPR a market-conduct law" question for Art. 9 data. Revision dismissed.
+# The BGH publishes the decision as a PDF only; the file is kept whole and the
+# passages the graph quotes are transcribed in schemas/law.xsd, checked word for word.
+id: de/bgh-izr223-19
+title: BGH, Urteil vom 27.03.2025 – I ZR 223/19 (Arzneimittelbestelldaten II)
+jurisdiction: DE
+language: de
+publisher: Bundesgerichtshof, bundesgerichtshof.de
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: Gerichtsentscheidungen sind amtliche Werke und damit urheberrechtsfrei"
+originals:
+  - file: bgh-izr223-19.pdf
+    url: "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2019/I_ZR_223-19A.pdf?__blob=publicationFile&v=1"
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-11-27
+    sha256: cbd0b36f6545e660fa912d9ee158716b977279e38fc69e38b019d7922ae95122
+annotated: bgh-izr223-19.law.xml

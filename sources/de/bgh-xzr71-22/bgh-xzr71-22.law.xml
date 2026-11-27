@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  BGH, Beschluss vom 27. August 2024 – X ZR 71/22 (ECLI:DE:BGH:2024:270824BXZR71.22.0;
+  on OLG Frankfurt am Main, Urteil vom 21. Juni 2022 – 9 U 92/20), the passages the graph
+  quotes, written in schemas/law.xsd from the court's PDF. The words are the court's; only
+  the structure is ours. `legalgraph sources verify` checks each paragraph against the PDF's
+  text. NOTE: this Beschluss contains NO merits reasoning — the defendant's complaint
+  against non-admission of revision was dismissed because the case lacks fundamental
+  significance (§ 543 Abs. 2 Satz 1, § 544 Abs. 6 Satz 2 ZPO). The substance — Deutsche
+  Bahn's mandatory "Herr/Frau" salutation for passengers, personal data stored as Herr or
+  Frau — is OLG Frankfurt 9 U 92/20, a separate source; the dispute's actual basis is the AGG and the general right of personality — the GDPR
+  plays no role (unlike CJEU C-394/23 Mousse); PersonalData/TortLiability tag the
+  subject matter only. No discrimination or equality concept exists in the vocabulary. Rn. 9 is the formulaic
+  dismissal and is tagged with the case's subject matter only because every provision needs
+  one role; it applies no provision itself. The paragraphs carry no num attribute: the
+  decision's paragraph numbers sit in the left margin and are not part of the PDF's text
+  layer, so they would fail the word check; the Rn. numbers are kept in the provision ids
+  and citations.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-BGH-2024-0827" lga:jurisdiction="DE" lga:act-type="Judgment"
+     lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/X_ZS/2022/X_ZR__71-22.pdf?__blob=publicationFile&amp;v=1">
+  <meta>
+    <title>Bundesgerichtshof, Beschluss vom 27. August 2024 – X ZR 71/22</title>
+    <date>2024-08-27</date>
+  </meta>
+
+  <section num="Tenor" title="Tenor" source="bgh-xzr71-22.pdf">
+    <paragraph lga:provision="DE-BGH-2024-0827-tenor-1" lga:citation="BGH X ZR 71/22, Tenor"
+      lga:regulates="TortLiability" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/X_ZS/2022/X_ZR__71-22.pdf?__blob=publicationFile&amp;v=1">Die Beschwerde gegen die Nichtzulassung der Revision in dem Urteil des 9. Zivilsenats des Oberlandesgerichts Frankfurt am Main vom 21. Juni 2022 wird auf Kosten der Beklagten zurückgewiesen. Der Wert des Beschwerdeverfahrens wird auf 6.000 Euro festgesetzt.</paragraph>
+  </section>
+
+  <section num="Gründe" title="Gründe" source="bgh-xzr71-22.pdf">
+    <paragraph lga:provision="DE-BGH-2024-0827-rn1" lga:citation="BGH X ZR 71/22, Rn. 1"
+      lga:regulates="PersonalData" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/X_ZS/2022/X_ZR__71-22.pdf?__blob=publicationFile&amp;v=1">I. Die klagende Partei wendet sich dagegen, dass sie bei der Nutzung von Angeboten der beklagten Vertriebsgesellschaft der D. B. zwischen einer Anrede als Herr oder Frau auswählen muss und in Fahrkarten und sonstigen Schreiben sowie in gespeicherten Daten als Herr oder Frau bezeichnet wird.</paragraph>
+    <paragraph lga:provision="DE-BGH-2024-0827-rn2" lga:citation="BGH X ZR 71/22, Rn. 2"
+      lga:regulates="PersonalData" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/X_ZS/2022/X_ZR__71-22.pdf?__blob=publicationFile&amp;v=1">Die klagende Partei hat erstinstanzlich Zahlung einer Entschädigung in Höhe von mindestens 5.000 Euro, Unterlassung ihrer Diskriminierung durch den Zwang zur Angabe einer Anrede als Herr oder Frau bei der Nutzung von Angeboten der Beklagten und durch die Bezeichnung als Frau oder Herr auf Fahrkarten, Schreiben und in gespeicherten personenbezogenen Daten sowie Erstattung vorgerichtlicher Rechtsanwaltskosten begehrt.</paragraph>
+    <paragraph lga:provision="DE-BGH-2024-0827-rn4" lga:citation="BGH X ZR 71/22, Rn. 4"
+      lga:regulates="PersonalData" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/X_ZS/2022/X_ZR__71-22.pdf?__blob=publicationFile&amp;v=1">Das Berufungsgericht hat die Beklagte zur Zahlung einer Entschädigung in Höhe von 1.000 Euro verurteilt, ihr bezüglich der Unterlassungsverpflichtung bei der Nutzung von Angeboten eine Umstellungsfrist von rund sechs Monaten (bis 31. Dezember 2022) gewährt, die weitergehenden Rechtsmittel zurückgewiesen und beiden Parteien jeweils die Hälfte der Kosten des Rechtsstreits bei der Instanzen auferlegt, mit Ausnahme der von der Beklagten zu tragenden Säumniskosten.</paragraph>
+    <paragraph lga:provision="DE-BGH-2024-0827-rn9" lga:citation="BGH X ZR 71/22, Rn. 9"
+      lga:regulates="TortLiability" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/X_ZS/2022/X_ZR__71-22.pdf?__blob=publicationFile&amp;v=1">III. Das Rechtsmittel ist jedoch unbegründet, weil die Rechtssache keine grundsätzliche Bedeutung hat, die auf die Verletzung von Verfahrensgrundrechten gestützten Rügen nicht durchgreifen und die Fortbildung des Rechts oder die Sicherung einer einheitlichen Rechtsprechung eine Entscheidung des Revisionsgerichts auch im Übrigen nicht erfordern (§ 543 Abs. 2 Satz 1 ZPO). Von einer näheren Begründung wird insoweit gemäß § 544 Abs. 6 Satz 2, 2. Halbsatz ZPO abgesehen.</paragraph>
+  </section>
+</law>

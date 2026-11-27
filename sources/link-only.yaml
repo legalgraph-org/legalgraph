@@ -277,8 +277,8 @@
   url: "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html"
   date: 2024-11-21
   why_link_only: "guidance by an association of supervisory authorities, not an official act; § 5 Abs. 2 UrhG was judged too weak a basis and no reuse notice exists on the DSK site, so its points are stated in our words and the guidance is linked"
-  claim: "Guidance, not binding on courts: how the German supervisory authorities enforce § 25 TDDDG and the GDPR on websites, including consent banners."
-  supports: [DE-TDDDG-s25-1, DE-TDDDG-s25-2]
+  claim: "Guidance, not binding on courts: how the German supervisory authorities enforce § 25 TDDDG and the GDPR on websites, including consent banners; it also sets out which Art. 6 GDPR bases can apply to digital-service processing and stresses that every processing, including disclosure to third-party servers, needs its own documented basis and Art. 13/14 information. It says nothing on § 19(4) TDDDG or encryption."
+  supports: [DE-TDDDG-s25-1, DE-TDDDG-s25-2, EU-2016-679-art6-1, EU-2016-679-art6-1-a, EU-2016-679-art6-1-b, EU-2016-679-art6-1-f]
   local_copy:
     url: "https://www.datenschutzkonferenz-online.de/media/oh/OH_Digitale_Dienste.pdf"
     file: OH_Digitale_Dienste.pdf
@@ -321,6 +321,36 @@
         finding: "Where a reject button is offered next to the consent button, its label must be unambiguous so users know they are not consenting; a button reading 'Einstellungen oder Ablehnen' leading to a further layer is not enough."
         interprets: [DE-TDDDG-s25-1, EU-2016-679-art7-3]
         regulates: [Consent]
+      - id: DE-DSK-OH-DD-rn100
+        locator: "Rn. 100 (IV. 1.)"
+        finding: "Processing is lawful only if at least one Art. 6(1) GDPR basis is met; for non-public controllers providing digital services the candidates in practice are consent (lit. a), contract or pre-contractual measures at the data subject's request (lit. b) and overriding legitimate interests (lit. f) — the bases stand side by side as equals."
+        interprets: [EU-2016-679-art6-1, EU-2016-679-art6-1-a, EU-2016-679-art6-1-b, EU-2016-679-art6-1-f]
+        regulates: [LawfulBasis]
+      - id: DE-DSK-OH-DD-rn101
+        locator: "Rn. 101 (IV. 1.)"
+        finding: "Embedding third-party content on a website regularly involves disclosing personal data to that third party's server; that disclosure needs its own Art. 6 GDPR basis — examples given are advertising, fonts, scripts, maps, videos, photos and social-media content."
+        interprets: [EU-2016-679-art6-1]
+        regulates: [LawfulBasis]
+      - id: DE-DSK-OH-DD-rn104
+        locator: "Rn. 104 (IV. 2.)"
+        finding: "Art. 6(1)(b) covers processing only where it is necessary to perform a contract or to take pre-contractual steps at the data subject's request; the EDPB Guidelines 2/2019 are cited as the review standard for online services."
+        interprets: [EU-2016-679-art6-1-b]
+        regulates: [LawfulBasis]
+      - id: DE-DSK-OH-DD-rn108
+        locator: "Rn. 108 (IV. 5.)"
+        finding: "Art. 6(1)(f) is lawful where processing is necessary for the controller's or a third party's legitimate interests and the data subject's interests, fundamental rights and freedoms do not override — assessed in a three-step test: legitimate interest, necessity for that interest, then balancing in the concrete case; it is no catch-all and rarely met in tracking contexts."
+        interprets: [EU-2016-679-art6-1-f]
+        regulates: [LawfulBasisLegitimateInterests]
+      - id: DE-DSK-OH-DD-rn111
+        locator: "Rn. 111 (IV. 5.)"
+        finding: "Where a processor processes data for its own purposes (improving its own services, building interest profiles) or merely reserves the right to do so, the Art. 28 processing agreement frame is exceeded; disclosing personal data — even only the IP address — to such third parties can then in general not be grounded on Art. 6(1)(f)."
+        interprets: [EU-2016-679-art6-1-f, EU-2016-679-art28-1]
+        regulates: [LawfulBasisLegitimateInterests]
+      - id: DE-DSK-OH-DD-rn112
+        locator: "Rn. 112 (IV. 5.)"
+        finding: "Because Art. 6(1)(f) can generally be relied on only case by case and only with a substantive balancing, the guidance does not examine its conditions further."
+        interprets: [EU-2016-679-art6-1-f]
+        regulates: [LawfulBasisLegitimateInterests]
 
 - id: ch-edoeb-leitfaden-cookies
   title: "Leitfaden des EDÖB betreffend Datenbearbeitungen mittels Cookies und ähnlichen Technologien"

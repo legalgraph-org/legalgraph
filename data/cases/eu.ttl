@@ -68,3 +68,9 @@ lg:CJEU-C-649-17 lgo:caseNumber "C-649/17" ;
 
 lg:CJEU-C-487-21 lgo:caseNumber "C-487/21" ;
     lgo:illustrates lg:EU-R-access-request .
+
+lg:CJEU-C-394-23 lgo:caseNumber "C-394/23" ;
+    lgo:ecli "ECLI:EU:C:2025:2" ;
+    lgo:shortName "Mousse" ;
+    lgo:illustrates lg:EU-R-data-minimisation , lg:EU-R-lawful-basis ;
+    rdfs:comment "Preliminary ruling (9 January 2025) on a mandatory 'title' field collected to personalise commercial communications by gender identity. Art. 6(1)(b) and (f) GDPR, read with Art. 5(1)(c), preclude collecting the title where the personalisation is neither objectively indispensable for performing the contract nor strictly necessary for the legitimate interest pursued — the data subject's Art. 21 objection right need not even be considered in that necessity assessment (ruling 2). Our reading for contact forms: a form may not require fields the enquiry does not need just to personalise follow-up marketing."@en .

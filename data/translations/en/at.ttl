@@ -707,6 +707,87 @@ lg:AT-UGB-s14-5-q1-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:AT-UGB-s14-5-q1 .
 
+lg:AT-BVwG-2024-0913-spruch-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e03e815636c6a26817d5fd52d31c1d03613255a5821ed546503d7e3b2e28ba6a" ;
+    lgo:text "A) The complaint is dismissed as unfounded. B) An appeal on points of law (Revision) is not admissible pursuant to Art. 133(4) B-VG."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-BVwG-2024-0913-spruch-q1 .
+
+lg:AT-BVwG-2024-0913-consent-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4885aead96bd984e2a238c762287882d3e8583c06ffaa2ac06752cf2509411de" ;
+    lgo:text """The party participating in the proceedings did not consent to the use of reCAPTCHA at any time. The complainants' assertion that the party participating in the proceedings had previously agreed to the use of reCAPTCHA was merely raised without substantiation. Under the 42nd recital of the GDPR, consent cannot be regarded as freely given if the data subject does not have a genuine choice or is not able to refuse or withdraw consent without detriment. The party participating in the proceedings was not informed that the complainants' website uses reCAPTCHA, which is why the party participating in the proceedings could not effectively consent to the data processing. At no time could the complainants demonstrate effective consent by the party participating in the proceedings."""@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-BVwG-2024-0913-consent-q1 .
+
+lg:AT-BVwG-2024-0913-rn-f-test-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e231cc22b649c97af63045feede2bc18a1094fbb3fef12f31a80a6828cc92ec2" ;
+    lgo:text """The requirements for lawful data processing are specified in Art. 6 GDPR. Under it, the lawfulness of every processing requires — cumulatively with the other principles laid down in Art. 5(1) — that the processing satisfy at least one of the grounds for processing exhaustively set out in Art. 6(1) GDPR (cf. Selmayr in Ehmann/Selmayr, Datenschutz-Grundverordnung, Kommentar², Art. 5 Rz 8 f.). In the present case only Art. 6(1)(f) GDPR can be considered. No further legal bases within the meaning of Art. 6(1) GDPR for the processing are apparent, nor were any asserted by the complainant."""@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-BVwG-2024-0913-rn-f-test-q1 .
+
+lg:AT-BVwG-2024-0913-rn-f-conditions-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "67949a5c013f57a7fa250e254d8993f7aa59f64c6f16d99d686baaeafb3df3b0" ;
+    lgo:text """Processing of personal data is, inter alia, permissible under Art. 6(1)(f) GDPR where it is necessary for the protection of the legitimate interests of the controller or of a third party, provided that the interests or fundamental rights and freedoms of the data subject requiring the protection of personal data do not override them. A case-specific balancing of interests must be carried out, in which the legitimate interests of the controller or of a third party in the processing are to be weighed against the interests or fundamental rights and freedoms of the data subject requiring the protection of personal data. In doing so, the interests of the controller and of third parties are to be considered on the one hand, and the interests, rights and expectations of the data subject on the other (recital 47 GDPR). In the course of this balancing of interests, the following requirements must be cumulatively met: (i) the existence of a legitimate interest, (ii) the necessity of processing the personal data in question in order to pursue that interest, (iii) no overriding of the fundamental rights and freedoms of the data subject (cf. Jahnel, Kommentar zur Datenschutz-Grundverordnung Art. 6 DSGVO Rz 71 [as of 1.12.2020, rdb.at])."""@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-BVwG-2024-0913-rn-f-conditions-q1 .
+
+lg:AT-BVwG-2024-0913-rn-f-c25221-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f6196beed072fae73a40fcaf454429a9df63a6fbfdd708776d19b5776d8f9dfa" ;
+    lgo:text """According to the judgment of the CJEU of 04.07.2023 in Case C-252/21, Art. 6(1)(f) GDPR must be interpreted as meaning that such processing can only be regarded as necessary for the purposes of the legitimate interests pursued by the controller or by a third party within the meaning of that provision if the operator concerned has communicated to the users from whom the data were collected a legitimate interest pursued by the processing, if that processing takes place within the limits of what is strictly necessary to achieve that legitimate interest and if a balancing of the opposing interests, taking account of all relevant circumstances, shows that the interests or fundamental rights and freedoms of those users do not override the legitimate interest of the controller or of a third party."""@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-BVwG-2024-0913-rn-f-c25221-q1 .
+
+lg:AT-BVwG-2024-0913-rn-no-interest-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "eb8b8c12d987c84b8e5eef6eccd842b1e880a8b50cf54d93db756c036747cd83" ;
+    lgo:text "The first complainant and the second complainant did not communicate to the party participating in the proceedings any legitimate interest pursued by the data processing."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-BVwG-2024-0913-rn-no-interest-q1 .
+
+lg:AT-BVwG-2024-0913-holding-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "820799154fd38bb1804618cc16b3ab57d45e539fc523639a48e05fa16440f3a8" ;
+    lgo:text """In the view of the panel, cookies set by the Google reCAPTCHA service are not necessary for the operation of a website, which is why no legitimate interest of the complainants exists, notwithstanding the fact that preventing bot inputs is advantageous for website operators. The implementation of reCAPTCHA is not technically necessary for the operation of the website, as it has no influence on the functionality of the website; a legitimate interest must therefore be denied and the consent of the party participating in the proceedings would have had to be obtained."""@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-BVwG-2024-0913-holding-q1 .
+
+lg:AT-BVwG-2024-0913-title-be7c4b71d538-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "be7c4b71d538b8fb4cac25b1d48c63f75c2048af04a336f0261ef7e65ffb11bb" ;
+    lgo:text "Federal Administrative Court, decision of 13 September 2024 – W298 2274626-1/8E (Google reCAPTCHA)"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-BVwG-2024-0913 .
+
 lg:AT-BVwG-2026-0423-spruch-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;

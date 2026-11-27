@@ -1,0 +1,58 @@
+# Schleswig-Holsteinisches Oberlandesgericht, 12. Zivilsenat, Urteil vom 18.12.2024 –
+# 12 U 9/24 (ECLI:DE:OLGSH:2024:1218.12U9.24.00; NJRE001598708; auf LG Kiel, Urteil vom
+# 29.12.2023 – 9 O 110/23): a craft firm's (Werkvertrag/Bauvertrag) invoice e-mail was
+# manipulated in transit and the skonto-reduced €14.924,20 was paid to a third-party
+# account — no performance under § 362 BGB, but the customer has an Art. 82(1)/(2) GDPR
+# damages claim (amount actually transferred) usable as a § 242 BGB dolo-agit defence.
+# Held: TLS-only transport encryption is NOT "geeignet" under Art. 32 DSGVO FOR THIS
+# CASE — the falsified-invoice risk to a private customer is high and financial
+# (Rn. 90: "Ende-zu-Ende-Verschlüsselung ... das Mittel der Wahl"); the standard is
+# risk-based, not formally limited to B2C, and even small craft firms must inform,
+# advise and equip themselves or use the post (Rn. 92-93); no Mitverschulden (Rn.
+# 103-104). Revision admitted (Rn. 109); rechtskräftig per OLG press release
+# 07.02.2025. NOTE: OLG Karlsruhe 19 U 83/22 (27.07.2023) is cited at Rn. 53 for the
+# § 362 point; the reconciliation with its Art. 32 approach is risk-based (Rn. 91).
+#
+# PROVENANCE: the official text lives at the Landesrechtsprechungsdatenbank SH
+# (juris), https://www.gesetze-rechtsprechung.sh.juris.de/bssh/document/NJRE001598708
+# (perma: /perma?d=NJRE001598708). That portal is a JS-only SPA whose robots.txt says
+# "User-agent: * Disallow: /" and its wsrest API rejects unauthenticated programmatic
+# calls, so the official bytes could not be fetched directly; the judgment is
+# nonetheless publicly indexed. Two mirrors of the same official text are kept:
+# (1) a verbatim PDF mirror of the juris document (juris GmbH producer metadata,
+#     Randnummern Rn. 1-109) hosted by the Graf Kerssenbrock law firm — the word source
+#     for the annotated paragraphs (its text layer is compared letter-for-letter);
+# (2) a fragment cut from the openlegaldata.io case page (the judgment body
+#     div.docLayoutText.doktyp-juris-r, anchors rd_1..rd_109) — the word source for
+#     the Tenor and a cross-check mirror for the whole text. Both are mirrors, not
+#     the official publication (official: false); the court decision itself is an
+#     official work under § 5 Abs. 1 UrhG. Content was checked paragraph-by-paragraph
+#     against the openlegaldata.io text and dejure extracts during authoring.
+id: de/olgsh-12u9-24
+title: "OLG Schleswig-Holstein, Urteil vom 18.12.2024 – 12 U 9/24 (E-Mail-Verschlüsselung)"
+jurisdiction: DE
+language: de
+publisher: Schleswig-Holsteinisches Oberlandesgericht, 12. Zivilsenat; full text via mirrors (grafkerssenbrock.com PDF; openlegaldata.io HTML); official at gesetze-rechtsprechung.sh.juris.de (NJRE001598708)
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: Gerichtsentscheidungen sind amtliche Werke und damit urheberrechtsfrei; PDF is a verbatim mirror of the official juris document (official portal JS-gated + robots Disallow); content verified paragraph-by-paragraph against openlegaldata.io and dejure extracts"
+originals:
+  - file: olgsh-12u9-24.pdf
+    url: "https://grafkerssenbrock.com/wp-content/uploads/2026/10/Schleswig-Holsteinisches_Oberlandesgericht_12_U_9-24_NJRE0015987081.pdf"
+    fetch: file
+    media_type: application/pdf
+    official: false
+    notes:
+      - "Verbatim mirror of the official juris document NJRE0015987081 (PDF metadata: Creator/Producer juris GmbH, created 2026-10-16), hosted by the Graf Kerssenbrock law firm; 17 pp., Randnummern Rn. 1-109. NOT byte-official: the canonical official document is https://www.gesetze-rechtsprechung.sh.juris.de/bssh/document/NJRE001598708 (JS-gated SPA, robots.txt Disallow:/, wsrest API requires a session)."
+    retrieved_on: 2026-11-27
+    sha256: 6a4630b1a0ef8e229676474393044f633846c7f6be370ff89f9d01e8dd650ead
+  - file: olgsh-12u9-24.fragment.html
+    url: "https://de.openlegaldata.io/case/olgsh-2024-12-18-12-u-924"
+    fetch: file
+    media_type: text/html
+    official: false
+    notes:
+      - "Fragment cut from the openlegaldata.io case page (API id 416521, slug olgsh-2024-12-18-12-u-924): the judgment body div.docLayoutText.doktyp-juris-r (Tenor + Gründe, Randnummern anchors rd_1..rd_109, Leitsatz/Verfahrensgang not part of this div). openlegaldata.io republishes official German case law; a mirror, not the official publication. Its inline juris markup splits some tokens ('§ §' for '§§', '1288 f.' for '1288f.', spaces before punctuation), so it is the word source for the Tenor only; the Grüne paragraphs are checked against the PDF, whose letter-level comparison is insensitive to that markup."
+    retrieved_on: 2026-11-27
+    sha256: e760ccaa7cf26948554afc51b83186192f38c93c78d06e90911360b7880b168b
+annotated: olgsh-12u9-24.law.xml

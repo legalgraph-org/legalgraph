@@ -1,0 +1,36 @@
+# OLG Frankfurt am Main, Urteil vom 21.06.2022 – 9 U 92/20
+# (ECLI:DE:OLGHE:2022:0621.9U92.20.00; on LG Frankfurt am Main, 13. Zivilkammer,
+# 2-13 O 131/20 — Teil-Versäumnisurteil vom 11.08.2020, Schlussurteil vom
+# 03.12.2020): Deutsche Bahn's sales subsidiary must not force non-binary
+# passengers to choose a "Herr"/"Frau" salutation — the claim already follows
+# from § 21 Abs. 1 S. 2 AGG (no need for the BGB-analog §§ 823 Abs. 1,
+# 1004 Abs. 1 S. 2 route the Landgericht relied on), breach of §§ 3, 19 Abs. 1
+# Nr. 1 AGG in mass transactions plus the general personality right
+# (Art. 2 Abs. 1, Art. 1 Abs. 1 GG); €1,000 compensation, a transition period
+# of about six months (to 01.01.2023) for the online booking mask under Ziff.
+# 2a, none for the individual BahnCard/newsletter correspondence under Ziff.
+# 2b. BGH X ZR 71/22 (Beschluss 27.08.2024) dismissed the revision complaint.
+# The official text exists in the Hessen LaReDa portal (rv.hessenrecht.hessen.de)
+# but is JS-gated; the kept original is openlegaldata.io's verbatim reproduction
+# of the LaReDa text, checked against a certified-copy scan. The decision has
+# NO paragraph numbers (Randnummern) — cite by section (Tenor Ziff. N,
+# II.1.c, II.2.b), which the lga:citation attributes carry.
+id: de/olghe-9u92-20
+title: OLG Frankfurt am Main, Urteil vom 21.06.2022 – 9 U 92/20 (Anrede Herr/Frau)
+jurisdiction: DE
+language: de
+publisher: Open Legal Data (openlegaldata.io), reproduction of the official LaReDa text
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: Gerichtsentscheidungen sind amtliche Werke und damit urheberrechtsfrei; text reproduced by openlegaldata.io from the Hessen Landesrechtsprechungsdatenbank (rv.hessenrecht.hessen.de), which is JS-gated"
+originals:
+  - file: olghe-9u92-20.html
+    url: https://de.openlegaldata.io/cases/olghe-2022-06-21-9-u-9220/
+    fetch: file
+    media_type: text/html
+    official: false
+    notes:
+      - "A reproduction by openlegaldata.io of the official LaReDa decision text (rv.hessenrecht.hessen.de serves it through a JavaScript app); the verbatim reproduction was checked against a certified-copy scan. Not the court's own publication."
+    retrieved_on: 2026-11-27
+    sha256: 12291e36c743367eca51ccd6b809efea28be3623155b449ad75b9590a82a010c
+annotated: olghe-9u92-20.law.xml

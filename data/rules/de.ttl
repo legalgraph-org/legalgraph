@@ -205,6 +205,19 @@ lg:DE-R-cookie-consent a lgo:Obligation ;
     lgo:requiresAction lgv:ObtainConsentBeforeDeviceAccess ;
     lgo:reviewStatus lgv:Draft .
 
+# --- Digital service security (§ 19(4) TDDDG) -------------------------------------------
+
+lg:DE-R-digital-service-security a lgo:Obligation ;
+    rdfs:label "Secure the technical equipment of a commercial digital service"@en ;
+    rdfs:comment "Providers of digital services offered commercially must, insofar as technically possible and economically reasonable and within their respective responsibility, secure through technical and organisational measures that no unauthorised access to the equipment used for the service is possible and that the equipment is protected against disruptions, including those caused by external attacks; the measures must take account of the state of the art, and a recognised secure encryption method is in particular a measure (§ 19(4) TDDDG). This is a national duty independent of the GDPR: it covers the service equipment as such, not only personal data, and overlaps EU-R-data-security where personal data are processed. Our reading: a form that sends personal data must therefore be served over HTTPS (TLS), since recognised encryption is the measure the provision names and it is technically possible and reasonable for any website today. No court decision applying § 19(4) TDDDG has been verified."@en ;
+    lgo:establishedBy lg:DE-TDDDG-s19-4 ;
+    lgo:bearer lgv:DigitalServiceProvider ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:DE ;
+    lgo:appliesWhen lgv:TdddgApplies , lgv:CommercialDigitalService ;
+    lgo:requiresAction lgv:SecureDigitalServiceEquipment ;
+    lgo:reviewStatus lgv:Draft .
+
 # --- Email marketing (§ 7 UWG) --------------------------------------------------------
 
 lg:DE-R-email-marketing-consent a lgo:Obligation ;

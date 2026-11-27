@@ -268,6 +268,11 @@ lgv:ConsentManagementService a lgo:LegalConcept ;
     skos:prefLabel "Recognised consent management service"@en , "Anerkannter Dienst zur Einwilligungsverwaltung"@de ;
     skos:definition "A service that manages consents to storing and reading information on devices, recognised by an independent body when it is user-friendly, has no economic interest of its own in the consents and processes the data for no other purpose (§ 26 TDDDG and the Einwilligungsverwaltungsverordnung)."@en .
 
+lgv:SecureElectronicCommunication a lgo:LegalConcept ;
+    skos:inScheme lgv:ElectronicCommunicationsConcepts ;
+    skos:prefLabel "Security of electronic communications"@en , "Sicherheit elektronischer Kommunikation"@de ;
+    skos:definition "The protection expected when businesses exchange information electronically — for e-mail, the encryption and authenticity measures the legitimate security expectations of the parties concerned require, assessed under the applicable law: general contract and delict law, or GDPR Article 32 where it applies."@en .
+
 # --- Consumer contracts and online platforms -------------------------------------
 
 lgv:ConsumerLawConcepts a skos:ConceptScheme ;

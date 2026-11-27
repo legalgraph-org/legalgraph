@@ -1,0 +1,26 @@
+# BGH, Urteil vom 27.03.2025 – I ZR 186/17 (ECLI:DE:BGH:2025:270325UIZR186.17.0;
+# "App-Zentrum III", on KG Berlin 5 U 155/14 and the CJEU rulings in the same
+# case): qualified entities and competitors may pursue violations of the GDPR
+# information duties (Art. 12(1) with Art. 13(1)(c), (e)) under UWG/UKlaG; such a
+# violation also withholds an essential piece of information under § 5a(1) UWG —
+# it is assessed under § 5a, not § 3a UWG. Second BGH ruling after CJEU C-21/23
+# Lindenapotheke settling the "is the GDPR a market-conduct law" question for
+# information duties. Revision dismissed.
+# The BGH publishes the decision as a PDF only; the file is kept whole and the
+# passages the graph quotes are transcribed in schemas/law.xsd, checked word for word.
+id: de/bgh-izr186-17
+title: BGH, Urteil vom 27.03.2025 – I ZR 186/17 (App-Zentrum III)
+jurisdiction: DE
+language: de
+publisher: Bundesgerichtshof, bundesgerichtshof.de
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: Gerichtsentscheidungen sind amtliche Werke und damit urheberrechtsfrei"
+originals:
+  - file: bgh-izr186-17.pdf
+    url: "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2017/I_ZR_186-17C.pdf?__blob=publicationFile&v=3"
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-11-27
+    sha256: 5e612e1b51990261e5932f7e78e78629a1b5190191d1c37aa56fb02aef64b015
+annotated: bgh-izr186-17.law.xml

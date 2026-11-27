@@ -53,6 +53,17 @@ lg:CH-R-privacy-information-abroad a lgo:Obligation ;
     lgo:requiresDisclosureOf lgv:ThirdCountryTransfer ;
     lgo:reviewStatus lgv:Draft .
 
+lg:CH-R-data-security a lgo:Obligation ;
+    rdfs:label "Appropriate data security, appropriate to the risk (Swiss DSG)"@en ;
+    rdfs:comment "The controller and the processor must ensure data security appropriate to the risk through suitable technical and organisational measures (Art. 8 Abs. 1 DSG), the measures must allow breaches of data security to be avoided (Abs. 2), and the Federal Council sets minimum requirements (Abs. 3). The standard tracks Art. 32 GDPR but is risk- and proportionality-based rather than enumerating measures."@en ;
+    lgo:establishedBy lg:CH-DSG-art8-1 , lg:CH-DSG-art8-2 ;
+    lgo:bearer lgv:DigitalServiceProvider ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:CH ;
+    lgo:appliesWhen lgv:EffectsInSwitzerland , lgv:ProcessesPersonalData ;
+    lgo:requiresAction lgv:SecurePersonalData ;
+    lgo:reviewStatus lgv:Draft .
+
 lg:CH-R-automated-decisions a lgo:Obligation ;
     rdfs:label "Inform about automated individual decisions (Swiss DSG)"@en ;
     lgo:establishedBy lg:CH-DSG-art21-1 ;

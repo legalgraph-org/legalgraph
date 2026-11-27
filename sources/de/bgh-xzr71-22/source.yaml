@@ -1,0 +1,26 @@
+# BGH, Beschluss vom 27.08.2024 – X ZR 71/22 (ECLI:DE:BGH:2024:270824BXZR71.22.0;
+# on OLG Frankfurt am Main, Urteil vom 21.06.2022 – 9 U 92/20): Deutsche Bahn's
+# mandatory "Herr/Frau" salutation for passengers — the X. Zivensenat (which also
+# hears passenger-transport disputes despite the patent-looking "X ZR" docket)
+# dismissed the defendant's complaint against non-admission of revision. NOTE: this
+# is a Beschluss WITHOUT merits reasoning — Rn. 9 is formulaic (no fundamental
+# significance, § 543 Abs. 2 Satz 1, § 544 Abs. 6 Satz 2 ZPO); all substance is in
+# OLG Frankfurt 9 U 92/20, a separate source. The BGH publishes the decision as a
+# PDF only; the file is kept whole and the passages the graph quotes are transcribed
+# in schemas/law.xsd, checked word for word.
+id: de/bgh-xzr71-22
+title: BGH, Beschluss vom 27.08.2024 – X ZR 71/22 (Anrede Herr/Frau)
+jurisdiction: DE
+language: de
+publisher: Bundesgerichtshof, bundesgerichtshof.de
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: Gerichtsentscheidungen sind amtliche Werke und damit urheberrechtsfrei"
+originals:
+  - file: bgh-xzr71-22.pdf
+    url: "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/X_ZS/2022/X_ZR__71-22.pdf?__blob=publicationFile&v=1"
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-11-27
+    sha256: 98d1e73a47d6d10a68ec95d310b69978c8a5d91cae11fb4254bc1adaf42995ce
+annotated: bgh-xzr71-22.law.xml

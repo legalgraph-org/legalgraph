@@ -1,0 +1,24 @@
+# OLG Köln, Urteil vom 11.03.2016 – 6 U 121/15 (ECLI:DE:OLGK:2016:0311.6U121.15.00;
+# first instance LG Köln, 31 O 126/15): a lawyer's homepage with a contact form but
+# no § 13 TMG privacy notice breached a Marktverhaltensregel — the missing notice
+# was actionable under § 3a UWG (then § 4 Nr. 11), following OLG Hamburg 3 U 26/12;
+# the form made the service provider a Telemedienanbieter collecting data, so the
+# notice could not be dispensed with as obvious from the form itself. The appeal
+# against the confirmed interim injunction was dismissed. Official text: nrw
+# decisions database (nrwe.justiz.nrw.de), PDF.
+id: de/olg-koeln-6u121-15
+title: OLG Köln, Urteil vom 11.03.2016 – 6 U 121/15 (Kontaktformular ohne Datenschutzhinweis)
+jurisdiction: DE
+language: de
+publisher: Oberlandesgericht Köln, nrw.justiz.nrw.de (Rechtsprechungsdatenbank NRW)
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: Gerichtsentscheidungen sind amtliche Werke und damit urheberrechtsfrei"
+originals:
+  - file: olg-koeln-6u121-15.pdf
+    url: "https://nrwe.justiz.nrw.de/pdfdownload/downloadEntscheidung.php?entscheidung=%2Fnrwe%2Folgs%2Fkoeln%2Fj2016%2F6_U_121_15_Urteil_20160311.html"
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-11-27
+    sha256: 5f785ecd5d1d2ed44d486f5fa686433312d9cb4fe75f4a42ac06e1b70dfb4c29
+annotated: olg-koeln-6u121-15.law.xml

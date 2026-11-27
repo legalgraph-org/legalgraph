@@ -534,6 +534,17 @@ lg:EU-R-storage-limitation a lgo:Obligation ;
     lgo:requiresAction lgv:KeepDataNoLongerThanNecessary ;
     lgo:reviewStatus lgv:Draft .
 
+lg:EU-R-data-minimisation a lgo:Obligation ;
+    rdfs:label "Collect and process only the data the purpose needs"@en ;
+    rdfs:comment "Personal data must be adequate, relevant and limited to what is necessary for the purposes — a contact form should not make fields mandatory that the enquiry does not need. CJEU C-394/23 (Mousse): a mandatory 'title' field for gender-personalised marketing was not objectively indispensable for the contract and not strictly necessary for the legitimate interest pursued, so it breached Article 5(1)(c) read with Article 6(1)(b) and (f)."@en ;
+    lgo:establishedBy lg:EU-2016-679-art5-1-c ;
+    lgo:bearer lgv:Controller ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:EU ;
+    lgo:appliesWhen lgv:GdprApplies ;
+    lgo:requiresAction lgv:LimitDataToWhatIsNecessary ;
+    lgo:reviewStatus lgv:Draft .
+
 lg:EU-R-privacy-by-design a lgo:Obligation ;
     rdfs:label "Data protection by design and by default"@en ;
     rdfs:comment "Build the service so defaults collect the minimum the purpose needs — a form should not ask for more than the feature requires, and consent mechanisms should reflect the design standard, not retrofit it."@en ;

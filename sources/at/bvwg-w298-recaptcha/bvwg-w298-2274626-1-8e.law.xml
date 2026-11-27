@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Bundesverwaltungsgericht (Austria), decision W298 2274626-1/8E of 13 September 2024
+  (ECLI:AT:BVWG:2024:W298.2274626.1.00), the paragraphs the graph quotes, written in
+  schemas/law.xsd from the official RIS decision text. The words are the court's;
+  only the structure is ours. `legalgraph sources verify` checks each paragraph against
+  the page's text. The BVwG dismissed the complainants' complaint and upheld the DSB
+  order: a website's use of Google reCAPTCHA without the visitor's consent violates
+  the GDPR — no consent was given or could be proven (Art. 4(11), 6(1)(a), 7(1) GDPR),
+  and the Art. 6(1)(f) legitimate-interests basis does not cover it either, because
+  the reCAPTCHA cookies are not necessary for operating the site (CJEU C-252/21).
+  Revision to the VwGH was not admitted (Art. 133 Abs. 4 B-VG).
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="AT-BVwG-2024-0913" lga:jurisdiction="AT" lga:act-type="Judgment"
+     lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&amp;Dokumentnummer=BVWGT_20240913_W298_2274626_1_00">
+  <meta>
+    <title>Bundesverwaltungsgericht, Entscheidung vom 13. September 2024 – W298 2274626-1/8E (Google reCAPTCHA)</title>
+    <short>BVwG W298 2274626-1/8E reCAPTCHA</short>
+    <date>2024-09-13</date>
+  </meta>
+
+  <section num="Spruch" title="Spruch" source="bvwg-w298-2274626-1-8e.html">
+    <paragraph lga:provision="AT-BVwG-2024-0913-spruch" lga:citation="BVwG W298 2274626-1/8E, Spruch"
+      lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&amp;Dokumentnummer=BVWGT_20240913_W298_2274626_1_00" lga:applies="EU-2016-679-art4-11 EU-2016-679-art6-1-a EU-2016-679-art6-1-f EU-2016-679-art7-1"
+      lga:regulates="LawfulBasisConsent LawfulBasisLegitimateInterests">A) Die Beschwerde wird als unbegründet abgewiesen. B) Die Revision ist gemäß Art. 133 Abs. 4 B-VG nicht zulässig.</paragraph>
+  </section>
+
+  <section num="Text" title="Rechtliche Beurteilung" source="bvwg-w298-2274626-1-8e.html">
+    <paragraph lga:provision="AT-BVwG-2024-0913-consent" lga:citation="BVwG W298 2274626-1/8e, Rechtliche Beurteilung (Einwilligung)"
+      lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&amp;Dokumentnummer=BVWGT_20240913_W298_2274626_1_00" lga:applies="EU-2016-679-art4-11 EU-2016-679-art6-1-a EU-2016-679-art7-1" lga:regulates="Consent LawfulBasisConsent">Die mitbeteiligte Partei hat zu keinem Zeitpunkt in die Verwendung von reCAPTCHA eingewilligt. Die Behauptung der Beschwerdeführer:innen, die mitbeteiligte Partei habe zuvor bereits der Verwendung von reCAPTCHA zugestimmt, wurde lediglich unsubstantiiert in den Raum gestellt. Nach dem 42. Erwägungsgrund der DSGVO kann die Einwilligung nicht als freiwillig erteilt angesehen werden, wenn die betroffene Person nicht über eine echte Wahlfreiheit verfügt oder nicht in der Lage ist, ihre Einwilligung zu verweigern oder zu widerrufen, ohne Nachteile zu erleiden. Die mitbeteiligte Partei wurde nicht darüber informiert, dass die Website der Beschwerdeführer:innen reCAPTCHA verwendet, weshalb die mitbeteiligte Partei nicht wirksam in die Datenverarbeitung einwilligen konnte. Die Beschwerdeführer:innen konnten zu keinem Zeitpunkt eine wirksame Einwilligung durch die mitbeteiligte Partei belegen.</paragraph>
+    <paragraph lga:provision="AT-BVwG-2024-0913-rn-f-test" lga:citation="BVwG W298 2274626-1/8E, Rechtliche Beurteilung (Art. 6 DSGVO)"
+      lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&amp;Dokumentnummer=BVWGT_20240913_W298_2274626_1_00" lga:applies="EU-2016-679-art6-1" lga:regulates="LawfulBasis">Die Anforderungen für eine rechtmäßige Datenverarbeitung sind in Art. 6 DSGVO konkretisiert. Danach erfordert die Rechtmäßigkeit jeder Verarbeitung, dass die Verarbeitung - kumulativ zu den anderen in Art. 5 Abs. 1 geregelten Grundsätzen – mindestens einem der in Art. 6 Abs. 1 DSGVO abschließend festgelegten Rechtsgründe genügen muss (vgl. Selmayr in Ehmann/Selmayr, Datenschutz-Grundverordnung, Kommentar², Art. 5 Rz 8 f.). Im konkreten Fall kommt lediglich Art. 6 Abs. 1 lit. f DSGVO in Frage. Weitere Rechtsgrundlagen im Sinne des Art. 6 Abs. 1 DSGVO für die Verarbeitung sind nicht ersichtlich und wurden vom Beschwerdeführer auch nicht behauptet.</paragraph>
+    <paragraph lga:provision="AT-BVwG-2024-0913-rn-f-conditions" lga:citation="BVwG W298 2274626-1/8E, Rechtliche Beurteilung (Art. 6 Abs. 1 lit. f DSGVO)"
+      lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&amp;Dokumentnummer=BVWGT_20240913_W298_2274626_1_00" lga:applies="EU-2016-679-art6-1-f" lga:regulates="LawfulBasisLegitimateInterests">Die Verarbeitung personenbezogener Daten ist ua gemäß Art. 6 Abs. 1 lit. f DSGVO zulässig, wenn sie zur Wahrung berechtigter Interessen des Verantwortlichen oder eines Dritten erforderlich ist, sofern nicht die Interessen oder Grundrechte und Grundfreiheiten der betroffenen Person, die den Schutz personenbezogener Daten erfordern, überwiegen. Es ist eine einzelfallbezogene Interessensabwägung durchzuführen, bei der die berechtigten Interessen des Verantwortlichen oder eines Dritten für die Verarbeitung den Interessen oder Grundrechten und Grundfreiheiten der betroffenen Person, die den Schutz personenbezogener Daten erfordern, gegenüberzustellen sind. Dabei sind einerseits die Interessen des Verantwortlichen und von Dritten sowie andererseits die Interessen, Rechte und Erwartungen der betroffenen Person zu berücksichtigen (ErwG 47 DSGVO). Im Zuge dieser Interessenabwägung müssen folgende Voraussetzungen kumulativ vorliegen: (i) Vorliegen eines berechtigten Interesses, (ii) Erforderlichkeit der Verarbeitung der in Rede stehenden personenbezogenen Daten, um dieses Interesse zu verfolgen, (iii) kein Überwiegen der Grundrechte und Grundfreiheiten der betroffenen Person (vgl. Jahnel, Kommentar zur Datenschutz-Grundverordnung Art. 6 DSGVO Rz 71 [Stand 1.12.2020, rdb.at]).</paragraph>
+    <paragraph lga:provision="AT-BVwG-2024-0913-rn-f-c25221" lga:citation="BVwG W298 2274626-1/8E, Rechtliche Beurteilung (EuGH C-252/21)"
+      lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&amp;Dokumentnummer=BVWGT_20240913_W298_2274626_1_00" lga:applies="EU-2016-679-art6-1-f" lga:regulates="LawfulBasisLegitimateInterests">Nach dem Urteil des EuGH vom 04.07.2023 in der Rechtssache C‑252/21 ist Art. 6 Abs. 1 lit. f DSGVO dahin auszulegen, dass eine solche Verarbeitung nur dann als zur Wahrung der berechtigten Interessen des Verantwortlichen oder eines Dritten erforderlich im Sinne dieser Vorschrift angesehen werden kann, wenn der fragliche Betreiber den Nutzern, bei denen die Daten erhoben wurden, ein mit der Datenverarbeitung verfolgtes berechtigtes Interesse mitgeteilt hat, wenn diese Verarbeitung innerhalb der Grenzen dessen erfolgt, was zur Verwirklichung dieses berechtigten Interesses unbedingt notwendig ist und wenn sich aus einer Abwägung der einander gegenüberstehenden Interessen unter Würdigung aller relevanten Umstände ergibt, dass die Interessen oder Grundrechte und Grundfreiheiten dieser Nutzer gegenüber dem berechtigten Interesse des Verantwortlichen oder eines Dritten nicht überwiegen.</paragraph>
+    <paragraph lga:provision="AT-BVwG-2024-0913-rn-no-interest" lga:citation="BVwG W298 2274626-1/8E, Rechtliche Beurteilung (kein berechtigtes Interesse mitgeteilt)"
+      lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&amp;Dokumentnummer=BVWGT_20240913_W298_2274626_1_00" lga:applies="EU-2016-679-art6-1-f" lga:regulates="LawfulBasisLegitimateInterests">Der Erstbeschwerdeführer und die Zweitbeschwerdeführerin teilten der mitbeteiligten Partei kein mit der Datenverarbeitung verfolgtes berechtigtes Interesse mit.</paragraph>
+    <paragraph lga:provision="AT-BVwG-2024-0913-holding" lga:citation="BVwG W298 2274626-1/8E, Rechtliche Beurteilung (Ergebnis)"
+      lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&amp;Dokumentnummer=BVWGT_20240913_W298_2274626_1_00" lga:applies="EU-2016-679-art6-1-f EU-2016-679-art6-1-a EU-2016-679-art4-11 EU-2016-679-art7-1" lga:regulates="LawfulBasisLegitimateInterests LawfulBasisConsent">Nach Ansicht des erkennenden Senats sind Cookies, die vom Google-Dienst reCAPTCHA gesetzt werden, für den Betrieb einer Webseite nicht erforderlich, weshalb kein berechtigtes Interesse der Beschwerdeführer:innen gegeben ist, ungeachtet der Tatsache, dass das Verhindern von Bot-Eingaben für Betreiber:innen der Website vorteilhaft sind. Die Implementierung von reCAPTCHA ist für den Betrieb der Website technisch nicht notwendig, da es keinen Einfluss auf die Funktionalität der Website hat, weshalb ein berechtigtes Interesse zu verneinen ist und die Einwilligung der mitbeteiligten Partei einzuholen gewesen wäre.</paragraph>
+  </section>
+</law>

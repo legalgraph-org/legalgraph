@@ -1,0 +1,58 @@
+# Judgment of the Court of Justice of the EU, Case C-394/23 (Mousse), 9 January 2025
+# (ECLI:EU:C:2025:2): a mandatory "title" field whose purpose is to personalise
+# commercial communication by gender identity breaches the data-minimisation
+# principle (Art. 5(1)(c) GDPR) read with Art. 6(1)(b) and (f) — the processing is
+# neither objectively indispensable for the contract nor necessary for legitimate
+# interests; and under Art. 6(1)(f) the data subject's Art. 21 objection right need
+# not be considered in the necessity assessment. Language of the case: French;
+# English is the Court's translation, annotated for its operative part.
+id: eu/cjeu-c394-23
+title: Judgment in Case C-394/23, Mousse
+jurisdiction: EU
+language: en
+publisher: Court of Justice of the European Union, via the Publications Office (Cellar, EUR-Lex)
+kind: official-xml
+licence: reuse-with-attribution
+licence_basis: "EU court decision, republished under the EU reuse framework (Commission Decision 2011/833/EU; curia/EUR-Lex reuse notice)"
+originals:
+  - file: ECR_62023CJ0394_EN_01.xml
+    page: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0394
+    url: https://publications.europa.eu/resource/celex/62023CJ0394
+    fetch: zip-member
+    member: ECR_62023CJ0394_EN_01.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: eng
+    media_type: application/xml
+    authentic: false
+    notes:
+      - "Language of the case: French. This English text is the Court's translation; the authentic version is the French one."
+    retrieved_on: 2026-11-27
+    sha256: 0420404fb5f57c17ad9b51fe8b81059cffba85206d0214dca62a12cc5823467d
+  - file: ECR_62023CJ0394_FR_01.xml
+    role: parallel
+    language: fr
+    page: https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:62023CJ0394
+    url: https://publications.europa.eu/resource/celex/62023CJ0394
+    fetch: zip-member
+    member: ECR_62023CJ0394_FR_01.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: fra
+    media_type: application/xml
+    retrieved_on: 2026-11-27
+    sha256: ad6c63dc3870ed3fa8b809a64cb9d4eeefdebbc7d23f7715ddcf2c8094adbefd
+  - file: ECR_62023CJ0394_DE_01.xml
+    role: parallel
+    language: de
+    page: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62023CJ0394
+    url: https://publications.europa.eu/resource/celex/62023CJ0394
+    fetch: zip-member
+    member: ECR_62023CJ0394_DE_01.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: deu
+    media_type: application/xml
+    retrieved_on: 2026-11-27
+    sha256: b96e89470e0126c6810ac32125f2c13cb1c789681666d34debcc45e469ac1fb8
+annotated: ECR_62023CJ0394_EN_01.annotated.xml

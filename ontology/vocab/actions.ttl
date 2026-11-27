@@ -247,6 +247,11 @@ lgv:KeepDataNoLongerThanNecessary a lgo:Action ;
     skos:prefLabel "Keep personal data no longer than the purpose needs"@en ;
     skos:definition "Set retention periods and delete: personal data may be kept in identifying form only as long as the processing purpose requires (Art. 5(1)(e) GDPR)."@en .
 
+lgv:LimitDataToWhatIsNecessary a lgo:Action ;
+    skos:inScheme lgv:Actions ;
+    skos:prefLabel "Keep data adequate, relevant and limited to the purpose"@en , "Daten angemessen, relevant und auf den Zweck beschränkt halten"@de ;
+    skos:definition "Process only personal data that is adequate, relevant and limited to what is necessary for the purposes — a form should not require fields the service does not need (Article 5(1)(c) GDPR)."@en .
+
 lgv:DesignForDataProtection a lgo:Action ;
     skos:inScheme lgv:Actions ;
     skos:prefLabel "Build data protection into the service"@en ;
@@ -323,6 +328,11 @@ lgv:SecurePersonalData a lgo:Action ;
     skos:inScheme lgv:Actions ;
     skos:prefLabel "Secure personal data"@en , "Personenbezogene Daten sichern"@de ;
     skos:definition "Appropriate technical and organisational measures for a level of security appropriate to the risk: pseudonymisation, confidentiality, availability, resilience and regular testing (Article 32 GDPR)."@en .
+
+lgv:SecureDigitalServiceEquipment a lgo:Action ;
+    skos:inScheme lgv:Actions ;
+    skos:prefLabel "Secure the equipment of commercial digital services"@en , "Technische Einrichtungen für geschäftsmäßige digitale Dienste absichern"@de ;
+    skos:definition "Insofar as technically possible and economically reasonable, ensure through technical and organisational measures that no unauthorised access to the equipment used for commercial digital services is possible and that the equipment is protected against disruptions, including external attacks; the measures must take account of the state of the art, and a recognised secure encryption method is in particular a measure (section 19(4) TDDDG)."@en .
 
 lgv:NotifyBreachToSupervisoryAuthority a lgo:Action ;
     skos:inScheme lgv:Actions ;

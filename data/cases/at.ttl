@@ -50,3 +50,8 @@ lg:AT-DSB-2024-633166-outcome-1 a lgo:Outcome ;
     lgo:forBreachOf lg:EU-2016-679-art4-11 ;
     lgo:reviewStatus lgv:SourceChecked ;
     rdfs:comment "Within six weeks: redesign the first level of the cookie banner so accept and reject-all offer an equal choice with equal visual weighting (colour, size, contrast, placement, emphasis), and stop setting the listed non-essential cookies before consent."@en .
+
+lg:AT-BVwG-2024-0913 lgo:caseNumber "W298 2274626-1/8E" ;
+    lgo:ecli "ECLI:AT:BVWG:2024:W298.2274626.1.00" ;
+    lgo:illustrates lg:EU-R-lawful-basis ;
+    rdfs:comment "BVwG (13 September 2024), upholding the DSB order against a website using Google reCAPTCHA without the visitor's consent: the party had never consented and was not even informed that reCAPTCHA was used, so no effective consent existed. Art. 6(1)(f) GDPR does not help the operator either — applying C-252/21, the reCAPTCHA cookies are not necessary for operating the site and the legitimate interest was neither communicated nor strictly necessary, so consent had to be obtained (the complaint was dismissed; revision to the VwGH not admitted under Art. 133(4) B-VG). The court decided under the GDPR alone; it does not apply § 165(3) TKG 2021. The complainant had opened only the 'Mitglied werden' page with its form. Parties are anonymised in the published decision."@en .

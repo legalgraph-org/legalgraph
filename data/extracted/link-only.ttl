@@ -141,8 +141,68 @@ lg:DE-DSK-OH-DD
     lgo:reviewStatus lgv:Draft ;
     lgo:shortName "DSK, OH Digitale Dienste" ;
     lgo:sourceUrl "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html"^^xsd:anyURI ;
-    lgo:supports lg:DE-TDDDG-s25-1 , lg:DE-TDDDG-s25-2 ;
-    rdfs:comment "Guidance, not binding on courts: how the German supervisory authorities enforce § 25 TDDDG and the GDPR on websites, including consent banners."@en .
+    lgo:supports lg:DE-TDDDG-s25-1 , lg:DE-TDDDG-s25-2 , lg:EU-2016-679-art6-1 , lg:EU-2016-679-art6-1-a , lg:EU-2016-679-art6-1-b , lg:EU-2016-679-art6-1-f ;
+    rdfs:comment "Guidance, not binding on courts: how the German supervisory authorities enforce § 25 TDDDG and the GDPR on websites, including consent banners; it also sets out which Art. 6 GDPR bases can apply to digital-service processing and stresses that every processing, including disclosure to third-party servers, needs its own documented basis and Art. 13/14 information. It says nothing on § 19(4) TDDDG or encryption."@en .
+
+lg:DE-DSK-OH-DD-rn100
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DSK-OH-DD ;
+    lgo:citation "DSK, OH Digitale Dienste, Rn. 100 (IV. 1.)" ;
+    lgo:interprets lg:EU-2016-679-art6-1 , lg:EU-2016-679-art6-1-a , lg:EU-2016-679-art6-1-b , lg:EU-2016-679-art6-1-f ;
+    lgo:regulates lgv:LawfulBasis ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html"^^xsd:anyURI ;
+    rdfs:comment "Processing is lawful only if at least one Art. 6(1) GDPR basis is met; for non-public controllers providing digital services the candidates in practice are consent (lit. a), contract or pre-contractual measures at the data subject's request (lit. b) and overriding legitimate interests (lit. f) — the bases stand side by side as equals."@en .
+
+lg:DE-DSK-OH-DD-rn101
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DSK-OH-DD ;
+    lgo:citation "DSK, OH Digitale Dienste, Rn. 101 (IV. 1.)" ;
+    lgo:interprets lg:EU-2016-679-art6-1 ;
+    lgo:regulates lgv:LawfulBasis ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html"^^xsd:anyURI ;
+    rdfs:comment "Embedding third-party content on a website regularly involves disclosing personal data to that third party's server; that disclosure needs its own Art. 6 GDPR basis — examples given are advertising, fonts, scripts, maps, videos, photos and social-media content."@en .
+
+lg:DE-DSK-OH-DD-rn104
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DSK-OH-DD ;
+    lgo:citation "DSK, OH Digitale Dienste, Rn. 104 (IV. 2.)" ;
+    lgo:interprets lg:EU-2016-679-art6-1-b ;
+    lgo:regulates lgv:LawfulBasis ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html"^^xsd:anyURI ;
+    rdfs:comment "Art. 6(1)(b) covers processing only where it is necessary to perform a contract or to take pre-contractual steps at the data subject's request; the EDPB Guidelines 2/2019 are cited as the review standard for online services."@en .
+
+lg:DE-DSK-OH-DD-rn108
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DSK-OH-DD ;
+    lgo:citation "DSK, OH Digitale Dienste, Rn. 108 (IV. 5.)" ;
+    lgo:interprets lg:EU-2016-679-art6-1-f ;
+    lgo:regulates lgv:LawfulBasisLegitimateInterests ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html"^^xsd:anyURI ;
+    rdfs:comment "Art. 6(1)(f) is lawful where processing is necessary for the controller's or a third party's legitimate interests and the data subject's interests, fundamental rights and freedoms do not override — assessed in a three-step test: legitimate interest, necessity for that interest, then balancing in the concrete case; it is no catch-all and rarely met in tracking contexts."@en .
+
+lg:DE-DSK-OH-DD-rn111
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DSK-OH-DD ;
+    lgo:citation "DSK, OH Digitale Dienste, Rn. 111 (IV. 5.)" ;
+    lgo:interprets lg:EU-2016-679-art28-1 , lg:EU-2016-679-art6-1-f ;
+    lgo:regulates lgv:LawfulBasisLegitimateInterests ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html"^^xsd:anyURI ;
+    rdfs:comment "Where a processor processes data for its own purposes (improving its own services, building interest profiles) or merely reserves the right to do so, the Art. 28 processing agreement frame is exceeded; disclosing personal data — even only the IP address — to such third parties can then in general not be grounded on Art. 6(1)(f)."@en .
+
+lg:DE-DSK-OH-DD-rn112
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DSK-OH-DD ;
+    lgo:citation "DSK, OH Digitale Dienste, Rn. 112 (IV. 5.)" ;
+    lgo:interprets lg:EU-2016-679-art6-1-f ;
+    lgo:regulates lgv:LawfulBasisLegitimateInterests ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html"^^xsd:anyURI ;
+    rdfs:comment "Because Art. 6(1)(f) can generally be relied on only case by case and only with a substantive balancing, the guidance does not examine its conditions further."@en .
 
 lg:DE-DSK-OH-DD-rn137
     a lgo:Provision ;

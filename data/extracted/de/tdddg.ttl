@@ -42,6 +42,29 @@ lg:DE-TDDDG-s1-3-q1
     lgo:sourceUrl "https://www.gesetze-im-internet.de/ttdsg/__1.html"^^xsd:anyURI ;
     lgo:text "(3) Diesem Gesetz unterliegen alle Unternehmen und Personen, die im Geltungsbereich dieses Gesetzes eine Niederlassung haben oder Dienstleistungen erbringen oder daran mitwirken oder Waren auf dem Markt bereitstellen. § 3 des Digitale-Dienste-Gesetzes bleibt unberührt."@de .
 
+lg:DE-TDDDG-s19-4
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-TDDDG ;
+    lgo:citation "§ 19 Abs. 4 TDDDG" ;
+    lgo:regulates lgv:SecurityOfProcessing ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-TDDDG-source ;
+    lgo:sourceElement "/dokumente/norm[30]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ttdsg/__19.html"^^xsd:anyURI .
+
+lg:DE-TDDDG-s19-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-TDDDG-s19-4 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-TDDDG-source ;
+    lgo:sourceElement "/dokumente/norm[30]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ttdsg/__19.html"^^xsd:anyURI ;
+    lgo:text """(4) Anbieter von digitalen Diensten haben, soweit dies technisch möglich und wirtschaftlich zumutbar ist, im Rahmen ihrer jeweiligen Verantwortlichkeit für geschäftsmäßig angebotene digitale Dienste durch technische und organisatorische Vorkehrungen sicherzustellen, dass
+1. kein unerlaubter Zugriff auf die technischen Einrichtungen, die sie für das Angebot ihrer digitalen Dienste nutzen, möglich ist und
+2. die technischen Einrichtungen nach Nummer 1 gesichert sind gegen Störungen, auch gegen solche, die durch äußere Angriffe bedingt sind.
+Vorkehrungen nach Satz 1 müssen den Stand der Technik berücksichtigen. Eine Vorkehrung nach Satz 1 ist insbesondere die Anwendung eines als sicher anerkannten Verschlüsselungsverfahrens. Anordnungen des Bundesamtes für Sicherheit in der Informationstechnik nach § 17 Satz 1 des BSI-Gesetzes bleiben unberührt."""@de .
+
 lg:DE-TDDDG-s25-1
     a lgo:Provision ;
     eli:is_part_of lg:DE-TDDDG ;

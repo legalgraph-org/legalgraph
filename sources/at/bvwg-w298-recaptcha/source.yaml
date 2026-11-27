@@ -1,0 +1,26 @@
+# Bundesverwaltungsgericht (Austria), Entscheidung W298 2274626-1/8E vom
+# 13.09.2024 (ECLI:AT:BVWG:2024:W298.2274626.1.00): a website's use of Google
+# reCAPTCHA without the visitor's consent violates the GDPR — no consent was given
+# or provable, and Art. 6(1)(f) DSGVO legitimate interests do not cover it: the
+# reCAPTCHA cookies are not necessary for operating the site, so consent must be
+# obtained. The complaint against the DSB order was dismissed; revision to the
+# VwGH not admitted (Art. 133 Abs. 4 B-VG). Official text: RIS (ris.bka.gv.at);
+# paragraphs transcribed word for word. The leading reCAPTCHA decision; parties
+# anonymised in the official text.
+id: at/bvwg-w298-recaptcha
+title: BVwG, Entscheidung vom 13.09.2024 – W298 2274626-1/8E (Google reCAPTCHA)
+jurisdiction: AT
+language: de
+publisher: Bundesverwaltungsgericht, RIS Justiz (ris.bka.gv.at)
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG (Austria): Gerichtsentscheidungen sind amtliche Werke und damit urheberrechtsfrei"
+originals:
+  - file: bvwg-w298-2274626-1-8e.html
+    url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20240913_W298_2274626_1_00"
+    fetch: file
+    media_type: text/html
+    text_ignore: [".sr-only", ".onlyScreenreader"]
+    retrieved_on: 2026-11-27
+    sha256: 1a24e0735a2a04a69d2f0f09e55d167341857f8ec6a0256f2b41fdbc1affa26b
+annotated: bvwg-w298-2274626-1-8e.law.xml

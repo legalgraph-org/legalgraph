@@ -482,6 +482,99 @@ lg:CH-DSG-art6-6-q1-en
     lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_6"^^xsd:anyURI ;
     lgo:text "6 If the consent of the data subject is required, such consent is only valid if given voluntarily for one or more specific instances of processing based on appropriate information."@en .
 
+lg:CH-DSG-art8-1
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-DSG ;
+    lgo:citation "Art. 8 Abs. 1 DSG" ;
+    lgo:regulates lgv:SecurityOfProcessing ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-DSG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[4]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_8"^^xsd:anyURI .
+
+lg:CH-DSG-art8-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-DSG-art8-1 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:CH-DSG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[4]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_8"^^xsd:anyURI ;
+    lgo:text "1 Der Verantwortliche und der Auftragsbearbeiter gewährleisten durch geeignete technische und organisatorische Massnahmen eine dem Risiko angemessene Datensicherheit."@de .
+
+lg:CH-DSG-art8-1-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-DSG-art8-1-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-DSG-art8-1 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:CH-DSG-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[4]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_8"^^xsd:anyURI ;
+    lgo:text "1 The controller and the processor shall guarantee a level of data security appropriate to the risk by taking suitable technical and organisational measures."@en .
+
+lg:CH-DSG-art8-2
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-DSG ;
+    lgo:citation "Art. 8 Abs. 2 DSG" ;
+    lgo:regulates lgv:SecurityOfProcessing ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-DSG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[4]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_8"^^xsd:anyURI .
+
+lg:CH-DSG-art8-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-DSG-art8-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:CH-DSG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[4]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_8"^^xsd:anyURI ;
+    lgo:text "2 Die Massnahmen müssen es ermöglichen, Verletzungen der Datensicherheit zu vermeiden."@de .
+
+lg:CH-DSG-art8-2-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-DSG-art8-2-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-DSG-art8-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:CH-DSG-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[4]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_8"^^xsd:anyURI ;
+    lgo:text "2 The measures must make it possible to avoid breaches of data security."@en .
+
+lg:CH-DSG-art8-3
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-DSG ;
+    lgo:citation "Art. 8 Abs. 3 DSG" ;
+    lgo:regulates lgv:SecurityOfProcessing ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-DSG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[4]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_8"^^xsd:anyURI .
+
+lg:CH-DSG-art8-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-DSG-art8-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:CH-DSG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[4]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_8"^^xsd:anyURI ;
+    lgo:text "3 Der Bundesrat erlässt Bestimmungen über die Mindestanforderungen an die Datensicherheit."@de .
+
+lg:CH-DSG-art8-3-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-DSG-art8-3-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-DSG-art8-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:CH-DSG-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[1]/article[4]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_8"^^xsd:anyURI ;
+    lgo:text "3 The Federal Council shall issue provisions on the minimum requirements for data security."@en .
+
 lg:CH-DSG-art9-1
     a lgo:Provision ;
     eli:is_part_of lg:CH-DSG ;

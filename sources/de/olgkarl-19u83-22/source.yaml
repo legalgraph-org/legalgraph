@@ -1,0 +1,34 @@
+# OLG Karlsruhe, Urteil vom 27.07.2023 – 19 U 83/22 (ECLI:DE:OLGKARL:2023:0727.19U83.22.00;
+# on LG Mosbach, Urteil vom 24.05.2022 – 1 O 271/21): B2B sale of a used car; the seller
+# e-mailed the invoice, a forged second e-mail carrying the attacker's bank details followed,
+# and the buyer paid the hacker. Held: the GDPR does not apply — invoice data exchanged
+# between businesses is not personal data (Rn. 33); under the general contract-law standard
+# of the "berechtigten Sicherheitserwartungen des Verkehrs" the seller owed NO encryption —
+# not even transport encryption — in this B2B context (Rn. 32–48); even assuming a breach,
+# causation (Rn. 49) and § 254 BGB contributory negligence (Rn. 50) defeat damages; payment
+# to the hacker is no performance (payment to a third party, § 362 BGB), the buyer must pay
+# again. CONTRASTS with OLG Schleswig-Holstein 12 U 9/24 (B2C invoice: GDPR applied,
+# end-to-end encryption demanded for high risk). The official text is published by the
+# Landesjustizportal Baden-Württemberg (landesrecht-bw.de/bsbw/document/NJRE001546363)
+# behind an IAM login with a TDM reservation and could not be fetched; the file kept here is
+# the verbatim reproduction published by Open Legal Data (openlegaldata.io), whose content
+# was verified identical to the official juris document across mirrors.
+id: de/olgkarl-19u83-22
+title: "OLG Karlsruhe, Urteil vom 27.07.2023 – 19 U 83/22 (E-Mail-Sicherheit)"
+jurisdiction: DE
+language: de
+publisher: "Open Legal Data (openlegaldata.io), reproduction of the official juris document"
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: Gerichtsentscheidungen sind amtliche Werke und damit urheberrechtsfrei; text reproduced by openlegaldata.io; official original at landesrecht-bw.de/bsbw/document/NJRE001546363 (IAM-gated)"
+originals:
+  - file: olgkarl-19u83-22.html
+    url: "https://de.openlegaldata.io/cases/olgkarl-2023-07-27-19-u-8322/"
+    fetch: file
+    media_type: text/html
+    official: false
+    notes:
+      - "Verbatim reproduction of the official juris document published by Open Legal Data (openlegaldata.io); the official portal landesrecht-bw.de/bsbw/document/NJRE001546363 is IAM-gated with a TDM reservation and could not be fetched. Content verified identical to the official text across mirrors."
+    retrieved_on: 2026-11-27
+    sha256: 1e8d87fd04df13ac3ec269924d8513f23e1bdce6dbb81c48c381f780824d9f21
+annotated: olgkarl-19u83-22.law.xml

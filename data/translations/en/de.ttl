@@ -1645,6 +1645,19 @@ lg:DE-TDDDG-s1-3-q1-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-TDDDG-s1-3-q1 .
 
+lg:DE-TDDDG-s19-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "243d336600254d16264ca9a86256c9d4c233ea4ba17f36bc2d1993c411b06cfc" ;
+    lgo:text """(4) Providers of digital services must, insofar as this is technically possible and economically reasonable, within the scope of their respective responsibility for digital services offered on a commercial basis, ensure through technical and organisational measures that
+1. no unauthorised access to the technical facilities they use to offer their digital services is possible, and
+2. the technical facilities under number 1 are secured against disruptions, including those caused by external attacks.
+Measures under sentence 1 must take account of the state of the art. A measure under sentence 1 is in particular the use of an encryption method recognised as secure. Orders of the Federal Office for Information Security under § 17 sentence 1 of the BSI Act remain unaffected."""@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-TDDDG-s19-4-q1 .
+
 lg:DE-TDDDG-s25-1-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -2166,7 +2179,7 @@ lg:DE-BGH-2021-0909b-title-606db9daad70-en
     lgo:translatedProperty eli:title ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-BGH-2021-0909b .
-lg:DE-OLGK-2026-0303-rn42-q1-en
+lg:DE-OLGKARL-2026-0303-rn42-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
     lgo:sourceTextSha256 "6f3527abf1e200bcbaae2ddf2c940078701ea65123176597e87b51f9de6d9887" ;
@@ -2174,9 +2187,9 @@ lg:DE-OLGK-2026-0303-rn42-q1-en
     lgo:translatedBy "SWE-2 Flash" ;
     lgo:translatedOn "2026-11-18"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
-    lgo:translationOf lg:DE-OLGK-2026-0303-rn42-q1 .
+    lgo:translationOf lg:DE-OLGKARL-2026-0303-rn42-q1 .
 
-lg:DE-OLGK-2026-0303-rn43-q1-en
+lg:DE-OLGKARL-2026-0303-rn43-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
     lgo:sourceTextSha256 "6bc64798bcf1d6adcdd14cfa6681934d4a50ff43c6cc2e1b1482d797076743ff" ;
@@ -2184,9 +2197,9 @@ lg:DE-OLGK-2026-0303-rn43-q1-en
     lgo:translatedBy "SWE-2 Flash" ;
     lgo:translatedOn "2026-11-18"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
-    lgo:translationOf lg:DE-OLGK-2026-0303-rn43-q1 .
+    lgo:translationOf lg:DE-OLGKARL-2026-0303-rn43-q1 .
 
-lg:DE-OLGK-2026-0303-rn45-q1-en
+lg:DE-OLGKARL-2026-0303-rn45-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
     lgo:sourceTextSha256 "ef39e8ebf00d14d09e25051c54bf1c79a149a94df21c9880819cd1964c46d72d" ;
@@ -2194,9 +2207,9 @@ lg:DE-OLGK-2026-0303-rn45-q1-en
     lgo:translatedBy "SWE-2 Flash" ;
     lgo:translatedOn "2026-11-18"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
-    lgo:translationOf lg:DE-OLGK-2026-0303-rn45-q1 .
+    lgo:translationOf lg:DE-OLGKARL-2026-0303-rn45-q1 .
 
-lg:DE-OLGK-2026-0303-rn46-q1-en
+lg:DE-OLGKARL-2026-0303-rn46-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
     lgo:sourceTextSha256 "3515ea40a82f75443a856e9ca4a41b07dd2997d9f1854e2fe32fd4b427fb23f0" ;
@@ -2204,9 +2217,9 @@ lg:DE-OLGK-2026-0303-rn46-q1-en
     lgo:translatedBy "SWE-2 Flash" ;
     lgo:translatedOn "2026-11-18"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
-    lgo:translationOf lg:DE-OLGK-2026-0303-rn46-q1 .
+    lgo:translationOf lg:DE-OLGKARL-2026-0303-rn46-q1 .
 
-lg:DE-OLGK-2026-0303-rn48-q1-en
+lg:DE-OLGKARL-2026-0303-rn48-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
     lgo:sourceTextSha256 "a4b493c0e312feb3781803de4be7e79db2235f3ccbfee036380acd046af057a1" ;
@@ -2214,9 +2227,9 @@ lg:DE-OLGK-2026-0303-rn48-q1-en
     lgo:translatedBy "SWE-2 Flash" ;
     lgo:translatedOn "2026-11-18"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
-    lgo:translationOf lg:DE-OLGK-2026-0303-rn48-q1 .
+    lgo:translationOf lg:DE-OLGKARL-2026-0303-rn48-q1 .
 
-lg:DE-OLGK-2026-0303-rn50-q1-en
+lg:DE-OLGKARL-2026-0303-rn50-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
     lgo:sourceTextSha256 "ca378f516f4bbd4be2ac68f12d6329d9c154cd32fc0f3bb344219c5c03aaeb78" ;
@@ -2224,9 +2237,9 @@ lg:DE-OLGK-2026-0303-rn50-q1-en
     lgo:translatedBy "SWE-2 Flash" ;
     lgo:translatedOn "2026-11-18"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
-    lgo:translationOf lg:DE-OLGK-2026-0303-rn50-q1 .
+    lgo:translationOf lg:DE-OLGKARL-2026-0303-rn50-q1 .
 
-lg:DE-OLGK-2026-0303-rn51-q1-en
+lg:DE-OLGKARL-2026-0303-rn51-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
     lgo:sourceTextSha256 "0ca3158d5cf37d26aa9f5d91dedbe901c383d48d5196c9ef006b15e31b71d941" ;
@@ -2234,9 +2247,9 @@ lg:DE-OLGK-2026-0303-rn51-q1-en
     lgo:translatedBy "SWE-2 Flash" ;
     lgo:translatedOn "2026-11-18"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
-    lgo:translationOf lg:DE-OLGK-2026-0303-rn51-q1 .
+    lgo:translationOf lg:DE-OLGKARL-2026-0303-rn51-q1 .
 
-lg:DE-OLGK-2026-0303-rn52-q1-en
+lg:DE-OLGKARL-2026-0303-rn52-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
     lgo:sourceTextSha256 "c7023e165ba3fa9fd77f8d0d8efae80280d229fcce698b98a3933ea7db49b0bd" ;
@@ -2244,9 +2257,9 @@ lg:DE-OLGK-2026-0303-rn52-q1-en
     lgo:translatedBy "SWE-2 Flash" ;
     lgo:translatedOn "2026-11-18"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
-    lgo:translationOf lg:DE-OLGK-2026-0303-rn52-q1 .
+    lgo:translationOf lg:DE-OLGKARL-2026-0303-rn52-q1 .
 
-lg:DE-OLGK-2026-0303-rn53-q1-en
+lg:DE-OLGKARL-2026-0303-rn53-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
     lgo:sourceTextSha256 "56c52541025916c921ec8b1e91b31bbc253a2397a428a6ad785d0cecd0dcd0b6" ;
@@ -2254,9 +2267,9 @@ lg:DE-OLGK-2026-0303-rn53-q1-en
     lgo:translatedBy "SWE-2 Flash" ;
     lgo:translatedOn "2026-11-18"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
-    lgo:translationOf lg:DE-OLGK-2026-0303-rn53-q1 .
+    lgo:translationOf lg:DE-OLGKARL-2026-0303-rn53-q1 .
 
-lg:DE-OLGK-2026-0303-rn54-q1-en
+lg:DE-OLGKARL-2026-0303-rn54-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
     lgo:sourceTextSha256 "0e8752da1b70abc145b3ed7781960e45ca2476890b7d8f1af54027cfe3c73cd8" ;
@@ -2264,9 +2277,9 @@ lg:DE-OLGK-2026-0303-rn54-q1-en
     lgo:translatedBy "SWE-2 Flash" ;
     lgo:translatedOn "2026-11-18"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
-    lgo:translationOf lg:DE-OLGK-2026-0303-rn54-q1 .
+    lgo:translationOf lg:DE-OLGKARL-2026-0303-rn54-q1 .
 
-lg:DE-OLGK-2026-0303-tenor-1-q1-en
+lg:DE-OLGKARL-2026-0303-tenor-1-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
     lgo:sourceTextSha256 "0924be696bf9876bae6037a559710186f0692120ed491023b7c3684d611fdfc9" ;
@@ -2274,9 +2287,9 @@ lg:DE-OLGK-2026-0303-tenor-1-q1-en
     lgo:translatedBy "SWE-2 Flash" ;
     lgo:translatedOn "2026-11-18"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
-    lgo:translationOf lg:DE-OLGK-2026-0303-tenor-1-q1 .
+    lgo:translationOf lg:DE-OLGKARL-2026-0303-tenor-1-q1 .
 
-lg:DE-OLGK-2026-0303-title-46e76823ba80-en
+lg:DE-OLGKARL-2026-0303-title-46e76823ba80-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
     lgo:sourceTextSha256 "46e76823ba80235e14e9dd52697321ec55251bcaae70bd1532d2c22b6ebadb47" ;
@@ -2285,7 +2298,7 @@ lg:DE-OLGK-2026-0303-title-46e76823ba80-en
     lgo:translatedOn "2026-11-18"^^xsd:date ;
     lgo:translatedProperty eli:title ;
     lgo:translationMethod lgv:MachineTranslation ;
-    lgo:translationOf lg:DE-OLGK-2026-0303 .
+    lgo:translationOf lg:DE-OLGKARL-2026-0303 .
 
 
 lg:DE-LGM-2024-0119-rn21-q1-en
@@ -2766,6 +2779,358 @@ lg:DE-LGBN-2017-0524-title-f0b93c7af1d8-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-LGBN-2017-0524 .
 
+lg:DE-OLGK-2016-0311-rn30-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5d1edf09f99509fce26012ee2615ac14548cc40ffdb5a54b7032aba72cd6ee4c" ;
+    lgo:text "A claim for injunctive relief arises under §§ 3, 4 no. 11 and 8(3) UWG (old version) in conjunction with § 13 TMG, or under §§ 3(1), 3a and 8(3) UWG (new version) in conjunction with § 13 TMG. By virtue of the Second Act Amending the UWG of 2 December 2015, § 4 no. 11 was incorporated into § 3a UWG. The requirement of perceptibility under § 3(1) UWG (old version), now expressly relating to consumers, has been expressly incorporated into the offence of infringing a statutory provision under § 3a UWG (new version)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGK-2016-0311-rn30-q1 .
+
+lg:DE-OLGK-2016-0311-rn32-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c21ebc12cddfc1679154d22cfa70540309e150ac662f79d871833a158ca9a283" ;
+    lgo:text "2. The elements of § 3a UWG presuppose, first, a commercial act within the meaning of § 3(1) no. 1 UWG. Under the statutory definition, a commercial act is any conduct by a person for the benefit of its own or another undertaking in connection with or after the conclusion of a transaction, which is objectively connected with the promotion of the sale or purchase of goods or services or with the conclusion or performance of a contract for goods or services; immovable property also counts as goods, and rights and obligations also count as services. Here there are no reservations as to a commercial act in making a contact form available, since this conduct is aimed at acquiring customers."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGK-2016-0311-rn32-q1 .
+
+lg:DE-OLGK-2016-0311-rn33-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8e41a3279bb612bdff3c2ef138a743bb398bf706493c9c2411901b69b6f2000b" ;
+    lgo:text "3. The statutory provision within the meaning of § 3a UWG must have the regulation of market conduct as its subject matter. Market conduct is to be regarded as any activity on a market that objectively serves to promote sales or purchases and through which an undertaking acts upon competitors, consumers or other market participants (cf. Köhler/Bornkamm-Köhler on § 4 no. 11 UWG (old version), UWG, 33rd ed. § 4 Rn. 11.34). A provision is covered by § 3a UWG only if it (at least also) aims to protect the interests of market participants. It is not sufficient for a provision merely to have reflex effects in favour of market participants (cf. Köhler/Bornkamm-Köhler, loc. cit., Rn. 11.35b). This is the actual point of dispute between the parties, which is also controversial in case law and literature (cf. OLG Hamburg (below); KG Berlin (below); Hullen/Roggenkamp in: Plath, BDSG, 1st ed. § 13 Rn. 12, Fn. 18 f.)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGK-2016-0311-rn33-q1 .
+
+lg:DE-OLGK-2016-0311-rn39-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e4688565b55bb2aa3020d2f49e661f48a7aefe75e9a8cfcc5d823145fa2c4876" ;
+    lgo:text "After its own review, the Senate adopts these statements. Here, according to the recitals, the interests of competitors and also those of consumers are to be protected. A norm serves to protect the interests of competitors if it protects the freedom of their competitive development, it having to be examined in each individual case whether the establishment of equal competitive conditions is the purpose or merely a consequence of the provision (Köhler/Bornkamm, loc. cit. § 4 Rn. 11.35c with further references). Since the recitals to the Data Protection Directive expressly declare the harmonisation of the level of protection to be an objective, \"in order to remove obstacles to the exercise of economic activities at Community level\", a link to market conduct is to be affirmed in accordance with the OLG Hamburg. Nor does recital 38 cited by the Regional Court of Berlin in its judgment of 4 February 2016 (52 O 395/15) speak against this, which reads as follows:"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGK-2016-0311-rn39-q1 .
+
+lg:DE-OLGK-2016-0311-rn47-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b41fb9992938e582b1b939d77c711f86e25f4ab8ad7c8bc2bbd7812b260b000a" ;
+    lgo:text "b. In connection with its contact form, the respondent admittedly did not provide the required information. Insofar as it argues that information was superfluous because the nature, scope and purpose of the collection and use of the personal data could be derived from the contact form itself and that information within the meaning of § 13 TMG had therefore already been given, this view cannot be accepted. Since the provision is precisely aimed at providing generally understandable information, such information cannot be dispensed with merely because a consumer could possibly infer from the type of data collection and the circumstances themselves which data are used for what specific purpose. Moreover, information provided in another way cannot, on its face, consist in the consumer's own interpretation, since information presupposes an indication by a third party."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGK-2016-0311-rn47-q1 .
+
+lg:DE-OLGK-2016-0311-rn49-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d6f1999d9a4dda35763351ceba8494707a19f0b142030ec1ec0c43d6392598ce" ;
+    lgo:text "5. The absence of the corresponding information is also capable of noticeably impairing the interests of consumers and competitors within the meaning of § 3a UWG. It appears in any event actually possible that a consumer, confronted with a clear notice of the storage and use of the personal data, would be deterred from completing the contact form, or would be deterred, for lack of a corresponding notice, from revoking any consent previously given. Nor does the decision of the Regional Court of Frankfurt (2-3 O 27/14) quoted in extracts stand in the way of this, since the case before the Regional Court of Frankfurt concerned the use of the \"Like\" button, which merely had the effect that the symbol appears on the user's page. Here the data provided are stored and the user is contacted by the defendant. The fact that the data provided do not directly serve advertising and that an interested party could likewise communicate these data by telephone or by an e-mail he sends himself to the e-mail address given does not stand in the way of this either. By making a contact form available, an easier means is afforded of inducing the consumer to make contact and to provide his data. If he is not informed that he can revoke his consent to the storage and use of his data, his freedom of decision may be noticeably impaired."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGK-2016-0311-rn49-q1 .
+
+lg:DE-OLGK-2016-0311-rn50-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2c73c268119a17cf4340d468a69cf934c214d452596315b551604e518e2a2ff1" ;
+    lgo:text "A noticeable impairment is to be assumed in particular where the undertaking's conduct may prevent the average consumer from recognising, weighing up and making an \"effective choice\" regarding the advantages and disadvantages of a commercial decision (cf. Köhler/Bornkamm, loc. cit. § 3 Rn. 51). The concept of a commercial decision is to be interpreted broadly in conformity with the directive, by reference to the statutory definition in Art. 2 lit. k of the Unfair Commercial Practices Directive, and accordingly (cf. Köhler/Bornkamm, loc. cit. Rn. 52 with further references). This definition covers \"any decision by a consumer as to whether, how and on what conditions to make a purchase, to make a payment in whole or in part, to keep or dispose of a product, or to exercise a contractual right in relation to a product, regardless of whether the consumer decides to act or to refrain from acting. (...) It also covers decisions directly connected with the acquisition or non-acquisition of a product, such as entering a shop (CJEU, GRUR 2014, 196 Rn. 36 – juris). Since making contact via a contact form is also directly connected with the use or non-use of the advertised services, a noticeable effect on a commercial decision is to be assumed."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGK-2016-0311-rn50-q1 .
+
+lg:DE-OLGK-2016-0311-rn51-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e3339ac0ce1c82d97fbd87e725b7552b0a532a232302c72e3465cb5ae20078d6" ;
+    lgo:text "6. Finally, contrary to the respondent's view, § 13 TMG is not a \"provision that is ineffective under competition law\". The Federal Court of Justice (GRUR 2012, 949, Rn. 47 – juris) has admittedly stated:"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGK-2016-0311-rn51-q1 .
+
+lg:DE-OLGK-2016-0311-tenor-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d0eddc1f3269688011d56223e91462635ab4d425d8ccce8e8219cf28678dd16c" ;
+    lgo:text "The appeal by the respondent against the judgment of the 31st Civil Chamber of the Regional Court of Cologne of 9 July 2015 – 31 O 126/15 – is dismissed. The costs of the appeal proceedings shall be borne by the respondent."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGK-2016-0311-tenor-1-q1 .
+
+lg:DE-OLGK-2016-0311-title-0e2ef689b8d8-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0e2ef689b8d886cb7ff7a51722b6a1b42fadc50139a9271471dcea33bb932b68" ;
+    lgo:text "Higher Regional Court of Cologne, judgment of 11 March 2016 – 6 U 121/15 (contact form without privacy notice)"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGK-2016-0311 .
+
+lg:DE-BGH-2025-0327-ls-a-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8a1ebd6e4b373ede324308d2a60e8c73fa92299158867f1f3fde30d9a7ef8fa2" ;
+    lgo:text "a) Where a customer orders pharmacy-only medicines via a pharmacist's account on the \"Amazon-Marketplace\" internet platform (Amazon), health data are collected and processed within the meaning of § 4(1) BDSG (old version)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327-ls-a-q1 .
+
+lg:DE-BGH-2025-0327-ls-b-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d7d88ac0b22e8c3c78790a8c2650f82f6580648453f72a636fca1bd65f68e781" ;
+    lgo:text "b) The processing of the order data without express consent pursuant to Article 9(2)(a) GDPR constitutes a breach of a market-conduct rule under § 3a UWG, for which the pharmacist is liable under competition law pursuant to § 8(2) UWG and against which a competitor may proceed by way of an action before the civil courts on the ground of the prohibition of unfair commercial practices."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327-ls-b-q1 .
+
+lg:DE-BGH-2025-0327-rn20-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f4a1a6c98769eb219bb0af9c5cfd66fdddf2703ad8330461243e6304cc161bbb" ;
+    lgo:text "1. Under § 3a UWG, anyone acts unfairly who contravenes a statutory provision that is also intended to regulate market conduct in the interests of market participants, where the infringement is capable of noticeably impairing the interests of consumers, other market participants or competitors."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327-rn20-q1 .
+
+lg:DE-BGH-2025-0327-rn21-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "62354c6a9cbb54271f02c7462e7188f05d5759eebc56a6c363a141e64f92bb17" ;
+    lgo:text "2. The conduct objected to in the statement of claim infringes the special provisions for the protection of health data under § 4(1), § 4a(1) and (3) and § 28(7) sentence 1 BDSG (old version), as well as Article 9(1) and Article 9(2)(a) and (h) GDPR, and thus infringes statutory provisions within the meaning of § 3a UWG."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327-rn21-q1 .
+
+lg:DE-BGH-2025-0327-rn69-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "3f7f0a266aa16d717cadad8e7c280ac660f805588e8aae8e44311a994fc80835" ;
+    lgo:text "a) A norm regulates market conduct in the interests of competitors, consumers or other market participants where it exhibits a competitive nexus in the form that it protects the competitive interests of persons coming into consideration as suppliers or purchasers of goods or services. A provision that serves to protect rights, legal interests or other interests of market competitors, consumers or other market participants constitutes a market-conduct rule where the protected interest is affected precisely by market participation, that is, by the conclusion of exchange contracts and the subsequent consumption or use of the goods acquired or the service used. Not required for this is a specifically competition-related protective function in the sense that the rule protects market participants specifically from the risk of an unfair influence on their market conduct. The provision must, however, at least also aim to protect the competitive interests of market participants; merely reflexive effects in their favour are therefore not sufficient (constant case law; cf. BGH, judgment of 8 October 2015 - I ZR 225/13, GRUR 2016, 513 [juris Rn. 21] = WRP 2016, 586 - Eizellspende; judgment of 27 April 2017 - I ZR 215/15, GRUR 2017, 819 [juris Rn. 20] = WRP 2017, 941 - Aufzeichnungspflicht; judgment of 18 November 2021 - I ZR 106/20, GRUR 2022, 175 [juris Rn. 25] = WRP 2022, 165 - Kabel-TV-Anschluss; judgment of 10 November 2022 - I ZR 16/22, GRUR 2023, 416 [juris Rn. 19] = WRP 2023, 447 - Stickstoffgenerator)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327-rn69-q1 .
+
+lg:DE-BGH-2025-0327-rn70-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5679a00d0d689d49d75ff35e97db16b31d943c50b7643b962714051dc0d74d00" ;
+    lgo:text "b) For data-protection provisions, however, it is argued that these - partly with the exception of data processing for advertising purposes - do not constitute market-conduct rules, because they merely protect the right of personality or informational self-determination, whereas the Act against Unfair Competition concerns the protection of economic freedom of decision as a consumer and the protection of the general public against excesses of competition (cf. OLG Düsseldorf, RDV 2004, 222 [juris Rn. 8]; OLG Frankfurt, GRUR 2005, 785 [juris Rn. 29]; OLG Köln, GRUR-RR 2010, 34 [juris Rn. 5]; OLG München, GRUR-RR 2012, 395 [juris Rn. 28 f.]; OLG Karlsruhe, GRUR-RR 2012, 396 [juris Rn. 32 to 34]; OLG Dresden, judgment of 26 March 2013 - 14 U 1776/12, BeckRS 2014, 15220; Köhler in Köhler/Bornkamm/Feddersen, UWG, 40th ed., § 3a Rn. 1.74a [differently now Köhler/Odörfer in Köhler/Feddersen loc. cit., 43rd ed., § 3a Rn. 1.74a]; Ohly in Ohly/Sosnitza loc. cit. § 3a Rn. 79; Büttner in Festschrift Erdmann, 2002, pp. 545, 559; Gärtner/Heil, WRP 2005, 20, 22; Heckmann/Gierschmann/Selk, CR 2018, 728, 729). Others assume that data-protection law has above all a consumer-protective effect and is therefore as a whole a market-conduct rule (cf. Ernst, WRP 2004, 1133, 1137; Schneider, NJW 2012, 3315 f.)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327-rn70-q1 .
+
+lg:DE-BGH-2025-0327-rn71-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "aea4cbb9c6c5ce1d9516e12d4136a771afaa7c2b839470a320041a456b228477" ;
+    lgo:text "c) By contrast, others rightly assume that the question whether norms for the protection of personal data constitute market-conduct rules cannot be answered in a blanket fashion, but that each provision must be examined concretely as to whether it has the regulation of market conduct as its subject matter (cf. OLG Hamburg, WRP 2018, 1510 [juris Rn. 72]; MünchKomm.UWG/Schaffert, 3rd ed., § 3a Rn. 81; Götting/Hetmark in Fezer/Büscher/Obergfell, Lauterkeitsrecht, 3rd ed., § 3a UWG Rn. 80; Büscher/Meinhardt, UWG, 3rd ed., § 3a Rn. 277 f.; Huppertz/Ohrmann, CR 2011, 449, 451; Galetzka, K&R 2015, 77, 80; Metzger, GRUR Int. 2015, 687, 691; Schreiber, GRUR-Prax 2018, 371, 372; Laoutoumai/Hoppe, K&R 2018, 533, 534; Schmitt, WRP 2019, 27 Rn. 12; Schaub, WRP 2019, 1391 Rn. 6; Apel/Bosman, K&R 2020, 73, 74)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327-rn71-q1 .
+
+lg:DE-BGH-2025-0327-rn72-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "bbb289f90c3d1ae85111c2449f6a2d80e152d4315a3ee1913d6137fef86961e7" ;
+    lgo:text "d) The provisions on the requirement of consent in relation to the processing of personal data under § 4a and § 28(7) BDSG (old version) and Article 9 GDPR are accordingly market-conduct rules in the interests of consumers and other market participants (likewise Meyer, WRP 2002, 1028, 1034; Metzger, GRUR Int. 2015, 687, 691; Schaub, WRP 2019, 1391 Rn. 12; probably also Linsenbarth/Schiller, WRP 2013, 576 Rn. 25)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327-rn72-q1 .
+
+lg:DE-BGH-2025-0327-rn75-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "6a1ad8ca7702f678fe0fcf4c0bc193e45e209ff3571e0693cb4a01312455b62d" ;
+    lgo:text "bb) Against this background, the provisions on the requirement of consent to the processing of personal data serve to protect the consumers' personality-rights interests, within the meaning of the Senate's case law, precisely also in connection with their market participation, that is, when concluding exchange contracts or using services (cf. OLG Hamburg, WRP 2013, 1203 [juris Rn. 58]). Starting from the economic significance of the processing of personal data for internet-based business models, the use of which in the consumer's experience of life not infrequently raises the question of remunerating desired services not by payment of a fee but by disclosing personal data, the requirement of the consumer's consent - which, as in the present case, concerns the disclosure of personal data linked to his purchasing decision - assumes central importance. Precisely through the possibility of deciding on the disclosure of his data, the consumer is to be put in a position to decide freely whether, how and to what extent he participates in the market and concludes contracts. The Court of Justice of the European Union has also held that a breach of a provision for the protection of personal data can at the same time constitute a breach of provisions on consumer protection or unfair commercial practices (cf. CJEU, judgment of 28 April 2022 - C-319/20, GRUR 2022, 920 [juris Rn. 66, 78] - Meta Platforms Ireland)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327-rn75-q1 .
+
+lg:DE-BGH-2025-0327-rn76-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "997b9014801bb3bb67427ab3692016c455fd2af87b8515cb17f9d016a8b15656" ;
+    lgo:text "4. A breach of § 4a(1) and (3) BDSG (old version) and Article 9(1) GDPR is capable of noticeably impairing the interests of consumers within the meaning of § 3a UWG."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327-rn76-q1 .
+
+lg:DE-BGH-2025-0327-tenor-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "145482c5739fb093f3d85fe00d5e3e4225477a84214e4a3ff93e81e88a2416a9" ;
+    lgo:text "The appeal on points of law against the judgment of the 9th Civil Senate of the Higher Regional Court of Naumburg of 7 November 2019 is dismissed with costs to be borne by the defendant."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327-tenor-1-q1 .
+
+lg:DE-BGH-2025-0327-title-838207643351-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "838207643351714ba39cc989f4c1f51efbc56333813d6f716f23f42441390119" ;
+    lgo:text "Federal Court of Justice, judgment of 27 March 2025 – I ZR 223/19 (pharmaceutical order data II)"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327 .
+
+lg:DE-BGH-2025-0327b-ls-a-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "23e0eb0a43946ed2eed8ddcf9218e5a586aabef8cae5c75039bd9d17a750d582" ;
+    lgo:text "a) Under § 8(3) no. 3 UWG and § 3(1) sentence 1 no. 1 UKlaG, qualified entities have the power to proceed by way of an action before the civil courts for breaches of information obligations under Article 12(1) sentence 1 GDPR in conjunction with Article 13(1)(c) and (e) GDPR, independently of the concrete infringement of the rights of individual data subjects and without a mandate from a data subject, on account of infringements of the Act against Unfair Competition, a consumer-protection statute within the meaning of § 2(2) no. 13 UKlaG, and of the use of an ineffective standard business term within the meaning of § 1 UKlaG."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327b-ls-a-q1 .
+
+lg:DE-BGH-2025-0327b-ls-b-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "9c6877d6d0aab11e3999ec2428262f4e5c8b2da596c774b52a8bc0a266727503" ;
+    lgo:text "b) The breach of the data-protection information obligations under Article 12(1) sentence 1 and Article 13(1)(c) and (e) GDPR simultaneously constitutes a breach of fair-trading law on the ground of the withholding of essential information pursuant to § 5a(1) UWG."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327b-ls-b-q1 .
+
+lg:DE-BGH-2025-0327b-ls-c-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "294a7a72aa3a8905980d830ed69572490f432e704dc57363e1fa8ec94e60d067" ;
+    lgo:text "c) Starting from the economic significance of the processing of personal data for internet-based business models, the use of which the consumer remunerates by disclosing personal data, the information obligations under Article 12(1) sentence 1 and Article 13(1)(c) and (e) GDPR assume central importance in ensuring that the consumer, when giving his consent linked to a demand decision to the processing of personal data, is put as comprehensively as possible in the picture as to the scope and reach of this declaration of consent, in order to be able to make an informed decision."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327b-ls-c-q1 .
+
+lg:DE-BGH-2025-0327b-rn60-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "65358bef0d21ba13fa6930166625060abe4c6c68a372a0d87dd0304d545a1dd2" ;
+    lgo:text "c) The breach of the data-protection information obligations under § 13(1) sentence 1, first half-sentence TMG and Article 12(1) sentence 1 and Article 13(1)(c) and (e) GDPR simultaneously constitutes a breach of fair-trading law on the ground of the withholding of essential information pursuant to § 5a(2) UWG (old version) or § 5a(1) UWG (new version)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327b-rn60-q1 .
+
+lg:DE-BGH-2025-0327b-rn61-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c1e63fd2fa24fab212addaf23d7d2a7c878f08851460c50625af799fbb372748" ;
+    lgo:text "aa) However, in its requests for preliminary rulings the Senate had assumed a breach of fair-trading law on the ground of the infringement of statutory provisions pursuant to § 3a UWG. It does not adhere to this. In cases of the withholding of information essential for a consumer's commercial decision, the unfairness of a commercial act is, according to the Senate's more recent case law, to be assessed solely under § 5a(2) UWG (old version) or § 5a(1) UWG (new version) (cf. BGH, judgment of 11 July 2024 - I ZR 164/23, GRUR 2024, 1449 [juris Rn. 21] = WRP 2024, 1345 - nikotinhaltige Liquids, with further references)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327b-rn61-q1 .
+
+lg:DE-BGH-2025-0327b-rn69-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "1effb547d1d94c6aa30705fa30554d60f54fb0471d95059805bef957ed7ac8c7" ;
+    lgo:text "(b) These questions can, however, be left open in the present case. The data-protection information obligations at issue under § 13(1) sentence 1, first half-sentence TMG and Article 12(1) sentence 1 and Article 13(1)(c) and (e) GDPR are, without prejudice to the application of the presumption rule under § 5a(4) UWG (old version) and § 5b(4) UWG (new version), in the constellation to be assessed in the present case, under the general principles to be regarded as essential within the meaning of § 5a(2) UWG (old version) and § 5a(1) UWG (new version)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327b-rn69-q1 .
+
+lg:DE-BGH-2025-0327b-rn70-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c840d013c32ecf5077bbcb3f10cfaa133ed9bd1945579ea9ee90df3fc95e3807" ;
+    lgo:text "Accordingly, information is not essential within the meaning of § 5a UWG merely because it may be of significance for the consumer's commercial decision, but only where its provision can be expected of the undertaking taking into account the interests of both sides and it is moreover of considerable weight for the consumer's commercial decision. Although § 5a UWG gives rise to information obligations that go beyond what is necessary to avoid misconceptions that would otherwise arise, the undertaking is not under a general duty to inform about facts that may be of significance for the commercial decision of the public addressed. Whether information is of particular weight for the consumer's commercial decision depends on the expectations and understanding of the average consumer. Whether information is to be regarded as essential in an individual case, taking into account all the circumstances, is a matter for the courts of the Member States (BGH, judgment of 25 July 2024 - I ZR 143/23, GRUR 2024, 1345 [juris Rn. 13 f.] = WRP 2024, 1056 - durchschnittliche Sternebewer-tung, with further references)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327b-rn70-q1 .
+
+lg:DE-BGH-2025-0327b-rn71-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "efa5056e646696c00a35ac66443e8b4d96f71c3decba4e211cdb3ecf730d9288" ;
+    lgo:text "According to these standards, compliance with the data-protection information obligations under § 13(1) sentence 1, first half-sentence TMG and Article 12(1) sentence 1 and Article 13(1)(c) and (e) GDPR is of considerable weight for the commercial decision of the user of the Facebook internet platform as to whether he should press the \"Play now\" button in the platform's app centre."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327b-rn71-q1 .
+
+lg:DE-BGH-2025-0327b-rn73-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b43dba0f8d22428208b75cd9a69137ddda64f93fc309dbb319aa0c4714a49120" ;
+    lgo:text "According to these standards, the decision to press the \"Play now\" button in the app centre of the Facebook internet platform and the associated consent to the processing of personal data is not merely a purely private decision but a commercial decision. The obligation to inform about the purpose and scope of the declaration of consent regulated in § 13(1) sentence 1, first half-sentence TMG serves not only the protection of the right of personality but at least also the protection of consumers' commercial interests. The provision transposes Article 10 of Directive 95/46/EC into national law (cf. OLG Hamburg, WRP 2013, 1203 Rn. 40; OLG Köln, WRP 2016, 885 Rn. 24; Schmitz in Spindler/Schmitz, TMG, 2nd ed., § 13 Rn. 127) and is therefore to be interpreted in conformity with the directive. In this respect it must be taken into account that Directive 95/46/EC as a whole serves not only the protection of the right of personality affected by data processing (Article 1(1) and recital 10 of the Directive). It follows from recital 2 (\"development of trade\"), recital 6 (facilitating the \"cross-border movement of personal data\") and above all from recitals 3, 7, 8 and 9 that the Union legislator also had in view the tension between the protection of the right of personality and the free movement of data within the Union as an economic factor. The purpose of the Directive is also to harmonise national data-protection rules for the purpose of intra-Community trade in data while maintaining the protection of the fundamental rights of those affected. Accordingly, under Article 1 of Directive 95/46/EC it is not only provided that Member States must ensure the protection of fundamental rights and freedoms and in particular the protection of the privacy of natural persons in the processing of personal data (paragraph 1), but also that Member States must not restrict or prohibit the free movement of personal data between Member States on the basis of the rights protected in paragraph 1 of the provision (paragraph 2). The protection of the fundamental rights of those affected is thus not regarded in isolation but with a view to the functioning of the internal market (cf. OLG Köln, WRP 2016, 885 Rn. 26). Directive 95/46/EC thus evidently rests on the assumption that personal data can be the basis or even the subject of services or sales transactions provided across the Union. Starting from the economic significance of the processing of personal data for internet-based business models, the use of which in the consumer's experience of life not infrequently raises the question of remunerating desired services not by payment of a fee but by disclosing personal data, the information obligations under Article 10 of Directive 95/46/EC and under § 13(1) TMG assume central importance in ensuring that the consumer, when giving his consent linked to a demand decision to the processing of personal data, is put as comprehensively as possible in the picture as to the scope and reach of this declaration of consent, in order to be able to make an informed decision."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327b-rn73-q1 .
+
+lg:DE-BGH-2025-0327b-rn75-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "06ad8d770cdd9bf92a946a86a89f55d1b7142d6e082e2e01adf7667d0769f22e" ;
+    lgo:text "The data-protection information obligations laid down by law in § 13(1) sentence 1, first half-sentence TMG and Article 12(1) sentence 1 and Article 13(1)(c) and (e) GDPR are accordingly also essential within the meaning of § 5a(2) UWG (old version) and § 5a(1) UWG (new version). They are intended - as set out - to ensure that the consumer, when giving his consent linked to a demand decision to the processing of personal data, is put as comprehensively as possible in the picture as to the scope and reach of this declaration of consent, in order to be able to make an informed decision (§ 5a(1) no. 1 UWG (new version)). The fulfilment of these information obligations can be expected of the undertaking taking into account the interests of both sides; they are of considerable weight for the informed decision to be made by the consumer with regard to pressing the \"Play now\" button."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327b-rn75-q1 .
+
+lg:DE-BGH-2025-0327b-rn76-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c835b4bf14395cce20aa3d064d3e74610d8bb89a2870bbdce143f35dca128b68" ;
+    lgo:text "Since the data-protection information obligations at issue precisely serve to communicate to the consumer those pieces of information that are relevant to his weighing up of the advantages and disadvantages of a consent justifying the data processing, a breach is finally also capable of inducing the consumer to make a commercial decision that he would not otherwise have made (§ 5a(1) no. 2 UWG (new version))."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327b-rn76-q1 .
+
+lg:DE-BGH-2025-0327b-tenor-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d41893fa3f6b3857b7d1666efccf6ccdaea118f5204a0763838129dbd9c2f53c" ;
+    lgo:text "The appeal on points of law against the judgment of the 5th Civil Senate of the Court of Appeal of 22 September 2017 is dismissed with costs to be borne by the defendants."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327b-tenor-1-q1 .
+
+lg:DE-BGH-2025-0327b-title-807eda924f99-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "807eda924f9977d3ad478e6bef7be6481dcbde47f845fe9e74bc0be9f01cc7ca" ;
+    lgo:text "Federal Court of Justice, judgment of 27 March 2025 – I ZR 186/17 (App-Zentrum III)"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2025-0327b .
 lg:DE-HGB-s125-1-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -2815,3 +3180,811 @@ lg:DE-GenG-s25a-3-q1-en
     lgo:translatedOn "2026-11-27"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-GenG-s25a-3-q1 .
+
+lg:DE-BGH-2024-0827-rn1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "ff49935d25cb4e3a826b81663035b01a6a32e8686e6d22d1991974b98c7f893c" ;
+    lgo:text "I. The plaintiff objects to the fact that, when using the services of the defendant's sales company of D. B., she must choose between a form of address as \"Mr.\" or \"Ms.\" and is designated as \"Mr.\" or \"Ms.\" on tickets and other correspondence as well as in stored data."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2024-0827-rn1-q1 .
+
+lg:DE-BGH-2024-0827-rn2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0b9a458d7cdde54f4b4b687eacd46b362958ed1b48c11c8c0fd72869ee976f8e" ;
+    lgo:text "At first instance, the plaintiff sought payment of compensation in the amount of at least EUR 5,000, an injunction against her discrimination through the compulsion to indicate a form of address as \"Mr.\" or \"Ms.\" when using the defendant's services and through being designated as \"Ms.\" or \"Mr.\" on tickets, correspondence and in stored personal data, as well as reimbursement of pre-litigation legal fees."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2024-0827-rn2-q1 .
+
+lg:DE-BGH-2024-0827-rn4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "87e619f02b3538d069ae73a1b96004151e984080d6b63d694d2b8a56d343b7ca" ;
+    lgo:text "The court of appeal sentenced the defendant to pay compensation in the amount of EUR 1,000, granted her a transition period of approximately six months (until 31 December 2022) with regard to the injunction obligation concerning the use of services, dismissed the further-reaching remedies and ordered each party to bear half of the costs of the proceedings at both instances, with the exception of the default costs to be borne by the defendant."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2024-0827-rn4-q1 .
+
+lg:DE-BGH-2024-0827-rn9-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "64058696fcf5cc056eed922f6637c8ab8e027fecb68e846adcc73192ee16a5d4" ;
+    lgo:text "III. The remedy is, however, unfounded because the case is of no fundamental importance, the complaints based on the infringement of procedural fundamental rights are not successful, and neither the development of the law nor the assurance of uniform case law otherwise requires a decision by the court of appeal on points of law (§ 543(2) sentence 1 ZPO). Further reasoning is dispensed with in this respect pursuant to § 544(6) sentence 2, second half-sentence, ZPO."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2024-0827-rn9-q1 .
+
+lg:DE-BGH-2024-0827-tenor-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "de6a87a140461413d3d6f4193f9c476222b9bbbecaf1212d7f83699f11bbb101" ;
+    lgo:text "The complaint against the non-admission of an appeal on points of law in the judgment of the 9th Civil Senate of the Higher Regional Court of Frankfurt am Main of 21 June 2022 is dismissed at the defendant's expense. The value of the complaint proceedings is set at EUR 6,000."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2024-0827-tenor-1-q1 .
+
+lg:DE-BGH-2024-0827-title-af2321f1353f-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "af2321f1353f2985b14670607321b3eb2fe63df5d2ae7a91b41bdb029c6a53c9" ;
+    lgo:text "Federal Court of Justice, order of 27 August 2024 – X ZR 71/22"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2024-0827 .
+
+lg:DE-OLGHE-2022-0621-ii-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "37e3f2355c707ff7d7b5be256d0d2f461e024c64a71c64ca767f518d6e7f56fa" ;
+    lgo:text "The appeals of the defendant and of the plaintiff are each admissible pursuant to §§ 511, 517 ff. ZPO, in particular proper and lodged in the correct form and within the time limit, and are each partially well-founded on the merits."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-ii-1-q1 .
+
+lg:DE-OLGHE-2022-0621-ii-1c-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b3a2814e65cbb086fae5d490565040999f6c0207ffaaf38cb0a959334e1b402f" ;
+    lgo:text "Insofar as the Regional Court affirmed the plaintiff's claimed injunction claims, this is correct in the result."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-ii-1c-1-q1 .
+
+lg:DE-OLGHE-2022-0621-ii-1c-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "560a2f7d76934f6d9e158964acc1a034a0d6d8052bdb7b4735e7cbdd5893efac" ;
+    lgo:text "However, this claim already follows from § 21(1) sentence 2 AGG. Against this background, there is no need to resort to the claim affirmed by the Regional Court under §§ 823(1), 1004(1) sentence 2 BGB applied analogously in conjunction with the general right of personality under Article 2(1) and Article 1(1) GG, which has higher requirements. The same applies to possible injunction claims under data-protection bases of claim."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-ii-1c-2-q1 .
+
+lg:DE-OLGHE-2022-0621-ii-1c-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0609a9f3d9d1b6a6f381e38046f412e53caa808cae559d72b236b1e00ab7e79e" ;
+    lgo:text "The requirements for an injunction claim under § 21(1) sentence 2 AGG are met."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-ii-1c-3-q1 .
+
+lg:DE-OLGHE-2022-0621-ii-1c-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "84f7839b5ae413d5e51d46d26f678fa746c55bd3c7b35d1a9914b6102d1d78b2" ;
+    lgo:text "In the present case, there is a disadvantage to the plaintiff within the meaning of §§ 3, 19 AGG on grounds of gender and sexual identity in the formation and performance of civil-law obligations which, as so-called mass transactions, typically come into being on comparable terms without regard to the person in a large number of cases. Likewise, an infringement of the plaintiff's general right of personality under Article 2(1) and Article 1(1) GG is present."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-ii-1c-4-q1 .
+
+lg:DE-OLGHE-2022-0621-ii-1c-5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4640108949d42ec9fe4b4c5503399aec448439fb4868472a11cbf79804673eab" ;
+    lgo:text "The existence of mass transactions within the meaning of § 19(1) no. 1 AGG is to be affirmed in each case here, both with regard to the injunctions sought in application no. 2a) and in application no. 2b), such as, by way of example, the purchase of tickets on the internet, the acquisition of a BahnCard including the related correspondence, and the sending of newsletters by the defendant."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-ii-1c-5-q1 .
+
+lg:DE-OLGHE-2022-0621-ii-1c-6-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0d6ae0d28e84bc02e5ecf57a38ef2f354b6462e0bcc7f9ba975ed52c5989e7bf" ;
+    lgo:text "Under § 19(1) no. 1 AGG, a disadvantage on grounds inter alia of gender and sexual identity in the formation, performance and termination of such civil-law obligations is impermissible where they typically come into being, as so-called mass transactions, on comparable terms without regard to the person in a large number of cases."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-ii-1c-6-q1 .
+
+lg:DE-OLGHE-2022-0621-ii-1c-7-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f0177ab1c1449e2c993c23a9c752be576fb9ab7f865165fbcf8373f9087ae1ff" ;
+    lgo:text "A disadvantage to the plaintiff within the meaning of §§ 3, 19 AGG exists in an immediate manner with regard to the injunction claim asserted by way of application no. 2a) concerning the required binary specification of gender when using the defendant's services. Here, the disadvantage exists in the formation of the obligation. The element of the formation of an obligation is to be interpreted broadly and is not to be limited to concrete contract initiations. It therefore also encompasses the prevention of business contacts. In this respect, the prohibition of discrimination under the AGG extends further than, for example, liability for culpa in contrahendo under § 311(2) BGB, and it also prohibits excluding business contacts with persons bearing certain characteristics from the outset, for example by compelling persons with a non-binary gender identity, for the purpose of concluding an online contract, to mandatorily select the form of address \"Mr.\" or \"Ms.\" (OLG Karlsruhe, judgment of 14 December 2021, case no. 24 U 19/21, cited according to Beck-online; LG Frankfurt, judgment of 26 August 2021, case no. 2-30 O 154/20, not yet final; Grüneberg/Grüneberg, BGB, 81st ed. 2022, AGG, § 19 Rz. 2; MüKo BGB/Thüsing, 9th ed., AGG, § 19 Rz. 137; BeckOGK/Mörsdorf, status 15 January 2022, AGG, § 19 Rz. 27, each cited according to Beck-online)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-ii-1c-7-q1 .
+
+lg:DE-OLGHE-2022-0621-ii-1c-8-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a041a2048b3e4b0437de33858f584c6c67d13dcc813c61fe0d364fc63469d3b2" ;
+    lgo:text "The fact that the plaintiff, when using the defendant's services, in particular when purchasing the defendant's online tickets, can only choose between the binary forms of address \"Ms.\" and \"Mr.\" constitutes an immediate disadvantage within the meaning of § 3 AGG (BeckOGK/Mörsdorf, loc. cit. para. 26). Admittedly, there is no exclusion at the point of access to the service, since the ticket is purchased — as the panel rightly pointed out in this respect — on the same terms as by any other person. However, unlike persons with a binary gender, the plaintiff cannot conclude the purchase contract without making a false entry in the designated input field that does not correspond to her own gender identity. This objective unequal treatment constitutes, compared to persons with a binary gender identity, a less favourable treatment in the formation of the obligation, for which it is solely decisive whether the person suffers or has suffered any disadvantages, regardless of whether they are of a material or immaterial nature (OLG Karlsruhe, judgment of 14 December 2021, case no. 24 U 19/21, cited according to Beck-online; BeckOGK/Baumgärtner, loc. cit., § 3 Rz. 27)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-ii-1c-8-q1 .
+
+lg:DE-OLGHE-2022-0621-ii-1c-9-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "15dcd7a2d98c89f46b157f4157f1d8c4e4e52b607a6751f4fc443fc3f8e92226" ;
+    lgo:text "An immediate disadvantage is likewise to be affirmed with regard to the plaintiff's injunction claim pursued by way of application no. 2b), in particular the correspondence continuing to be sent by the defendant to the plaintiff in connection with the BahnCard and the newsletter. The address in the masculine gender — which was not corrected even after repeated requests by the plaintiff — negates her gender identity within an ongoing contractual relationship and thus in the performance of the obligation within the meaning of § 19(1) no. 1 AGG, and moreover infringes the plaintiff's general right of personality in the manifestation of gender identity. In this respect too, further impairments on the part of the defendant are to be feared, so that there is a likelihood of repetition. This is shown in particular by the correspondence continued to be addressed to the plaintiff in 2022, in which the defendant continues to address the plaintiff with the masculine form \"Mr.\"."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-ii-1c-9-q1 .
+
+lg:DE-OLGHE-2022-0621-ii-1d-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f0eb7a7a5afc3df077b89208ce465f85e14514526c60a0d405f6832fc532ebc6" ;
+    lgo:text "Insofar as an injunction claim exists under the provisions of the AGG, the principle of proportionality and reasonableness generally applies to injunction claims. Thus, even for injunction claims under § 1004(1) sentence 2 BGB applied analogously, a period must be granted to the disturber where compliance with the injunction requires prior measures (BeckOK-Fritzsche, BGB, status 1 May 2022, § 1004 Rz. 71, 104; BayObLG ZMR 2001, 987 ff.). On account of the comparable interest situation, this principle is also transferable to the injunction claim under the AGG (see also already LG Frankfurt, judgment of 26 August 2021, case no. 2-30 O 154/20)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-ii-1d-1-q1 .
+
+lg:DE-OLGHE-2022-0621-ii-1d-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b1ae612eb00e0a799b60d7af3ef6673c61c5fcbad87e85371faccde01edd6b81" ;
+    lgo:text "With regard to the injunction claim asserted by way of application no. 2a), the Senate considers a period of a good half year, i.e. rounded to the turn of the year on 1 January 2023, to be appropriate. The injunction application to 2a) formulated by the plaintiff relates generally to the handling of service or carriage contracts with regard to the subsequent use of the defendant's services. This includes in particular the use of the system provided by the defendant for booking online tickets and the concrete design of the associated input form. The conversion of the defendant's services required on account of the disadvantage to the plaintiff thereby encompasses not only those services that are individually expressed, but also the defendant's entire internet presence and thus the entire booking system for online tickets. The conversion requires substantial measures in the field of the underlying IT, since not only a change of the input form as such but also an adaptation of the underlying processing procedures must be carried out. This admittedly involves considerable effort for the defendant. Insofar as the defendant, in this regard, merely suggests costs of three million euros without further breakdown, only subject to the offer to examine a witness, this blanket submission admittedly does not permit a conclusion as to the concrete extent of the required reprogramming measures. However, in view of the subsequent issuance of thousands of tickets daily, such a conclusion is obvious and is moreover not called into question by the plaintiff. In this respect, it must be taken into account that the defendant's online booking system is a service addressed to an unknown multitude of customers and not only to the plaintiff. The implementation of the obligation to refrain thus requires not only considerable actual effort in personnel and financial terms for the defendant, but ultimately encompasses the core area of her mass business. The plaintiff is in this respect only part of a large mass of customers with regard to whom, on account of the plaintiff's claim, the entire system must logically be converted. The defendant has moreover itself stated that it plans such a conversion. Insofar as, according to the statements of its representative and its litigation counsel at the hearing of 31 May 2022, it has set itself a deadline until the end of 2023 for this purpose, this internal planning plays no role for the plaintiff. The coupling of the required adaptation of the input form with other factors on account of an entrepreneurial decision is of no consequence for the injunction claim at issue here. Nor are any aspects apparent from which a conversion within half a year should not be technically feasible. In particular, other large commercial enterprises such as Deutsche Post AG have admittedly already carried out corresponding conversions of their internet presences with regard to gender-neutral input forms without difficulty. Against this background, it is — independently of the actual cost expenditure and possible other internal planning — possible and reasonable for the defendant to carry out the legally required conversion with regard to its services within the granted period."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-ii-1d-2-q1 .
+
+lg:DE-OLGHE-2022-0621-ii-1d-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "75ed8642c606070224218b24d090801a24fecb5bd115a858bb8c8497a2095623" ;
+    lgo:text "With regard to the injunction sought by the plaintiff by way of application no. 2b), however, no transition period was to be granted to the defendant."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-ii-1d-3-q1 .
+
+lg:DE-OLGHE-2022-0621-ii-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8dbd3633341b0250112d2a4474639875a0196b6be8254a44ff60c5975dc77eb1" ;
+    lgo:text "The plaintiff's asserted injunction claims are well-founded, although a transition period of a good six months, rounded to the turn of the year, is to be granted to the defendant with regard to the injunction claim asserted by way of application no. 2a). The asserted compensation claim is also due to the plaintiff, but only in the amount of EUR 1,000."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-ii-2-q1 .
+
+lg:DE-OLGHE-2022-0621-ii-2a-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "efa3ee6ad0da6df0bce7122673b22cb13b6f7a1a71942db1a1545177aae5cb33" ;
+    lgo:text "By reason of the established infringement of the prohibition of disadvantage under § 21(2) sentences 1 and 3 in conjunction with §§ 249(2) sentence 1, 253 BGB, the plaintiff is entitled to a claim for appropriate compensation in money."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-ii-2a-1-q1 .
+
+lg:DE-OLGHE-2022-0621-ii-2a-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7a42e1be6523e369798b3586f5b9eb41eb05f4458b601ca6d0d9d596a23a958b" ;
+    lgo:text "In the event of an infringement of the prohibition of disadvantage, the person committing the disadvantage must not only compensate for pecuniary damage caused thereby if he cannot prove that he is not responsible for the disadvantage (§ 21(1), (2) AGG; cf. also BT-Drucks. 16/1780 p. 46). The disadvantaged person may also demand from him appropriate compensation in money for damage that is not pecuniary damage (§ 21(2) sentence 3 AGG)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-ii-2a-2-q1 .
+
+lg:DE-OLGHE-2022-0621-ii-2a-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8c8dd13cc422cc361d4db58d58c5aeffafa2323d017bf8504bfffde7e8ba91f5" ;
+    lgo:text "It can likewise be left open whether the grant of monetary compensation under the application of § 21(2) sentence 3 AGG also presupposes a particular or at least a certain intensity or severity (on the requirement of a serious infringement of personality for the award of monetary compensation, cf. e.g. BGH, judgment of 22 February 2022, VI ZR 1175/20, NJW 2022, 1751, para. 48 ff. - Traumfrau gesucht -, cited according to juris). Arguments against this could be that, according to the wording of the statute, the only prerequisite for compensation is non-pecuniary damage. A certain severity of the impairment could in this respect already follow from the requirement of immaterial damage. Moreover, although the legislator assumed in the legislative materials that the principles of the claim for monetary compensation in cases of infringements of the general right of personality could be drawn upon, and that it should be taken into account here that the claim for monetary compensation in cases of infringements of the general right of personality compensates only serious and otherwise non-remediable infringements of personality, and that the intensity of the infringement of personality is significant for determining the amount of compensation, this was done \"for further concretisation\", after the legislator had stated that the determination of monetary compensation under § 21(2) sentences 1 and 3 AGG should primarily be guided by the aspect of satisfaction and that the compensation is appropriate if it can provide the disadvantaged person with satisfaction for the degradation or setback inflicted by the disadvantage."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-ii-2a-3-q1 .
+
+lg:DE-OLGHE-2022-0621-ii-2a-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "23b1b0780bcffbd4b537f6675adc8b310e8f98b50da6541ee38ef56ea28b6149" ;
+    lgo:text "The dispute on this point therefore requires no decision in the present case. Even proceeding from the requirement of a certain severity of the impairment, the psychological strains suffered by the plaintiff justify monetary compensation for the defendant's infringements of the prohibition of disadvantage."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-ii-2a-4-q1 .
+
+lg:DE-OLGHE-2022-0621-ii-2b-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "80b75a6b6d3b044567df607aa9556e6f398115a3d020333a7e1b5426a496d112" ;
+    lgo:text "Applying this standard, monetary compensation of EUR 1,000 is necessary, but sufficient, to provide the plaintiff with satisfaction in the present case. In particular the intensity of the impairments suffered by the plaintiff speaks in favour of compensation in this amount."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-ii-2b-1-q1 .
+
+lg:DE-OLGHE-2022-0621-tenor-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "023de9584cbfdb3b1d72f265a677cc7610406b77b71167767866dfd6a9f12f0a" ;
+    lgo:text "On the appeals of the defendant and of the plaintiff, the partial default judgment of the 13th Civil Chamber of the Regional Court of Frankfurt am Main of 11 August 2020 and the final judgment of the 13th Civil Chamber of the Regional Court of Frankfurt am Main of 3 December 2020 are partially set aside and amended and, taken together, reworded as follows:"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-tenor-1-q1 .
+
+lg:DE-OLGHE-2022-0621-tenor-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b26de9c46e07f614e0b4df55df565ede5908aaca2d3a3c93bf35792782798ee9" ;
+    lgo:text "1) The defendant is sentenced to pay the plaintiff EUR 1,000 plus interest at 5 percentage points above the base rate since 1 February 2020."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-tenor-2-q1 .
+
+lg:DE-OLGHE-2022-0621-tenor-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b5aa2c72da6eeb272a0e294163ee163dc480ee3b1b9383d1cbdfdee8e4c69c2c" ;
+    lgo:text "2a) The defendant is sentenced to refrain, from 1 January 2023, from discriminating against the plaintiff in the initiation, conclusion and performance of a service or carriage contract in that the plaintiff, when using the defendant's services, is compelled to indicate a form of address as \"Mr.\" or \"Ms.\"."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-tenor-3-q1 .
+
+lg:DE-OLGHE-2022-0621-tenor-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "baaea7f5d563e2341ae7e92ce7faab11faff53428ee88b3739ab18bec8c0d3dd" ;
+    lgo:text "2b) The defendant is sentenced to refrain from discriminating against the plaintiff in the initiation, conclusion and performance of a service or carriage contract in that the plaintiff is designated as \"Ms.\" or \"Mr.\" in the issuance of tickets, customer-service correspondence, invoices and accompanying advertising, and in the administration of personal data stored for this purpose."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-tenor-4-q1 .
+
+lg:DE-OLGHE-2022-0621-tenor-5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "937c30888a35f7a56a007decc990bfd9174ef0e8213d7f9a27bf842ba3ee1882" ;
+    lgo:text "3) For each case of contravention of the obligations to refrain contained in item 2, the imposition of a coercive fine of up to EUR 250,000, alternatively coercive detention of up to six months, or coercive detention of up to six months, is threatened against the defendant."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-tenor-5-q1 .
+
+lg:DE-OLGHE-2022-0621-tenor-6-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7cd488be4e1f5a0ffd4821da3020b7bedf0c7d0b94b8c2e93e409db15d51bb5e" ;
+    lgo:text "4) The defendant is sentenced to indemnify the plaintiff for the costs of the out-of-court legal representation by law firm A in Stadt1 in the amount of EUR 492.54."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-tenor-6-q1 .
+
+lg:DE-OLGHE-2022-0621-tenor-7-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "13b2f0032fb0c34b55ec838497f0d5deaa16e3859414cc7a258c7cc613006c3a" ;
+    lgo:text "5) In other respects, the default judgment of the 13th Civil Chamber of 11 August 2020 is upheld and the claim is otherwise dismissed. 6) The further-reaching appeal of the defendant and the further-reaching appeal of the plaintiff are dismissed."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-tenor-7-q1 .
+
+lg:DE-OLGHE-2022-0621-tenor-8-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d8c489dcf3eb35d8399e9e298b044c32215bcc9e630396cef92b6c244fd5ab2f" ;
+    lgo:text "7) Each party is to bear 50% of the costs of the proceedings at both instances. Excluded from this are the costs caused by the defendant's default, which the defendant is to bear."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-tenor-8-q1 .
+
+lg:DE-OLGHE-2022-0621-tenor-9-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "16b78fec6205210c6649e552fc839e07516cab8db46f2ec95a88d2619236732d" ;
+    lgo:text "8) The judgment is provisionally enforceable. 9) Amount in dispute for the appeal proceedings: EUR 10,000"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621-tenor-9-q1 .
+
+lg:DE-OLGHE-2022-0621-title-32d412a7f7b5-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "32d412a7f7b5f88e9d8b92cabf66357bfca0ea432871b5fc57b0c6336b3b8f79" ;
+    lgo:text "Higher Regional Court of Frankfurt am Main, judgment of 21 June 2022 – 9 U 92/20"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGHE-2022-0621 .
+
+lg:DE-OLGKARL-2023-0727-leitsatz-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "49340993bd222f71a78f4a607559c625951b9cb3afe72e46f07923bca3d9d4d2" ;
+    lgo:text "Citation relating to headnote 2: Compare OLG München, judgment of 21 December 2016 - 7 U 3206/16. (para. 27)"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGKARL-2023-0727-leitsatz-1-q1 .
+
+lg:DE-OLGKARL-2023-0727-rn32-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2c749825682200ac95fbf4ccfc0b76a740c4a7ca6df35ffb08dce0d04abe346c" ;
+    lgo:text "32 dd) There is no breach of duty by the plaintiff in this respect already because she was not obliged to use these procedures and measures."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGKARL-2023-0727-rn32-q1 .
+
+lg:DE-OLGKARL-2023-0727-rn33-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0775c3817a597053f5a1340b70efbf9034280cd2da3e7c17d7a8fa27df585240" ;
+    lgo:text "33 There are no concrete statutory requirements for security measures when sending e-mails in commercial transactions; in particular, the material scope of application of the General Data Protection Regulation is not opened in the present case, since it applies only to the processing of information relating to a natural person (cf. Art. 2(1), Art. 4(1) GDPR). Nor was an express agreement concluded between the parties in this respect; in particular, the defendant, from which the initiative for the invoice being sent by e-mail at all emanated, expressly mentioned no security measures it considered necessary on the occasion of expressing its corresponding request in the e-mail of its managing director of 8 October 2021, 10:15 a.m. (Annex K 2). The extent of the security measures to be required of the plaintiff is therefore determined by the legitimate security expectations of commerce, taking reasonableness into account (cf. Riem/Meier, MMR 2020, 571, 573)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGKARL-2023-0727-rn33-q1 .
+
+lg:DE-OLGKARL-2023-0727-rn34-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "53b18e7295aa93f273829eda2193517fc470de182b80d2caa415d8b5e04d96c4" ;
+    lgo:text "34 Not decisive for the legitimate security expectations of commerce is the \"Orientation aid of the Working Group on Technical and Organisational Data Protection Questions\" relied upon by the Regional Court. According to its stated objective, it serves to concretise the requirements of Art. 5(1) lit. f, Art. 25 and Art. 32(1) GDPR. The latter, however, as just explained, is not applicable at all in the relationship between the parties. In any event, it does not regard the use of end-to-end encryption as always required, contrary to what the Regional Court stated, but states that it should be \"taken into account in the balancing of the necessary measures\" and designates it as a \"must\" only in the case that \"a breach of confidentiality poses a high risk to the rights and freedoms of the natural persons concerned\"."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGKARL-2023-0727-rn34-q1 .
+
+lg:DE-OLGKARL-2023-0727-rn41-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e5eac86ff57ad35af28aee333f47c3b798ac5c93a8ecef5c08046611c16814e1" ;
+    lgo:text "41 With regard to this procedure too, the defendant has not submitted from what it should follow that it is to be counted among the legitimate security expectations in the concrete business relationship between the parties or in the relevant commercial practice. The BSI does indeed recommend end-to-end encryption for e-mails, but at the same time expresses the assessment that it has so far been used only very rarely (https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Onlinekommunikation/Verschluesselt-kommunizieren/E-Mail-Verschluesselung/E-Mail-Verschluesselung-in-der-Praxis/e-mail-verschluesselung-in-der-praxis_node.html). This runs counter to a corresponding general security expectation of commerce, and the data sent in the present case are also not such that higher requirements would have to be placed on their transmission — as, for example, in the case of trade and business secrets — without a separate agreement. In addition, the use of end-to-end encryption cannot be carried out by the sender of an e-mail alone. The defendant has not even submitted that its own system would have fulfilled the prerequisites for receiving end-to-end-encrypted messages."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGKARL-2023-0727-rn41-q1 .
+
+lg:DE-OLGKARL-2023-0727-rn43-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d1932fa74d126fe597ce4cc12cd0654d7d257af7ae4a63ca08955fada5309dd0" ;
+    lgo:text "43 Finally, the defendant considers the plaintiff obliged to apply the procedure of transport encryption. The defendant has, however, likewise made no statements as to why this procedure is to be counted among the legitimate security expectations in the concrete business relationship between the parties or in the relevant commercial practice."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGKARL-2023-0727-rn43-q1 .
+
+lg:DE-OLGKARL-2023-0727-rn44-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "ed317030bf6a6f971f4e0f096c90c6802e312da107c9afb2ffc7cb99275f1d01" ;
+    lgo:text "44 According to the publicly accessible information of the BSI, transport encryption is a process in which the content of the transmission is encrypted between sender and e-mail provider, between two e-mail providers and between e-mail provider and recipient, whereby this process runs automatically and generally requires no action by the sender or recipient (https://www.bsi.bund.de/SharedDocs/Glossareintraege/DE/T/Transportverschluesselung.html). The plaintiff deepened her submission made in the first-instance proceedings, according to which W. takes and has taken all precautions to protect its customers, including the plaintiff, in the appeal proceedings by citing a URL of W. to the effect that the so-called SSL/TLS protocol is used in the transmission of the e-mails. This is said to be an encryption standard that secures the e-mails on the transport route. These are transport encryptions of the kind described above. It is further to be gathered from W.'s statements that transport encryption is applied only in conjunction with the providers named there, i.e. for e-mails sent between e-mail accounts of these providers. The defendant, which as far as is apparent maintains no account with any of these providers but has its own server operated, has neither submitted nor is it otherwise apparent that a transport encryption failed due to circumstances lying in the plaintiff's sphere."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGKARL-2023-0727-rn44-q1 .
+
+lg:DE-OLGKARL-2023-0727-rn45-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "708f6b7305fc9b14aefb3d027f20ac6d6615d9f071a4634fe13f01769d45c71a" ;
+    lgo:text "45 The consideration of the plaintiff's submission on the existence of a transport encryption at provider W. is admittedly initially opposed by the preclusive effect of the judgment appealed against (§ 314 ZPO), in which it was found that the plaintiff had not used any transport encryption. However, the plaintiff's new submission in the appeal proceedings is to be admitted pursuant to § 531(2) no. 2 ZPO because it was not asserted as a result of a procedural defect in the form of a violation of the right to be heard by the Regional Court in the first instance. The Regional Court should have pointed out to the parties that it intended to rely on the \"Orientation aid of the Working Group on Technical and Organisational Data Protection Questions\" for determining the duties incumbent on the plaintiff when sending e-mails and should have given them the opportunity to comment in this respect. By omitting to do so, it infringed the plaintiff's right to be heard under Article 103(1) GG."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGKARL-2023-0727-rn45-q1 .
+
+lg:DE-OLGKARL-2023-0727-rn46-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0f4941921e03c3ef326fa0401523bca82de6fc01bf285b0d876af6d52634ce33" ;
+    lgo:text "46 Insofar as the defendant considers that the plaintiff has not even submitted the use of a transport encryption, and contests such a submission \"with the utmost solicitude\" by pleading lack of knowledge, the following must be taken into account: to the extent that a party has to present facts favourable to it and, if necessary, prove them, contesting does not help it; rather, it must present the facts regardless of whether they concern its own actions or were the subject of its own perception (BGH, judgment of 8 June 1988 - IVb ZR 51/87, juris para. 25). Here, as explained, the defendant bears the burden of proof and thus also the burden of presentation for the existence of a breach of duty by the plaintiff. The underlying submission is therefore a matter of procedural assertion, to which § 138(4) ZPO does not apply (BGH loc. cit.)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGKARL-2023-0727-rn46-q1 .
+
+lg:DE-OLGKARL-2023-0727-rn47-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "66335bf468bff086a09e09dbb4c6bde8d6883783c9e9e0f4769f9f9088120111" ;
+    lgo:text "47 (5) No other breaches of duty by the plaintiff not expressly asserted by the defendant are apparent either. In the uncontested facts of the judgment appealed against, findings were made on the type of password used by the plaintiff for the e-mail account, the group of persons who have knowledge of it and its regular change, as well as the use of up-to-date virus software and a firewall, which were deepened by the plaintiff in the appeal proceedings — undisputed by the defendant — and which run counter to the assumption of a breach of duty in the area of password protection and the general protection of the computers used by the plaintiff."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGKARL-2023-0727-rn47-q1 .
+
+lg:DE-OLGKARL-2023-0727-rn48-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "095fd4eb02376f5bf34bb98996012c1c93ea12b6026ce5496d75314b82edee0c" ;
+    lgo:text "48 (6) On what exact basis the Regional Court Lüneburg (judgment of 16 February 2017 - 7 O 71/16) — on whose unpublished decision the defendant relies — formed the conviction that the creditor there had caused damage to the debtor through insufficient safeguarding of its IT cannot be gleaned from the forwarded copy of the judgment. In the present case, the Senate cannot already gain the conviction, free of reasonable doubt, from the facts submitted that the underlying attack took place in the sphere controllable by the plaintiff. Insofar as a legal principle could be drawn from the judgment of the Regional Court Lüneburg to the effect that the user of an e-mail address must completely exclude every misuse by third parties, this is, in the Senate's conviction, too broad already in view of the numerous and constantly evolving possibilities of attack."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGKARL-2023-0727-rn48-q1 .
+
+lg:DE-OLGKARL-2023-0727-rn49-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "cd3596cf4e04a8afc929cb89b7a778ddbd1de6458b0bbc090a6b25776a741d3e" ;
+    lgo:text "49 b) Even if one wanted to see a breach of duty by the plaintiff in one of the circumstances dealt with above, proof of causation of this breach of duty for the damage that occurred would be lacking. According to the parties' consistent submissions, it is not clarified how the second e-mail with the altered or falsified invoice actually reached the defendant. A successful attack on the plaintiff's sphere is admittedly close at hand in view of the fact that it is undisputed between the parties that other customers of the plaintiff also received correspondingly altered invoices. By what means this attack could have been made possible is, however, entirely unclear in view of the unknown modus operandi of the unknown third party or parties. Contrary to the defendant's view, nor is there any prima facie evidence of a breach of duty by the plaintiff causative of this."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGKARL-2023-0727-rn49-q1 .
+
+lg:DE-OLGKARL-2023-0727-rn50-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2a43a955fae8c63babb36c1a71bae1a7ac867e9b55ab620b7175dc03f0048e37" ;
+    lgo:text "50 c) Finally, a hypothetical damages claim of the defendant under § 254 BGB would have to be reduced, because considerable contributory negligence would have to be taken into account. The second e-mail of 8 October 2021, as well as the invoice sent as an attachment thereto, contain conspicuous inconsistencies that must have given the defendant cause to inquire of the plaintiff into which bank account the purchase price was actually to be paid. The e-mail itself uses the formal form of address \"Sie\", although the two managing directors address each other informally and had also done so in the e-mails exchanged shortly before. Added to this are linguistic errors (\"issued\" bank account), which escalate to a sentence that is entirely incomprehensible in content (\"Please send us a copy after the production of the carpet after the bank transfer\"). Insofar as the defendant's managing director stated in the course of his informational hearing that he had not read the message in full and had not noticed this sentence, an incomplete reading of a message concerning, after all, the change of the account details to which a five-figure purchase price was to be paid would, even considered on its own, be careless conduct. Added to this are the contradictory design of the invoice sent with the second e-mail itself, in which two bank details are stated, and the circumstance that the bank details subsequently used by the defendant named a natural person as account holder who stood in no discernible connection with the plaintiff's business operations."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGKARL-2023-0727-rn50-q1 .
+
+lg:DE-OLGKARL-2023-0727-tenor-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4c7dbd4c97dd50ead01c8d124bd5fa98262ed927ddda0da64844bfe379b9de3e" ;
+    lgo:text "1. On the plaintiff's appeal, the judgment of the Regional Court Mosbach of 24 May 2022 - 1 O 271/21 is set aside: The defendant is sentenced to pay the plaintiff EUR 13,500 plus interest at nine percentage points above the respective applicable base rate since 20 October 2021, and a further EUR 953.40 plus interest at nine percentage points above the respective applicable base rate since 7 December 2021."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGKARL-2023-0727-tenor-1-q1 .
+
+lg:DE-OLGKARL-2023-0727-tenor-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0bf774fbb90958cb5a07ede456080e70fb0fc1c115feaf0582a9370803e0f10a" ;
+    lgo:text "2. The defendant bears the costs of the proceedings at both instances."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGKARL-2023-0727-tenor-2-q1 .
+
+lg:DE-OLGKARL-2023-0727-tenor-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5c120d127d29419a85d292da5803587fc4148bc0f4014672962936c2df5b468c" ;
+    lgo:text "3. The judgment is provisionally enforceable."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGKARL-2023-0727-tenor-3-q1 .
+
+lg:DE-OLGKARL-2023-0727-tenor-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "db8fb643ba4f1157781ce5723be671916245f946463a7f06e53d4049704bd254" ;
+    lgo:text "4. The appeal on points of law is not admitted."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGKARL-2023-0727-tenor-4-q1 .
+
+lg:DE-OLGKARL-2023-0727-title-438c779ff2c6-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "438c779ff2c6d7c64fb5dfc95587cf0264d4ed9ca013b80dfb66e909e03791ff" ;
+    lgo:text "Higher Regional Court of Karlsruhe, judgment of 27 July 2023 – 19 U 83/22"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGKARL-2023-0727 .
+
+lg:DE-OLGSH-2024-1218-rn100-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7f59a8d3a97327d1abe9e63795b916ffd0ed5f636fd4a1256765b8cd7139f887" ;
+    lgo:text "Since, according to the above explanations, the plaintiff did not maintain a sufficient level of protection for securing the defendant's personal data when sending her email with the attached invoice, she bears the burden of proving that the damage incurred by the defendant was not caused by her misconduct (CJEU, judgment of 14 December 2023 – C-340/21, juris para. 72). She has not succeeded in doing so in the present case."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn100-q1 .
+
+lg:DE-OLGSH-2024-1218-rn103-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c05ae6b7ab61ecee60260928685074502cc196128b7493a9d058cb7f7778bb73" ;
+    lgo:text "(4) The defendant is not contributorily negligent in the occurrence of the damage within the meaning of § 254 BGB."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn103-q1 .
+
+lg:DE-OLGSH-2024-1218-rn104-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "03e0af1207f2f3e178c4705b4e2d5854ed307e12f05b8f025cbd6e6dd0728569" ;
+    lgo:text "Contrary to the Regional Court's view, neither the defendant nor witness A. — whose fault might possibly be attributable to the defendant under § 278 BGB — was, in the Senate's view, obliged to conduct a careful examination of the invoice that was ultimately falsified on the witness's computer and manipulated with regard to the account details. The discrepancies identified by the plaintiff compared with earlier (advance-payment) invoices concerning the colour, details of the managing director, the missing QR code for the bank details and the missing seal constitute minor external deviations that neither the defendant nor witness A. would have been required to notice upon superficial examination. Nor does anything different follow from the fact that the defendant recognised that the account details had been changed. In view of the fact that in business life a company's account details are changed for various reasons, it cannot be held against a private customer such as the defendant that she did not consult the plaintiff before making the transfer of the outstanding contract price."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn104-q1 .
+
+lg:DE-OLGSH-2024-1218-rn109-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "99fab4c4af2dabb2023ca32bd07ef1a2dfc92a66ed0487928b7f541c39ae5c95" ;
+    lgo:text "The appeal on points of law is admitted pursuant to § 544(2) no. 1 ZPO. The question of what level of protection the processor must maintain pursuant to Art. 24 and 32 GDPR when sending business emails containing personal data, in particular with attached invoices, has not yet been clarified in supreme-court case law."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn109-q1 .
+
+lg:DE-OLGSH-2024-1218-rn51-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "07cce9e34dfc0595553bb4fe5e95af50a46c3b701ad08d1985a1f75f0bd48203" ;
+    lgo:text "1. Between the parties it is undisputed that a contract for work within the meaning of § 631 BGB in the form of a construction contract came into existence. The plaintiff rendered the work services owed by her under the contract, and as a result of advance payments made, a remuneration of EUR 15,385.78 was still owed by the defendant pursuant to § 641(1) sentence 1 BGB upon the submission of a final invoice on 26 September 2022, and became due after acceptance of the work on 12 January 2023."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn51-q1 .
+
+lg:DE-OLGSH-2024-1218-rn52-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "02b4a8c1fb6b4b63533a015a84c8a6aeb7f600ff50284aa8ec5db7d58e9b9b1f" ;
+    lgo:text "It is likewise undisputed that the defendant, in relation to that final invoice, made a payment reduced by the cash discount in the amount of EUR 14,924.20 to the account of a third party. However, the plaintiff's claim is not thereby satisfied within the meaning of § 362(2) BGB. In this respect, the Senate follows the Regional Court."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn52-q1 .
+
+lg:DE-OLGSH-2024-1218-rn53-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e48174c71f50f439fa520b518976aafb5c18a8257c1ec79bbb2cd5a9ab21fed6" ;
+    lgo:text "For the discharging effect of payment to a third party, it is precisely not sufficient that the debtor merely believes in good faith that he is paying into an account of the creditor. The Regional Court rightly emphasised this. Rather, performance to a third party has a discharging effect only if that third party is actually authorised by the creditor by a legal transaction to receive the performance in his own name, or the creditor grants the debtor the authorisation under §§ 362(2) and 185 BGB to render performance to a third party. Performance to an unauthorised third party — as here because of the manipulation of the account data — by contrast generally acquires a discharging effect only if the third party not entitled to receive it forwards the performance to the creditor in accordance with the debtor's instructions or the creditor expressly or impliedly ratifies the rendering of performance to the third party (cf. OLG Karlsruhe, judgment of 27 July 2023 - 19 U 83/22, juris; also BGH NJW 2023, 1287, 1288 ff. para. 29; Grüneberg/Grüneberg, BGB, 83rd ed., § 362 para. 6). These requirements are admittedly not present in the present case."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn53-q1 .
+
+lg:DE-OLGSH-2024-1218-rn55-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "27f67f1a483fe00d9b709631b86291714be050fd7829852699a7eaa1c0fc14b2" ;
+    lgo:text "2. Contrary to the Regional Court's view, however, the defendant is entitled to a claim for damages in the amount of the transfer of the disputed amount made to the third-party account, which the defendant can oppose to the plaintiff's claim under the aspect of the dolo-agit defence pursuant to § 242 BGB."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn55-q1 .
+
+lg:DE-OLGSH-2024-1218-rn56-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2e33b9281815538546cc89841c49ae9b9315aafd188bbb1bb2fc7845765e2808" ;
+    lgo:text "a) In the present case, such a claim in any event arises from Art. 82 GDPR."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn56-q1 .
+
+lg:DE-OLGSH-2024-1218-rn61-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c18c7c65dee537d06c0ce77cf8e84a5ae5022f3881ac98c7b12ed518a0361639" ;
+    lgo:text "Personal data are data from which a concrete connection to a person can be established. They are therefore data that can be assigned to concrete persons. The information concerning the defendant contained in the disputed email as an attachment (name, address, customer of the plaintiff, unpaid invoice for a work service) is personal data within the meaning of Art. 4 no. 1 GDPR. The sending of the invoice with the data it contains by e-mail to the defendant via witness A., who had been joined in the proceedings by way of third-party notice, constitutes processing within the meaning of Art. 4 no. 2 GDPR (\"disclosure by transmission, dissemination or any other form of making available\"). This does not change by the fact that it was not the defendant's personal data but the plaintiff's account details that were unlawfully manipulated by a third party, for without the simultaneous unauthorised access to the defendant's data, the defendant would not have been induced by the altered invoice attached to the email to pay into a false bank account."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn61-q1 .
+
+lg:DE-OLGSH-2024-1218-rn64-68-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5c7b11e16f7877bd0b52cbf9b8560ef9a24b3878f28161f74439121a65892b55" ;
+    lgo:text """bb) Moreover, Art. 82(2) GDPR - which specifies the liability rule in principle laid down in Art. 82(1) GDPR - has three prerequisites for the arising of a claim for damages, namely
+firstly, a processing of personal data within the meaning of Art. 5(1) point (a) first variant, Art. 6(1) first subparagraph point (a), Art. 7 in conjunction with Art. 4 no. 1 and 2 GDPR in culpable violation of the provisions of the GDPR,
+secondly, damage incurred by the data subject, and
+thirdly, a causal connection between the unlawful processing and that damage
+(cf. CJEU, judgment of 25 January 2024 – C-687/21, juris para. 58; CJEU, judgment of 4 May 2023 – C-300/21 -, juris para. 36)."""@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn64-68-q1 .
+
+lg:DE-OLGSH-2024-1218-rn69-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b4369fd0fce7c92e77fddeda726b9d1c197b88e315794ce7618fc78ba8c8dc79" ;
+    lgo:text "(1) In the present case, in the Senate's view — contrary to the Regional Court's opinion — the plaintiff infringed the principles of Art. 5, 24 and 32 GDPR in the course of the processing of the defendant's personal data when sending the disputed email with attachment."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn69-q1 .
+
+lg:DE-OLGSH-2024-1218-rn72-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f96fb26eaafd595f7a6a8e44dfbf6b428e0736c87604128ef1646c9ed9848f8b" ;
+    lgo:text "(cc) Rather, the controller has the possibility, but also the obligation, under the principle of accountability formulated in Art. 5(2) GDPR and concretised in Art. 24 GDPR, to demonstrate and prove that the security measures it took were appropriate for protecting the personal data from access by unauthorised persons in accordance with the level of security required by the General Data Protection Regulation (cf. CJEU, judgment of 25 January 2024 – C-687/21, juris paras. 40 ff.; likewise CJEU, judgment of 14 December 2023 – C-340/21, juris paras. 48 ff., 57). The plaintiff has not succeeded in doing so in the present case, since the Senate does not consider the transport encryption she claims to have used when sending the disputed email — disputed by the defendant — (in the form of SMTP over TLS) to be sufficient and thus also not \"appropriate\" within the meaning of the General Data Protection Regulation. It can therefore also remain open whether such transport encryption actually took place. The expert opinion offered by the plaintiff as proof of this and for the question whether a transport encryption corresponds to the usual security measure or even goes beyond it is not to be obtained in this respect."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn72-q1 .
+
+lg:DE-OLGSH-2024-1218-rn74-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f198a65cfeb72f774efb117c46debbbbf0e356e352c5eef46e1dbaaa2d273baf" ;
+    lgo:text "Encryption is not mandatorily prescribed in the General Data Protection Regulation either. It is, however, mentioned several times in the text of the Regulation, each time as a recommendation. Article 32 states that, taking into account the state of the art, the costs of implementation and the nature, scope, context and purposes of the processing as well as the risks and the severity of the consequences for the rights and freedoms of natural persons, the controller and the processor must implement appropriate technical and organisational measures to ensure a level of security appropriate to the risk, which include inter alia the pseudonymisation and encryption of personal data. Since the GDPR does not, however, mandatorily prescribe encryption, it offers no clarity as to when encryption should be used and which standards must be applied in doing so."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn74-q1 .
+
+lg:DE-OLGSH-2024-1218-rn77-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e538e0c9b89a2ebeaa8fbb56f49868a6588a274d8a69f5eda1acfd7cda11f009" ;
+    lgo:text "The European Court of Justice has interpreted the requirements of Art. 32 GDPR to the effect that the appropriateness of the technical and organisational measures taken by the controller under this Article is to be assessed concretely before the national courts, taking into account the risks associated with the processing concerned and assessing whether the nature, content and implementation of those measures are appropriate to those risks (cf. CJEU, judgment of 14 December 2023 – C-340/21, juris paras. 40 ff., 47)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn77-q1 .
+
+lg:DE-OLGSH-2024-1218-rn89-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "bdd606249986c2fd9eafea771cca7ad835ae95b5878d50d5f1033ab5792b44b2" ;
+    lgo:text "In the already-cited orientation aid of the Data Protection Conference (cf. https://www.datenschutzkonferenz-online.de/media/oh/20210616_orientierungshilfe_e_mail_verschluesselung.pdf), it is further stated with regard to the level of protection to be required of a processor that both end-to-end encryption and transport encryption reduce risks to the confidentiality of transmitted messages for their respective purpose of use. Controllers must therefore take both procedures into account in the balancing of the necessary measures. The most thorough protection of the confidentiality of content data is achieved by end-to-end encryption. End-to-end encryption protects not only the transport route but also data at rest; the use of transport encryption offers a basic protection and constitutes a minimum measure for fulfilling the statutory requirements. Controllers must carefully assess the risks associated with the breach of confidentiality and integrity of e-mail messages that they send or receive in a targeted manner."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn89-q1 .
+
+lg:DE-OLGSH-2024-1218-rn90-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0d98307df75207f276130b80918f71da6fa41d5e4ce6d833a3c029246e71ba88" ;
+    lgo:text "(ccc) In the Senate's view, accordingly, transport encryption when sending business emails containing personal data between entrepreneur and customer is in any event not sufficient in view of the high financial risk to the customer that exists here as a result of falsification of the plaintiff's attached invoice, and cannot constitute \"appropriate\" protection within the meaning of the GDPR. Rather, end-to-end encryption is currently the method of choice."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn90-q1 .
+
+lg:DE-OLGSH-2024-1218-rn91-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "06c64b5cf4189057c8d50b8864b6d57e554c67aaaadcfd4d870b9d3d35d5f98a" ;
+    lgo:text "Insofar as the orientation aid of the Data Protection Conference relies, for the decision in the individual case, on the fact that in processing situations with normal risks sufficient risk reduction is already achieved by transport encryption, the case to be decided shows, in the Senate's view, clearly that no \"processing situation with normal risks\" exists here. It is admittedly differently situated from the emails usually relied upon for the assumption of a high risk, e.g. with medical reports or lawyers' letters attached, which are intended to be especially worthy of protection because of the large extent and intensity of the personal data. In the case of the email at issue here with the plaintiff's invoice attached, the defendant's personal data as a private customer, such as name and address and the fact that the defendant had concluded a contract for work, are not as deeply personal. However, access by an unauthorised third party to them led in the concrete case, in conjunction with the plaintiff's likewise \"hacked\" and unlawfully altered account details, to the defendant paying into a false account and — as the explanations under 1. show — now being required to pay the contract price again, so that she suffered a massive financial loss of over EUR 15,000. That customers of companies face such losses of assets in the event of a data hack is a risk inherent in the sending of invoices by e-mail, which the plaintiff should have recognised when planning her e-mail security and which had to be included in her considerations regarding protective measures when sending invoices by e-mail with attachments. Contrary to the Regional Court's view, it does not matter that no hacker attack had previously occurred at the plaintiff's. The steadily growing danger of hacker attacks on companies is generally known, and the high damage potential of sending invoices by e-mail demands of a company such as the plaintiff a corresponding foresight and corresponding proactive action."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn91-q1 .
+
+lg:DE-OLGSH-2024-1218-rn92-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "294f830850ece1da57cd4139f506568e0c6a5332590d2b51f0046cc4cec071ea" ;
+    lgo:text "The Senate does not fail to recognise that the end-to-end encryption required here for e-mail transmission with an attached invoice requires a certain technical effort for a company such as the plaintiff, which may not be limited to merely making an activation in the standard e-mail programme used. Rather, technical advice and the use of separate programmes will probably be necessary in many cases here. In the Senate's view, however, this does not change the requirements to be placed on the encryption of business emails with attached invoices. In view of the generally known and diversely published possibilities for hackers, the judicially known rapid increase in hacker attacks and the far-reaching financial consequences in the individual case for the individual customer whose invoice is falsified and who himself has no influence on the processing of his data, it is therefore also to be expected of a smaller company — such as the plaintiff as a medium-sized craft enterprise — that it informs itself about computer-technical security requirements for the protection of its customers' data and has itself advised, further trained and equipped with the necessary software in this respect. The plaintiff cannot invoke that end-to-end encryption in business life is an unusual encryption that cannot be demanded of her. Rather, numerous, generally accessible recommendations and information currently deal with the corresponding possibilities, as does the BSI information on the practice of e-mail encryption naming various e-mail tools that enable such encryption (see https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Onlinekommunikation/Verschluesselt-kommunizieren/E-Mail-Verschluesselung/E-Mail-Verschluesselung-in-der-Praxis/e-mail-verschluesselung-in-der-praxis_node.html). That technical, organisational and/or financial obstacles stood in the way of end-to-end encryption in the concrete case was not submitted by the plaintiff after the Senate's corresponding indication in the oral hearing as to which protective measures it expected."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn92-q1 .
+
+lg:DE-OLGSH-2024-1218-rn96-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "99eb7c413b1c61c6e955d0791d64593a997dbbeffa7b83e77e0f54dc3f081fef" ;
+    lgo:text "Under Art. 82(3) GDPR, the person liable — here for insufficient protective measures in connection with the sending of personal data — is exempted from liability if he is in no way responsible for the circumstance causing the damage. Responsibility here means fault within the meaning of German legal terminology and not responsibility under data-protection law (LG Mainz, judgment of 12 November 2021 - 3 O 12/20, juris para. 73; Quaas, in: Wolff/Brink, BeckOK Datenschutzrecht, 50th ed., status 1 August 2024, Art. 82 GDPR para. 17 and 17.2; Geissler/Ströbel, in: NJW 2019, 3414 (3415)). Fault is in principle presumed according to the wording of the norm. In order to be able to make the finding that the controller is \"in no way\" responsible, he must prove that he has fulfilled all duties of care and that not the slightest negligence can be imputed to him (Quaas, in: Wolff/Brink, BeckOK Datenschutzrecht, loc. cit., Art. 82 GDPR para. 18). The plaintiff has not succeeded in providing this proof. In this respect — as set out above — she can be accused of an insufficient level of protection for the sending of emails containing personal data — in particular with the invoice attached here."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn96-q1 .
+
+lg:DE-OLGSH-2024-1218-rn98-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "fa83c69d531d808c36ba94c7d28d18f22479b09208450edadfd9a25328d39f8a" ;
+    lgo:text "(2) The defendant has admittedly incurred damage, which lies in the contract price that, as set out above, must be paid again due to the lack of performance."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn98-q1 .
+
+lg:DE-OLGSH-2024-1218-rn99-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "611888eb0c6e1c1306cbff1e49ec0a65ee0af2358589e999559b9937a6b9217d" ;
+    lgo:text "(3) This damage asserted by the defendant is also a causal consequence of the infringement of the General Data Protection Regulation."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-rn99-q1 .
+
+lg:DE-OLGSH-2024-1218-tenor-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4c9dfcc87f2b72f3f07911a7d9f2fa4d806c7e1853df16c0ecc0247f1f186d8a" ;
+    lgo:text "On the defendant's appeal, the judgment of the Regional Court of Kiel of 29 December 2023, case no. 9 O 110/23, is amended. The action is dismissed."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-tenor-1-q1 .
+
+lg:DE-OLGSH-2024-1218-tenor-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "436556c43f8007bf7be2baf0c6e822324b26041f46dcf45d51d9aacb0287876f" ;
+    lgo:text "The plaintiff shall bear the costs of the proceedings, including the costs of the third-party intervener."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-tenor-2-q1 .
+
+lg:DE-OLGSH-2024-1218-tenor-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4f24a7e68020d44e6f10ef37b4aaf8c4c651b64fefec8b761dca4054226e78f8" ;
+    lgo:text "The judgment is provisionally enforceable."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-tenor-3-q1 .
+
+lg:DE-OLGSH-2024-1218-tenor-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "38a86f0f4d20eeb3e57c50f7e95da025a0741e04546bc8dcac4aa92eeca6baa3" ;
+    lgo:text "The appeal on points of law against this judgment is admitted."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218-tenor-4-q1 .
+
+lg:DE-OLGSH-2024-1218-title-27d5205534d8-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "27d5205534d830d332db69ca6acafc4f0d94abdd709a7b7f596a06481761d9fc" ;
+    lgo:text "Higher Regional Court of Schleswig-Holstein, judgment of 18 December 2024 – 12 U 9/24"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-27"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGSH-2024-1218 .

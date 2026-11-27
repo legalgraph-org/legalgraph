@@ -3203,6 +3203,99 @@ lg:EU-2016-679-art6-1
     lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[1]" ;
     lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
 
+lg:EU-2016-679-art6-1-a
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 6(1)(a) GDPR" ;
+    lgo:defines lgv:LawfulBasisConsent ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[1]/ALINEA[1]/LIST[1]/ITEM[1]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art6-1-a-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art6-1-a ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[1]/ALINEA[1]/LIST[1]/ITEM[1]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(a) the data subject has given consent to the processing of his or her personal data for one or more specific purposes;"@en .
+
+lg:EU-2016-679-art6-1-a-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art6-1-a-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art6-1-a ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[1]/ALINEA[1]/LIST[1]/ITEM[1]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "a) Die betroffene Person hat ihre Einwilligung zu der Verarbeitung der sie betreffenden personenbezogenen Daten für einen oder mehrere bestimmte Zwecke gegeben;"@de .
+
+lg:EU-2016-679-art6-1-b
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 6(1)(b) GDPR" ;
+    lgo:defines lgv:LawfulBasisContract ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[1]/ALINEA[1]/LIST[1]/ITEM[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art6-1-b-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art6-1-b ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[1]/ALINEA[1]/LIST[1]/ITEM[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(b) processing is necessary for the performance of a contract to which the data subject is party or in order to take steps at the request of the data subject prior to entering into a contract;"@en .
+
+lg:EU-2016-679-art6-1-b-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art6-1-b-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art6-1-b ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[1]/ALINEA[1]/LIST[1]/ITEM[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "b) die Verarbeitung ist für die Erfüllung eines Vertrags, dessen Vertragspartei die betroffene Person ist, oder zur Durchführung vorvertraglicher Maßnahmen erforderlich, die auf Anfrage der betroffenen Person erfolgen;"@de .
+
+lg:EU-2016-679-art6-1-f
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 6(1)(f) GDPR" ;
+    lgo:defines lgv:LawfulBasisLegitimateInterests ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[1]/ALINEA[1]/LIST[1]/ITEM[6]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art6-1-f-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art6-1-f ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[1]/ALINEA[1]/LIST[1]/ITEM[6]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(f) processing is necessary for the purposes of the legitimate interests pursued by the controller or by a third party, except where such interests are overridden by the interests or fundamental rights and freedoms of the data subject which require protection of personal data, in particular where the data subject is a child."@en .
+
+lg:EU-2016-679-art6-1-f-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art6-1-f-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art6-1-f ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[1]/ALINEA[1]/LIST[1]/ITEM[6]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "f) die Verarbeitung ist zur Wahrung der berechtigten Interessen des Verantwortlichen oder eines Dritten erforderlich, sofern nicht die Interessen oder Grundrechte und Grundfreiheiten der betroffenen Person, die den Schutz personenbezogener Daten erfordern, überwiegen, insbesondere dann, wenn es sich bei der betroffenen Person um ein Kind handelt."@de .
+
 lg:EU-2016-679-art6-1-q1
     a lgo:Quote ;
     lgo:officialLanguageVersion true ;
