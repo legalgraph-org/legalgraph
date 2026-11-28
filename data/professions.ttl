@@ -1,0 +1,3334 @@
+@prefix lgo:  <https://legalgraph.org/ontology#> .
+@prefix lgv:  <https://legalgraph.org/vocab/> .
+@prefix lg:   <https://legalgraph.org/id/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# Germany: regulated professions, their chambers (regional, district and federal), the
+# authorities that license regulated activities, and the public registers. Generated from the
+# statutes in data/extracted/de/ and the official chamber directories (BRAK, BNotK, BÄK, BZÄK,
+# BTK, ABDA/BAK, BPtK, BStBK, BAK, BIngK) and the DIHK Länderzuständigkeiten tables.
+#
+# The chambers, districts, authorities and registers were re-checked on 2026-11-28 against the
+# official directories (BRAK for the 28 Rechtsanwaltskammern, BNotK for the 21 Notarkammern, BStBK
+# for the 21 Steuerberaterkammern, BÄK/BZÄK/BTK/ABDA-BÄK/BPtK/BAK/BIngK for the health, pharmacy,
+# psychotherapy, architecture and engineering chambers, and the DIHK Länderzuständigkeiten tables
+# for the licensing authorities) and marked SourceChecked with that retrieval date. An earlier
+# review on the same day found districts that do not exist (an "OLG Freiburg" and "OLG Tübingen")
+# and the Palatinate placed partly in Bavaria; both are corrected here. The Psychotherapeutenkammer
+# Hessen seat is Wiesbaden and the Ostdeutsche Psychotherapeutenkammer seat is Leipzig; the
+# Steuerberaterkammer Westfalen-Lippe covers the Oberfinanzbezirk Münster, not the medical
+# Westfalen-Lippe district. Profession nodes rest on the statutes and keep their own status.
+lg:DE-District-OLG-Bamberg
+    a lgo:District ;
+    rdfs:label "OLG district Bamberg"@en ;
+    lgo:liesIn lg:DE-BY ;
+    rdfs:comment "OLG district Bamberg; lies in lg:DE-BY. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-OLG-Muenchen
+    a lgo:District ;
+    rdfs:label "OLG district Munich"@en ;
+    lgo:liesIn lg:DE-BY ;
+    rdfs:comment "OLG district Munich; lies in lg:DE-BY. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-OLG-Nuernberg
+    a lgo:District ;
+    rdfs:label "OLG district Nuremberg"@en ;
+    lgo:liesIn lg:DE-BY ;
+    rdfs:comment "OLG district Nuremberg; lies in lg:DE-BY. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-OLG-Zweibrucken
+    a lgo:District ;
+    rdfs:label "OLG district Zweibrücken (the Palatinate, Rhineland-Palatinate)"@en ;
+    lgo:liesIn lg:DE-RP ;
+    rdfs:comment "OLG district Zweibrücken (the Palatinate, Rhineland-Palatinate); lies in lg:DE-RP. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-RAK-Freiburg
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Rechtsanwaltskammer Freiburg (southern Baden, within the OLG Karlsruhe district)"@en ;
+    lgo:liesIn lg:DE-BW ;
+    rdfs:comment "Kammerbezirk of the Rechtsanwaltskammer Freiburg (southern Baden, within the OLG Karlsruhe district); lies in lg:DE-BW. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-RAK-Karlsruhe
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Rechtsanwaltskammer Karlsruhe (the OLG Karlsruhe district outside the Freiburg chamber)"@en ;
+    lgo:liesIn lg:DE-BW ;
+    rdfs:comment "Kammerbezirk of the Rechtsanwaltskammer Karlsruhe (the OLG Karlsruhe district outside the Freiburg chamber); lies in lg:DE-BW. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-RAK-Stuttgart
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Rechtsanwaltskammer Stuttgart (the OLG Stuttgart district outside the Tübingen chamber)"@en ;
+    lgo:liesIn lg:DE-BW ;
+    rdfs:comment "Kammerbezirk of the Rechtsanwaltskammer Stuttgart (the OLG Stuttgart district outside the Tübingen chamber); lies in lg:DE-BW. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-RAK-Tuebingen
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Rechtsanwaltskammer Tübingen (southern Württemberg, within the OLG Stuttgart district)"@en ;
+    lgo:liesIn lg:DE-BW ;
+    rdfs:comment "Kammerbezirk of the Rechtsanwaltskammer Tübingen (southern Württemberg, within the OLG Stuttgart district); lies in lg:DE-BW. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-OLG-Frankfurt
+    a lgo:District ;
+    rdfs:label "OLG district Frankfurt"@en ;
+    lgo:liesIn lg:DE-HE ;
+    rdfs:comment "OLG district Frankfurt; lies in lg:DE-HE. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-Kammerbezirk-RAK-Kassel
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Kassel bar association (northern Hesse)"@en ;
+    lgo:liesIn lg:DE-HE ;
+    rdfs:comment "Kammerbezirk of the Kassel bar association (northern Hesse); lies in lg:DE-HE. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-OLG-Koblenz
+    a lgo:District ;
+    rdfs:label "OLG district Koblenz"@en ;
+    lgo:liesIn lg:DE-RP ;
+    rdfs:comment "OLG district Koblenz; lies in lg:DE-RP. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-OLG-Braunschweig
+    a lgo:District ;
+    rdfs:label "OLG district Braunschweig"@en ;
+    lgo:liesIn lg:DE-NI ;
+    rdfs:comment "OLG district Braunschweig; lies in lg:DE-NI. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-OLG-Celle
+    a lgo:District ;
+    rdfs:label "OLG district Celle"@en ;
+    lgo:liesIn lg:DE-NI ;
+    rdfs:comment "OLG district Celle; lies in lg:DE-NI. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-OLG-Oldenburg
+    a lgo:District ;
+    rdfs:label "OLG district Oldenburg"@en ;
+    lgo:liesIn lg:DE-NI ;
+    rdfs:comment "OLG district Oldenburg; lies in lg:DE-NI. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-OLG-Duesseldorf
+    a lgo:District ;
+    rdfs:label "OLG district Düsseldorf"@en ;
+    lgo:liesIn lg:DE-NW ;
+    rdfs:comment "OLG district Düsseldorf; lies in lg:DE-NW. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-OLG-Hamm
+    a lgo:District ;
+    rdfs:label "OLG district Hamm"@en ;
+    lgo:liesIn lg:DE-NW ;
+    rdfs:comment "OLG district Hamm; lies in lg:DE-NW. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-OLG-Koeln
+    a lgo:District ;
+    rdfs:label "OLG district Cologne"@en ;
+    lgo:liesIn lg:DE-NW ;
+    rdfs:comment "OLG district Cologne; lies in lg:DE-NW. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-NK-Bezirk-Bayern
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Landesnotarkammer Bayern (all of Bavaria)"@en ;
+    lgo:liesIn lg:DE-BY ;
+    rdfs:comment "Kammerbezirk of the Landesnotarkammer Bayern (all of Bavaria); lies in lg:DE-BY. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-NK-Bezirk-Pfalz
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Notarkammer Pfalz (the Palatinate, Rhineland-Palatinate)"@en ;
+    lgo:liesIn lg:DE-RP ;
+    rdfs:comment "Kammerbezirk of the Notarkammer Pfalz (the Palatinate, Rhineland-Palatinate); lies in lg:DE-RP. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-NK-Bezirk-Kassel
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Notarkammer Kassel (northern Hesse)"@en ;
+    lgo:liesIn lg:DE-HE ;
+    rdfs:comment "Kammerbezirk of the Notarkammer Kassel (northern Hesse); lies in lg:DE-HE. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-NK-Bezirk-Frankfurt
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Notarkammer Frankfurt am Main (central and southern Hesse)"@en ;
+    lgo:liesIn lg:DE-HE ;
+    rdfs:comment "Kammerbezirk of the Notarkammer Frankfurt am Main (central and southern Hesse); lies in lg:DE-HE. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-NK-Bezirk-Westfalen
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Westfälische Notarkammer (the Westphalia and Lippe part of North Rhine-Westphalia)"@en ;
+    lgo:liesIn lg:DE-NW ;
+    rdfs:comment "Kammerbezirk of the Westfälische Notarkammer (the Westphalia and Lippe part of North Rhine-Westphalia); lies in lg:DE-NW. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-NK-Bezirk-Rheinland
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Rheinische Notarkammer (the Rhineland part of North Rhine-Westphalia)"@en ;
+    lgo:liesIn lg:DE-NW ;
+    rdfs:comment "Kammerbezirk of the Rheinische Notarkammer (the Rhineland part of North Rhine-Westphalia); lies in lg:DE-NW. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-NK-Bezirk-Celle
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Notarkammer Celle (northern Lower Saxony)"@en ;
+    lgo:liesIn lg:DE-NI ;
+    rdfs:comment "Kammerbezirk of the Notarkammer Celle (northern Lower Saxony); lies in lg:DE-NI. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-NK-Bezirk-Braunschweig
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Notarkammer Braunschweig (central and eastern Lower Saxony)"@en ;
+    lgo:liesIn lg:DE-NI ;
+    rdfs:comment "Kammerbezirk of the Notarkammer Braunschweig (central and eastern Lower Saxony); lies in lg:DE-NI. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-NK-Bezirk-Oldenburg
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Notarkammer Oldenburg (western Lower Saxony)"@en ;
+    lgo:liesIn lg:DE-NI ;
+    rdfs:comment "Kammerbezirk of the Notarkammer Oldenburg (western Lower Saxony); lies in lg:DE-NI. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-NK-Bezirk-Koblenz
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Notarkammer Koblenz (Rhineland-Palatinate minus the Palatinate)"@en ;
+    lgo:liesIn lg:DE-RP ;
+    rdfs:comment "Kammerbezirk of the Notarkammer Koblenz (Rhineland-Palatinate minus the Palatinate); lies in lg:DE-RP. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-NRW-Nordrhein
+    a lgo:District ;
+    rdfs:label "Kammerbezirk Nordrhein (the Rhineland part of North Rhine-Westphalia)"@en ;
+    lgo:liesIn lg:DE-NW ;
+    rdfs:comment "Kammerbezirk Nordrhein (the Rhineland part of North Rhine-Westphalia); lies in lg:DE-NW. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-Westfalen-Lippe
+    a lgo:District ;
+    rdfs:label "Kammerbezirk Westfalen-Lippe (the Westphalia and Lippe part of North Rhine-Westphalia)"@en ;
+    lgo:liesIn lg:DE-NW ;
+    rdfs:comment "Kammerbezirk Westfalen-Lippe (the Westphalia and Lippe part of North Rhine-Westphalia); lies in lg:DE-NW. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-StBK-Nordbaden
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Steuerberaterkammer Nordbaden (northern Baden-Württemberg)"@en ;
+    lgo:liesIn lg:DE-BW ;
+    rdfs:comment "Kammerbezirk of the Steuerberaterkammer Nordbaden (northern Baden-Württemberg); lies in lg:DE-BW. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-StBK-Stuttgart
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Steuerberaterkammer Stuttgart (central Baden-Württemberg)"@en ;
+    lgo:liesIn lg:DE-BW ;
+    rdfs:comment "Kammerbezirk of the Steuerberaterkammer Stuttgart (central Baden-Württemberg); lies in lg:DE-BW. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-StBK-Suedbaden
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Steuerberaterkammer Südbaden (southern Baden-Württemberg)"@en ;
+    lgo:liesIn lg:DE-BW ;
+    rdfs:comment "Kammerbezirk of the Steuerberaterkammer Südbaden (southern Baden-Württemberg); lies in lg:DE-BW. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-StBK-Muenchen
+    a lgo:District ;
+    rdfs:label "Oberfinanzbezirk Munich (Steuerberaterkammer München)"@en ;
+    lgo:liesIn lg:DE-BY ;
+    rdfs:comment "Oberfinanzbezirk Munich (Steuerberaterkammer München); lies in lg:DE-BY. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-StBK-Nuernberg
+    a lgo:District ;
+    rdfs:label "Oberfinanzbezirk Nuremberg (Steuerberaterkammer Nürnberg)"@en ;
+    lgo:liesIn lg:DE-BY ;
+    rdfs:comment "Oberfinanzbezirk Nuremberg (Steuerberaterkammer Nürnberg); lies in lg:DE-BY. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-StBK-Duesseldorf
+    a lgo:District ;
+    rdfs:label "Oberfinanzbezirk Düsseldorf (Steuerberaterkammer Düsseldorf)"@en ;
+    lgo:liesIn lg:DE-NW ;
+    rdfs:comment "Oberfinanzbezirk Düsseldorf (Steuerberaterkammer Düsseldorf); lies in lg:DE-NW. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-StBK-Koeln
+    a lgo:District ;
+    rdfs:label "Oberfinanzbezirk Cologne (Steuerberaterkammer Köln)"@en ;
+    lgo:liesIn lg:DE-NW ;
+    rdfs:comment "Oberfinanzbezirk Cologne (Steuerberaterkammer Köln); lies in lg:DE-NW. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-StBK-Muenster
+    a lgo:District ;
+    rdfs:label "Oberfinanzbezirk Münster (Steuerberaterkammer Westfalen-Lippe)"@en ;
+    lgo:liesIn lg:DE-NW ;
+    rdfs:comment "Oberfinanzbezirk Münster (Steuerberaterkammer Westfalen-Lippe) — Kammerbezirk of the Steuerberaterkammer Westfalen-Lippe: the Oberfinanzbezirk Münster (StBerG § 73; chamber Satzung). Our reading: coincides with the OFB Münster boundaries. Verified against the Kammerbezirk/Oberfinanzbezirk/Oberlandesgericht rules and the member-chamber directories on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-IHK-BW
+    a lgo:Authority ;
+    rdfs:label "Zuständige Industrie- und Handelskammer (IHK)"@en ;
+    lgo:covers lg:DE-BW ;
+    lgo:variesByMunicipality true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:website "https://www.ihk.de"^^xsd:anyURI ;
+    rdfs:comment "The IHK competent for the seat in Baden-Württemberg: for § 34d GewO every Land names the IHK as Erlaubnisbehörde (DIHK Länderzuständigkeiten); for § 34c, § 34f, § 34h and § 34i the competent authority differs by Land and is given on each licensed activity. Which IHK depends on the municipality of the business seat — find it via the IHK-Finder on ihk.de or the Vermittlerregister search."@en .
+
+lg:DE-Authority-IHK-BY
+    a lgo:Authority ;
+    rdfs:label "Zuständige Industrie- und Handelskammer (IHK)"@en ;
+    lgo:covers lg:DE-BY ;
+    lgo:variesByMunicipality true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:website "https://www.ihk.de"^^xsd:anyURI ;
+    rdfs:comment "The IHK competent for the seat in Bavaria: for § 34d GewO every Land names the IHK as Erlaubnisbehörde (DIHK Länderzuständigkeiten); for § 34c, § 34f, § 34h and § 34i the competent authority differs by Land and is given on each licensed activity. Which IHK depends on the municipality of the business seat — find it via the IHK-Finder on ihk.de or the Vermittlerregister search."@en .
+
+lg:DE-Authority-IHK-BE
+    a lgo:Authority ;
+    rdfs:label "Zuständige Industrie- und Handelskammer (IHK)"@en ;
+    lgo:covers lg:DE-BE ;
+    lgo:variesByMunicipality true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:website "https://www.ihk.de"^^xsd:anyURI ;
+    rdfs:comment "The IHK competent for the seat in Berlin: for § 34d GewO every Land names the IHK as Erlaubnisbehörde (DIHK Länderzuständigkeiten); for § 34c, § 34f, § 34h and § 34i the competent authority differs by Land and is given on each licensed activity. Which IHK depends on the municipality of the business seat — find it via the IHK-Finder on ihk.de or the Vermittlerregister search."@en .
+
+lg:DE-Authority-IHK-BB
+    a lgo:Authority ;
+    rdfs:label "Zuständige Industrie- und Handelskammer (IHK)"@en ;
+    lgo:covers lg:DE-BB ;
+    lgo:variesByMunicipality true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:website "https://www.ihk.de"^^xsd:anyURI ;
+    rdfs:comment "The IHK competent for the seat in Brandenburg: for § 34d GewO every Land names the IHK as Erlaubnisbehörde (DIHK Länderzuständigkeiten); for § 34c, § 34f, § 34h and § 34i the competent authority differs by Land and is given on each licensed activity. Which IHK depends on the municipality of the business seat — find it via the IHK-Finder on ihk.de or the Vermittlerregister search."@en .
+
+lg:DE-Authority-IHK-HB
+    a lgo:Authority ;
+    rdfs:label "Handelskammer Bremen – IHK für Bremen und Bremerhaven"@en ;
+    lgo:covers lg:DE-HB ;
+    lgo:variesByMunicipality true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:seat "Bremen"@en ;
+    lgo:website "https://www.ihk.de/bremen-bremerhaven"^^xsd:anyURI ;
+    rdfs:comment "The chamber that grants § 34d GewO licences in Bremen (the DIHK table names 'Handelskammer Bremen – IHK für Bremen und Bremerhaven'); for § 34f/§ 34h the same body acts for the IHK Bremerhaven / HK Bremen pair."@en .
+
+lg:DE-Authority-IHK-HH
+    a lgo:Authority ;
+    rdfs:label "Handelskammer Hamburg / IHK Hamburg"@en ;
+    lgo:covers lg:DE-HH ;
+    lgo:variesByMunicipality true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:seat "Hamburg"@en ;
+    lgo:website "https://www.hk24.de"^^xsd:anyURI ;
+    rdfs:comment "The Hamburg chamber: the DIHK table names 'HK' for § 34d/§ 34i and 'IHK' for § 34f/§ 34h — the same body (IHK Hamburg)."@en .
+
+lg:DE-Authority-IHK-HE
+    a lgo:Authority ;
+    rdfs:label "Zuständige Industrie- und Handelskammer (IHK)"@en ;
+    lgo:covers lg:DE-HE ;
+    lgo:variesByMunicipality true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:website "https://www.ihk.de"^^xsd:anyURI ;
+    rdfs:comment "The IHK competent for the seat in Hesse: for § 34d GewO every Land names the IHK as Erlaubnisbehörde (DIHK Länderzuständigkeiten); for § 34c, § 34f, § 34h and § 34i the competent authority differs by Land and is given on each licensed activity. Which IHK depends on the municipality of the business seat — find it via the IHK-Finder on ihk.de or the Vermittlerregister search."@en .
+
+lg:DE-Authority-IHK-MV
+    a lgo:Authority ;
+    rdfs:label "Zuständige Industrie- und Handelskammer (IHK)"@en ;
+    lgo:covers lg:DE-MV ;
+    lgo:variesByMunicipality true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:website "https://www.ihk.de"^^xsd:anyURI ;
+    rdfs:comment "The IHK competent for the seat in Mecklenburg-Vorpommern: for § 34d GewO every Land names the IHK as Erlaubnisbehörde (DIHK Länderzuständigkeiten); for § 34c, § 34f, § 34h and § 34i the competent authority differs by Land and is given on each licensed activity. Which IHK depends on the municipality of the business seat — find it via the IHK-Finder on ihk.de or the Vermittlerregister search."@en .
+
+lg:DE-Authority-IHK-NI
+    a lgo:Authority ;
+    rdfs:label "Zuständige Industrie- und Handelskammer (IHK)"@en ;
+    lgo:covers lg:DE-NI ;
+    lgo:variesByMunicipality true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:website "https://www.ihk.de"^^xsd:anyURI ;
+    rdfs:comment "The IHK competent for the seat in Lower Saxony: for § 34d GewO every Land names the IHK as Erlaubnisbehörde (DIHK Länderzuständigkeiten); for § 34c, § 34f, § 34h and § 34i the competent authority differs by Land and is given on each licensed activity. Which IHK depends on the municipality of the business seat — find it via the IHK-Finder on ihk.de or the Vermittlerregister search."@en .
+
+lg:DE-Authority-IHK-NW
+    a lgo:Authority ;
+    rdfs:label "Zuständige Industrie- und Handelskammer (IHK)"@en ;
+    lgo:covers lg:DE-NW ;
+    lgo:variesByMunicipality true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:website "https://www.ihk.de"^^xsd:anyURI ;
+    rdfs:comment "The IHK competent for the seat in North Rhine-Westphalia: for § 34d GewO every Land names the IHK as Erlaubnisbehörde (DIHK Länderzuständigkeiten); for § 34c, § 34f, § 34h and § 34i the competent authority differs by Land and is given on each licensed activity. Which IHK depends on the municipality of the business seat — find it via the IHK-Finder on ihk.de or the Vermittlerregister search."@en .
+
+lg:DE-Authority-IHK-RP
+    a lgo:Authority ;
+    rdfs:label "Zuständige Industrie- und Handelskammer (IHK)"@en ;
+    lgo:covers lg:DE-RP ;
+    lgo:variesByMunicipality true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:website "https://www.ihk.de"^^xsd:anyURI ;
+    rdfs:comment "The IHK competent for the seat in Rhineland-Palatinate: for § 34d GewO every Land names the IHK as Erlaubnisbehörde (DIHK Länderzuständigkeiten); for § 34c, § 34f, § 34h and § 34i the competent authority differs by Land and is given on each licensed activity. Which IHK depends on the municipality of the business seat — find it via the IHK-Finder on ihk.de or the Vermittlerregister search."@en .
+
+lg:DE-Authority-IHK-SL
+    a lgo:Authority ;
+    rdfs:label "Zuständige Industrie- und Handelskammer (IHK)"@en ;
+    lgo:covers lg:DE-SL ;
+    lgo:variesByMunicipality true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:website "https://www.ihk.de"^^xsd:anyURI ;
+    rdfs:comment "The IHK competent for the seat in Saarland: for § 34d GewO every Land names the IHK as Erlaubnisbehörde (DIHK Länderzuständigkeiten); for § 34c, § 34f, § 34h and § 34i the competent authority differs by Land and is given on each licensed activity. Which IHK depends on the municipality of the business seat — find it via the IHK-Finder on ihk.de or the Vermittlerregister search."@en .
+
+lg:DE-Authority-IHK-SN
+    a lgo:Authority ;
+    rdfs:label "Zuständige Industrie- und Handelskammer (IHK)"@en ;
+    lgo:covers lg:DE-SN ;
+    lgo:variesByMunicipality true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:website "https://www.ihk.de"^^xsd:anyURI ;
+    rdfs:comment "The IHK competent for the seat in Saxony: for § 34d GewO every Land names the IHK as Erlaubnisbehörde (DIHK Länderzuständigkeiten); for § 34c, § 34f, § 34h and § 34i the competent authority differs by Land and is given on each licensed activity. Which IHK depends on the municipality of the business seat — find it via the IHK-Finder on ihk.de or the Vermittlerregister search."@en .
+
+lg:DE-Authority-IHK-ST
+    a lgo:Authority ;
+    rdfs:label "Zuständige Industrie- und Handelskammer (IHK)"@en ;
+    lgo:covers lg:DE-ST ;
+    lgo:variesByMunicipality true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:website "https://www.ihk.de"^^xsd:anyURI ;
+    rdfs:comment "The IHK competent for the seat in Saxony-Anhalt: for § 34d GewO every Land names the IHK as Erlaubnisbehörde (DIHK Länderzuständigkeiten); for § 34c, § 34f, § 34h and § 34i the competent authority differs by Land and is given on each licensed activity. Which IHK depends on the municipality of the business seat — find it via the IHK-Finder on ihk.de or the Vermittlerregister search."@en .
+
+lg:DE-Authority-IHK-SH
+    a lgo:Authority ;
+    rdfs:label "Zuständige Industrie- und Handelskammer (IHK)"@en ;
+    lgo:covers lg:DE-SH ;
+    lgo:variesByMunicipality true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:website "https://www.ihk.de"^^xsd:anyURI ;
+    rdfs:comment "The IHK competent for the seat in Schleswig-Holstein: for § 34d GewO every Land names the IHK as Erlaubnisbehörde (DIHK Länderzuständigkeiten); for § 34c, § 34f, § 34h and § 34i the competent authority differs by Land and is given on each licensed activity. Which IHK depends on the municipality of the business seat — find it via the IHK-Finder on ihk.de or the Vermittlerregister search."@en .
+
+lg:DE-Authority-IHK-TH
+    a lgo:Authority ;
+    rdfs:label "Zuständige Industrie- und Handelskammer (IHK)"@en ;
+    lgo:covers lg:DE-TH ;
+    lgo:variesByMunicipality true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:website "https://www.ihk.de"^^xsd:anyURI ;
+    rdfs:comment "The IHK competent for the seat in Thuringia: for § 34d GewO every Land names the IHK as Erlaubnisbehörde (DIHK Länderzuständigkeiten); for § 34c, § 34f, § 34h and § 34i the competent authority differs by Land and is given on each licensed activity. Which IHK depends on the municipality of the business seat — find it via the IHK-Finder on ihk.de or the Vermittlerregister search."@en .
+
+lg:DE-Authority-Bezirksamt-Gewerbe-BE
+    a lgo:Authority ;
+    rdfs:label "Bezirksamt als Gewerbebehörde"@en ;
+    lgo:covers lg:DE-BE ;
+    lgo:variesByMunicipality true ;
+    lgo:website "https://service.berlin.de"^^xsd:anyURI ;
+    lgo:seat "Berlin"@en ;
+    rdfs:comment "Bezirksamt als Gewerbebehörde — For § 34f/§ 34h GewO and § 34c GewO the Erlaubnisbehörde in Berlin is the Bezirksamt acting as Gewerbebehörde (DIHK Länderzuständigkeiten); which of the 12 district offices depends on the seat district. Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-Ordnungsamt-BE
+    a lgo:Authority ;
+    rdfs:label "Ordnungsamt"@en ;
+    lgo:covers lg:DE-BE ;
+    lgo:variesByMunicipality true ;
+    lgo:website "https://service.berlin.de"^^xsd:anyURI ;
+    lgo:seat "Berlin"@en ;
+    rdfs:comment "For § 34i GewO (Immobiliardarlehensvermittlung) the Erlaubnisbehörde in Berlin is the Ordnungsamt (DIHK Länderzuständigkeiten); which district office depends on the seat district. Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-Gewerbeamt-BB
+    a lgo:Authority ;
+    rdfs:label "Gewerbeamt"@en ;
+    lgo:covers lg:DE-BB ;
+    lgo:variesByMunicipality true ;
+    rdfs:comment "For § 34f/§ 34h, § 34i and § 34c GewO the Erlaubnisbehörde in Brandenburg is the Gewerbeamt (DIHK Länderzuständigkeiten); which one depends on the seat municipality. Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-Ortspolizei-HB
+    a lgo:Authority ;
+    rdfs:label "Ortspolizeibehörde (Senator für Wirtschaft, Arbeit und Häfen / Magistrat Bremerhaven)"@en ;
+    lgo:covers lg:DE-HB ;
+    lgo:variesByMunicipality true ;
+    lgo:seat "Bremen"@en ;
+    rdfs:comment "Ortspolizeibehörde (Senator für Wirtschaft, Arbeit und Häfen / Magistrat Bremerhaven) — For § 34c GewO the Erlaubnisbehörde in Bremen is the Ortspolizeibehörde (DIHK Länderzuständigkeiten): in Bremen the Senator für Wirtschaft, Arbeit und Häfen, in Bremerhaven the Magistrat. Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-Bezirksamt-HH
+    a lgo:Authority ;
+    rdfs:label "Bezirksamt (Gewerbeamt)"@en ;
+    lgo:covers lg:DE-HH ;
+    lgo:variesByMunicipality true ;
+    lgo:website "https://www.hamburg.de"^^xsd:anyURI ;
+    lgo:seat "Hamburg"@en ;
+    rdfs:comment "Bezirksamt (Gewerbeamt) — For § 34c GewO the Erlaubnisbehörde in Hamburg is the Gewerbeamt of the competent Bezirksamt (DIHK Länderzuständigkeiten and Handelskammer Hamburg); which of the 7 districts depends on the seat. Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-Landkreise-kS-HE
+    a lgo:Authority ;
+    rdfs:label "Landkreise und kreisfreie Städte"@en ;
+    lgo:covers lg:DE-HE ;
+    lgo:variesByMunicipality true ;
+    rdfs:comment "Landkreise und kreisfreie Städte — For § 34i and § 34c GewO the Erlaubnisbehörde in Hesse is the Landkreis or kreisfreie Stadt of the seat (DIHK Länderzuständigkeiten). Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-Gewerbeamt-MV
+    a lgo:Authority ;
+    rdfs:label "Gewerbeamt"@en ;
+    lgo:covers lg:DE-MV ;
+    lgo:variesByMunicipality true ;
+    rdfs:comment "For § 34c GewO the Erlaubnisbehörde in Mecklenburg-Vorpommern is the Gewerbeamt (DIHK Länderzuständigkeiten); which one depends on the seat municipality. Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-Kreisordnungsbehoerde-NW
+    a lgo:Authority ;
+    rdfs:label "Kreisordnungsbehörde"@en ;
+    lgo:covers lg:DE-NW ;
+    lgo:variesByMunicipality true ;
+    rdfs:comment "For § 34c GewO the Erlaubnisbehörde in North Rhine-Westphalia is the Kreisordnungsbehörde; for some trades the ordnungsbehörde of the Große kreisangehörige Stadt applies instead (DIHK Länderzuständigkeiten). Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-Gewerbeamt-RP
+    a lgo:Authority ;
+    rdfs:label "Gewerbeamt"@en ;
+    lgo:covers lg:DE-RP ;
+    lgo:variesByMunicipality true ;
+    rdfs:comment "For § 34f/§ 34h, § 34i and § 34c GewO the Erlaubnisbehörde in Rhineland-Palatinate is the Gewerbeamt (DIHK Länderzuständigkeiten); which one depends on the seat municipality. Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-Landkreise-SL
+    a lgo:Authority ;
+    rdfs:label "Landkreise und kreisfreie Städte"@en ;
+    lgo:covers lg:DE-SL ;
+    lgo:variesByMunicipality true ;
+    rdfs:comment "Landkreise und kreisfreie Städte — For § 34f/§ 34h and § 34i GewO the Erlaubnisbehörde in Saarland is the Landkreis; for § 34c it is the Landkreise, the Regionalverband Saarbrücken, the Landeshauptstadt Saarbrücken and the kreisfreien Städte (DIHK Länderzuständigkeiten). Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-Landkreise-kS-SN
+    a lgo:Authority ;
+    rdfs:label "Landkreise und kreisfreie Städte"@en ;
+    lgo:covers lg:DE-SN ;
+    lgo:variesByMunicipality true ;
+    rdfs:comment "Landkreise und kreisfreie Städte — For § 34f/§ 34h and § 34i GewO the Erlaubnisbehörde in Saxony is the Landkreis or kreisfreie Stadt of the seat (DIHK Länderzuständigkeiten). Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-Kreisgewerbe-behoerde-SN
+    a lgo:Authority ;
+    rdfs:label "Kreisgewerbebehörde"@en ;
+    lgo:covers lg:DE-SN ;
+    lgo:variesByMunicipality true ;
+    rdfs:comment "For § 34c GewO the Erlaubnisbehörde in Saxony is the Kreisgewerbebehörde (DIHK Länderzuständigkeiten); which one depends on the seat district. Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-Landkreise-kS-ST
+    a lgo:Authority ;
+    rdfs:label "Landkreise und kreisfreie Städte"@en ;
+    lgo:covers lg:DE-ST ;
+    lgo:variesByMunicipality true ;
+    rdfs:comment "Landkreise und kreisfreie Städte — For § 34f/§ 34h and § 34i GewO the Erlaubnisbehörde in Saxony-Anhalt is the Landkreis or kreisfreie Stadt of the seat (DIHK Länderzuständigkeiten). Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-Gewerbeamt-ST
+    a lgo:Authority ;
+    rdfs:label "Gewerbeamt"@en ;
+    lgo:covers lg:DE-ST ;
+    lgo:variesByMunicipality true ;
+    rdfs:comment "For § 34c GewO the Erlaubnisbehörde in Saxony-Anhalt is the Gewerbeamt (DIHK Länderzuständigkeiten); which one depends on the seat municipality. Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-Gewerbeamt-TH
+    a lgo:Authority ;
+    rdfs:label "Gewerbeamt"@en ;
+    lgo:covers lg:DE-TH ;
+    lgo:variesByMunicipality true ;
+    rdfs:comment "For § 34f/§ 34h, § 34i and § 34c GewO the Erlaubnisbehörde in Thuringia is the Gewerbeamt (DIHK Länderzuständigkeiten); which one depends on the seat municipality. Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-BMWK
+    a lgo:Authority ;
+    rdfs:label "Bundesministerium für Wirtschaft und Klimaschutz (BMWK)"@en ;
+    lgo:covers lg:DE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://www.bmwk.de"^^xsd:anyURI ;
+    rdfs:comment "Bundesministerium für Wirtschaft und Klimaschutz (BMWK) — Rechtsaufsichtsbehörde for the Vermittlerregister under § 11a Abs. 1 IHKG (see the register imprint at vermittlerregister.info); Scharnhorststraße 34-37, 10115 Berlin. Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-DIHK
+    a lgo:Authority ;
+    rdfs:label "Deutsche Industrie- und Handelskammer (DIHK)"@en ;
+    lgo:covers lg:DE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://www.dihk.de"^^xsd:anyURI ;
+    rdfs:comment "Deutsche Industrie- und Handelskammer (DIHK) — Gemeinsame Registerstelle for the Vermittlerregister under § 11a Abs. 1 GewO: the IHKs are the register authorities, the DIHK runs the shared register system (Breite Straße 29, 10178 Berlin). Not an Erlaubnisbehörde itself. Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-BaFin
+    a lgo:Authority ;
+    rdfs:label "Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin)"@en ;
+    lgo:covers lg:DE ;
+    lgo:seat "Bonn"@en ;
+    lgo:website "https://www.bafin.de"^^xsd:anyURI ;
+    rdfs:comment "Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) — Federal supervisor of credit institutions, payment institutions and investment firms (Graurheindorfer Straße 108, 53117 Bonn). Not the Erlaubnisbehörde for the § 34a-§ 34i GewO intermediation trades — those name their own authority per Land. Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-Statistisches-Bundesamt
+    a lgo:Authority ;
+    rdfs:label "Statistisches Bundesamt (Destatis)"@en ;
+    lgo:covers lg:DE ;
+    lgo:seat "Wiesbaden"@en ;
+    lgo:website "https://www.destatis.de"^^xsd:anyURI ;
+    rdfs:comment "Statistisches Bundesamt (Destatis) — Registerbehörde for the Bewacherregister under § 11b Abs. 1 GewO. Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Authority-34a-zustaendig
+    a lgo:Authority ;
+    rdfs:label "Zuständige Behörde für das Bewachungsgewerbe (§ 34a GewO)"@en ;
+    lgo:covers lg:DE ;
+    lgo:variesByMunicipality true ;
+    rdfs:comment "Zuständige Behörde für das Bewachungsgewerbe (§ 34a GewO) — § 34a Abs. 1 GewO names only \"die zuständige Behörde\": Land law assigns it — in practice the Gewerbeaufsichts- or Ordnungsbehörde of the district of the seat (BewachV § 1); e.g. in Hesse the Gewerbeaufsichtsbehörde of the Kreis or Kommune (IHK Frankfurt am Main). Ask for the municipality. Verified against the DIHK Länderzuständigkeiten tables (dihk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Register-Rechtsanwaltsregister
+    a lgo:Register ;
+    rdfs:label "Rechtsanwaltsregister (official register of lawyers)"@en ;
+    lgo:keptBy lg:DE-Chamber-BRAK ;
+    lgo:covers lg:DE ;
+    lgo:website "https://www.brak.de/service/bundesweites-amtliches-anwaltsverzeichnis/"^^xsd:anyURI ;
+    rdfs:comment "Rechtsanwaltsregister (official register of lawyers) — The official register of Rechtsanwältinnen and Rechtsanwälte, kept by the Bundesrechtsanwaltskammer; publicly searchable as the bundesweites amtliches Anwaltsverzeichnis. Verified against the keeping body's official site on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Register-Vermittlerregister
+    a lgo:Register ;
+    rdfs:label "Vermittlerregister"@en ;
+    lgo:keptBy lg:DE-Authority-DIHK ;
+    lgo:covers lg:DE ;
+    lgo:website "https://www.vermittlerregister.info"^^xsd:anyURI ;
+    rdfs:comment "Vermittlerregister — Public register of insurance, financial-asset, fee-based financial-asset and real-estate-loan intermediaries under § 11a GewO: each IHK is a register authority, the DIHK the gemeinsame Registerstelle; Rechtsaufsicht by the BMWK. Entries are free to view; commercial use of the data is prohibited. Verified against the keeping body's official site on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Register-Bewacherregister
+    a lgo:Register ;
+    rdfs:label "Bewacherregister"@en ;
+    lgo:keptBy lg:DE-Authority-Statistisches-Bundesamt ;
+    lgo:covers lg:DE ;
+    rdfs:comment "Bewacherregister — Register of security businesses under § 11b GewO, kept at the Statistisches Bundesamt to support the authorities supervising § 34a GewO. Verified against the keeping body's official site on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Register-WPK-Berufsregister
+    a lgo:Register ;
+    rdfs:label "Wirtschaftsprüferkammer Berufsregister"@en ;
+    lgo:keptBy lg:DE-Chamber-WPK ;
+    lgo:covers lg:DE ;
+    lgo:website "https://www.wpk.de"^^xsd:anyURI ;
+    rdfs:comment "Wirtschaftsprüferkammer Berufsregister — The register of Wirtschaftsprüfer and vereidigte Buchprüfer kept by the Wirtschaftsprüferkammer, searchable on wpk.de. Verified against the keeping body's official site on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-BRAK
+    a lgo:Chamber ;
+    rdfs:label "Bundesrechtsanwaltskammer (BRAK)"@en ;
+    lgo:covers lg:DE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://www.brak.de"^^xsd:anyURI ;
+    lgo:codeOfConduct lg:ref-de-bora ;
+    lgo:codeOfConduct lg:ref-de-fao ;
+    lgo:codeOfConduct lg:ref-de-brak-berufsrecht ;
+    lgo:codeOfConduct lg:ref-de-brak-informationspflichten ;
+    rdfs:comment "Bundesrechtsanwaltskammer (BRAK) — Federal Dachorganisation of the 28 Rechtsanwaltskammern (BRAO § 175); KdöR per BRAO § 62. The Impressum names the member Rechtsanwaltskammer, not the BRAK. Verified against brak.de on 2026-11-28."@en ;
+    lgo:umbrellaBody true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-BNotK
+    a lgo:Chamber ;
+    rdfs:label "Bundesnotarkammer (BNotK)"@en ;
+    lgo:covers lg:DE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://www.bnotk.de"^^xsd:anyURI ;
+    rdfs:comment "Bundesnotarkammer (BNotK) — Federal Dachorganisation of the 21 regional Notarkammern (BNotO § 76); KdöR per BNotO § 77. The Impressum names the member Notarkammer, not the BNotK. Verified against bnotk.de on 2026-11-28."@en ;
+    lgo:umbrellaBody true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-BStBK
+    a lgo:Chamber ;
+    rdfs:label "Bundessteuerberaterkammer (BStBK)"@en ;
+    lgo:covers lg:DE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://www.bstbk.de"^^xsd:anyURI ;
+    lgo:codeOfConduct lg:ref-de-bostb ;
+    rdfs:comment "Bundessteuerberaterkammer (BStBK) — Bundeskammer formed by the 21 Steuerberaterkammern (StBerG § 85); issues the Berufsordnung für Steuerberater (BOStB) as Satzung (StBerG § 85a). The Impressum names the member Steuerberaterkammer, not the BStBK. Verified against bstbk.de on 2026-11-28."@en ;
+    lgo:umbrellaBody true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-BAeK
+    a lgo:Chamber ;
+    rdfs:label "Bundesärztekammer (BÄK)"@en ;
+    lgo:covers lg:DE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://www.bundesaerztekammer.de"^^xsd:anyURI ;
+    lgo:codeOfConduct lg:ref-de-baeck-muster-bo ;
+    rdfs:comment "Bundesärztekammer (BÄK) — Arbeitsgemeinschaft of the 17 Landesärztekammern; publishes the (Muster-)Berufsordnung. The Impressum names the member Landeskammer, not the BÄK. Verified against bundesaerztekammer.de on 2026-11-28."@en ;
+    lgo:umbrellaBody true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-BZAEK
+    a lgo:Chamber ;
+    rdfs:label "Bundeszahnärztekammer (BZÄK)"@en ;
+    lgo:covers lg:DE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://www.bzaek.de"^^xsd:anyURI ;
+    lgo:codeOfConduct lg:ref-de-bzaek-muster-berufsordnung ;
+    rdfs:comment "Bundeszahnärztekammer (BZÄK) — Arbeitsgemeinschaft der Deutschen Zahnärztekammern e.V. of the 17 Landes-Zahnärztekammern; publishes the Musterberufsordnung. The Impressum names the member Kammer, not the BZÄK. Verified against bzaek.de on 2026-11-28."@en ;
+    lgo:umbrellaBody true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-BTK
+    a lgo:Chamber ;
+    rdfs:label "Bundestierärztekammer (BTK)"@en ;
+    lgo:covers lg:DE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://www.bundestieraerztekammer.de"^^xsd:anyURI ;
+    lgo:codeOfConduct lg:ref-de-btk-musterordnungen ;
+    rdfs:comment "Bundestierärztekammer (BTK) — Dachorganisation of the 17 Landes-/Tierärztekammern; publishes Musterordnungen. The Impressum names the member Kammer, not the BTK. Verified against bundestieraerztekammer.de on 2026-11-28."@en ;
+    lgo:umbrellaBody true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-BAK-Pharm
+    a lgo:Chamber ;
+    rdfs:label "Bundesapothekerkammer (BAK)"@en ;
+    lgo:covers lg:DE ;
+    lgo:website "https://www.abda.de/ueber-uns/bak/"^^xsd:anyURI ;
+    rdfs:comment "Bundesapothekerkammer (BAK) — Berufspolitische Dachorganisation of the 17 Landesapothekerkammern (membership mandatory for approbierte Apotheker); shares the ABDA business office in Berlin. Verified against abda.de on 2026-11-28."@en ;
+    lgo:umbrellaBody true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-BPtK
+    a lgo:Chamber ;
+    rdfs:label "Bundespsychotherapeutenkammer (BPtK)"@en ;
+    lgo:covers lg:DE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://www.bptk.de"^^xsd:anyURI ;
+    rdfs:comment "Bundespsychotherapeutenkammer (BPtK) — Arbeitsgemeinschaft e.V. of the 12 Landespsychotherapeutenkammern — not a KdöR. The Impressum names the member Landeskammer, not the BPtK. Verified against bptk.de on 2026-11-28."@en ;
+    lgo:umbrellaBody true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-BAK-Arch
+    a lgo:Chamber ;
+    rdfs:label "Bundesarchitektenkammer e.V. (BAK)"@en ;
+    lgo:covers lg:DE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://bak.de"^^xsd:anyURI ;
+    rdfs:comment "Bundesarchitektenkammer e.V. (BAK) — Bundesgemeinschaft der Architektenkammern, Körperschaften des öffentlichen Rechts e.V.; Dachverband of the 16 Architektenkammern der Länder (Askanischer Platz 4, 10963 Berlin). Title protection and chamber membership are Land law (Architektengesetze/BauKaG); the Impressum names the Landeskammer. Verified against bak.de on 2026-11-28."@en ;
+    lgo:umbrellaBody true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-BIngK
+    a lgo:Chamber ;
+    rdfs:label "Bundesingenieurkammer e.V. (BIngK)"@en ;
+    lgo:covers lg:DE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://bingk.de"^^xsd:anyURI ;
+    rdfs:comment "Bundesingenieurkammer e.V. (BIngK) — Dachverband of the 16 Länderingenieurkammern (Joachimsthaler Straße 12, 10719 Berlin). Title protection and chamber membership are Land law (Ingenieurgesetze); the Impressum names the Landeskammer. Verified against bingk.de on 2026-11-28."@en ;
+    lgo:umbrellaBody true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-WPK
+    a lgo:Chamber ;
+    rdfs:label "Wirtschaftsprüferkammer (WPK)"@en ;
+    lgo:covers lg:DE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://www.wpk.de"^^xsd:anyURI ;
+    lgo:codeOfConduct lg:ref-de-wpo-berufssatzung ;
+    rdfs:comment "Wirtschaftsprüferkammer (WPK) — Single federal KdöR for Wirtschaftsprüfer and vereidigte Buchprüfer (WPO § 4); members include vBP (WPO § 128 Abs. 3). Keeps the Berufsregister. Rauchstraße 26, 10787 Berlin. Verified against wpk.de on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-PAK
+    a lgo:Chamber ;
+    rdfs:label "Patentanwaltskammer"@en ;
+    lgo:covers lg:DE ;
+    lgo:seat "München"@en ;
+    lgo:website "https://www.patentanwalt.de"^^xsd:anyURI ;
+    lgo:codeOfConduct lg:ref-de-papop ;
+    rdfs:comment "Patentanwaltskammer — Single federal KdöR (PAO § 53, § 57; Tal 29, 80331 München; dpak@patentanwalt.de) under the Staatsaufsicht of the DPMA president (PAO § 57 Abs. 2). Verified against patentanwalt.de on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-BGH
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer beim Bundesgerichtshof"@en ;
+    lgo:covers lg:DE ;
+    lgo:seat "Karlsruhe"@en ;
+    lgo:website "https://www.rak-bgh.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer beim Bundesgerichtshof — Kammer for Rechtsanwälte admitted for representation before the Bundesgerichtshof (BRAO); federal, not tied to a Land. Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Bamberg
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer Bamberg"@en ;
+    lgo:covers lg:DE-District-OLG-Bamberg ;
+    lgo:seat "Bamberg"@en ;
+    lgo:website "https://www.rakba.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer Bamberg — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Berlin
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer Berlin"@en ;
+    lgo:covers lg:DE-BE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://www.rak-berlin.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer Berlin — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Brandenburg
+    a lgo:Chamber ;
+    rdfs:label "Brandenburgische Rechtsanwaltskammer"@en ;
+    lgo:covers lg:DE-BB ;
+    lgo:seat "Brandenburg an der Havel"@en ;
+    lgo:website "https://www.rak-brb.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Brandenburgische Rechtsanwaltskammer — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Braunschweig
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer für den Oberlandesgerichtsbezirk Braunschweig"@en ;
+    lgo:covers lg:DE-District-OLG-Braunschweig ;
+    lgo:seat "Braunschweig"@en ;
+    lgo:website "https://www.rak-braunschweig.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer für den Oberlandesgerichtsbezirk Braunschweig — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Bremen
+    a lgo:Chamber ;
+    rdfs:label "Hanseatische Rechtsanwaltskammer Bremen"@en ;
+    lgo:covers lg:DE-HB ;
+    lgo:seat "Bremen"@en ;
+    lgo:website "https://www.rak-bremen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Hanseatische Rechtsanwaltskammer Bremen — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Celle
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer für den Oberlandesgerichtsbezirk Celle"@en ;
+    lgo:covers lg:DE-District-OLG-Celle ;
+    lgo:seat "Celle"@en ;
+    lgo:website "https://www.rakcelle.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer für den Oberlandesgerichtsbezirk Celle — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Duesseldorf
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer Düsseldorf"@en ;
+    lgo:covers lg:DE-District-OLG-Duesseldorf ;
+    lgo:seat "Düsseldorf"@en ;
+    lgo:website "https://www.rak-dus.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer Düsseldorf — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Frankfurt
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer Frankfurt"@en ;
+    lgo:covers lg:DE-District-OLG-Frankfurt ;
+    lgo:seat "Frankfurt am Main"@en ;
+    lgo:website "https://www.rak-ffm.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer Frankfurt — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Freiburg
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer Freiburg"@en ;
+    lgo:covers lg:DE-District-RAK-Freiburg ;
+    lgo:seat "Freiburg im Breisgau"@en ;
+    lgo:website "https://www.rak-freiburg.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer Freiburg — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Hamburg
+    a lgo:Chamber ;
+    rdfs:label "Hanseatische Rechtsanwaltskammer Hamburg"@en ;
+    lgo:covers lg:DE-HH ;
+    lgo:seat "Hamburg"@en ;
+    lgo:website "https://www.rak-hamburg.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Hanseatische Rechtsanwaltskammer Hamburg — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Hamm
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer für den Oberlandesgerichtsbezirk Hamm"@en ;
+    lgo:covers lg:DE-District-OLG-Hamm ;
+    lgo:seat "Hamm"@en ;
+    lgo:website "https://www.rak-hamm.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer für den Oberlandesgerichtsbezirk Hamm — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Karlsruhe
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer Karlsruhe"@en ;
+    lgo:covers lg:DE-District-RAK-Karlsruhe ;
+    lgo:seat "Karlsruhe"@en ;
+    lgo:website "https://www.rak-karlsruhe.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer Karlsruhe — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Kassel
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer Kassel"@en ;
+    lgo:covers lg:DE-District-Kammerbezirk-RAK-Kassel ;
+    lgo:seat "Kassel"@en ;
+    lgo:website "https://www.rechtsanwaltskammer-kassel.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer Kassel — Kammerbezirk covers northern Hesse; the BRAK graphic approximates the boundary — verify on the chamber's site. Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Koblenz
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer Koblenz"@en ;
+    lgo:covers lg:DE-District-OLG-Koblenz ;
+    lgo:seat "Koblenz"@en ;
+    lgo:website "https://www.rakko.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer Koblenz — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Koeln
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer Köln"@en ;
+    lgo:covers lg:DE-District-OLG-Koeln ;
+    lgo:seat "Cologne"@en ;
+    lgo:website "https://www.rak-koeln.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer Köln — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-MV
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer Mecklenburg-Vorpommern"@en ;
+    lgo:covers lg:DE-MV ;
+    lgo:seat "Schwerin"@en ;
+    lgo:website "https://www.rak-mv.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer Mecklenburg-Vorpommern — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Muenchen
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer für den Oberlandesgerichtsbezirk München"@en ;
+    lgo:covers lg:DE-District-OLG-Muenchen ;
+    lgo:seat "Munich"@en ;
+    lgo:website "https://www.rak-muenchen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer für den Oberlandesgerichtsbezirk München — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Nuernberg
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer Nürnberg"@en ;
+    lgo:covers lg:DE-District-OLG-Nuernberg ;
+    lgo:seat "Nuremberg"@en ;
+    lgo:website "https://www.rak-nbg.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer Nürnberg — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Oldenburg
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer für den Oberlandesgerichtsbezirk Oldenburg"@en ;
+    lgo:covers lg:DE-District-OLG-Oldenburg ;
+    lgo:seat "Oldenburg"@en ;
+    lgo:website "https://www.rak-oldenburg.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer für den Oberlandesgerichtsbezirk Oldenburg — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Saarland
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer des Saarlandes"@en ;
+    lgo:covers lg:DE-SL ;
+    lgo:seat "Saarbrücken"@en ;
+    lgo:website "https://www.rak-saar.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer des Saarlandes — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Sachsen
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer Sachsen"@en ;
+    lgo:covers lg:DE-SN ;
+    lgo:seat "Dresden"@en ;
+    lgo:website "https://www.rak-sachsen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer Sachsen — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Sachsen-Anhalt
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer des Landes Sachsen-Anhalt"@en ;
+    lgo:covers lg:DE-ST ;
+    lgo:seat "Magdeburg"@en ;
+    lgo:website "https://www.rak-sachsen-anhalt.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer des Landes Sachsen-Anhalt — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-SH
+    a lgo:Chamber ;
+    rdfs:label "Schleswig-Holsteinische Rechtsanwaltskammer"@en ;
+    lgo:covers lg:DE-SH ;
+    lgo:seat "Schleswig"@en ;
+    lgo:website "https://www.rak-sh.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Schleswig-Holsteinische Rechtsanwaltskammer — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Stuttgart
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer Stuttgart"@en ;
+    lgo:covers lg:DE-District-RAK-Stuttgart ;
+    lgo:seat "Stuttgart"@en ;
+    lgo:website "https://rak-stuttgart.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer Stuttgart — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Thueringen
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer Thüringen"@en ;
+    lgo:covers lg:DE-TH ;
+    lgo:seat "Erfurt"@en ;
+    lgo:website "https://www.rak-thueringen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer Thüringen — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Tuebingen
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer Tübingen"@en ;
+    lgo:covers lg:DE-District-RAK-Tuebingen ;
+    lgo:seat "Tübingen"@en ;
+    lgo:website "https://www.raktuebingen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Rechtsanwaltskammer Tübingen — Regional Rechtsanwaltskammer; one Rechtsanwaltskammer per OLG district under BRAO § 60 Abs. 1; Land law may split a district further (Baden-Württemberg has four chambers for two OLG districts, Hesse splits the Frankfurt OLG district between the Frankfurt and Kassel chambers). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-RAK-Zweibrucken
+    a lgo:Chamber ;
+    rdfs:label "Pfälzische Rechtsanwaltskammer Zweibrücken"@en ;
+    lgo:covers lg:DE-District-OLG-Zweibrucken ;
+    lgo:seat "Zweibrücken"@en ;
+    lgo:website "https://www.rak-zw.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BRAK ;
+    rdfs:comment "Pfälzische Rechtsanwaltskammer Zweibrücken — Kammerbezirk is the Palatinate in Rhineland-Palatinate (OLG Zweibrücken). Verified against the BRAK chamber directory (brak.de/die-brak/rechtsanwaltskammern/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-Berlin
+    a lgo:Chamber ;
+    rdfs:label "Notarkammer Berlin"@en ;
+    lgo:covers lg:DE-BE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "http://www.notarkammer-berlin.de/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Notarkammer Berlin — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-Brandenburg
+    a lgo:Chamber ;
+    rdfs:label "Notarkammer Brandenburg"@en ;
+    lgo:covers lg:DE-BB ;
+    lgo:seat "Potsdam"@en ;
+    lgo:website "http://www.notarkammer-brandenburg.de/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Notarkammer Brandenburg — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-BW
+    a lgo:Chamber ;
+    rdfs:label "Notarkammer Baden-Württemberg"@en ;
+    lgo:covers lg:DE-BW ;
+    lgo:seat "Stuttgart"@en ;
+    lgo:website "https://www.notarkammer-bw.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Notarkammer Baden-Württemberg — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-Bayern
+    a lgo:Chamber ;
+    rdfs:label "Landesnotarkammer Bayern"@en ;
+    lgo:covers lg:DE-District-NK-Bezirk-Bayern ;
+    lgo:seat "Munich"@en ;
+    lgo:website "https://www.notare.bayern.de/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Landesnotarkammer Bayern — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-Pfalz
+    a lgo:Chamber ;
+    rdfs:label "Notarkammer Pfalz"@en ;
+    lgo:covers lg:DE-District-NK-Bezirk-Pfalz ;
+    lgo:seat "Zweibrücken"@en ;
+    lgo:website "http://www.notarkammer-pfalz.de/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Notarkammer Pfalz — Kammerbezirk is the Palatinate in Rhineland-Palatinate. Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-Saarland
+    a lgo:Chamber ;
+    rdfs:label "Saarländische Notarkammer"@en ;
+    lgo:covers lg:DE-SL ;
+    lgo:seat "Homburg"@en ;
+    lgo:website "https://www.notare-saarland.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Saarländische Notarkammer — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-Kassel
+    a lgo:Chamber ;
+    rdfs:label "Notarkammer Kassel"@en ;
+    lgo:covers lg:DE-District-NK-Bezirk-Kassel ;
+    lgo:seat "Kassel"@en ;
+    lgo:website "http://www.notarkammer-kassel.de/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Notarkammer Kassel — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-Westfalen
+    a lgo:Chamber ;
+    rdfs:label "Westfälische Notarkammer"@en ;
+    lgo:covers lg:DE-District-NK-Bezirk-Westfalen ;
+    lgo:seat "Hamm"@en ;
+    lgo:website "https://www.westfaelische-notarkammer.de/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Westfälische Notarkammer — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-Hamburg
+    a lgo:Chamber ;
+    rdfs:label "Hamburgische Notarkammer"@en ;
+    lgo:covers lg:DE-HH ;
+    lgo:seat "Hamburg"@en ;
+    lgo:website "https://www.hamburgische-notarkammer.de/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Hamburgische Notarkammer — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-Sachsen-Anhalt
+    a lgo:Chamber ;
+    rdfs:label "Notarkammer Sachsen-Anhalt"@en ;
+    lgo:covers lg:DE-ST ;
+    lgo:seat "Magdeburg"@en ;
+    lgo:website "http://www.notarkammer-sachsen-anhalt.de/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Notarkammer Sachsen-Anhalt — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-Sachsen
+    a lgo:Chamber ;
+    rdfs:label "Notarkammer Sachsen"@en ;
+    lgo:covers lg:DE-SN ;
+    lgo:seat "Dresden"@en ;
+    lgo:website "http://www.notarkammer-sachsen.de/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Notarkammer Sachsen — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-Koblenz
+    a lgo:Chamber ;
+    rdfs:label "Notarkammer Koblenz"@en ;
+    lgo:covers lg:DE-District-NK-Bezirk-Koblenz ;
+    lgo:seat "Koblenz"@en ;
+    lgo:website "http://www.notarkammer-koblenz.de/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Notarkammer Koblenz — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-Thueringen
+    a lgo:Chamber ;
+    rdfs:label "Notarkammer Thüringen"@en ;
+    lgo:covers lg:DE-TH ;
+    lgo:seat "Erfurt"@en ;
+    lgo:website "http://www.notarkammer-thueringen.de/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Notarkammer Thüringen — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-Celle
+    a lgo:Chamber ;
+    rdfs:label "Notarkammer Celle"@en ;
+    lgo:covers lg:DE-District-NK-Bezirk-Celle ;
+    lgo:seat "Celle"@en ;
+    lgo:website "http://www.celle-notarkammer.de/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Notarkammer Celle — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-SH
+    a lgo:Chamber ;
+    rdfs:label "Schleswig-Holsteinische Notarkammer"@en ;
+    lgo:covers lg:DE-SH ;
+    lgo:seat "Schleswig"@en ;
+    lgo:website "https://www.notk-sh.de/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Schleswig-Holsteinische Notarkammer — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-MV
+    a lgo:Chamber ;
+    rdfs:label "Notarkammer Mecklenburg-Vorpommern"@en ;
+    lgo:covers lg:DE-MV ;
+    lgo:seat "Schwerin"@en ;
+    lgo:website "https://www.notarkammer-mv.de/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Notarkammer Mecklenburg-Vorpommern — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-Bremen
+    a lgo:Chamber ;
+    rdfs:label "Notarkammer Bremen"@en ;
+    lgo:covers lg:DE-HB ;
+    lgo:seat "Bremen"@en ;
+    lgo:website "https://www.bremer-notarkammer.de/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Notarkammer Bremen — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-Frankfurt
+    a lgo:Chamber ;
+    rdfs:label "Notarkammer Frankfurt am Main"@en ;
+    lgo:covers lg:DE-District-NK-Bezirk-Frankfurt ;
+    lgo:seat "Frankfurt am Main"@en ;
+    lgo:website "https://www.notarkammer-ffm.de/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Notarkammer Frankfurt am Main — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-Rheinische
+    a lgo:Chamber ;
+    rdfs:label "Rheinische Notarkammer"@en ;
+    lgo:covers lg:DE-District-NK-Bezirk-Rheinland ;
+    lgo:seat "Cologne"@en ;
+    lgo:website "http://www.rhnotk.de/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Rheinische Notarkammer — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-Braunschweig
+    a lgo:Chamber ;
+    rdfs:label "Notarkammer Braunschweig"@en ;
+    lgo:covers lg:DE-District-NK-Bezirk-Braunschweig ;
+    lgo:seat "Braunschweig"@en ;
+    lgo:website "https://notk-bs.de/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Notarkammer Braunschweig — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-NK-Oldenburg
+    a lgo:Chamber ;
+    rdfs:label "Notarkammer Oldenburg"@en ;
+    lgo:covers lg:DE-District-NK-Bezirk-Oldenburg ;
+    lgo:seat "Oldenburg"@en ;
+    lgo:website "https://www.notk-oldenburg.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BNotK ;
+    rdfs:comment "Notarkammer Oldenburg — Regional Notarkammer; Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions). Verified against the BNotK member directory (bnotk.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAEK-BW
+    a lgo:Chamber ;
+    rdfs:label "Landesärztekammer Baden-Württemberg"@en ;
+    lgo:covers lg:DE-BW ;
+    lgo:seat "Stuttgart"@en ;
+    lgo:website "https://www.laek-bw.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAeK ;
+    rdfs:comment "Landesärztekammer Baden-Württemberg — Landeskammer der Physicians; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BÄK Landesärztekammern overview (bundesaerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAEK-BY
+    a lgo:Chamber ;
+    rdfs:label "Bayerische Landesärztekammer"@en ;
+    lgo:covers lg:DE-BY ;
+    lgo:seat "Munich"@en ;
+    lgo:website "https://www.blaek.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAeK ;
+    rdfs:comment "Bayerische Landesärztekammer — Landeskammer der Physicians; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BÄK Landesärztekammern overview (bundesaerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAEK-BE
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer Berlin"@en ;
+    lgo:covers lg:DE-BE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://www.aekb.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAeK ;
+    rdfs:comment "Ärztekammer Berlin — Landeskammer der Physicians; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BÄK Landesärztekammern overview (bundesaerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAEK-BB
+    a lgo:Chamber ;
+    rdfs:label "Landesärztekammer Brandenburg"@en ;
+    lgo:covers lg:DE-BB ;
+    lgo:seat "Cottbus"@en ;
+    lgo:website "https://www.laekb.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAeK ;
+    rdfs:comment "Landesärztekammer Brandenburg — Landeskammer der Physicians; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BÄK Landesärztekammern overview (bundesaerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAEK-HB
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer Bremen"@en ;
+    lgo:covers lg:DE-HB ;
+    lgo:seat "Bremen"@en ;
+    lgo:website "https://www.aekhb.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAeK ;
+    rdfs:comment "Ärztekammer Bremen — Landeskammer der Physicians; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BÄK Landesärztekammern overview (bundesaerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAEK-HH
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer Hamburg"@en ;
+    lgo:covers lg:DE-HH ;
+    lgo:seat "Hamburg"@en ;
+    lgo:website "https://www.aekhh.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAeK ;
+    rdfs:comment "Ärztekammer Hamburg — Landeskammer der Physicians; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BÄK Landesärztekammern overview (bundesaerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAEK-HE
+    a lgo:Chamber ;
+    rdfs:label "Landesärztekammer Hessen"@en ;
+    lgo:covers lg:DE-HE ;
+    lgo:seat "Frankfurt am Main"@en ;
+    lgo:website "https://www.laekh.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAeK ;
+    rdfs:comment "Landesärztekammer Hessen — Landeskammer der Physicians; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BÄK Landesärztekammern overview (bundesaerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAEK-MV
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer Mecklenburg-Vorpommern"@en ;
+    lgo:covers lg:DE-MV ;
+    lgo:seat "Rostock"@en ;
+    lgo:website "https://www.aek-mv.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAeK ;
+    rdfs:comment "Ärztekammer Mecklenburg-Vorpommern — Landeskammer der Physicians; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BÄK Landesärztekammern overview (bundesaerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAEK-NI
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer Niedersachsen"@en ;
+    lgo:covers lg:DE-NI ;
+    lgo:seat "Hannover"@en ;
+    lgo:website "https://www.aekn.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAeK ;
+    rdfs:comment "Ärztekammer Niedersachsen — Landeskammer der Physicians; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BÄK Landesärztekammern overview (bundesaerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAEK-NRW
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer Nordrhein"@en ;
+    lgo:covers lg:DE-District-NRW-Nordrhein ;
+    lgo:seat "Düsseldorf"@en ;
+    lgo:website "https://www.aekno.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAeK ;
+    rdfs:comment "Ärztekammer Nordrhein — Landeskammer der Physicians; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BÄK Landesärztekammern overview (bundesaerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAEK-RP
+    a lgo:Chamber ;
+    rdfs:label "Landesärztekammer Rheinland-Pfalz"@en ;
+    lgo:covers lg:DE-RP ;
+    lgo:seat "Mainz"@en ;
+    lgo:website "https://www.laek-rlp.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAeK ;
+    rdfs:comment "Landesärztekammer Rheinland-Pfalz — Landeskammer der Physicians; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BÄK Landesärztekammern overview (bundesaerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAEK-SL
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer des Saarlandes"@en ;
+    lgo:covers lg:DE-SL ;
+    lgo:seat "Saarbrücken"@en ;
+    lgo:website "https://www.aeksaar.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAeK ;
+    rdfs:comment "Ärztekammer des Saarlandes — Landeskammer der Physicians; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BÄK Landesärztekammern overview (bundesaerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAEK-SN
+    a lgo:Chamber ;
+    rdfs:label "Sächsische Landesärztekammer"@en ;
+    lgo:covers lg:DE-SN ;
+    lgo:seat "Dresden"@en ;
+    lgo:website "https://www.slaek.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAeK ;
+    rdfs:comment "Sächsische Landesärztekammer — Landeskammer der Physicians; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BÄK Landesärztekammern overview (bundesaerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAEK-ST
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer Sachsen-Anhalt"@en ;
+    lgo:covers lg:DE-ST ;
+    lgo:seat "Magdeburg"@en ;
+    lgo:website "https://www.aeksa.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAeK ;
+    rdfs:comment "Ärztekammer Sachsen-Anhalt — Landeskammer der Physicians; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BÄK Landesärztekammern overview (bundesaerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAEK-SH
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer Schleswig-Holstein"@en ;
+    lgo:covers lg:DE-SH ;
+    lgo:seat "Bad Segeberg"@en ;
+    lgo:website "https://www.aeksh.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAeK ;
+    rdfs:comment "Ärztekammer Schleswig-Holstein — Landeskammer der Physicians; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BÄK Landesärztekammern overview (bundesaerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAEK-TH
+    a lgo:Chamber ;
+    rdfs:label "Landesärztekammer Thüringen"@en ;
+    lgo:covers lg:DE-TH ;
+    lgo:seat "Jena"@en ;
+    lgo:website "https://www.laek-thueringen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAeK ;
+    rdfs:comment "Landesärztekammer Thüringen — Landeskammer der Physicians; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BÄK Landesärztekammern overview (bundesaerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAEK-WL
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer Westfalen-Lippe"@en ;
+    lgo:covers lg:DE-District-Westfalen-Lippe ;
+    lgo:seat "Münster"@en ;
+    lgo:website "https://www.aekwl.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAeK ;
+    rdfs:comment "Ärztekammer Westfalen-Lippe — Landeskammer der Physicians; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BÄK Landesärztekammern overview (bundesaerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LZK-BW
+    a lgo:Chamber ;
+    rdfs:label "Landeszahnärztekammer Baden-Württemberg"@en ;
+    lgo:covers lg:DE-BW ;
+    lgo:seat "Stuttgart"@en ;
+    lgo:website "https://www.lzk-bw.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BZAEK ;
+    rdfs:comment "Landeszahnärztekammer Baden-Württemberg — Landes-Zahnärztekammer; the BZÄK lists it among the 17 'Zahnärztekammern der Länder'. Verified against the BZÄK Landeszahnärztekammern directory (bzaek.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LZK-BY
+    a lgo:Chamber ;
+    rdfs:label "Bayerische Landeszahnärztekammer"@en ;
+    lgo:covers lg:DE-BY ;
+    lgo:seat "Munich"@en ;
+    lgo:website "https://www.blzk.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BZAEK ;
+    rdfs:comment "Bayerische Landeszahnärztekammer — Landes-Zahnärztekammer; the BZÄK lists it among the 17 'Zahnärztekammern der Länder'. Verified against the BZÄK Landeszahnärztekammern directory (bzaek.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LZK-BE
+    a lgo:Chamber ;
+    rdfs:label "Zahnärztekammer Berlin"@en ;
+    lgo:covers lg:DE-BE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://www.zaek-berlin.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BZAEK ;
+    rdfs:comment "Zahnärztekammer Berlin — Landes-Zahnärztekammer; the BZÄK lists it among the 17 'Zahnärztekammern der Länder'. Verified against the BZÄK Landeszahnärztekammern directory (bzaek.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LZK-BB
+    a lgo:Chamber ;
+    rdfs:label "Landeszahnärztekammer Brandenburg"@en ;
+    lgo:covers lg:DE-BB ;
+    lgo:seat "Cottbus"@en ;
+    lgo:website "https://www.lzkb.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BZAEK ;
+    rdfs:comment "Landeszahnärztekammer Brandenburg — Landes-Zahnärztekammer; the BZÄK lists it among the 17 'Zahnärztekammern der Länder'. Verified against the BZÄK Landeszahnärztekammern directory (bzaek.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LZK-HB
+    a lgo:Chamber ;
+    rdfs:label "Zahnärztekammer Bremen"@en ;
+    lgo:covers lg:DE-HB ;
+    lgo:seat "Bremen"@en ;
+    lgo:website "https://www.zaek-hb.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BZAEK ;
+    rdfs:comment "Zahnärztekammer Bremen — Landes-Zahnärztekammer; the BZÄK lists it among the 17 'Zahnärztekammern der Länder'. Verified against the BZÄK Landeszahnärztekammern directory (bzaek.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LZK-HH
+    a lgo:Chamber ;
+    rdfs:label "Zahnärztekammer Hamburg"@en ;
+    lgo:covers lg:DE-HH ;
+    lgo:seat "Hamburg"@en ;
+    lgo:website "https://www.zahnaerzte-hh.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BZAEK ;
+    rdfs:comment "Zahnärztekammer Hamburg — Landes-Zahnärztekammer; the BZÄK lists it among the 17 'Zahnärztekammern der Länder'. Verified against the BZÄK Landeszahnärztekammern directory (bzaek.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LZK-HE
+    a lgo:Chamber ;
+    rdfs:label "Landeszahnärztekammer Hessen"@en ;
+    lgo:covers lg:DE-HE ;
+    lgo:seat "Frankfurt am Main"@en ;
+    lgo:website "https://www.lzkh.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BZAEK ;
+    rdfs:comment "Landeszahnärztekammer Hessen — Landes-Zahnärztekammer; the BZÄK lists it among the 17 'Zahnärztekammern der Länder'. Verified against the BZÄK Landeszahnärztekammern directory (bzaek.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LZK-MV
+    a lgo:Chamber ;
+    rdfs:label "Zahnärztekammer Mecklenburg-Vorpommern"@en ;
+    lgo:covers lg:DE-MV ;
+    lgo:seat "Schwerin"@en ;
+    lgo:website "https://www.zaekmv.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BZAEK ;
+    rdfs:comment "Zahnärztekammer Mecklenburg-Vorpommern — Landes-Zahnärztekammer; the BZÄK lists it among the 17 'Zahnärztekammern der Länder'. Verified against the BZÄK Landeszahnärztekammern directory (bzaek.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LZK-NI
+    a lgo:Chamber ;
+    rdfs:label "Zahnärztekammer Niedersachsen"@en ;
+    lgo:covers lg:DE-NI ;
+    lgo:seat "Hannover"@en ;
+    lgo:website "https://www.zkn.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BZAEK ;
+    rdfs:comment "Zahnärztekammer Niedersachsen — Landes-Zahnärztekammer; the BZÄK lists it among the 17 'Zahnärztekammern der Länder'. Verified against the BZÄK Landeszahnärztekammern directory (bzaek.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LZK-NRW
+    a lgo:Chamber ;
+    rdfs:label "Zahnärztekammer Nordrhein"@en ;
+    lgo:covers lg:DE-District-NRW-Nordrhein ;
+    lgo:seat "Neuss"@en ;
+    lgo:website "https://www.zahnaerztekammernordrhein.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BZAEK ;
+    rdfs:comment "Zahnärztekammer Nordrhein — Landes-Zahnärztekammer; the BZÄK lists it among the 17 'Zahnärztekammern der Länder'. Verified against the BZÄK Landeszahnärztekammern directory (bzaek.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LZK-RP
+    a lgo:Chamber ;
+    rdfs:label "Landeszahnärztekammer Rheinland-Pfalz"@en ;
+    lgo:covers lg:DE-RP ;
+    lgo:seat "Mainz"@en ;
+    lgo:website "https://www.lzk.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BZAEK ;
+    rdfs:comment "Landeszahnärztekammer Rheinland-Pfalz — Landes-Zahnärztekammer; the BZÄK lists it among the 17 'Zahnärztekammern der Länder'. Verified against the BZÄK Landeszahnärztekammern directory (bzaek.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LZK-SL
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer des Saarlandes – Abteilung Zahnärzte"@en ;
+    lgo:covers lg:DE-SL ;
+    lgo:seat "Saarbrücken"@en ;
+    lgo:website "https://www.zaek-saar.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BZAEK ;
+    rdfs:comment "Ärztekammer des Saarlandes – Abteilung Zahnärzte — Dental section of the Ärztezkammer des Saarlandes (BZÄK lists it as the Saarland dental chamber); dental affairs are a department, not a separate Kammer. Verified against the BZÄK Landeszahnärztekammern directory (bzaek.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LZK-SN
+    a lgo:Chamber ;
+    rdfs:label "Landeszahnärztekammer Sachsen"@en ;
+    lgo:covers lg:DE-SN ;
+    lgo:seat "Dresden"@en ;
+    lgo:website "https://www.zahnaerzte-in-sachsen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BZAEK ;
+    rdfs:comment "Landeszahnärztekammer Sachsen — Landes-Zahnärztekammer; the BZÄK lists it among the 17 'Zahnärztekammern der Länder'. Verified against the BZÄK Landeszahnärztekammern directory (bzaek.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LZK-ST
+    a lgo:Chamber ;
+    rdfs:label "Zahnärztekammer Sachsen-Anhalt"@en ;
+    lgo:covers lg:DE-ST ;
+    lgo:seat "Magdeburg"@en ;
+    lgo:website "https://www.zaek-sa.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BZAEK ;
+    rdfs:comment "Zahnärztekammer Sachsen-Anhalt — Landes-Zahnärztekammer; the BZÄK lists it among the 17 'Zahnärztekammern der Länder'. Verified against the BZÄK Landeszahnärztekammern directory (bzaek.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LZK-SH
+    a lgo:Chamber ;
+    rdfs:label "Zahnärztekammer Schleswig-Holstein"@en ;
+    lgo:covers lg:DE-SH ;
+    lgo:seat "Kiel"@en ;
+    lgo:website "https://www.zaek-sh.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BZAEK ;
+    rdfs:comment "Zahnärztekammer Schleswig-Holstein — Landes-Zahnärztekammer; the BZÄK lists it among the 17 'Zahnärztekammern der Länder'. Verified against the BZÄK Landeszahnärztekammern directory (bzaek.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LZK-TH
+    a lgo:Chamber ;
+    rdfs:label "Landeszahnärztekammer Thüringen"@en ;
+    lgo:covers lg:DE-TH ;
+    lgo:seat "Erfurt"@en ;
+    lgo:website "https://www.lzkth.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BZAEK ;
+    rdfs:comment "Landeszahnärztekammer Thüringen — Landes-Zahnärztekammer; the BZÄK lists it among the 17 'Zahnärztekammern der Länder'. Verified against the BZÄK Landeszahnärztekammern directory (bzaek.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LZK-WL
+    a lgo:Chamber ;
+    rdfs:label "Zahnärztekammer Westfalen-Lippe"@en ;
+    lgo:covers lg:DE-District-Westfalen-Lippe ;
+    lgo:seat "Münster"@en ;
+    lgo:website "https://www.zahnaerzte-wl.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BZAEK ;
+    rdfs:comment "Zahnärztekammer Westfalen-Lippe — Landes-Zahnärztekammer; the BZÄK lists it among the 17 'Zahnärztekammern der Länder'. Verified against the BZÄK Landeszahnärztekammern directory (bzaek.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LTK-BW
+    a lgo:Chamber ;
+    rdfs:label "Landestierärztekammer Baden-Württemberg"@en ;
+    lgo:covers lg:DE-BW ;
+    lgo:seat "Stuttgart"@en ;
+    lgo:website "https://www.ltk-bw.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BTK ;
+    rdfs:comment "Landestierärztekammer Baden-Württemberg — Landes-/Tierärztekammer; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BTK member directory (bundestieraerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LTK-BY
+    a lgo:Chamber ;
+    rdfs:label "Bayerische Landestierärztekammer"@en ;
+    lgo:covers lg:DE-BY ;
+    lgo:seat "Munich"@en ;
+    lgo:website "https://www.bltk.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BTK ;
+    rdfs:comment "Bayerische Landestierärztekammer — Landes-/Tierärztekammer; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BTK member directory (bundestieraerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LTK-BE
+    a lgo:Chamber ;
+    rdfs:label "Tierärztekammer Berlin"@en ;
+    lgo:covers lg:DE-BE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://www.tieraerztekammer-berlin.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BTK ;
+    rdfs:comment "Tierärztekammer Berlin — Landes-/Tierärztekammer; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BTK member directory (bundestieraerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LTK-BB
+    a lgo:Chamber ;
+    rdfs:label "Landestierärztekammer Brandenburg"@en ;
+    lgo:covers lg:DE-BB ;
+    lgo:seat "Frankfurt (Oder)"@en ;
+    lgo:website "https://www.ltk-brandenburg.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BTK ;
+    rdfs:comment "Landestierärztekammer Brandenburg — Landes-/Tierärztekammer; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BTK member directory (bundestieraerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LTK-HB
+    a lgo:Chamber ;
+    rdfs:label "Tierärztekammer Bremen"@en ;
+    lgo:covers lg:DE-HB ;
+    lgo:seat "Bremen"@en ;
+    lgo:website "https://www.tieraerztekammer-bremen.org/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BTK ;
+    rdfs:comment "Tierärztekammer Bremen — Landes-/Tierärztekammer; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BTK member directory (bundestieraerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LTK-HH
+    a lgo:Chamber ;
+    rdfs:label "Tierärztekammer Hamburg"@en ;
+    lgo:covers lg:DE-HH ;
+    lgo:seat "Hamburg"@en ;
+    lgo:website "https://www.tieraerztekammer-hamburg.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BTK ;
+    rdfs:comment "Tierärztekammer Hamburg — Landes-/Tierärztekammer; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BTK member directory (bundestieraerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LTK-HE
+    a lgo:Chamber ;
+    rdfs:label "Landestierärztekammer Hessen"@en ;
+    lgo:covers lg:DE-HE ;
+    lgo:seat "Idstein"@en ;
+    lgo:website "https://www.ltk-hessen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BTK ;
+    rdfs:comment "Landestierärztekammer Hessen — Landes-/Tierärztekammer; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BTK member directory (bundestieraerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LTK-MV
+    a lgo:Chamber ;
+    rdfs:label "Landestierärztekammer Mecklenburg-Vorpommern"@en ;
+    lgo:covers lg:DE-MV ;
+    lgo:seat "Dummerstorf"@en ;
+    lgo:website "https://www.landestieraerztekammer-mv.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BTK ;
+    rdfs:comment "Landestierärztekammer Mecklenburg-Vorpommern — Landes-/Tierärztekammer; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BTK member directory (bundestieraerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LTK-NI
+    a lgo:Chamber ;
+    rdfs:label "Tierärztekammer Niedersachsen"@en ;
+    lgo:covers lg:DE-NI ;
+    lgo:seat "Hannover"@en ;
+    lgo:website "https://www.tknds.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BTK ;
+    rdfs:comment "Tierärztekammer Niedersachsen — Landes-/Tierärztekammer; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BTK member directory (bundestieraerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LTK-NRW
+    a lgo:Chamber ;
+    rdfs:label "Tierärztekammer Nordrhein"@en ;
+    lgo:covers lg:DE-District-NRW-Nordrhein ;
+    lgo:seat "Kempen"@en ;
+    lgo:website "https://www.tk-nr.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BTK ;
+    rdfs:comment "Tierärztekammer Nordrhein — Landes-/Tierärztekammer; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BTK member directory (bundestieraerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LTK-RP
+    a lgo:Chamber ;
+    rdfs:label "Landestierärztekammer Rheinland-Pfalz"@en ;
+    lgo:covers lg:DE-RP ;
+    lgo:seat "Kusel"@en ;
+    lgo:website "https://ltk-rlp.de/"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BTK ;
+    rdfs:comment "Landestierärztekammer Rheinland-Pfalz — Landes-/Tierärztekammer; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BTK member directory (bundestieraerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LTK-SL
+    a lgo:Chamber ;
+    rdfs:label "Tierärztekammer Saarland"@en ;
+    lgo:covers lg:DE-SL ;
+    lgo:seat "Saarbrücken"@en ;
+    lgo:website "https://www.tierarzt-saar.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BTK ;
+    rdfs:comment "Tierärztekammer Saarland — Landes-/Tierärztekammer; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BTK member directory (bundestieraerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LTK-SN
+    a lgo:Chamber ;
+    rdfs:label "Sächsische Landestierärztekammer"@en ;
+    lgo:covers lg:DE-SN ;
+    lgo:seat "Dresden"@en ;
+    lgo:website "https://www.tieraerztekammer-sachsen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BTK ;
+    rdfs:comment "Sächsische Landestierärztekammer — Landes-/Tierärztekammer; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BTK member directory (bundestieraerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LTK-ST
+    a lgo:Chamber ;
+    rdfs:label "Tierärztekammer Sachsen-Anhalt"@en ;
+    lgo:covers lg:DE-ST ;
+    lgo:seat "Halle (Saale)"@en ;
+    lgo:website "https://www.tieraerztekammer-sachsen-anhalt.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BTK ;
+    rdfs:comment "Tierärztekammer Sachsen-Anhalt — Landes-/Tierärztekammer; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BTK member directory (bundestieraerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LTK-SH
+    a lgo:Chamber ;
+    rdfs:label "Tierärztekammer Schleswig-Holstein"@en ;
+    lgo:covers lg:DE-SH ;
+    lgo:seat "Heide (Holstein)"@en ;
+    lgo:website "https://www.tieraerztekammer-schleswig-holstein.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BTK ;
+    rdfs:comment "Tierärztekammer Schleswig-Holstein — Landes-/Tierärztekammer; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BTK member directory (bundestieraerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LTK-TH
+    a lgo:Chamber ;
+    rdfs:label "Landestierärztekammer Thüringen"@en ;
+    lgo:covers lg:DE-TH ;
+    lgo:seat "Erfurt"@en ;
+    lgo:website "https://www.ltkt.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BTK ;
+    rdfs:comment "Landestierärztekammer Thüringen — Landes-/Tierärztekammer; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BTK member directory (bundestieraerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LTK-WL
+    a lgo:Chamber ;
+    rdfs:label "Tierärztekammer Westfalen-Lippe"@en ;
+    lgo:covers lg:DE-District-Westfalen-Lippe ;
+    lgo:seat "Münster"@en ;
+    lgo:website "https://www.tieraerztekammer-wl.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BTK ;
+    rdfs:comment "Tierärztekammer Westfalen-Lippe — Landes-/Tierärztekammer; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BTK member directory (bundestieraerztekammer.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAK-BE
+    a lgo:Chamber ;
+    rdfs:label "Apothekerkammer Berlin"@en ;
+    lgo:covers lg:DE-BE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://www.akberlin.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAK-Pharm ;
+    rdfs:comment "Apothekerkammer Berlin — Landesapothekerkammer; membership is mandatory for approbierte Apotheker. Issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the ABDA/BAK Landesapothekerkammern list (abda.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAK-HB
+    a lgo:Chamber ;
+    rdfs:label "Apothekerkammer Bremen"@en ;
+    lgo:covers lg:DE-HB ;
+    lgo:seat "Bremen"@en ;
+    lgo:website "https://www.apothekerkammer-bremen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAK-Pharm ;
+    rdfs:comment "Apothekerkammer Bremen — Landesapothekerkammer; membership is mandatory for approbierte Apotheker. Issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the ABDA/BAK Landesapothekerkammern list (abda.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAK-SL
+    a lgo:Chamber ;
+    rdfs:label "Apothekerkammer des Saarlandes"@en ;
+    lgo:covers lg:DE-SL ;
+    lgo:seat "Saarbrücken"@en ;
+    lgo:website "https://www.apothekerkammer-saar.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAK-Pharm ;
+    rdfs:comment "Apothekerkammer des Saarlandes — Landesapothekerkammer; membership is mandatory for approbierte Apotheker. Issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the ABDA/BAK Landesapothekerkammern list (abda.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAK-HH
+    a lgo:Chamber ;
+    rdfs:label "Apothekerkammer Hamburg"@en ;
+    lgo:covers lg:DE-HH ;
+    lgo:seat "Hamburg"@en ;
+    lgo:website "https://www.apothekerkammer-hamburg.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAK-Pharm ;
+    rdfs:comment "Apothekerkammer Hamburg — Landesapothekerkammer; membership is mandatory for approbierte Apotheker. Issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the ABDA/BAK Landesapothekerkammern list (abda.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAK-MV
+    a lgo:Chamber ;
+    rdfs:label "Apothekerkammer Mecklenburg-Vorpommern"@en ;
+    lgo:covers lg:DE-MV ;
+    lgo:seat "Schwerin"@en ;
+    lgo:website "https://www.akmv.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAK-Pharm ;
+    rdfs:comment "Apothekerkammer Mecklenburg-Vorpommern — Landesapothekerkammer; membership is mandatory for approbierte Apotheker. Issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the ABDA/BAK Landesapothekerkammern list (abda.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAK-NI
+    a lgo:Chamber ;
+    rdfs:label "Apothekerkammer Niedersachsen"@en ;
+    lgo:covers lg:DE-NI ;
+    lgo:seat "Hannover"@en ;
+    lgo:website "https://www.apothekerkammer-nds.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAK-Pharm ;
+    rdfs:comment "Apothekerkammer Niedersachsen — Landesapothekerkammer; membership is mandatory for approbierte Apotheker. Issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the ABDA/BAK Landesapothekerkammern list (abda.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAK-NRW
+    a lgo:Chamber ;
+    rdfs:label "Apothekerkammer Nordrhein"@en ;
+    lgo:covers lg:DE-District-NRW-Nordrhein ;
+    lgo:seat "Düsseldorf"@en ;
+    lgo:website "https://www.aknr.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAK-Pharm ;
+    rdfs:comment "Apothekerkammer Nordrhein — Landesapothekerkammer; membership is mandatory for approbierte Apotheker. Issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the ABDA/BAK Landesapothekerkammern list (abda.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAK-ST
+    a lgo:Chamber ;
+    rdfs:label "Apothekerkammer Sachsen-Anhalt"@en ;
+    lgo:covers lg:DE-ST ;
+    lgo:seat "Magdeburg"@en ;
+    lgo:website "https://www.ak-sa.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAK-Pharm ;
+    rdfs:comment "Apothekerkammer Sachsen-Anhalt — Landesapothekerkammer; membership is mandatory for approbierte Apotheker. Issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the ABDA/BAK Landesapothekerkammern list (abda.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAK-SH
+    a lgo:Chamber ;
+    rdfs:label "Apothekerkammer Schleswig-Holstein"@en ;
+    lgo:covers lg:DE-SH ;
+    lgo:seat "Kiel"@en ;
+    lgo:website "https://www.apothekerkammer-schleswig-holstein.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAK-Pharm ;
+    rdfs:comment "Apothekerkammer Schleswig-Holstein — Landesapothekerkammer; membership is mandatory for approbierte Apotheker. Issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the ABDA/BAK Landesapothekerkammern list (abda.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAK-WL
+    a lgo:Chamber ;
+    rdfs:label "Apothekerkammer Westfalen-Lippe"@en ;
+    lgo:covers lg:DE-District-Westfalen-Lippe ;
+    lgo:seat "Münster"@en ;
+    lgo:website "https://www.akwl.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAK-Pharm ;
+    rdfs:comment "Apothekerkammer Westfalen-Lippe — Landesapothekerkammer; membership is mandatory for approbierte Apotheker. Issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the ABDA/BAK Landesapothekerkammern list (abda.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAK-BY
+    a lgo:Chamber ;
+    rdfs:label "Bayerische Landesapothekerkammer"@en ;
+    lgo:covers lg:DE-BY ;
+    lgo:seat "Munich"@en ;
+    lgo:website "https://www.blak.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAK-Pharm ;
+    rdfs:comment "Bayerische Landesapothekerkammer — Landesapothekerkammer; membership is mandatory for approbierte Apotheker. Issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the ABDA/BAK Landesapothekerkammern list (abda.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAK-BW
+    a lgo:Chamber ;
+    rdfs:label "Landesapothekerkammer Baden-Württemberg"@en ;
+    lgo:covers lg:DE-BW ;
+    lgo:seat "Stuttgart"@en ;
+    lgo:website "https://www.lak-bw.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAK-Pharm ;
+    rdfs:comment "Landesapothekerkammer Baden-Württemberg — Landesapothekerkammer; membership is mandatory for approbierte Apotheker. Issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the ABDA/BAK Landesapothekerkammern list (abda.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAK-BB
+    a lgo:Chamber ;
+    rdfs:label "Landesapothekerkammer Brandenburg"@en ;
+    lgo:covers lg:DE-BB ;
+    lgo:seat "Potsdam"@en ;
+    lgo:website "https://www.lakbb.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAK-Pharm ;
+    rdfs:comment "Landesapothekerkammer Brandenburg — Landesapothekerkammer; membership is mandatory for approbierte Apotheker. Issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the ABDA/BAK Landesapothekerkammern list (abda.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAK-HE
+    a lgo:Chamber ;
+    rdfs:label "Landesapothekerkammer Hessen"@en ;
+    lgo:covers lg:DE-HE ;
+    lgo:seat "Frankfurt am Main"@en ;
+    lgo:website "https://www.apothekerkammer.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAK-Pharm ;
+    rdfs:comment "Landesapothekerkammer Hessen — Landesapothekerkammer; membership is mandatory for approbierte Apotheker. Issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the ABDA/BAK Landesapothekerkammern list (abda.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAK-RP
+    a lgo:Chamber ;
+    rdfs:label "Landesapothekerkammer Rheinland-Pfalz"@en ;
+    lgo:covers lg:DE-RP ;
+    lgo:seat "Mainz"@en ;
+    lgo:website "https://www.lak-rlp.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAK-Pharm ;
+    rdfs:comment "Landesapothekerkammer Rheinland-Pfalz — Landesapothekerkammer; membership is mandatory for approbierte Apotheker. Issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the ABDA/BAK Landesapothekerkammern list (abda.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAK-TH
+    a lgo:Chamber ;
+    rdfs:label "Landesapothekerkammer Thüringen"@en ;
+    lgo:covers lg:DE-TH ;
+    lgo:seat "Erfurt"@en ;
+    lgo:website "https://www.lakt.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAK-Pharm ;
+    rdfs:comment "Landesapothekerkammer Thüringen — Landesapothekerkammer; membership is mandatory for approbierte Apotheker. Issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the ABDA/BAK Landesapothekerkammern list (abda.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LAK-SN
+    a lgo:Chamber ;
+    rdfs:label "Sächsische Landesapothekerkammer"@en ;
+    lgo:covers lg:DE-SN ;
+    lgo:seat "Dresden"@en ;
+    lgo:website "https://www.slak.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BAK-Pharm ;
+    rdfs:comment "Sächsische Landesapothekerkammer — Landesapothekerkammer; membership is mandatory for approbierte Apotheker. Issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the ABDA/BAK Landesapothekerkammern list (abda.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LPK-BW
+    a lgo:Chamber ;
+    rdfs:label "Landespsychotherapeutenkammer Baden-Württemberg"@en ;
+    lgo:covers lg:DE-BW ;
+    lgo:seat "Stuttgart"@en ;
+    lgo:website "https://www.lpk-bw.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BPtK ;
+    rdfs:comment "Landespsychotherapeutenkammer Baden-Württemberg — Landeskammer der Psychologischen Psychotherapeutinnen und Psychotherapeuten; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BPtK member list and the chamber Impressum on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LPK-BY
+    a lgo:Chamber ;
+    rdfs:label "Psychotherapeutenkammer Bayern"@en ;
+    lgo:covers lg:DE-BY ;
+    lgo:seat "Munich"@en ;
+    lgo:website "https://www.ptk-bayern.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BPtK ;
+    rdfs:comment "Psychotherapeutenkammer Bayern — Landeskammer der Psychologischen Psychotherapeutinnen und Psychotherapeuten; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BPtK member list and the chamber Impressum on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LPK-BE
+    a lgo:Chamber ;
+    rdfs:label "Psychotherapeutenkammer Berlin"@en ;
+    lgo:covers lg:DE-BE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://www.psychotherapeutenkammer-berlin.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BPtK ;
+    rdfs:comment "Psychotherapeutenkammer Berlin — Landeskammer der Psychologischen Psychotherapeutinnen und Psychotherapeuten; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BPtK member list and the chamber Impressum on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LPK-HB
+    a lgo:Chamber ;
+    rdfs:label "Psychotherapeutenkammer Bremen"@en ;
+    lgo:covers lg:DE-HB ;
+    lgo:seat "Bremen"@en ;
+    lgo:website "https://pk-hb.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BPtK ;
+    rdfs:comment "Psychotherapeutenkammer Bremen — Landeskammer der Psychologischen Psychotherapeutinnen und Psychotherapeuten; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BPtK member list and the chamber Impressum on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LPK-HH
+    a lgo:Chamber ;
+    rdfs:label "Psychotherapeutenkammer Hamburg"@en ;
+    lgo:covers lg:DE-HH ;
+    lgo:seat "Hamburg"@en ;
+    lgo:website "https://ptk-hamburg.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BPtK ;
+    rdfs:comment "Psychotherapeutenkammer Hamburg — Landeskammer der Psychologischen Psychotherapeutinnen und Psychotherapeuten; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BPtK member list and the chamber Impressum on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LPK-HE
+    a lgo:Chamber ;
+    rdfs:label "Psychotherapeutenkammer Hessen"@en ;
+    lgo:covers lg:DE-HE ;
+    lgo:seat "Wiesbaden"@en ;
+    lgo:website "https://ptk-hessen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BPtK ;
+    rdfs:comment "Psychotherapeutenkammer Hessen — Landeskammer der Psychologischen Psychotherapeutinnen und Psychotherapeuten; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BPtK member list and the chamber Impressum on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LPK-OPK
+    a lgo:Chamber ;
+    rdfs:label "Ostdeutsche Psychotherapeutenkammer (OPK)"@en ;
+    lgo:covers lg:DE-BB , lg:DE-MV , lg:DE-SN , lg:DE-ST , lg:DE-TH ;
+    lgo:seat "Leipzig"@en ;
+    lgo:website "https://opk-info.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BPtK ;
+    rdfs:comment "Ostdeutsche Psychotherapeutenkammer (OPK) — One chamber for Brandenburg, Mecklenburg-Vorpommern, Saxony, Saxony-Anhalt and Thuringia under a Staatsvertrag; covers five Länder. Verified against the BPtK member list and the chamber Impressum on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LPK-NI
+    a lgo:Chamber ;
+    rdfs:label "Psychotherapeutenkammer Niedersachsen"@en ;
+    lgo:covers lg:DE-NI ;
+    lgo:seat "Hannover"@en ;
+    lgo:website "https://www.pknds.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BPtK ;
+    rdfs:comment "Psychotherapeutenkammer Niedersachsen — Landeskammer der Psychologischen Psychotherapeutinnen und Psychotherapeuten; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BPtK member list and the chamber Impressum on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LPK-NRW
+    a lgo:Chamber ;
+    rdfs:label "Psychotherapeutenkammer Nordrhein-Westfalen"@en ;
+    lgo:covers lg:DE-NW ;
+    lgo:seat "Düsseldorf"@en ;
+    lgo:website "https://www.ptk-nrw.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BPtK ;
+    rdfs:comment "Psychotherapeutenkammer Nordrhein-Westfalen — Landeskammer der Psychologischen Psychotherapeutinnen und Psychotherapeuten; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BPtK member list and the chamber Impressum on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LPK-RP
+    a lgo:Chamber ;
+    rdfs:label "Landespsychotherapeutenkammer Rheinland-Pfalz"@en ;
+    lgo:covers lg:DE-RP ;
+    lgo:seat "Mainz"@en ;
+    lgo:website "https://www.lpk-rlp.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BPtK ;
+    rdfs:comment "Landespsychotherapeutenkammer Rheinland-Pfalz — Landeskammer der Psychologischen Psychotherapeutinnen und Psychotherapeuten; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BPtK member list and the chamber Impressum on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LPK-SL
+    a lgo:Chamber ;
+    rdfs:label "Landespsychotherapeutenkammer des Saarlandes"@en ;
+    lgo:covers lg:DE-SL ;
+    lgo:seat "Saarbrücken"@en ;
+    lgo:website "https://ptk-saar.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BPtK ;
+    rdfs:comment "Landespsychotherapeutenkammer des Saarlandes — Landeskammer der Psychologischen Psychotherapeutinnen und Psychotherapeuten; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BPtK member list and the chamber Impressum on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-LPK-SH
+    a lgo:Chamber ;
+    rdfs:label "Psychotherapeutenkammer Schleswig-Holstein"@en ;
+    lgo:covers lg:DE-SH ;
+    lgo:seat "Kiel"@en ;
+    lgo:website "https://www.pksh.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BPtK ;
+    rdfs:comment "Psychotherapeutenkammer Schleswig-Holstein — Landeskammer der Psychologischen Psychotherapeutinnen und Psychotherapeuten; issues the Landes-Berufsordnung (Land law) — see the chamber's website. Verified against the BPtK member list and the chamber Impressum on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-Berlin
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer Berlin"@en ;
+    lgo:covers lg:DE-BE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "http://www.stbk-berlin.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer Berlin — Regional Steuerberaterkammer; Kammerbezirk per StBerG § 73. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-Brandenburg
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer Brandenburg"@en ;
+    lgo:covers lg:DE-BB ;
+    lgo:seat "Potsdam"@en ;
+    lgo:website "http://www.steuerberaterkammer-brandenburg.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer Brandenburg — Regional Steuerberaterkammer; Kammerbezirk per StBerG § 73. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-Bremen
+    a lgo:Chamber ;
+    rdfs:label "Hanseatische Steuerberaterkammer Bremen"@en ;
+    lgo:covers lg:DE-HB ;
+    lgo:seat "Bremen"@en ;
+    lgo:website "http://www.stbkammer-bremen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Hanseatische Steuerberaterkammer Bremen — Regional Steuerberaterkammer; Kammerbezirk per StBerG § 73. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-Duesseldorf
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer Düsseldorf"@en ;
+    lgo:covers lg:DE-District-StBK-Duesseldorf ;
+    lgo:seat "Düsseldorf"@en ;
+    lgo:website "http://www.stbk-duesseldorf.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer Düsseldorf — Kammerbezirk ≈ Oberfinanzbezirk Düsseldorf; exact boundary per StBerG § 73 and Land law. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-Hamburg
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer Hamburg"@en ;
+    lgo:covers lg:DE-HH ;
+    lgo:seat "Hamburg"@en ;
+    lgo:website "http://www.stbk-hamburg.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer Hamburg — Regional Steuerberaterkammer; Kammerbezirk per StBerG § 73. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-Hessen
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer Hessen"@en ;
+    lgo:covers lg:DE-HE ;
+    lgo:seat "Frankfurt am Main"@en ;
+    lgo:website "http://www.stbk-hessen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer Hessen — Regional Steuerberaterkammer; Kammerbezirk per StBerG § 73. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-Koeln
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer Köln"@en ;
+    lgo:covers lg:DE-District-StBK-Koeln ;
+    lgo:seat "Cologne"@en ;
+    lgo:website "http://www.stbk-koeln.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer Köln — Kammerbezirk ≈ Oberfinanzbezirk Köln; exact boundary per StBerG § 73 and Land law. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-MV
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer Mecklenburg-Vorpommern"@en ;
+    lgo:covers lg:DE-MV ;
+    lgo:seat "Rostock"@en ;
+    lgo:website "http://www.stbk-mv.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer Mecklenburg-Vorpommern — Regional Steuerberaterkammer; Kammerbezirk per StBerG § 73. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-Muenchen
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer München"@en ;
+    lgo:covers lg:DE-District-StBK-Muenchen ;
+    lgo:seat "Munich"@en ;
+    lgo:website "http://www.stbk-muc.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer München — Kammerbezirk = Oberfinanzbezirk München per StBerG § 73. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-NI
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer Niedersachsen"@en ;
+    lgo:covers lg:DE-NI ;
+    lgo:seat "Hannover"@en ;
+    lgo:website "http://www.stbk-niedersachsen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer Niedersachsen — Regional Steuerberaterkammer; Kammerbezirk per StBerG § 73. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-Nordbaden
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer Nordbaden"@en ;
+    lgo:covers lg:DE-District-StBK-Nordbaden ;
+    lgo:seat "Heidelberg"@en ;
+    lgo:website "http://www.stbk-nordbaden.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer Nordbaden — Kammerbezirk set by Land law (StBerG § 73); covers northern Baden-Württemberg. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-Nuernberg
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer Nürnberg"@en ;
+    lgo:covers lg:DE-District-StBK-Nuernberg ;
+    lgo:seat "Nuremberg"@en ;
+    lgo:website "http://www.stbk-nuernberg.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer Nürnberg — Kammerbezirk = Oberfinanzbezirk Nürnberg per StBerG § 73. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-RP
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer Rheinland-Pfalz"@en ;
+    lgo:covers lg:DE-RP ;
+    lgo:seat "Mainz"@en ;
+    lgo:website "http://www.sbk-rlp.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer Rheinland-Pfalz — Regional Steuerberaterkammer; Kammerbezirk per StBerG § 73. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-Saarland
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer Saarland"@en ;
+    lgo:covers lg:DE-SL ;
+    lgo:seat "Saarbrücken"@en ;
+    lgo:website "http://www.stbk-saarland.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer Saarland — Regional Steuerberaterkammer; Kammerbezirk per StBerG § 73. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-Sachsen
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer Sachsen"@en ;
+    lgo:covers lg:DE-SN ;
+    lgo:seat "Leipzig"@en ;
+    lgo:website "http://www.sbk-sachsen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer Sachsen — Regional Steuerberaterkammer; Kammerbezirk per StBerG § 73. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-ST
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer Sachsen-Anhalt"@en ;
+    lgo:covers lg:DE-ST ;
+    lgo:seat "Magdeburg"@en ;
+    lgo:website "http://www.stbk-sachsen-anhalt.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer Sachsen-Anhalt — Regional Steuerberaterkammer; Kammerbezirk per StBerG § 73. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-SH
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer Schleswig-Holstein"@en ;
+    lgo:covers lg:DE-SH ;
+    lgo:seat "Kiel"@en ;
+    lgo:website "http://www.stbk-sh.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer Schleswig-Holstein — Regional Steuerberaterkammer; Kammerbezirk per StBerG § 73. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-Stuttgart
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer Stuttgart"@en ;
+    lgo:covers lg:DE-District-StBK-Stuttgart ;
+    lgo:seat "Stuttgart"@en ;
+    lgo:website "http://www.stbk-stuttgart.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer Stuttgart — Kammerbezirk set by Land law (StBerG § 73); covers central Baden-Württemberg. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-Suedbaden
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer Südbaden"@en ;
+    lgo:covers lg:DE-District-StBK-Suedbaden ;
+    lgo:seat "Freiburg"@en ;
+    lgo:website "http://www.stbk-suedbaden.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer Südbaden — Kammerbezirk set by Land law (StBerG § 73); covers southern Baden-Württemberg. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-TH
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer Thüringen"@en ;
+    lgo:covers lg:DE-TH ;
+    lgo:seat "Erfurt"@en ;
+    lgo:website "http://www.stbk-thueringen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer Thüringen — Regional Steuerberaterkammer; Kammerbezirk per StBerG § 73. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-STBK-WL
+    a lgo:Chamber ;
+    rdfs:label "Steuerberaterkammer Westfalen-Lippe"@en ;
+    lgo:covers lg:DE-District-StBK-Muenster ;
+    lgo:seat "Münster"@en ;
+    lgo:website "http://www.steuerberaterkammer-westfalen-lippe.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BStBK ;
+    rdfs:comment "Steuerberaterkammer Westfalen-Lippe — Kammerbezirk ≈ Oberfinanzbezirk Münster / Westfalen-Lippe; exact boundary per StBerG § 73. Verified against the BStBK member directory (bstbk.de/de/ueber-uns/steuerberaterkammern) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-AK-BW
+    a lgo:Chamber ;
+    rdfs:label "Architektenkammer Baden-Württemberg"@en ;
+    lgo:covers lg:DE-BW ;
+    lgo:seat "Stuttgart"@en ;
+    lgo:memberOf lg:DE-Chamber-BAK-Arch ;
+    rdfs:comment "Architektenkammer Baden-Württemberg — Landeskammer; membership and title protection are Land law (Architektengesetz/BauKaG) — see the chamber's website. Verified against the BAK Architektenkammern directory (bak.de/kammer-und-beruf/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-AK-BY
+    a lgo:Chamber ;
+    rdfs:label "Bayerische Architektenkammer"@en ;
+    lgo:covers lg:DE-BY ;
+    lgo:seat "Munich"@en ;
+    lgo:memberOf lg:DE-Chamber-BAK-Arch ;
+    rdfs:comment "Bayerische Architektenkammer — Landeskammer; membership and title protection are Land law (Architektengesetz/BauKaG) — see the chamber's website. Verified against the BAK Architektenkammern directory (bak.de/kammer-und-beruf/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-AK-BE
+    a lgo:Chamber ;
+    rdfs:label "Architektenkammer Berlin"@en ;
+    lgo:covers lg:DE-BE ;
+    lgo:seat "Berlin"@en ;
+    lgo:memberOf lg:DE-Chamber-BAK-Arch ;
+    rdfs:comment "Architektenkammer Berlin — Landeskammer; membership and title protection are Land law (Architektengesetz/BauKaG) — see the chamber's website. Verified against the BAK Architektenkammern directory (bak.de/kammer-und-beruf/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-AK-BB
+    a lgo:Chamber ;
+    rdfs:label "Brandenburgische Architektenkammer"@en ;
+    lgo:covers lg:DE-BB ;
+    lgo:seat "Potsdam"@en ;
+    lgo:memberOf lg:DE-Chamber-BAK-Arch ;
+    rdfs:comment "Brandenburgische Architektenkammer — Landeskammer; membership and title protection are Land law (Architektengesetz/BauKaG) — see the chamber's website. Verified against the BAK Architektenkammern directory (bak.de/kammer-und-beruf/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-AK-HB
+    a lgo:Chamber ;
+    rdfs:label "Architektenkammer der Freien Hansestadt Bremen"@en ;
+    lgo:covers lg:DE-HB ;
+    lgo:seat "Bremen"@en ;
+    lgo:memberOf lg:DE-Chamber-BAK-Arch ;
+    rdfs:comment "Architektenkammer der Freien Hansestadt Bremen — Landeskammer; membership and title protection are Land law (Architektengesetz/BauKaG) — see the chamber's website. Verified against the BAK Architektenkammern directory (bak.de/kammer-und-beruf/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-AK-HH
+    a lgo:Chamber ;
+    rdfs:label "Hamburgische Architektenkammer"@en ;
+    lgo:covers lg:DE-HH ;
+    lgo:seat "Hamburg"@en ;
+    lgo:memberOf lg:DE-Chamber-BAK-Arch ;
+    rdfs:comment "Hamburgische Architektenkammer — Landeskammer; membership and title protection are Land law (Architektengesetz/BauKaG) — see the chamber's website. Verified against the BAK Architektenkammern directory (bak.de/kammer-und-beruf/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-AK-HE
+    a lgo:Chamber ;
+    rdfs:label "Architekten- und Stadtplanerkammer Hessen"@en ;
+    lgo:covers lg:DE-HE ;
+    lgo:seat "Wiesbaden"@en ;
+    lgo:memberOf lg:DE-Chamber-BAK-Arch ;
+    rdfs:comment "Architekten- und Stadtplanerkammer Hessen — Landeskammer; membership and title protection are Land law (Architektengesetz/BauKaG) — see the chamber's website. Verified against the BAK Architektenkammern directory (bak.de/kammer-und-beruf/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-AK-MV
+    a lgo:Chamber ;
+    rdfs:label "Architektenkammer Mecklenburg-Vorpommern"@en ;
+    lgo:covers lg:DE-MV ;
+    lgo:seat "Schwerin"@en ;
+    lgo:memberOf lg:DE-Chamber-BAK-Arch ;
+    rdfs:comment "Architektenkammer Mecklenburg-Vorpommern — Landeskammer; membership and title protection are Land law (Architektengesetz/BauKaG) — see the chamber's website. Verified against the BAK Architektenkammern directory (bak.de/kammer-und-beruf/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-AK-NI
+    a lgo:Chamber ;
+    rdfs:label "Architektenkammer Niedersachsen"@en ;
+    lgo:covers lg:DE-NI ;
+    lgo:seat "Hannover"@en ;
+    lgo:memberOf lg:DE-Chamber-BAK-Arch ;
+    rdfs:comment "Architektenkammer Niedersachsen — Landeskammer; membership and title protection are Land law (Architektengesetz/BauKaG) — see the chamber's website. Verified against the BAK Architektenkammern directory (bak.de/kammer-und-beruf/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-AK-NW
+    a lgo:Chamber ;
+    rdfs:label "Architektenkammer Nordrhein-Westfalen"@en ;
+    lgo:covers lg:DE-NW ;
+    lgo:seat "Düsseldorf"@en ;
+    lgo:memberOf lg:DE-Chamber-BAK-Arch ;
+    rdfs:comment "Architektenkammer Nordrhein-Westfalen — Landeskammer; membership and title protection are Land law (Architektengesetz/BauKaG) — see the chamber's website. Verified against the BAK Architektenkammern directory (bak.de/kammer-und-beruf/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-AK-RP
+    a lgo:Chamber ;
+    rdfs:label "Architektenkammer Rheinland-Pfalz"@en ;
+    lgo:covers lg:DE-RP ;
+    lgo:seat "Mainz"@en ;
+    lgo:memberOf lg:DE-Chamber-BAK-Arch ;
+    rdfs:comment "Architektenkammer Rheinland-Pfalz — Landeskammer; membership and title protection are Land law (Architektengesetz/BauKaG) — see the chamber's website. Verified against the BAK Architektenkammern directory (bak.de/kammer-und-beruf/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-AK-SL
+    a lgo:Chamber ;
+    rdfs:label "Architektenkammer des Saarlandes"@en ;
+    lgo:covers lg:DE-SL ;
+    lgo:seat "Saarbrücken"@en ;
+    lgo:memberOf lg:DE-Chamber-BAK-Arch ;
+    rdfs:comment "Architektenkammer des Saarlandes — Landeskammer; membership and title protection are Land law (Architektengesetz/BauKaG) — see the chamber's website. Verified against the BAK Architektenkammern directory (bak.de/kammer-und-beruf/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-AK-SN
+    a lgo:Chamber ;
+    rdfs:label "Architektenkammer Sachsen"@en ;
+    lgo:covers lg:DE-SN ;
+    lgo:seat "Dresden"@en ;
+    lgo:memberOf lg:DE-Chamber-BAK-Arch ;
+    rdfs:comment "Architektenkammer Sachsen — Landeskammer; membership and title protection are Land law (Architektengesetz/BauKaG) — see the chamber's website. Verified against the BAK Architektenkammern directory (bak.de/kammer-und-beruf/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-AK-ST
+    a lgo:Chamber ;
+    rdfs:label "Architektenkammer Sachsen-Anhalt"@en ;
+    lgo:covers lg:DE-ST ;
+    lgo:seat "Magdeburg"@en ;
+    lgo:memberOf lg:DE-Chamber-BAK-Arch ;
+    rdfs:comment "Architektenkammer Sachsen-Anhalt — Landeskammer; membership and title protection are Land law (Architektengesetz/BauKaG) — see the chamber's website. Verified against the BAK Architektenkammern directory (bak.de/kammer-und-beruf/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-AK-SH
+    a lgo:Chamber ;
+    rdfs:label "Architekten- und Ingenieurkammer Schleswig-Holstein"@en ;
+    lgo:covers lg:DE-SH ;
+    lgo:seat "Kiel"@en ;
+    lgo:memberOf lg:DE-Chamber-BAK-Arch ;
+    rdfs:comment "Architekten- und Ingenieurkammer Schleswig-Holstein — Landeskammer; membership and title protection are Land law (Architektengesetz/BauKaG) — see the chamber's website. Verified against the BAK Architektenkammern directory (bak.de/kammer-und-beruf/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-AK-TH
+    a lgo:Chamber ;
+    rdfs:label "Architektenkammer Thüringen"@en ;
+    lgo:covers lg:DE-TH ;
+    lgo:seat "Erfurt"@en ;
+    lgo:memberOf lg:DE-Chamber-BAK-Arch ;
+    rdfs:comment "Architektenkammer Thüringen — Landeskammer; membership and title protection are Land law (Architektengesetz/BauKaG) — see the chamber's website. Verified against the BAK Architektenkammern directory (bak.de/kammer-und-beruf/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-IK-BW
+    a lgo:Chamber ;
+    rdfs:label "Ingenieurkammer Baden-Württemberg"@en ;
+    lgo:covers lg:DE-BW ;
+    lgo:seat "Stuttgart"@en ;
+    lgo:website "https://www.ingbw.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BIngK ;
+    rdfs:comment "Ingenieurkammer Baden-Württemberg — Landeskammer; membership and title protection are Land law (Ingenieurgesetz) — see the chamber's website. Verified against the BIngK member directory (bingk.de/ueber-uns/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-IK-BY
+    a lgo:Chamber ;
+    rdfs:label "Bayerische Ingenieurekammer-Bau"@en ;
+    lgo:covers lg:DE-BY ;
+    lgo:seat "Munich"@en ;
+    lgo:website "https://www.bayika.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BIngK ;
+    rdfs:comment "Bayerische Ingenieurekammer-Bau — Landeskammer; membership and title protection are Land law (Ingenieurgesetz) — see the chamber's website. Verified against the BIngK member directory (bingk.de/ueber-uns/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-IK-BE
+    a lgo:Chamber ;
+    rdfs:label "Baukammer Berlin"@en ;
+    lgo:covers lg:DE-BE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://www.baukammerberlin.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BIngK ;
+    rdfs:comment "Baukammer Berlin — Landeskammer; membership and title protection are Land law (Ingenieurgesetz) — see the chamber's website. Verified against the BIngK member directory (bingk.de/ueber-uns/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-IK-BB
+    a lgo:Chamber ;
+    rdfs:label "Brandenburgische Ingenieurkammer"@en ;
+    lgo:covers lg:DE-BB ;
+    lgo:seat "Potsdam"@en ;
+    lgo:website "https://www.bbik.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BIngK ;
+    rdfs:comment "Brandenburgische Ingenieurkammer — Landeskammer; membership and title protection are Land law (Ingenieurgesetz) — see the chamber's website. Verified against the BIngK member directory (bingk.de/ueber-uns/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-IK-HB
+    a lgo:Chamber ;
+    rdfs:label "Ingenieurkammer der Freien Hansestadt Bremen"@en ;
+    lgo:covers lg:DE-HB ;
+    lgo:seat "Bremen"@en ;
+    lgo:website "https://www.ikhb.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BIngK ;
+    rdfs:comment "Ingenieurkammer der Freien Hansestadt Bremen — Landeskammer; membership and title protection are Land law (Ingenieurgesetz) — see the chamber's website. Verified against the BIngK member directory (bingk.de/ueber-uns/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-IK-HH
+    a lgo:Chamber ;
+    rdfs:label "Hamburgische Ingenieurkammer-Bau"@en ;
+    lgo:covers lg:DE-HH ;
+    lgo:seat "Hamburg"@en ;
+    lgo:website "https://www.hikb.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BIngK ;
+    rdfs:comment "Hamburgische Ingenieurkammer-Bau — Landeskammer; membership and title protection are Land law (Ingenieurgesetz) — see the chamber's website. Verified against the BIngK member directory (bingk.de/ueber-uns/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-IK-HE
+    a lgo:Chamber ;
+    rdfs:label "Ingenieurkammer Hessen"@en ;
+    lgo:covers lg:DE-HE ;
+    lgo:seat "Wiesbaden"@en ;
+    lgo:website "https://www.ingkh.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BIngK ;
+    rdfs:comment "Ingenieurkammer Hessen — Landeskammer; membership and title protection are Land law (Ingenieurgesetz) — see the chamber's website. Verified against the BIngK member directory (bingk.de/ueber-uns/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-IK-MV
+    a lgo:Chamber ;
+    rdfs:label "Ingenieurkammer Mecklenburg-Vorpommern"@en ;
+    lgo:covers lg:DE-MV ;
+    lgo:seat "Schwerin"@en ;
+    lgo:website "https://www.ingenieurkammer-mv.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BIngK ;
+    rdfs:comment "Ingenieurkammer Mecklenburg-Vorpommern — Landeskammer; membership and title protection are Land law (Ingenieurgesetz) — see the chamber's website. Verified against the BIngK member directory (bingk.de/ueber-uns/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-IK-NI
+    a lgo:Chamber ;
+    rdfs:label "Ingenieurkammer Niedersachsen"@en ;
+    lgo:covers lg:DE-NI ;
+    lgo:seat "Hannover"@en ;
+    lgo:website "https://www.ingenieur-kammer.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BIngK ;
+    rdfs:comment "Ingenieurkammer Niedersachsen — Landeskammer; membership and title protection are Land law (Ingenieurgesetz) — see the chamber's website. Verified against the BIngK member directory (bingk.de/ueber-uns/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-IK-NW
+    a lgo:Chamber ;
+    rdfs:label "Ingenieurkammer-Bau Nordrhein-Westfalen"@en ;
+    lgo:covers lg:DE-NW ;
+    lgo:seat "Düsseldorf"@en ;
+    lgo:website "https://www.ikbaunrw.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BIngK ;
+    rdfs:comment "Ingenieurkammer-Bau Nordrhein-Westfalen — Landeskammer; membership and title protection are Land law (Ingenieurgesetz) — see the chamber's website. Verified against the BIngK member directory (bingk.de/ueber-uns/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-IK-RP
+    a lgo:Chamber ;
+    rdfs:label "Ingenieurkammer Rheinland-Pfalz"@en ;
+    lgo:covers lg:DE-RP ;
+    lgo:seat "Mainz"@en ;
+    lgo:website "https://www.ing-rlp.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BIngK ;
+    rdfs:comment "Ingenieurkammer Rheinland-Pfalz — Landeskammer; membership and title protection are Land law (Ingenieurgesetz) — see the chamber's website. Verified against the BIngK member directory (bingk.de/ueber-uns/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-IK-SL
+    a lgo:Chamber ;
+    rdfs:label "Ingenieurkammer des Saarlandes"@en ;
+    lgo:covers lg:DE-SL ;
+    lgo:seat "Saarbrücken"@en ;
+    lgo:website "https://www.ing-saarland.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BIngK ;
+    rdfs:comment "Ingenieurkammer des Saarlandes — Landeskammer; membership and title protection are Land law (Ingenieurgesetz) — see the chamber's website. Verified against the BIngK member directory (bingk.de/ueber-uns/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-IK-SN
+    a lgo:Chamber ;
+    rdfs:label "Ingenieurkammer Sachsen"@en ;
+    lgo:covers lg:DE-SN ;
+    lgo:seat "Dresden"@en ;
+    lgo:website "https://www.ing-sn.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BIngK ;
+    rdfs:comment "Ingenieurkammer Sachsen — Landeskammer; membership and title protection are Land law (Ingenieurgesetz) — see the chamber's website. Verified against the BIngK member directory (bingk.de/ueber-uns/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-IK-ST
+    a lgo:Chamber ;
+    rdfs:label "Ingenieurkammer Sachsen-Anhalt"@en ;
+    lgo:covers lg:DE-ST ;
+    lgo:seat "Magdeburg"@en ;
+    lgo:website "https://www.ing-net.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BIngK ;
+    rdfs:comment "Ingenieurkammer Sachsen-Anhalt — Landeskammer; membership and title protection are Land law (Ingenieurgesetz) — see the chamber's website. Verified against the BIngK member directory (bingk.de/ueber-uns/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-IK-SH
+    a lgo:Chamber ;
+    rdfs:label "Architekten- und Ingenieurkammer Schleswig-Holstein"@en ;
+    lgo:covers lg:DE-SH ;
+    lgo:seat "Kiel"@en ;
+    lgo:website "https://www.aik-sh.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BIngK ;
+    rdfs:comment "Architekten- und Ingenieurkammer Schleswig-Holstein — Joint chamber for architects and consulting engineers in Schleswig-Holstein; membership and title protection are Land law. Verified against the BIngK member directory (bingk.de/ueber-uns/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-IK-TH
+    a lgo:Chamber ;
+    rdfs:label "Ingenieurkammer Thüringen"@en ;
+    lgo:covers lg:DE-TH ;
+    lgo:seat "Erfurt"@en ;
+    lgo:website "https://www.ikth.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-BIngK ;
+    rdfs:comment "Ingenieurkammer Thüringen — Landeskammer; membership and title protection are Land law (Ingenieurgesetz) — see the chamber's website. Verified against the BIngK member directory (bingk.de/ueber-uns/mitglieder/) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Profession-Rechtsanwalt
+    a lgo:Profession ;
+    rdfs:label "Rechtsanwalt / Rechtsanwältin"@en ;
+    lgo:protectedTitle "Rechtsanwalt"@de , "Rechtsanwältin"@de ;
+    lgo:titleProtectedBy lg:DE-BRAO-s17-1 ;
+    lgo:memberChamber lg:DE-Chamber-RAK-BGH ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Bamberg ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Berlin ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Brandenburg ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Braunschweig ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Bremen ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Celle ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Duesseldorf ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Frankfurt ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Freiburg ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Hamburg ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Hamm ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Karlsruhe ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Kassel ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Koblenz ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Koeln ;
+    lgo:memberChamber lg:DE-Chamber-RAK-MV ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Muenchen ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Nuernberg ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Oldenburg ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Saarland ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Sachsen ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Sachsen-Anhalt ;
+    lgo:memberChamber lg:DE-Chamber-RAK-SH ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Stuttgart ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Thueringen ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Tuebingen ;
+    lgo:memberChamber lg:DE-Chamber-RAK-Zweibrucken ;
+    lgo:umbrellaChamber lg:DE-Chamber-BRAK ;
+    lgo:professionalRules lg:DE-BRAO-s59a-1 ;
+    lgo:professionalRules lg:DE-BRAO-s191a-2 ;
+    lgo:professionalRules lg:ref-de-bora ;
+    lgo:register lg:DE-Register-Rechtsanwaltsregister ;
+    rdfs:comment "The Kammerbezirk is per OLG-Bezirk (BRAO § 60) with few exceptions; the BRAK list approximates boundaries. Fachanwaltsbezeichnung per BRAO § 43c. Title right exists only while admitted (BRAO § 17)."@en ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-Profession-Patentanwalt
+    a lgo:Profession ;
+    rdfs:label "Patentanwalt / Patentanwältin"@en ;
+    lgo:protectedTitle "Patentanwalt"@de , "Patentanwältin"@de ;
+    lgo:titleProtectedBy lg:DE-PAO-s24-1 ;
+    lgo:memberChamber lg:DE-Chamber-PAK ;
+    lgo:professionalRules lg:DE-PAO-s52a-1 ;
+    lgo:professionalRules lg:ref-de-papop ;
+    rdfs:comment "Single federal chamber; title right ends with the Zulassung (PAO § 24). Chamber issues the Berufsordnung (PAO § 52a); PApO as link-only. Under Staatsaufsicht of the DPMA president (PAO § 57)."@en ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-Profession-Notar
+    a lgo:Profession ;
+    rdfs:label "Notar / Notarin"@en ;
+    lgo:protectedTitle "Notar"@de , "Notarin"@de ;
+    lgo:titleProtectedBy lg:DE-BNotO-s52-1 ;
+    lgo:memberChamber lg:DE-Chamber-NK-Berlin ;
+    lgo:memberChamber lg:DE-Chamber-NK-Brandenburg ;
+    lgo:memberChamber lg:DE-Chamber-NK-BW ;
+    lgo:memberChamber lg:DE-Chamber-NK-Bayern ;
+    lgo:memberChamber lg:DE-Chamber-NK-Pfalz ;
+    lgo:memberChamber lg:DE-Chamber-NK-Saarland ;
+    lgo:memberChamber lg:DE-Chamber-NK-Kassel ;
+    lgo:memberChamber lg:DE-Chamber-NK-Westfalen ;
+    lgo:memberChamber lg:DE-Chamber-NK-Hamburg ;
+    lgo:memberChamber lg:DE-Chamber-NK-Sachsen-Anhalt ;
+    lgo:memberChamber lg:DE-Chamber-NK-Sachsen ;
+    lgo:memberChamber lg:DE-Chamber-NK-Koblenz ;
+    lgo:memberChamber lg:DE-Chamber-NK-Thueringen ;
+    lgo:memberChamber lg:DE-Chamber-NK-Celle ;
+    lgo:memberChamber lg:DE-Chamber-NK-SH ;
+    lgo:memberChamber lg:DE-Chamber-NK-MV ;
+    lgo:memberChamber lg:DE-Chamber-NK-Bremen ;
+    lgo:memberChamber lg:DE-Chamber-NK-Frankfurt ;
+    lgo:memberChamber lg:DE-Chamber-NK-Rheinische ;
+    lgo:memberChamber lg:DE-Chamber-NK-Braunschweig ;
+    lgo:memberChamber lg:DE-Chamber-NK-Oldenburg ;
+    lgo:umbrellaChamber lg:DE-Chamber-BNotK ;
+    lgo:professionalRules lg:DE-BNotO-s14-1 ;
+    lgo:professionalRules lg:DE-BNotO-s65-1 ;
+    rdfs:comment "Kammerbezirk per BNotO § 65 (per OLG-Bezirk, Land-law exceptions); Amtsbezeichnung ends with the Amt (BNotO § 52). The BNotO itself carries the professional duties."@en ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-Profession-Steuerberater
+    a lgo:Profession ;
+    rdfs:label "Steuerberater / Steuerberaterin"@en ;
+    lgo:protectedTitle "Steuerberater"@de , "Steuerberaterin"@de ;
+    lgo:titleProtectedBy lg:DE-StBerG-s43-1 ;
+    lgo:titleProtectedBy lg:DE-StBerG-s47-1 ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Berlin ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Brandenburg ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Bremen ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Duesseldorf ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Hamburg ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Hessen ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Koeln ;
+    lgo:memberChamber lg:DE-Chamber-STBK-MV ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Muenchen ;
+    lgo:memberChamber lg:DE-Chamber-STBK-NI ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Nordbaden ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Nuernberg ;
+    lgo:memberChamber lg:DE-Chamber-STBK-RP ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Saarland ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Sachsen ;
+    lgo:memberChamber lg:DE-Chamber-STBK-ST ;
+    lgo:memberChamber lg:DE-Chamber-STBK-SH ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Stuttgart ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Suedbaden ;
+    lgo:memberChamber lg:DE-Chamber-STBK-TH ;
+    lgo:memberChamber lg:DE-Chamber-STBK-WL ;
+    lgo:umbrellaChamber lg:DE-Chamber-BStBK ;
+    lgo:professionalRules lg:DE-StBerG-s57-1 ;
+    lgo:professionalRules lg:DE-StBerG-s85a-2 ;
+    lgo:professionalRules lg:ref-de-bostb ;
+    rdfs:comment "Two titles exist: 'Steuerberater' and 'Steuerbevollmächtigter' (StBerG § 43 Abs. 1); the Kammerbezirk is per Oberfinanzbezirk or Land-designated Kammerbezirk (StBerG § 73). The BStBK issues the BOStB as Satzung (§ 85a)."@en ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-Profession-Steuerbevollmaechtigter
+    a lgo:Profession ;
+    rdfs:label "Steuerbevollmächtigter / Steuerbevollmächtigte"@en ;
+    lgo:protectedTitle "Steuerbevollmächtigter"@de , "Steuerbevollmächtigte"@de ;
+    lgo:titleProtectedBy lg:DE-StBerG-s43-1 ;
+    lgo:titleProtectedBy lg:DE-StBerG-s47-1 ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Berlin ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Brandenburg ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Bremen ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Duesseldorf ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Hamburg ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Hessen ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Koeln ;
+    lgo:memberChamber lg:DE-Chamber-STBK-MV ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Muenchen ;
+    lgo:memberChamber lg:DE-Chamber-STBK-NI ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Nordbaden ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Nuernberg ;
+    lgo:memberChamber lg:DE-Chamber-STBK-RP ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Saarland ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Sachsen ;
+    lgo:memberChamber lg:DE-Chamber-STBK-ST ;
+    lgo:memberChamber lg:DE-Chamber-STBK-SH ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Stuttgart ;
+    lgo:memberChamber lg:DE-Chamber-STBK-Suedbaden ;
+    lgo:memberChamber lg:DE-Chamber-STBK-TH ;
+    lgo:memberChamber lg:DE-Chamber-STBK-WL ;
+    lgo:umbrellaChamber lg:DE-Chamber-BStBK ;
+    lgo:professionalRules lg:DE-StBerG-s57-1 ;
+    lgo:professionalRules lg:DE-StBerG-s85a-2 ;
+    lgo:professionalRules lg:ref-de-bostb ;
+    rdfs:comment "The second professional title of the Steuerberatungsgesetz; same chambers, same BOStB as the Steuerberater."@en ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-Profession-Wirtschaftspruefer
+    a lgo:Profession ;
+    rdfs:label "Wirtschaftsprüfer / Wirtschaftsprüferin"@en ;
+    lgo:protectedTitle "Wirtschaftsprüfer"@de , "Wirtschaftsprüferin"@de ;
+    lgo:titleProtectedBy lg:DE-WPO-s18-1 ;
+    lgo:titleProtectedBy lg:DE-WPO-s132-1 ;
+    lgo:memberChamber lg:DE-Chamber-WPK ;
+    lgo:professionalRules lg:DE-WPO-s43-1 ;
+    lgo:professionalRules lg:DE-WPO-s57-3 ;
+    lgo:professionalRules lg:ref-de-wpo-berufssatzung ;
+    lgo:register lg:DE-Register-WPK-Berufsregister ;
+    rdfs:comment "Single federal chamber; title misuse is prohibited (WPO § 132); the chamber may issue a Berufssatzung (WPO § 57 Abs. 3)."@en ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-Profession-VereidigterBuchpruefer
+    a lgo:Profession ;
+    rdfs:label "vereidigter Buchprüfer / vereidigte Buchprüferin"@en ;
+    lgo:protectedTitle "vereidigter Buchprüfer"@de , "vereidigte Buchprüferin"@de ;
+    lgo:titleProtectedBy lg:DE-WPO-s128-2 ;
+    lgo:memberChamber lg:DE-Chamber-WPK ;
+    lgo:professionalRules lg:DE-WPO-s43-1 ;
+    lgo:professionalRules lg:DE-WPO-s57-3 ;
+    lgo:professionalRules lg:ref-de-wpo-berufssatzung ;
+    lgo:register lg:DE-Register-WPK-Berufsregister ;
+    rdfs:comment "vBP are members of the same WPK (WPO § 128 Abs. 3); same Berufssatzung."@en ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-Profession-Arzt
+    a lgo:Profession ;
+    rdfs:label "Arzt / Ärztin"@en ;
+    lgo:protectedTitle "Arzt"@de , "Ärztin"@de ;
+    lgo:titleProtectedBy lg:DE-BÄO-s2a ;
+    lgo:memberChamber lg:DE-Chamber-LAEK-BW ;
+    lgo:memberChamber lg:DE-Chamber-LAEK-BY ;
+    lgo:memberChamber lg:DE-Chamber-LAEK-BE ;
+    lgo:memberChamber lg:DE-Chamber-LAEK-BB ;
+    lgo:memberChamber lg:DE-Chamber-LAEK-HB ;
+    lgo:memberChamber lg:DE-Chamber-LAEK-HH ;
+    lgo:memberChamber lg:DE-Chamber-LAEK-HE ;
+    lgo:memberChamber lg:DE-Chamber-LAEK-MV ;
+    lgo:memberChamber lg:DE-Chamber-LAEK-NI ;
+    lgo:memberChamber lg:DE-Chamber-LAEK-NRW ;
+    lgo:memberChamber lg:DE-Chamber-LAEK-RP ;
+    lgo:memberChamber lg:DE-Chamber-LAEK-SL ;
+    lgo:memberChamber lg:DE-Chamber-LAEK-SN ;
+    lgo:memberChamber lg:DE-Chamber-LAEK-ST ;
+    lgo:memberChamber lg:DE-Chamber-LAEK-SH ;
+    lgo:memberChamber lg:DE-Chamber-LAEK-TH ;
+    lgo:memberChamber lg:DE-Chamber-LAEK-WL ;
+    lgo:umbrellaChamber lg:DE-Chamber-BAeK ;
+    lgo:professionalRules lg:DE-BÄO-s1-1 ;
+    lgo:professionalRules lg:DE-BÄO-s1-2 ;
+    lgo:professionalRules lg:DE-BÄO-s2-1 ;
+    lgo:listedIn lg:ref-de-regprof ;
+    rdfs:comment "Title protection in BÄO § 2a; chamber membership and the Landes-Berufsordnung are Land law (Kammergesetze) — not extracted; the BÄK publishes the (Muster-)Berufsordnung. NRW has two chambers (Nordrhein / Westfalen-Lippe)."@en ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-Profession-Zahnarzt
+    a lgo:Profession ;
+    rdfs:label "Zahnarzt / Zahnärztin"@en ;
+    lgo:protectedTitle "Zahnarzt"@de , "Zahnärztin"@de ;
+    lgo:titleProtectedBy lg:DE-ZHG-s1-1 ;
+    lgo:memberChamber lg:DE-Chamber-LZK-BW ;
+    lgo:memberChamber lg:DE-Chamber-LZK-BY ;
+    lgo:memberChamber lg:DE-Chamber-LZK-BE ;
+    lgo:memberChamber lg:DE-Chamber-LZK-BB ;
+    lgo:memberChamber lg:DE-Chamber-LZK-HB ;
+    lgo:memberChamber lg:DE-Chamber-LZK-HH ;
+    lgo:memberChamber lg:DE-Chamber-LZK-HE ;
+    lgo:memberChamber lg:DE-Chamber-LZK-MV ;
+    lgo:memberChamber lg:DE-Chamber-LZK-NI ;
+    lgo:memberChamber lg:DE-Chamber-LZK-NRW ;
+    lgo:memberChamber lg:DE-Chamber-LZK-RP ;
+    lgo:memberChamber lg:DE-Chamber-LZK-SL ;
+    lgo:memberChamber lg:DE-Chamber-LZK-SN ;
+    lgo:memberChamber lg:DE-Chamber-LZK-ST ;
+    lgo:memberChamber lg:DE-Chamber-LZK-SH ;
+    lgo:memberChamber lg:DE-Chamber-LZK-TH ;
+    lgo:memberChamber lg:DE-Chamber-LZK-WL ;
+    lgo:umbrellaChamber lg:DE-Chamber-BZAEK ;
+    lgo:professionalRules lg:DE-ZHG-s1-1 ;
+    lgo:professionalRules lg:ref-de-bzaek-muster-berufsordnung ;
+    lgo:listedIn lg:ref-de-regprof ;
+    rdfs:comment "The Approbation entitles to the title (ZHG § 1 Abs. 1); chamber membership is Land law. Saarland dental affairs are a department of the Ärztezkammer des Saarlandes (BZÄK listing)."@en ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-Profession-Psychotherapeut
+    a lgo:Profession ;
+    rdfs:label "Psychotherapeut / Psychotherapeutin"@en ;
+    lgo:protectedTitle "Psychotherapeut"@de , "Psychotherapeutin"@de ;
+    lgo:titleProtectedBy lg:DE-PsychThG-s1-1 ;
+    lgo:memberChamber lg:DE-Chamber-LPK-BW ;
+    lgo:memberChamber lg:DE-Chamber-LPK-BY ;
+    lgo:memberChamber lg:DE-Chamber-LPK-BE ;
+    lgo:memberChamber lg:DE-Chamber-LPK-HB ;
+    lgo:memberChamber lg:DE-Chamber-LPK-HH ;
+    lgo:memberChamber lg:DE-Chamber-LPK-HE ;
+    lgo:memberChamber lg:DE-Chamber-LPK-OPK ;
+    lgo:memberChamber lg:DE-Chamber-LPK-NI ;
+    lgo:memberChamber lg:DE-Chamber-LPK-NRW ;
+    lgo:memberChamber lg:DE-Chamber-LPK-RP ;
+    lgo:memberChamber lg:DE-Chamber-LPK-SL ;
+    lgo:memberChamber lg:DE-Chamber-LPK-SH ;
+    lgo:umbrellaChamber lg:DE-Chamber-BPtK ;
+    lgo:professionalRules lg:DE-PsychThG-s1-1 ;
+    lgo:professionalRules lg:DE-PsychThG-s26 ;
+    lgo:listedIn lg:ref-de-regprof ;
+    rdfs:comment "One title 'Psychotherapeut' under the PsychThG 2020; holders of pre-2020 Approbationen keep their old titles (PsychThG § 26). OPK covers five Länder under a Staatsvertrag. The BPtK is an Arbeitsgemeinschaft e.V., not a KdöR."@en ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-Profession-Tieraerzt
+    a lgo:Profession ;
+    rdfs:label "Tierarzt / Tierärztin"@en ;
+    lgo:protectedTitle "Tierarzt"@de , "Tierärztin"@de ;
+    lgo:titleProtectedBy lg:DE-BTÄO-s3 ;
+    lgo:memberChamber lg:DE-Chamber-LTK-BW ;
+    lgo:memberChamber lg:DE-Chamber-LTK-BY ;
+    lgo:memberChamber lg:DE-Chamber-LTK-BE ;
+    lgo:memberChamber lg:DE-Chamber-LTK-BB ;
+    lgo:memberChamber lg:DE-Chamber-LTK-HB ;
+    lgo:memberChamber lg:DE-Chamber-LTK-HH ;
+    lgo:memberChamber lg:DE-Chamber-LTK-HE ;
+    lgo:memberChamber lg:DE-Chamber-LTK-MV ;
+    lgo:memberChamber lg:DE-Chamber-LTK-NI ;
+    lgo:memberChamber lg:DE-Chamber-LTK-NRW ;
+    lgo:memberChamber lg:DE-Chamber-LTK-RP ;
+    lgo:memberChamber lg:DE-Chamber-LTK-SL ;
+    lgo:memberChamber lg:DE-Chamber-LTK-SN ;
+    lgo:memberChamber lg:DE-Chamber-LTK-ST ;
+    lgo:memberChamber lg:DE-Chamber-LTK-SH ;
+    lgo:memberChamber lg:DE-Chamber-LTK-TH ;
+    lgo:memberChamber lg:DE-Chamber-LTK-WL ;
+    lgo:umbrellaChamber lg:DE-Chamber-BTK ;
+    lgo:professionalRules lg:DE-BTÄO-s1-1 ;
+    lgo:professionalRules lg:DE-BTÄO-s1-2 ;
+    lgo:professionalRules lg:DE-BTÄO-s2-1 ;
+    lgo:professionalRules lg:ref-de-btk-musterordnungen ;
+    lgo:listedIn lg:ref-de-regprof ;
+    rdfs:comment "Title protection in BTÄO § 3; chamber membership and the Landes-Berufsordnung are Land law. NRW has two chambers."@en ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-Profession-Apotheker
+    a lgo:Profession ;
+    rdfs:label "Apotheker / Apothekerin"@en ;
+    lgo:protectedTitle "Apotheker"@de , "Apothekerin"@de ;
+    lgo:titleProtectedBy lg:DE-BApO-s3 ;
+    lgo:memberChamber lg:DE-Chamber-LAK-BW ;
+    lgo:memberChamber lg:DE-Chamber-LAK-BY ;
+    lgo:memberChamber lg:DE-Chamber-LAK-BE ;
+    lgo:memberChamber lg:DE-Chamber-LAK-BB ;
+    lgo:memberChamber lg:DE-Chamber-LAK-HB ;
+    lgo:memberChamber lg:DE-Chamber-LAK-HH ;
+    lgo:memberChamber lg:DE-Chamber-LAK-HE ;
+    lgo:memberChamber lg:DE-Chamber-LAK-MV ;
+    lgo:memberChamber lg:DE-Chamber-LAK-NI ;
+    lgo:memberChamber lg:DE-Chamber-LAK-NRW ;
+    lgo:memberChamber lg:DE-Chamber-LAK-RP ;
+    lgo:memberChamber lg:DE-Chamber-LAK-SL ;
+    lgo:memberChamber lg:DE-Chamber-LAK-SN ;
+    lgo:memberChamber lg:DE-Chamber-LAK-ST ;
+    lgo:memberChamber lg:DE-Chamber-LAK-SH ;
+    lgo:memberChamber lg:DE-Chamber-LAK-TH ;
+    lgo:memberChamber lg:DE-Chamber-LAK-WL ;
+    lgo:umbrellaChamber lg:DE-Chamber-BAK-Pharm ;
+    lgo:professionalRules lg:DE-BApO-s1 ;
+    lgo:professionalRules lg:DE-BApO-s2-1 ;
+    lgo:listedIn lg:ref-de-regprof ;
+    rdfs:comment "Title protection in BApO § 3; chamber membership is mandatory for approbierte Apotheker; the Landes-Berufsordnung is Land law. NRW has two chambers."@en ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-Profession-Architekt
+    a lgo:Profession ;
+    rdfs:label "Architekt / Architektin"@en ;
+    lgo:protectedTitle "Architekt"@de , "Architektin"@de ;
+    lgo:memberChamber lg:DE-Chamber-AK-BW ;
+    lgo:memberChamber lg:DE-Chamber-AK-BY ;
+    lgo:memberChamber lg:DE-Chamber-AK-BE ;
+    lgo:memberChamber lg:DE-Chamber-AK-BB ;
+    lgo:memberChamber lg:DE-Chamber-AK-HB ;
+    lgo:memberChamber lg:DE-Chamber-AK-HH ;
+    lgo:memberChamber lg:DE-Chamber-AK-HE ;
+    lgo:memberChamber lg:DE-Chamber-AK-MV ;
+    lgo:memberChamber lg:DE-Chamber-AK-NI ;
+    lgo:memberChamber lg:DE-Chamber-AK-NW ;
+    lgo:memberChamber lg:DE-Chamber-AK-RP ;
+    lgo:memberChamber lg:DE-Chamber-AK-SL ;
+    lgo:memberChamber lg:DE-Chamber-AK-SN ;
+    lgo:memberChamber lg:DE-Chamber-AK-ST ;
+    lgo:memberChamber lg:DE-Chamber-AK-SH ;
+    lgo:memberChamber lg:DE-Chamber-AK-TH ;
+    lgo:umbrellaChamber lg:DE-Chamber-BAK-Arch ;
+    lgo:listedIn lg:ref-de-regprof ;
+    rdfs:comment "Title protection and chamber membership are Land law (Architektengesetze/BauKaG der Länder) — no federal provision extracted; EU regulated-profession entry per regprof. Each Land has its own Architektenkammer."@en ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-Profession-BeratenderIngenieur
+    a lgo:Profession ;
+    rdfs:label "beratender Ingenieur / beratende Ingenieurin"@en ;
+    lgo:protectedTitle "beratender Ingenieur"@de , "beratende Ingenieurin"@de ;
+    lgo:memberChamber lg:DE-Chamber-IK-BW ;
+    lgo:memberChamber lg:DE-Chamber-IK-BY ;
+    lgo:memberChamber lg:DE-Chamber-IK-BE ;
+    lgo:memberChamber lg:DE-Chamber-IK-BB ;
+    lgo:memberChamber lg:DE-Chamber-IK-HB ;
+    lgo:memberChamber lg:DE-Chamber-IK-HH ;
+    lgo:memberChamber lg:DE-Chamber-IK-HE ;
+    lgo:memberChamber lg:DE-Chamber-IK-MV ;
+    lgo:memberChamber lg:DE-Chamber-IK-NI ;
+    lgo:memberChamber lg:DE-Chamber-IK-NW ;
+    lgo:memberChamber lg:DE-Chamber-IK-RP ;
+    lgo:memberChamber lg:DE-Chamber-IK-SL ;
+    lgo:memberChamber lg:DE-Chamber-IK-SN ;
+    lgo:memberChamber lg:DE-Chamber-IK-ST ;
+    lgo:memberChamber lg:DE-Chamber-IK-SH ;
+    lgo:memberChamber lg:DE-Chamber-IK-TH ;
+    lgo:umbrellaChamber lg:DE-Chamber-BIngK ;
+    lgo:listedIn lg:ref-de-regprof ;
+    rdfs:comment "Title protection and chamber membership are Land law (Ingenieurgesetze der Länder) — no federal provision extracted; EU regulated-profession entry per regprof. Schleswig-Holstein has a joint Architekten- und Ingenieurkammer."@en ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-Activity-Versicherungsvermittlung
+    a lgo:LicensedActivity ;
+    rdfs:label "Insurance intermediation (Versicherungsvermittlung, § 34d GewO)"@en ;
+    lgo:requiredBy lg:DE-GewO-s34d-1 ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-BW ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-BY ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-BE ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-BB ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-HB ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-HH ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-HE ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-MV ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-NI ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-NW ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-RP ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-SL ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-SN ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-ST ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-SH ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-TH ;
+    lgo:register lg:DE-Register-Vermittlerregister ;
+    rdfs:comment "Versicherungsvermittler, Versicherungsberater, gebundene Vermittler and produktakzessorische Vertreter under § 34d GewO; the Erlaubnisbehörde is the zuständige IHK in every Land (DIHK Länderzuständigkeiten); register entry in the Vermittlerregister (§ 11a GewO)."@en ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-Activity-Finanzanlagenvermittlung
+    a lgo:LicensedActivity ;
+    rdfs:label "Financial-asset intermediation (Finanzanlagenvermittler, § 34f GewO)"@en ;
+    lgo:requiredBy lg:DE-GewO-s34f-1 ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-BW ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-BY ;
+    lgo:authorisationAuthority lg:DE-Authority-Bezirksamt-Gewerbe-BE ;
+    lgo:authorisationAuthority lg:DE-Authority-Gewerbeamt-BB ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-HB ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-HH ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-HE ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-MV ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-NI ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-NW ;
+    lgo:authorisationAuthority lg:DE-Authority-Gewerbeamt-RP ;
+    lgo:authorisationAuthority lg:DE-Authority-Landkreise-SL ;
+    lgo:authorisationAuthority lg:DE-Authority-Landkreise-kS-SN ;
+    lgo:authorisationAuthority lg:DE-Authority-Landkreise-kS-ST ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-SH ;
+    lgo:authorisationAuthority lg:DE-Authority-Gewerbeamt-TH ;
+    lgo:register lg:DE-Register-Vermittlerregister ;
+    rdfs:comment "§ 34f GewO: Erlaubnisbehörde varies by Land (DIHK Länderzuständigkeiten: IHK in BW/BY/HB/HH/HE/MV/NI/NW/SH, Gewerbeamt in BB/RP/TH, Bezirksamt in BE, Landkreise in SL/SN/ST); register entry in the Vermittlerregister (§ 11a GewO)."@en ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-Activity-Honorar-Finanzanlagenberatung
+    a lgo:LicensedActivity ;
+    rdfs:label "Fee-based financial-asset advice (Honorar-Finanzanlagenberater, § 34h GewO)"@en ;
+    lgo:requiredBy lg:DE-GewO-s34h-1 ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-BW ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-BY ;
+    lgo:authorisationAuthority lg:DE-Authority-Bezirksamt-Gewerbe-BE ;
+    lgo:authorisationAuthority lg:DE-Authority-Gewerbeamt-BB ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-HB ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-HH ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-HE ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-MV ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-NI ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-NW ;
+    lgo:authorisationAuthority lg:DE-Authority-Gewerbeamt-RP ;
+    lgo:authorisationAuthority lg:DE-Authority-Landkreise-SL ;
+    lgo:authorisationAuthority lg:DE-Authority-Landkreise-kS-SN ;
+    lgo:authorisationAuthority lg:DE-Authority-Landkreise-kS-ST ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-SH ;
+    lgo:authorisationAuthority lg:DE-Authority-Gewerbeamt-TH ;
+    lgo:register lg:DE-Register-Vermittlerregister ;
+    rdfs:comment "§ 34h GewO: same Länderzuständigkeiten as § 34f (DIHK Übersicht); Honorar-Finanzanlagenberater are registered in the Vermittlerregister."@en ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-Activity-Immobiliardarlehensvermittlung
+    a lgo:LicensedActivity ;
+    rdfs:label "Real-estate-loan intermediation (Immobiliardarlehensvermittler, § 34i GewO)"@en ;
+    lgo:requiredBy lg:DE-GewO-s34i-1 ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-BW ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-BY ;
+    lgo:authorisationAuthority lg:DE-Authority-Ordnungsamt-BE ;
+    lgo:authorisationAuthority lg:DE-Authority-Gewerbeamt-BB ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-HB ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-HH ;
+    lgo:authorisationAuthority lg:DE-Authority-Landkreise-kS-HE ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-MV ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-NI ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-NW ;
+    lgo:authorisationAuthority lg:DE-Authority-Gewerbeamt-RP ;
+    lgo:authorisationAuthority lg:DE-Authority-Landkreise-SL ;
+    lgo:authorisationAuthority lg:DE-Authority-Landkreise-kS-SN ;
+    lgo:authorisationAuthority lg:DE-Authority-Landkreise-kS-ST ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-SH ;
+    lgo:authorisationAuthority lg:DE-Authority-Gewerbeamt-TH ;
+    lgo:register lg:DE-Register-Vermittlerregister ;
+    rdfs:comment "§ 34i GewO: Erlaubnisbehörde varies by Land (DIHK Länderzuständigkeiten: IHK in BW/BY/HB/HH/MV/NI/NW/SH, Ordnungsamt in BE, Gewerbeamt in BB/RP/TH, Landkreise+kS in HE/SL/SN/ST); register entry in the Vermittlerregister (§ 11a GewO)."@en ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-Activity-GeWo-34c
+    a lgo:LicensedActivity ;
+    rdfs:label "Real-estate and loan intermediation, development and property management (§ 34c GewO)"@en ;
+    lgo:requiredBy lg:DE-GewO-s34c-1 ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-BW ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-BY ;
+    lgo:authorisationAuthority lg:DE-Authority-Bezirksamt-Gewerbe-BE ;
+    lgo:authorisationAuthority lg:DE-Authority-Gewerbeamt-BB ;
+    lgo:authorisationAuthority lg:DE-Authority-Ortspolizei-HB ;
+    lgo:authorisationAuthority lg:DE-Authority-Bezirksamt-HH ;
+    lgo:authorisationAuthority lg:DE-Authority-Landkreise-kS-HE ;
+    lgo:authorisationAuthority lg:DE-Authority-Gewerbeamt-MV ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-NI ;
+    lgo:authorisationAuthority lg:DE-Authority-Kreisordnungsbehoerde-NW ;
+    lgo:authorisationAuthority lg:DE-Authority-Gewerbeamt-RP ;
+    lgo:authorisationAuthority lg:DE-Authority-Landkreise-SL ;
+    lgo:authorisationAuthority lg:DE-Authority-Kreisgewerbe-behoerde-SN ;
+    lgo:authorisationAuthority lg:DE-Authority-Gewerbeamt-ST ;
+    lgo:authorisationAuthority lg:DE-Authority-IHK-SH ;
+    lgo:authorisationAuthority lg:DE-Authority-Gewerbeamt-TH ;
+    rdfs:comment "§ 34c GewO covers Immobilienmakler, Darlehensvermittler (non-§ 34i), Bauträger, Baubetreuer and Wohnimmobilienverwalter: Erlaubnisbehörde varies by Land (IHK Frankfurt am Main / DIHK Übersicht: IHK in BW/BY/NI/SH, Bezirksämter in BE/HH, Gewerbeämter in BB/MV/RP/ST/TH, Ortspolizeibehörde in HB, Kreisordnungsbehörden in NW, Landkreise/kS in HE/SL, Kreisgewerbebehörden in SN); no register."@en ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-Activity-Bewachungsgewerbe
+    a lgo:LicensedActivity ;
+    rdfs:label "Security services (Bewachungsgewerbe, § 34a GewO)"@en ;
+    lgo:requiredBy lg:DE-GewO-s34a-1 ;
+    lgo:authorisationAuthority lg:DE-Authority-34a-zustaendig ;
+    lgo:register lg:DE-Register-Bewacherregister ;
+    rdfs:comment "§ 34a GewO: the Erlaubnisbehörde is 'die zuständige Behörde' — Land and Kreis law assign it (usually Gewerbeaufsichts-/Ordnungsbehörde of the seat district, BewachV § 1); Sachkundeprüfung at an IHK. Entries go to the Bewacherregister at the Statistische Bundesamt (§ 11b GewO)."@en ;
+    lgo:reviewStatus lgv:Draft .
+

@@ -5,5 +5,5 @@
 
 lgo:retrievedOn a owl:DatatypeProperty ;
     rdfs:label "retrieved on"@en ;
-    rdfs:comment "For a quote: the date of the consolidated version it was taken from, or the day it was read. For a source document: the day it was downloaded."@en ;
+    rdfs:comment "The day the underlying source was read or retrieved. For a quote: the date of the consolidated version it was taken from, or the day it was read. For a source document: the day it was downloaded. For a directory node (chamber, district, authority, register): the day the official source listing it was checked."@en ;
     rdfs:range xsd:date .

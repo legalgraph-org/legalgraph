@@ -1,0 +1,44 @@
+# Schweizerische Lauterkeitskommission (SLK), Zweite Kammer, Beschluss vom
+# 16. November 2022 – Nr. 160/22 (Impressumspflicht – Fehlende Angaben einer
+# Facebook Webshop-Anbieterin): a complaint that the respondent's commercial
+# Facebook page carried no Impressum. The Kammer upheld the complaint: the
+# respondent had created the page to make sales and omitted the details that
+# Art. 3 Abs. 1 lit. s UWG (SR 241) and Grundsatz Nr. C.2 Abs. 2 Ziff. 1 of
+# the SLK's own Grundsätze require (identity and contact details including
+# the e-mail address). It did not discuss linked websites or the
+# respondent's claim to be selling privately. The published PDF (LK2161122.pdf)
+# bundles the decisions of the sitting; only Nr. 160/22 is transcribed in
+# schemas/law.xsd.
+#
+# PROVENANCE: the SLK's official publication on faire-werbung.ch, saved on
+# 2026-11-28. The SLK's site states that its published decisions may be
+# reproduced by third parties in full or in part provided the wording is
+# unaltered and the decision is cited with the SLK's name and case number —
+# hence `reuse-with-attribution`. pypdf reads the text layer as Unicode, so no
+# `pdf_encoding` is declared. `legalgraph sources verify` checks each
+# transcribed paragraph word for word against the decoded text layer.
+#
+# CONTEXT: the SLK's own summary of its 2022 annual report states the holding
+# in plain terms — whoever creates a Facebook page to sell through it must give
+# identity and contact details including the electronic-post address. This is
+# the only SLK decision found on whether the Impressum duty reaches business
+# social-media profiles; the earlier Nr. 204/14 (source ch/slk-zk-204-14)
+# decided the scope question for websites only (contract aimed at electronic
+# conclusion; contact form vs e-mail address) and was confirmed by the Plenum
+# (ch/slk-plenum-204-14).
+id: ch/slk-zk-160-22
+title: "SLK, Zweite Kammer, 16.11.2022 – Nr. 160/22 (UWG Art. 3 Abs. 1 lit. s, Impressum auf Facebook)"
+jurisdiction: CH
+language: de
+publisher: Schweizerische Lauterkeitskommission
+kind: authored-xml
+licence: reuse-with-attribution
+licence_basis: "SLK website (faire-werbung.ch): 'Die durch die Schweizerische Lauterkeitskommission veröffentlichten Entscheide dürfen durch Dritte vollumfänglich oder auszugsweise reproduziert oder sonstwie genutzt werden, sofern der Wortlaut nicht abgeändert und der Beschluss unter Namensnennung der SLK mit Angabe der jeweiligen Fall-Nr. zitiert wird' — reproduction permitted with unaltered wording and attribution to the SLK and the case number"
+originals:
+  - file: slk-zk-160-22.pdf
+    url: "https://www.faire-werbung.ch/wp-content/uploads/2023/01/LK2161122.pdf"
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-11-28
+    sha256: 06d74fbe625055c51081120a7cacf3f821c5a5fa71fe87045abb99325b3e3d58
+annotated: slk-zk-160-22.law.xml

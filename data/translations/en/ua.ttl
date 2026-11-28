@@ -1,4 +1,5 @@
 # English translations. Managed by `legalgraph translations apply`.
+# After a hand edit or an ID rename, run `legalgraph translations normalise`.
 # To review one: correct lgo:text if needed, add lgo:reviewedBy and set lgo:reviewStatus lgv:Reviewed.
 
 @prefix dcterms: <http://purl.org/dc/terms/> .

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Schweizerische Lauterkeitskommission (SLK), Zweite Kammer, Beschluss vom 5. November 2014 –
+  Nr. 204/14 (Impressumspflicht – Angabe der E-Mail Kontaktadresse). Industry self-regulation,
+  not state law: the SLK is the self-regulatory body of the Swiss communications industry and
+  its "Entscheide" are recommendations, not binding judgments. The published PDF
+  (LK2051114.pdf) bundles the four decisions of the sitting; only Nr. 204/14 is transcribed,
+  in schemas/law.xsd. The words are the SLK's; only the structure is ours. `legalgraph
+  sources verify` checks each paragraph word for word against the PDF's decoded text layer
+  (pdf_encoding mac_roman: the font carries no Unicode map).
+
+  Held (Erw. 4–5, Beschluss): the Impressum duty of Art. 3 Abs. 1 lit. s UWG reaches only
+  websites aimed at concluding contracts in electronic form — the contract must be concluded
+  on an Internet platform itself, not by exchanging e-mails (cf. the exception in Art. 3
+  Abs. 2 UWG). The UWG does not explicitly require an e-mail address: a contact form can
+  serve the purpose of the "Kontaktadresse einschliesslich derjenigen der elektronischen
+  Post" just as well as a correct, complete e-mail address. Whether the site was aimed at
+  electronic contracting was left open; the complaint was dismissed. The Plenum rejected the
+  recourse on 6 May 2015 (ch/slk-plenum-204-14). The Handelsgericht des Kantons Zürich later
+  departed from this view in HG170194-O of 11 March 2020 (ch/hger-zh-hg170194-o): a contact
+  form without an e-mail address does not satisfy Art. 3 Abs. 1 lit. s UWG.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="CH-SLK-ZK-204-14" lga:jurisdiction="CH" lga:act-type="Guidelines"
+     lga:url="https://www.faire-werbung.ch/wp-content/uploads/2014/12/LK2051114.pdf">
+  <meta>
+    <title>Schweizerische Lauterkeitskommission, Zweite Kammer, 05.11.2014 – Nr. 204/14</title>
+    <short>SLK Zweite Kammer 204/14</short>
+    <date>2014-11-05</date>
+  </meta>
+
+  <section num="Nr. 204/14" title="Impressumspflicht – Angabe der E-Mail Kontaktadresse" source="slk-zk-204-14.pdf">
+    <paragraph>Die Zweite Kammer, in Erwägung:</paragraph>
+    <paragraph num="1">Der Beschwerdeführer bemängelt, dass auf der Webseite der Beschwerdegegnerin weder im Impressum noch unter der Rubrik «Kontakt» oder sonstwo eine E-Mail-Adresse angegeben sei. Das verstosse gegen Art. 3 Abs. 1 lit. s des Bundesgesetzes gegen den unlauteren Wettbewerb (UWG).</paragraph>
+    <paragraph num="2">Die Beschwerdegegnerin macht geltend, dass das Impressum vollständig sei. Die Pflicht der Nennung einer E-Mail-Adresse entfalle aufgrund des Ausnahmetatbestandes von Art. 3 Abs. 2 UWG. Denn das Online-Kontaktformular diene der vergleichbaren individuellen Kommunikation.</paragraph>
+    <paragraph num="3">Gemäss Art. 3 Abs. 1 lit. s UWG handelt unlauter, wer Waren, Werke oder Leistungen im elektronischen Geschäftsverkehr anbietet und es dabei unterlässt, klare und vollständige Angaben über seine Identität und seine Kontaktadresse einschliesslich derjenigen der elektronischen Post zu machen.</paragraph>
+    <paragraph num="4" lga:provision="CH-SLK-ZK-204-14-erw4"
+      lga:citation="SLK Zweite Kammer 5.11.2014, Nr. 204/14, Erw. 4"
+      lga:interprets="CH-UWG-art3-1-s"
+      lga:regulates="ProviderIdentification"
+      lga:url="https://www.faire-werbung.ch/wp-content/uploads/2014/12/LK2051114.pdf">Die Impressumspflicht gilt somit nur für Webseiten, welche auf einen Vertragsschluss in elektronischer Form ausgerichtet sind, wobei der Vertrag über eine entsprechende Plattform im Internet selbst und nicht durch den Austausch von E-Mails abgeschlossen werden muss (vgl. die Ausnahmebestimmung in Art. 3 Abs. 2 UWG). Ob die Beschwerdegegnerin ihre Webseite darauf ausrichtet, dass darüber elektronische Vertragsschlüsse erfolgen sollen, kann offen gelassen werden, da die Beschwerde aus den nachfolgenden Gründen abzuweisen ist.</paragraph>
+    <paragraph num="5" lga:provision="CH-SLK-ZK-204-14-erw5"
+      lga:citation="SLK Zweite Kammer 5.11.2014, Nr. 204/14, Erw. 5"
+      lga:interprets="CH-UWG-art3-1-s"
+      lga:regulates="ProviderIdentification"
+      lga:url="https://www.faire-werbung.ch/wp-content/uploads/2014/12/LK2051114.pdf">Die in Art. 3 Abs. 1 lit. s UWG erwähnten technischen Schritte sind erforderlich, um den besonderen Umständen des Austausches der Willensäusserungen im elektronischen Geschäftsverkehr Rechnung tragen zu können. Die Angabe der «Kontaktadresse einschliesslich derjenigen der elektronischen Post» hat den Zweck, vor oder nach Vertragsabschluss mit dem tatsächlich existierenden Betreiber der Webseite, also dem Vertragspartner, in Kontakt treten zu können. Das UWG verlangt dabei nicht explizit die Angabe einer E-Mail-Adresse. Nach Ansicht der Lauterkeitskommission kann ein Kontaktformular den Zweck dieser Bestimmung genauso erfüllen wie die Angabe einer korrekten und vollständigen E-Mail-Adresse. Gerade bei Grossanbietern kann die Verwendung eines Kontaktformulars überdies den Vorteil mit sich bringen, dass die eingehenden Anfragen gezielter und effizienter zugewiesen und beantwortet werden können, als wenn eine allgemeine E-Mail-Adresse angegeben wird.</paragraph>
+    <paragraph num="6" lga:provision="CH-SLK-ZK-204-14-erw6"
+      lga:citation="SLK Zweite Kammer 5.11.2014, Nr. 204/14, Erw. 6"
+      lga:applies="CH-UWG-art3-1-s"
+      lga:regulates="ProviderIdentification"
+      lga:url="https://www.faire-werbung.ch/wp-content/uploads/2014/12/LK2051114.pdf">Aus diesen Gründen vermag die Lauterkeitskommission im vorliegenden Fall kein unlauteres Verhalten zu erkennen. Die Beschwerde ist daher abzuweisen.</paragraph>
+    <paragraph>beschliesst:</paragraph>
+    <paragraph lga:provision="CH-SLK-ZK-204-14-beschluss"
+      lga:citation="SLK Zweite Kammer 5.11.2014, Nr. 204/14, Beschluss"
+      lga:applies="CH-UWG-art3-1-s"
+      lga:regulates="ProviderIdentification"
+      lga:url="https://www.faire-werbung.ch/wp-content/uploads/2014/12/LK2051114.pdf">Die Beschwerde wird abgewiesen.</paragraph>
+  </section>
+</law>

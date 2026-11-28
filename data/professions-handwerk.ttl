@@ -1,0 +1,1102 @@
+@prefix lgo:  <https://legalgraph.org/ontology#> .
+@prefix lgv:  <https://legalgraph.org/vocab/> .
+@prefix lg:   <https://legalgraph.org/id/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# Germany: the 53 Handwerkskammern of the zulassungspflichtige Handwerke (HwO, Anlage A) and the
+# Handwerksmeister profession they serve. Chamber names, seats and websites were re-checked on
+# 2026-11-28 against the ZDH directory of Handwerkskammern
+# (zdh.de/ueber-uns/organisationen-des-handwerks/handwerkskammern/deutschlandkarte-der-handwerkskammern/,
+# endpoint wwt3listmap.json) and marked SourceChecked with that retrieval date. Kammerbezirk
+# boundaries were checked against each chamber's Satzung § 1 or the Land's Kammerbezirk-
+# Rechtsverordnung under § 90 Abs. 5 HwO; district comments name the legal basis and the verified
+# composition. The profession node rests on the HwO provisions extracted under
+# data/extracted/de/hwo.ttl and keeps its own status. All Kammerbezirke lie within a single Land:
+# every Land establishes its chambers and delimits their districts by its own Rechtsverordnung.
+
+lg:DE-Chamber-ZDH
+    a lgo:Chamber ;
+    rdfs:label "Zentralverband des Deutschen Handwerks (ZDH)"@en ;
+    lgo:covers lg:DE ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://www.zdh.de"^^xsd:anyURI ;
+    lgo:umbrellaBody true ;
+    rdfs:comment "Zentralverband des Deutschen Handwerks e.V. — federal Dachverband of the 53 Handwerkskammern (an e.V., not a KdöR); convenes the Deutsche Handwerkskammertag (DHKT), the conference of the chamber presidents. The Impressum of a craft business names its Handwerkskammer, not the ZDH. Verified against zdh.de on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Aachen
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Aachen"@en ;
+    lgo:liesIn lg:DE-NW ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Aachen — the Städteregion Aachen and the Kreise Düren, Euskirchen and Heinsberg. per the NRW Handwerkskammer-Bezirksverordnung under § 90 Abs. 5 HwO, confirmed by the chamber Satzung; lies in lg:DE-NW. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Aachen
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Aachen"@en ;
+    lgo:covers lg:DE-District-HWK-Aachen ;
+    lgo:seat "Aachen"@en ;
+    lgo:website "https://www.hwk-aachen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Aachen — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Berlin
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Berlin"@en ;
+    lgo:liesIn lg:DE-BE ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Berlin — the Land Berlin. the whole Land (single-chamber Land); lies in lg:DE-BE. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Berlin
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Berlin"@en ;
+    lgo:covers lg:DE-District-HWK-Berlin ;
+    lgo:seat "Berlin"@en ;
+    lgo:website "https://www.hwk-berlin.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Berlin — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Braunschweig-Lueneburg-Stade
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Braunschweig-Lüneburg-Stade"@en ;
+    lgo:liesIn lg:DE-NI ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Braunschweig-Lüneburg-Stade — the Landkreise Celle, Cuxhaven, Gifhorn, Goslar, Harburg, Helmstedt, Heidekreis (formerly Soltau-Fallingbostel), Lüchow-Dannenberg, Lüneburg, Osterholz, Peine, Rotenburg (Wümme), Stade, Uelzen, Verden and Wolfenbüttel and the kreisfreien Städte Braunschweig, Salzgitter and Wolfsburg — the former Regierungsbezirke Braunschweig and Lüneburg. per NI law under § 90 Abs. 5 HwO, boundaries per the chamber Satzung § 1 (Rechtssitz Celle, Hauptverwaltungssitze Braunschweig and Lüneburg); lies in lg:DE-NI. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Braunschweig-Lueneburg-Stade
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Braunschweig-Lüneburg-Stade"@en ;
+    lgo:covers lg:DE-District-HWK-Braunschweig-Lueneburg-Stade ;
+    lgo:seat "Braunschweig und Lüneburg"@en ;
+    lgo:website "https://www.hwk-bls.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Braunschweig-Lüneburg-Stade — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Bremen
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Bremen"@en ;
+    lgo:liesIn lg:DE-HB ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Bremen — the Land Bremen. the whole Land (single-chamber Land); lies in lg:DE-HB. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Bremen
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Bremen"@en ;
+    lgo:covers lg:DE-District-HWK-Bremen ;
+    lgo:seat "Bremen"@en ;
+    lgo:website "https://www.hwk-bremen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Bremen — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Chemnitz
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Chemnitz"@en ;
+    lgo:liesIn lg:DE-SN ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Chemnitz — the former Direktionsbezirk Chemnitz: the Landkreise Erzgebirgskreis, Mittelsachsen, Vogtlandkreis and Zwickau and the kreisfreie Stadt Chemnitz. per the SN Verordnung über die Errichtung von Handwerkskammern (1992, amended 2008) under § 90 Abs. 5 HwO; lies in lg:DE-SN. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Chemnitz
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Chemnitz"@en ;
+    lgo:covers lg:DE-District-HWK-Chemnitz ;
+    lgo:seat "Chemnitz"@en ;
+    lgo:website "https://www.hwk-chemnitz.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Chemnitz — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Cottbus
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Cottbus"@en ;
+    lgo:liesIn lg:DE-BB ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Cottbus — the Landkreise Dahme-Spreewald, Elbe-Elster, Oberspreewald-Lausitz and Spree-Neiße and the kreisfreie Stadt Cottbus. per the BB Bezirk-Anordnung of 1994/1995, confirmed by the chamber Satzung § 1; lies in lg:DE-BB. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Cottbus
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Cottbus"@en ;
+    lgo:covers lg:DE-District-HWK-Cottbus ;
+    lgo:seat "Cottbus"@en ;
+    lgo:website "https://www.hwk-cottbus.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Cottbus — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Pfalz
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer der Pfalz"@en ;
+    lgo:liesIn lg:DE-RP ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer der Pfalz — the Landkreise Bad Dürkheim, Donnersbergkreis, Germersheim, Kaiserslautern, Kusel, Rhein-Pfalz-Kreis, Südliche Weinstraße and Südwestpfalz and the kreisfreien Städte Frankenthal (Pfalz), Kaiserslautern, Landau in der Pfalz, Ludwigshafen am Rhein, Neustadt an der Weinstraße, Pirmasens, Speyer and Zweibrücken — the Palatinate. per RP law under § 90 Abs. 5 HwO, boundaries per the chamber Kammerbezirk page; lies in lg:DE-RP. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Pfalz
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer der Pfalz"@en ;
+    lgo:covers lg:DE-District-HWK-Pfalz ;
+    lgo:seat "Kaiserslautern"@en ;
+    lgo:website "https://www.hwk-pfalz.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer der Pfalz — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Saarland
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer des Saarlandes"@en ;
+    lgo:liesIn lg:DE-SL ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer des Saarlandes — the Saarland. the whole Land (single-chamber Land); lies in lg:DE-SL. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Saarland
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer des Saarlandes"@en ;
+    lgo:covers lg:DE-District-HWK-Saarland ;
+    lgo:seat "Saarbrücken"@en ;
+    lgo:website "https://www.hwk-saarland.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer des Saarlandes — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Dortmund
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Dortmund"@en ;
+    lgo:liesIn lg:DE-NW ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Dortmund — the kreisfreien Städte Bochum, Dortmund, Hagen, Hamm and Herne and the Kreise Soest and Unna and the Ennepe-Ruhr-Kreis. per the NRW Handwerkskammer-Bezirksverordnung under § 90 Abs. 5 HwO, confirmed by the chamber Satzung § 1; lies in lg:DE-NW. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Dortmund
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Dortmund"@en ;
+    lgo:covers lg:DE-District-HWK-Dortmund ;
+    lgo:seat "Dortmund"@en ;
+    lgo:website "https://www.hwk-do.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Dortmund — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Dresden
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Dresden"@en ;
+    lgo:liesIn lg:DE-SN ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Dresden — the former Direktionsbezirk Dresden: the Landkreise Bautzen, Görlitz, Meißen and Sächsische Schweiz-Osterzgebirge and the kreisfreie Stadt Dresden. per the SN Verordnung über die Errichtung von Handwerkskammern (1992, amended 2008) under § 90 Abs. 5 HwO; lies in lg:DE-SN. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Dresden
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Dresden"@en ;
+    lgo:covers lg:DE-District-HWK-Dresden ;
+    lgo:seat "Dresden"@en ;
+    lgo:website "https://www.hwk-dresden.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Dresden — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Duesseldorf
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Düsseldorf"@en ;
+    lgo:liesIn lg:DE-NW ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Düsseldorf — the kreisfreien Städte Düsseldorf, Duisburg, Essen, Krefeld, Mönchengladbach, Mülheim a.d. Ruhr, Oberhausen, Remscheid, Solingen and Wuppertal and the Kreise Kleve, Mettmann, Rhein-Kreis Neuss, Viersen and Wesel. per the NRW Handwerkskammer-Bezirksverordnung under § 90 Abs. 5 HwO; lies in lg:DE-NW. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Duesseldorf
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Düsseldorf"@en ;
+    lgo:covers lg:DE-District-HWK-Duesseldorf ;
+    lgo:seat "Düsseldorf"@en ;
+    lgo:website "https://www.hwk-duesseldorf.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Düsseldorf — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Erfurt
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Erfurt"@en ;
+    lgo:liesIn lg:DE-TH ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Erfurt — the Landkreise Eichsfeld, Gotha, Ilm-Kreis, Kyffhäuserkreis, Nordhausen, Sömmerda, Unstrut-Hainich-Kreis and Weimarer Land and the kreisfreien Städte Erfurt and Weimar — central Thuringia. per the TH Kammerbezirk-Verordnung (HwKBezÄndV, 1994), confirmed by the chamber Satzung § 1; lies in lg:DE-TH. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Erfurt
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Erfurt"@en ;
+    lgo:covers lg:DE-District-HWK-Erfurt ;
+    lgo:seat "Erfurt"@en ;
+    lgo:website "https://www.hwk-erfurt.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Erfurt — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Flensburg
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Flensburg"@en ;
+    lgo:liesIn lg:DE-SH ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Flensburg — the kreisfreie Stadt Flensburg and the Kreise Dithmarschen, Nordfriesland, Rendsburg-Eckernförde and Schleswig-Flensburg — northern and western Schleswig-Holstein. per SH law under § 90 Abs. 5 HwO, confirmed by the chamber Satzung § 1; lies in lg:DE-SH. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Flensburg
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Flensburg"@en ;
+    lgo:covers lg:DE-District-HWK-Flensburg ;
+    lgo:seat "Flensburg"@en ;
+    lgo:website "https://www.hwk-flensburg.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Flensburg — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Frankfurt-Rhein-Main
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Frankfurt-Rhein-Main"@en ;
+    lgo:liesIn lg:DE-HE ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Frankfurt-Rhein-Main — the Städte Darmstadt, Frankfurt am Main and Offenbach am Main and the Landkreise Bergstraße, Darmstadt-Dieburg, Groß-Gerau, Hochtaunuskreis, Main-Taunus-Kreis, Odenwaldkreis and Offenbach — the Rhine-Main area. per the HE HwOAV § 1 (Handwerksordnungsausführungsverordnung, 2015); lies in lg:DE-HE. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Frankfurt-Rhein-Main
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Frankfurt-Rhein-Main"@en ;
+    lgo:covers lg:DE-District-HWK-Frankfurt-Rhein-Main ;
+    lgo:seat "Frankfurt am Main"@en ;
+    lgo:website "https://www.hwk-rhein-main.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Frankfurt-Rhein-Main — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Frankfurt-Oder
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Frankfurt/Oder - Region Ostbrandenburg"@en ;
+    lgo:liesIn lg:DE-BB ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Frankfurt/Oder - Region Ostbrandenburg — the Landkreise Barnim, Märkisch-Oderland, Oder-Spree and Uckermark and the kreisfreie Stadt Frankfurt (Oder) — eastern Brandenburg. per the BB Bezirk-Anordnung of 1994/1995; lies in lg:DE-BB. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Frankfurt-Oder
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Frankfurt/Oder - Region Ostbrandenburg"@en ;
+    lgo:covers lg:DE-District-HWK-Frankfurt-Oder ;
+    lgo:seat "Frankfurt (Oder)"@en ;
+    lgo:website "https://www.hwk-ff.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Frankfurt/Oder - Region Ostbrandenburg — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Freiburg
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Freiburg"@en ;
+    lgo:liesIn lg:DE-BW ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Freiburg — the Stadtkreis Freiburg im Breisgau and the Landkreise Breisgau-Hochschwarzwald, Emmendingen, Lörrach and Ortenaukreis — southern Baden. per the Bad.-Württ. Kammerbezirk-Neuordnungsverordnung (1973), confirmed by the chamber Satzung § 1; lies in lg:DE-BW. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Freiburg
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Freiburg"@en ;
+    lgo:covers lg:DE-District-HWK-Freiburg ;
+    lgo:seat "Freiburg im Breisgau"@en ;
+    lgo:website "https://www.hwk-freiburg.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Freiburg — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Mittelfranken
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer für Mittelfranken"@en ;
+    lgo:liesIn lg:DE-BY ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer für Mittelfranken — the Regierungsbezirk Mittelfranken. per the BayHaKaAbV (Verordnung über die Abgrenzung der Bezirke der Handwerkskammern, 1977): Kammerbezirke are the Regierungsbezirke; lies in lg:DE-BY. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Mittelfranken
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer für Mittelfranken"@en ;
+    lgo:covers lg:DE-District-HWK-Mittelfranken ;
+    lgo:seat "Nürnberg"@en ;
+    lgo:website "https://www.hwk-mittelfranken.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer für Mittelfranken — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Muenchen-Oberbayern
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer für München und Oberbayern"@en ;
+    lgo:liesIn lg:DE-BY ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer für München und Oberbayern — the Regierungsbezirk Oberbayern. per the BayHaKaAbV (1977): Kammerbezirke are the Regierungsbezirke; lies in lg:DE-BY. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Muenchen-Oberbayern
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer für München und Oberbayern"@en ;
+    lgo:covers lg:DE-District-HWK-Muenchen-Oberbayern ;
+    lgo:seat "München"@en ;
+    lgo:website "https://www.hwk-muenchen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer für München und Oberbayern — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Oberfranken
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer für Oberfranken"@en ;
+    lgo:liesIn lg:DE-BY ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer für Oberfranken — the Regierungsbezirk Oberfranken. per the BayHaKaAbV (1977): Kammerbezirke are the Regierungsbezirke; lies in lg:DE-BY. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Oberfranken
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer für Oberfranken"@en ;
+    lgo:covers lg:DE-District-HWK-Oberfranken ;
+    lgo:seat "Bayreuth"@en ;
+    lgo:website "https://www.hwk-oberfranken.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer für Oberfranken — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Ostfriesland
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer für Ostfriesland"@en ;
+    lgo:liesIn lg:DE-NI ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer für Ostfriesland — the kreisfreie Stadt Emden and the Landkreise Aurich, Leer and Wittmund — East Frisia. per NI law under § 90 Abs. 5 HwO, confirmed by the chamber Satzung § 1; lies in lg:DE-NI. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Ostfriesland
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer für Ostfriesland"@en ;
+    lgo:covers lg:DE-District-HWK-Ostfriesland ;
+    lgo:seat "Aurich"@en ;
+    lgo:website "https://www.hwk-aurich.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer für Ostfriesland — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Ostthueringen
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer für Ostthüringen"@en ;
+    lgo:liesIn lg:DE-TH ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer für Ostthüringen — the Landkreise Altenburger Land, Greiz, Saale-Holzland-Kreis, Saale-Orla-Kreis and Saalfeld-Rudolstadt and the kreisfreien Städte Gera and Jena — eastern Thuringia. per the TH Kammerbezirk-Verordnung (HwKBezÄndV, 1994); lies in lg:DE-TH. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Ostthueringen
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer für Ostthüringen"@en ;
+    lgo:covers lg:DE-District-HWK-Ostthueringen ;
+    lgo:seat "Gera"@en ;
+    lgo:website "https://www.hwk-gera.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer für Ostthüringen — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Schwaben
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer für Schwaben"@en ;
+    lgo:liesIn lg:DE-BY ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer für Schwaben — the Regierungsbezirk Schwaben. per the BayHaKaAbV (1977): Kammerbezirke are the Regierungsbezirke; lies in lg:DE-BY. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Schwaben
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer für Schwaben"@en ;
+    lgo:covers lg:DE-District-HWK-Schwaben ;
+    lgo:seat "Augsburg"@en ;
+    lgo:website "https://www.hwk-schwaben.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer für Schwaben — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Unterfranken
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer für Unterfranken"@en ;
+    lgo:liesIn lg:DE-BY ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer für Unterfranken — the Regierungsbezirk Unterfranken. per the BayHaKaAbV (1977) and the chamber Satzung § 1: Kammerbezirk is the Regierungsbezirk Unterfranken; lies in lg:DE-BY. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Unterfranken
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer für Unterfranken"@en ;
+    lgo:covers lg:DE-District-HWK-Unterfranken ;
+    lgo:seat "Würzburg"@en ;
+    lgo:website "https://www.hwk-ufr.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer für Unterfranken — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Halle
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Halle (Saale)"@en ;
+    lgo:liesIn lg:DE-ST ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Halle (Saale) — the former Regierungsbezirke Dessau and Halle (Saale): the kreisfreien Städte Dessau-Roßlau and Halle (Saale) and the Landkreise Anhalt-Bitterfeld, Burgenlandkreis, Mansfeld-Südharz, Saalekreis, Wittenberg and the former Altkreis Bernburg area of the Salzlandkreis — southern Saxony-Anhalt. per ST law under § 90 Abs. 5 HwO, confirmed by the chamber Satzung § 1; lies in lg:DE-ST. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Halle
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Halle (Saale)"@en ;
+    lgo:covers lg:DE-District-HWK-Halle ;
+    lgo:seat "Halle (Saale)"@en ;
+    lgo:website "https://www.hwkhalle.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Halle (Saale) — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Hamburg
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Hamburg"@en ;
+    lgo:liesIn lg:DE-HH ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Hamburg — the Land Hamburg. the whole Land (single-chamber Land); lies in lg:DE-HH. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Hamburg
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Hamburg"@en ;
+    lgo:covers lg:DE-District-HWK-Hamburg ;
+    lgo:seat "Hamburg"@en ;
+    lgo:website "https://www.hwk-hamburg.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Hamburg — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Hannover
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Hannover"@en ;
+    lgo:liesIn lg:DE-NI ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Hannover — the Region Hannover and the Landkreise Diepholz, Hameln-Pyrmont, Nienburg/Weser and Schaumburg — central Lower Saxony. per NI law under § 90 Abs. 5 HwO, confirmed by the chamber Satzung § 1; lies in lg:DE-NI. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Hannover
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Hannover"@en ;
+    lgo:covers lg:DE-District-HWK-Hannover ;
+    lgo:seat "Hannover"@en ;
+    lgo:website "https://www.hwk-hannover.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Hannover — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Heilbronn-Franken
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Heilbronn-Franken"@en ;
+    lgo:liesIn lg:DE-BW ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Heilbronn-Franken — the Stadtkreis Heilbronn and the Landkreise Heilbronn, Hohenlohekreis, Main-Tauber-Kreis (formerly Tauberkreis) and Schwäbisch Hall — northern Baden/Württemberg. per the Bad.-Württ. Kammerbezirk-Neuordnungsverordnung (1973); lies in lg:DE-BW. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Heilbronn-Franken
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Heilbronn-Franken"@en ;
+    lgo:covers lg:DE-District-HWK-Heilbronn-Franken ;
+    lgo:seat "Heilbronn"@en ;
+    lgo:website "https://www.hwk-heilbronn.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Heilbronn-Franken — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Hildesheim-Suedniedersachsen
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Hildesheim-Südniedersachsen"@en ;
+    lgo:liesIn lg:DE-NI ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Hildesheim-Südniedersachsen — the Landkreise Göttingen, Hildesheim, Holzminden and Northeim — southern Lower Saxony. per NI law under § 90 Abs. 5 HwO, confirmed by the chamber Satzung § 1; lies in lg:DE-NI. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Hildesheim-Suedniedersachsen
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Hildesheim-Südniedersachsen"@en ;
+    lgo:covers lg:DE-District-HWK-Hildesheim-Suedniedersachsen ;
+    lgo:seat "Hildesheim"@en ;
+    lgo:website "https://www.hwk-hildesheim.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Hildesheim-Südniedersachsen — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Karlsruhe
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Karlsruhe"@en ;
+    lgo:liesIn lg:DE-BW ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Karlsruhe — the Stadtkreise Baden-Baden, Karlsruhe and Pforzheim and the Landkreise Calw, Enzkreis, Karlsruhe and Rastatt — northern Baden. per the Bad.-Württ. Kammerbezirk-Neuordnungsverordnung (1973), confirmed by the chamber Satzung § 1; lies in lg:DE-BW. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Karlsruhe
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Karlsruhe"@en ;
+    lgo:covers lg:DE-District-HWK-Karlsruhe ;
+    lgo:seat "Karlsruhe"@en ;
+    lgo:website "https://www.hwk-karlsruhe.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Karlsruhe — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Kassel
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Kassel"@en ;
+    lgo:liesIn lg:DE-HE ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Kassel — the kreisfreie Stadt Kassel and the Landkreise Fulda, Hersfeld-Rotenburg, Kassel, Marburg-Biedenkopf, Schwalm-Eder, Waldeck-Frankenberg and Werra-Meißner — northern Hesse. per the HE HwOAV § 1, confirmed by the chamber Satzung § 1; lies in lg:DE-HE. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Kassel
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Kassel"@en ;
+    lgo:covers lg:DE-District-HWK-Kassel ;
+    lgo:seat "Kassel"@en ;
+    lgo:website "https://www.hwk-kassel.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Kassel — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Koblenz
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Koblenz"@en ;
+    lgo:liesIn lg:DE-RP ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Koblenz — the kreisfreie Stadt Koblenz and the Landkreise Ahrweiler, Altenkirchen, Bad Kreuznach, Birkenfeld, Cochem-Zell, Mayen-Koblenz, Neuwied, Rhein-Hunsrück-Kreis, Rhein-Lahn-Kreis and Westerwaldkreis — northern Rhineland-Palatinate. per RP law under § 90 Abs. 5 HwO, confirmed by the chamber Satzung § 1; lies in lg:DE-RP. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Koblenz
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Koblenz"@en ;
+    lgo:covers lg:DE-District-HWK-Koblenz ;
+    lgo:seat "Koblenz"@en ;
+    lgo:website "https://www.hwk-koblenz.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Koblenz — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Konstanz
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Konstanz"@en ;
+    lgo:liesIn lg:DE-BW ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Konstanz — the Landkreise Konstanz, Rottweil, Schwarzwald-Baar-Kreis, Tuttlingen and Waldshut — south-eastern Baden along the High Rhine. per the Bad.-Württ. Kammerbezirk-Neuordnungsverordnung (1973); lies in lg:DE-BW. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Konstanz
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Konstanz"@en ;
+    lgo:covers lg:DE-District-HWK-Konstanz ;
+    lgo:seat "Konstanz"@en ;
+    lgo:website "https://www.hwk-konstanz.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Konstanz — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Luebeck
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Lübeck"@en ;
+    lgo:liesIn lg:DE-SH ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Lübeck — the Hansestädte Kiel, Lübeck and Neumünster and the Kreise Herzogtum Lauenburg, Ostholstein, Pinneberg, Plön, Segeberg, Steinburg and Stormarn — southern Schleswig-Holstein. per SH law under § 90 Abs. 5 HwO, confirmed by the chamber Satzung § 1 (2024); lies in lg:DE-SH. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Luebeck
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Lübeck"@en ;
+    lgo:covers lg:DE-District-HWK-Luebeck ;
+    lgo:seat "Lübeck"@en ;
+    lgo:website "https://www.hwk-luebeck.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Lübeck — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Magdeburg
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Magdeburg"@en ;
+    lgo:liesIn lg:DE-ST ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Magdeburg — the kreisfreie Stadt Magdeburg and the Landkreise Altmarkkreis Salzwedel, Börde, Harz, Jerichower Land and Stendal and parts of the Salzlandkreis (the former Landkreise Schönebeck and Aschersleben-Staßfurt) — the former Regierungsbezirk Magdeburg. per ST law under § 90 Abs. 5 HwO, confirmed by the chamber Satzung § 1; lies in lg:DE-ST. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Magdeburg
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Magdeburg"@en ;
+    lgo:covers lg:DE-District-HWK-Magdeburg ;
+    lgo:seat "Magdeburg"@en ;
+    lgo:website "https://www.hwk-magdeburg.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Magdeburg — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Rheinhessen
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Rheinhessen"@en ;
+    lgo:liesIn lg:DE-RP ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Rheinhessen — the Landkreise Alzey-Worms and Mainz-Bingen and the kreisfreien Städte Mainz and Worms — Rheinhessen. per RP law under § 90 Abs. 5 HwO, confirmed by the chamber Satzung § 1; lies in lg:DE-RP. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Rheinhessen
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Rheinhessen"@en ;
+    lgo:covers lg:DE-District-HWK-Rheinhessen ;
+    lgo:seat "Mainz"@en ;
+    lgo:website "https://www.hwk.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Rheinhessen — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Mannheim
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Mannheim - Rhein-Neckar-Odenwald"@en ;
+    lgo:liesIn lg:DE-BW ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Mannheim - Rhein-Neckar-Odenwald — the Stadtkreise Heidelberg and Mannheim and the Landkreise Neckar-Odenwald-Kreis (formerly Odenwaldkreis) and Rhein-Neckar-Kreis — the Rhine-Neckar region. per the Bad.-Württ. Kammerbezirk-Neuordnungsverordnung (1973); lies in lg:DE-BW. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Mannheim
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Mannheim - Rhein-Neckar-Odenwald"@en ;
+    lgo:covers lg:DE-District-HWK-Mannheim ;
+    lgo:seat "Mannheim"@en ;
+    lgo:website "https://www.hwk-mannheim.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Mannheim - Rhein-Neckar-Odenwald — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Muenster
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Münster"@en ;
+    lgo:liesIn lg:DE-NW ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Münster — the kreisfreien Städte Bottrop, Gelsenkirchen and Münster and the Kreise Borken, Coesfeld, Recklinghausen, Steinfurt and Warendorf — the Regierungsbezirk Münster. per the NRW Handwerkskammer-Bezirksverordnung under § 90 Abs. 5 HwO; lies in lg:DE-NW. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Muenster
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Münster"@en ;
+    lgo:covers lg:DE-District-HWK-Muenster ;
+    lgo:seat "Münster"@en ;
+    lgo:website "https://www.hwk-muenster.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Münster — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Niederbayern-Oberpfalz
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Niederbayern-Oberpfalz"@en ;
+    lgo:liesIn lg:DE-BY ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Niederbayern-Oberpfalz — the Regierungsbezirke Niederbayern and Oberpfalz. per the BayHaKaAbV (1977): the chamber's Bezirk covers two Regierungsbezirke; confirmed by the chamber Satzung § 1; lies in lg:DE-BY. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Niederbayern-Oberpfalz
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Niederbayern-Oberpfalz"@en ;
+    lgo:covers lg:DE-District-HWK-Niederbayern-Oberpfalz ;
+    lgo:seat "Regensburg"@en ;
+    lgo:website "https://www.hwkno.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Niederbayern-Oberpfalz — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Oldenburg
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Oldenburg"@en ;
+    lgo:liesIn lg:DE-NI ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Oldenburg — the kreisfreien Städte Oldenburg, Wilhelmshaven and Delmenhorst and the Landkreise Ammerland, Cloppenburg, Friesland, Oldenburg, Vechta and Wesermarsch — western Lower Saxony. per NI law under § 90 Abs. 5 HwO, confirmed by the chamber Satzung § 1; lies in lg:DE-NI. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Oldenburg
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Oldenburg"@en ;
+    lgo:covers lg:DE-District-HWK-Oldenburg ;
+    lgo:seat "Oldenburg"@en ;
+    lgo:website "https://www.hwk-oldenburg.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Oldenburg — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Osnabrueck
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Osnabrück-Emsland-Grafschaft Bentheim"@en ;
+    lgo:liesIn lg:DE-NI ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Osnabrück-Emsland-Grafschaft Bentheim — the Stadt and Landkreis Osnabrück and the Landkreise Emsland and Grafschaft Bentheim — western Lower Saxony. per NI law under § 90 Abs. 5 HwO, confirmed by the chamber Satzung § 1; lies in lg:DE-NI. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Osnabrueck
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Osnabrück-Emsland-Grafschaft Bentheim"@en ;
+    lgo:covers lg:DE-District-HWK-Osnabrueck ;
+    lgo:seat "Osnabrück"@en ;
+    lgo:website "https://hwk-osnabrueck.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Osnabrück-Emsland-Grafschaft Bentheim — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Ostmecklenburg-Vorpommern
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Ostmecklenburg-Vorpommern"@en ;
+    lgo:liesIn lg:DE-MV ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Ostmecklenburg-Vorpommern — the Hansestadt Rostock and the Landkreise Mecklenburgische Seenplatte, Vorpommern-Greifswald and Vorpommern-Rügen and the former Landkreis Bad Doberan area (now part of Landkreis Rostock) — eastern Mecklenburg-Vorpommern. per the MV Neugliederungs-Verordnung (1994), confirmed by the chamber Satzung § 1 (Rechtssitz Greifswald; Hauptverwaltungssitze Neubrandenburg and Rostock); lies in lg:DE-MV. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Ostmecklenburg-Vorpommern
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Ostmecklenburg-Vorpommern"@en ;
+    lgo:covers lg:DE-District-HWK-Ostmecklenburg-Vorpommern ;
+    lgo:seat "Rostock"@en ;
+    lgo:website "https://www.hwk-omv.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Ostmecklenburg-Vorpommern — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Ostwestfalen-Lippe
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Ostwestfalen-Lippe zu Bielefeld"@en ;
+    lgo:liesIn lg:DE-NW ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Ostwestfalen-Lippe zu Bielefeld — the kreisfreie Stadt Bielefeld and the Kreise Gütersloh, Herford, Höxter, Lippe, Minden-Lübbecke and Paderborn — Ostwestfalen-Lippe. per the NRW Handwerkskammer-Bezirksverordnung under § 90 Abs. 5 HwO; lies in lg:DE-NW. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Ostwestfalen-Lippe
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Ostwestfalen-Lippe zu Bielefeld"@en ;
+    lgo:covers lg:DE-District-HWK-Ostwestfalen-Lippe ;
+    lgo:seat "Bielefeld"@en ;
+    lgo:website "https://www.handwerk-owl.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Ostwestfalen-Lippe zu Bielefeld — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Potsdam
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Potsdam"@en ;
+    lgo:liesIn lg:DE-BB ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Potsdam — the kreisfreien Städte Brandenburg an der Havel and Potsdam and the Landkreise Havelland, Oberhavel, Ostprignitz-Ruppin, Potsdam-Mittelmark, Prignitz and Teltow-Fläming — western Brandenburg. per the BB Bezirk-Anordnung of 1994/1995; lies in lg:DE-BB. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Potsdam
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Potsdam"@en ;
+    lgo:covers lg:DE-District-HWK-Potsdam ;
+    lgo:seat "Potsdam"@en ;
+    lgo:website "https://www.hwk-potsdam.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Potsdam — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Stuttgart
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Region Stuttgart"@en ;
+    lgo:liesIn lg:DE-BW ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Region Stuttgart — the Region Stuttgart: the Stadtkreis Stuttgart and the Landkreise Böblingen, Esslingen, Göppingen, Ludwigsburg and Rems-Murr-Kreis. per the Bad.-Württ. Kammerbezirk-Neuordnungsverordnung (1973), confirmed on the chamber website; lies in lg:DE-BW. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Stuttgart
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Region Stuttgart"@en ;
+    lgo:covers lg:DE-District-HWK-Stuttgart ;
+    lgo:seat "Stuttgart"@en ;
+    lgo:website "https://www.hwk-stuttgart.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Region Stuttgart — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Reutlingen
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Reutlingen"@en ;
+    lgo:liesIn lg:DE-BW ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Reutlingen — the Landkreise Freudenstadt, Reutlingen, Sigmaringen, Tübingen and Zollernalbkreis — eastern Württemberg and the Swabian Alb. per the Bad.-Württ. Kammerbezirk-Neuordnungsverordnung (1973); lies in lg:DE-BW. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Reutlingen
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Reutlingen"@en ;
+    lgo:covers lg:DE-District-HWK-Reutlingen ;
+    lgo:seat "Reutlingen"@en ;
+    lgo:website "https://www.hwk-reutlingen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Reutlingen — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Schwerin
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Schwerin"@en ;
+    lgo:liesIn lg:DE-MV ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Schwerin — the kreisfreie Stadt Schwerin and the Landkreise Ludwigslust-Parchim and Nordwestmecklenburg and parts of Landkreis Rostock (the former Landkreis Güstrow: the amtsfreien Städte Güstrow and Teterow and the Ämter Bützow-Land, Gnoien, Güstrow-Land, Krakow am See, Laage and Mecklenburgische Schweiz) — western Mecklenburg-Vorpommern. per the MV Neugliederungs-Verordnung (1994), confirmed by the chamber Hauptsatzung § 1; lies in lg:DE-MV. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Schwerin
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Schwerin"@en ;
+    lgo:covers lg:DE-District-HWK-Schwerin ;
+    lgo:seat "Schwerin"@en ;
+    lgo:website "https://www.hwk-schwerin.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Schwerin — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Suedthueringen
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Südthüringen"@en ;
+    lgo:liesIn lg:DE-TH ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Südthüringen — the Landkreise Hildburghausen, Schmalkalden-Meiningen, Sonneberg and Wartburgkreis and the kreisfreie Stadt Suhl — southern Thuringia. per the TH Kammerbezirk-Verordnung (HwKBezÄndV, 1994); lies in lg:DE-TH. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Suedthueringen
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Südthüringen"@en ;
+    lgo:covers lg:DE-District-HWK-Suedthueringen ;
+    lgo:seat "Suhl"@en ;
+    lgo:website "https://www.hwk-suedthueringen.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Südthüringen — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Suedwestfalen
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Südwestfalen"@en ;
+    lgo:liesIn lg:DE-NW ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Südwestfalen — the Hochsauerlandkreis, Märkischer Kreis and the Kreise Olpe and Siegen-Wittgenstein — southern Westphalia. per the NRW Handwerkskammer-Bezirksverordnung under § 90 Abs. 5 HwO (formerly Handwerkskammer Arnsberg); lies in lg:DE-NW. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Suedwestfalen
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Südwestfalen"@en ;
+    lgo:covers lg:DE-District-HWK-Suedwestfalen ;
+    lgo:seat "Arnsberg"@en ;
+    lgo:website "https://www.hwk-swf.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Südwestfalen — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Trier
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Trier"@en ;
+    lgo:liesIn lg:DE-RP ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Trier — the kreisfreie Stadt Trier and the Landkreise Bernkastel-Wittlich, Eifelkreis Bitburg-Prüm, Vulkaneifel and Trier-Saarburg — western Rhineland-Palatinate. per RP law under § 90 Abs. 5 HwO, confirmed on the chamber Kammerbezirk page; lies in lg:DE-RP. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Trier
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Trier"@en ;
+    lgo:covers lg:DE-District-HWK-Trier ;
+    lgo:seat "Trier"@en ;
+    lgo:website "https://www.hwk-trier.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Trier — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Ulm
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Ulm"@en ;
+    lgo:liesIn lg:DE-BW ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Ulm — the Stadtkreis Ulm and the Landkreise Alb-Donau-Kreis, Biberach, Bodenseekreis, Heidenheim, Ostalbkreis and Ravensburg — eastern Württemberg and Upper Swabia. per the Bad.-Württ. Kammerbezirk-Neuordnungsverordnung (1973); lies in lg:DE-BW. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Ulm
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Ulm"@en ;
+    lgo:covers lg:DE-District-HWK-Ulm ;
+    lgo:seat "Ulm"@en ;
+    lgo:website "https://www.hwk-ulm.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Ulm — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Wiesbaden
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer Wiesbaden"@en ;
+    lgo:liesIn lg:DE-HE ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer Wiesbaden — the Landeshauptstadt Wiesbaden and the Stadt Hanau and the Landkreise Gießen, Lahn-Dill-Kreis, Limburg-Weilburg, Main-Kinzig-Kreis, Rheingau-Taunus-Kreis, Vogelsbergkreis and Wetteraukreis — southern and central Hesse. per the HE HwOAV § 1; lies in lg:DE-HE. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Wiesbaden
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer Wiesbaden"@en ;
+    lgo:covers lg:DE-District-HWK-Wiesbaden ;
+    lgo:seat "Wiesbaden"@en ;
+    lgo:website "https://www.hwk-wiesbaden.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer Wiesbaden — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Koeln
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer zu Köln"@en ;
+    lgo:liesIn lg:DE-NW ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer zu Köln — the kreisfreien Städte Bonn, Köln and Leverkusen and the Oberbergischen Kreis, Rheinisch-Bergischen Kreis, Rhein-Erft-Kreis and Rhein-Sieg-Kreis. per the NRW Handwerkskammer-Bezirksverordnung under § 90 Abs. 5 HwO; lies in lg:DE-NW. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Koeln
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer zu Köln"@en ;
+    lgo:covers lg:DE-District-HWK-Koeln ;
+    lgo:seat "Köln"@en ;
+    lgo:website "https://www.hwk-koeln.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer zu Köln — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-District-HWK-Leipzig
+    a lgo:District ;
+    rdfs:label "Kammerbezirk of the Handwerkskammer zu Leipzig"@en ;
+    lgo:liesIn lg:DE-SN ;
+    rdfs:comment "Kammerbezirk of the Handwerkskammer zu Leipzig — the former Direktionsbezirk Leipzig: the Landkreise Leipzig and Nordsachsen and the kreisfreie Stadt Leipzig (office in Borsdorf). per the SN Verordnung über die Errichtung von Handwerkskammern (1992, amended 2008), confirmed by the chamber Satzung § 1; lies in lg:DE-SN. Verified against the chamber Satzung § 1 or Land Kammerbezirk-Verordnung and the ZDH chamber directory on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Chamber-HWK-Leipzig
+    a lgo:Chamber ;
+    rdfs:label "Handwerkskammer zu Leipzig"@en ;
+    lgo:covers lg:DE-District-HWK-Leipzig ;
+    lgo:seat "Leipzig"@en ;
+    lgo:website "https://www.hwk-leipzig.de"^^xsd:anyURI ;
+    lgo:memberOf lg:DE-Chamber-ZDH ;
+    rdfs:comment "Handwerkskammer zu Leipzig — KdöR per § 90 Abs. 1 HwO; keeps the Handwerksrolle (§ 6) and the registers of zulassungsfreie Handwerke and handwerksähnlicher Gewerbe (§ 19); every craft business of its Kammerbezirk belongs to it (§ 90 Abs. 2). The Kammerbezirk composition is on the covered District node. Verified against the ZDH chamber directory (zdh.de) on 2026-11-28."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:DE-Profession-Handwerksmeister
+    a lgo:Profession ;
+    rdfs:label "Meister / Meisterin (zulassungspflichtiges Handwerk)"@en ;
+    lgo:protectedTitle "Meister"@de , "Meisterin"@de ;
+    lgo:titleProtectedBy lg:DE-HwO-s51-1 ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Aachen ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Berlin ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Braunschweig-Lueneburg-Stade ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Bremen ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Chemnitz ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Cottbus ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Pfalz ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Saarland ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Dortmund ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Dresden ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Duesseldorf ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Erfurt ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Flensburg ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Frankfurt-Rhein-Main ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Frankfurt-Oder ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Freiburg ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Mittelfranken ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Muenchen-Oberbayern ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Oberfranken ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Ostfriesland ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Ostthueringen ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Schwaben ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Unterfranken ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Halle ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Hamburg ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Hannover ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Heilbronn-Franken ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Hildesheim-Suedniedersachsen ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Karlsruhe ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Kassel ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Koblenz ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Konstanz ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Luebeck ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Magdeburg ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Rheinhessen ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Mannheim ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Muenster ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Niederbayern-Oberpfalz ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Oldenburg ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Osnabrueck ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Ostmecklenburg-Vorpommern ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Ostwestfalen-Lippe ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Potsdam ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Stuttgart ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Reutlingen ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Schwerin ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Suedthueringen ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Suedwestfalen ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Trier ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Ulm ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Wiesbaden ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Koeln ;
+    lgo:memberChamber lg:DE-Chamber-HWK-Leipzig ;
+    lgo:umbrellaChamber lg:DE-Chamber-ZDH ;
+    lgo:professionalRules lg:DE-HwO-s51-1 ;
+    lgo:professionalRules lg:DE-HwO-s90-2 ;
+    lgo:professionalRules lg:DE-HwO-s91-1 ;
+    lgo:professionalRules lg:ref-de-amvo ;
+    lgo:professionalRules lg:ref-de-mpverfv ;
+    lgo:listedIn lg:ref-de-regprof ;
+    rdfs:comment "The protected title 'Meister/Meisterin' in connection with a zulassungspflichtiges Handwerk (Anlage A, Nr. 1–53) may be used only by those who passed the Meisterprüfung (§ 51 Abs. 1 HwO). Entry in the Handwerksrolle of the Kammerbezirk is required to operate the craft itself (§ 1 Abs. 1); the chamber of the district where the business is established is the member chamber named in the Impressum (DDG § 5 Abs. 1 Nr. 5 lit. a). Chamber membership is compulsory for the Inhaber of a craft business (§ 90 Abs. 2). Professional rules: the HwO plus the chamber Satzung (approved under § 106 by the oberste Landesbehörde) and the Meisterprüfungs-Verordnungen (AMVO, MPVerfV) issued under §§ 42 and 45 — the Verordnungen are link-only references. The Handwerksrolle is kept by each Handwerkskammer (§ 6); there is no single federal register. SCOPE DISPUTED — recorded, not resolved: a broad reading (e-recht24) treats every Anlage-A craft as covered, pointing to the Handwerksrolle entry as a qualification-based access restriction and to the regprof listing of Meister crafts, but the craft chambers' own guidance reads § 5 Abs. 1 Nr. 5 DDG as covering only the five Gesundheitshandwerke of Anlage A Nr. 33–37 (Augenoptiker, Hörgeräteakustiker, Orthopädietechniker, Orthopädieschuhmacher, Zahntechniker): the ZDH 'Praxis Recht: Impressumpflicht' and HWK Halle/Leipzig state the Kammer/title/rules items apply only to those, while recommending (not requiring) that every craft Impressum name the zuständige Handwerkskammer. HWK Leipzig notes the Handwerksrolle entry may also be a 'behördliche Zulassung' under Nr. 3 'wird unterschiedlich beurteilt' — an open question for all Anlage-A crafts. Practice therefore splits. The graph follows the common ground: only lgv:PractisesGesundheitshandwerk implies lgv:RegulatedProfession and so triggers DE-R-impressum-profession; lgv:HoldsProfessionHandwerksmeister triggers no duty, and for other crafts naming the Handwerkskammer is a recommendation, not a modelled obligation."@en ;
+    lgo:reviewStatus lgv:Draft .

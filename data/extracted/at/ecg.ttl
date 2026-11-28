@@ -17,8 +17,55 @@ lg:AT-ECG
     lgo:actType lgv:Statute ;
     lgo:jurisdiction lg:AT ;
     lgo:reviewStatus lgv:SourceChecked ;
-    lgo:sourceDocument lg:AT-ECG-source ;
+    lgo:sourceDocument lg:AT-ECG-source-1 , lg:AT-ECG-source-2 , lg:AT-ECG-source-3 , lg:AT-ECG-source-4 ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/I/2001/152"^^xsd:anyURI .
+
+lg:AT-ECG-s11
+    a lgo:Provision ;
+    eli:is_part_of lg:AT-ECG ;
+    lgo:citation "§ 11 ECG" ;
+    lgo:implements lg:EU-2000-31-art10-3 ;
+    lgo:regulates lgv:TermsAndConditions ;
+    lgo:requiresDisclosureOf lgv:GeneralTermsAvailability ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:AT-ECG-source-3 ;
+    lgo:sourceElement "/law/section[3]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/I/2001/152/P11"^^xsd:anyURI .
+
+lg:AT-ECG-s11-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:AT-ECG-s11 ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:sourceDocument lg:AT-ECG-source-3 ;
+    lgo:sourceElement "/law/section[3]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/I/2001/152/P11"^^xsd:anyURI ;
+    lgo:text "Ein Diensteanbieter hat die Vertragsbestimmungen und die allgemeinen Geschäftsbedingungen dem Nutzer so zur Verfügung zu stellen, dass er sie speichern und wiedergeben kann. Diese Verpflichtung kann nicht zum Nachteil des Nutzers abbedungen werden."@de .
+
+lg:AT-ECG-s26-1
+    a lgo:Provision ;
+    eli:is_part_of lg:AT-ECG ;
+    lgo:citation "§ 26 Abs. 1 ECG" ;
+    lgo:penalises lg:AT-ECG-s11 , lg:AT-ECG-s5-1 , lg:AT-ECG-s6-1 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:AT-ECG-source-4 ;
+    lgo:sourceElement "/law/section[4]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/I/2001/152/P26"^^xsd:anyURI .
+
+lg:AT-ECG-s26-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:AT-ECG-s26-1 ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:sourceDocument lg:AT-ECG-source-4 ;
+    lgo:sourceElement "/law/section[4]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/I/2001/152/P26"^^xsd:anyURI ;
+    lgo:text """(1) Ein Diensteanbieter begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 000 Euro zu bestrafen, wenn er
+1. gegen seine allgemeinen Informationspflichten nach § 5 Abs. 1 verstößt,
+2. gegen seine Informationspflichten für kommerzielle Kommunikation nach § 6 verstößt,
+3. gegen seine Informationspflichten für Vertragsabschlüsse nach § 9 Abs. 1 verstößt oder entgegen § 9 Abs. 2 keinen elektronischen Zugang zu den freiwilligen Verhaltenskodizes, denen er sich unterwirft, angibt,
+4. entgegen § 10 Abs. 1 keine technischen Mittel zur Erkennung und Berichtigung von Eingabefehlern zur Verfügung stellt oder
+5. entgegen § 11 die Vertragsbestimmungen und die allgemeinen Geschäftsbedingungen nicht so zur Verfügung stellt, dass sie der Nutzer speichern und wiedergeben kann."""@de .
 
 lg:AT-ECG-s5-1
     a lgo:Provision ;
@@ -28,7 +75,7 @@ lg:AT-ECG-s5-1
     lgo:regulates lgv:ProviderIdentification ;
     lgo:requiresDisclosureOf lgv:EmailAddress , lgv:GeographicAddress , lgv:ProfessionalBody , lgv:ProfessionalRules , lgv:ProfessionalTitle , lgv:ProviderName , lgv:RapidContact , lgv:RegisterEntry , lgv:SupervisoryAuthority , lgv:VatId ;
     lgo:reviewStatus lgv:SourceChecked ;
-    lgo:sourceDocument lg:AT-ECG-source ;
+    lgo:sourceDocument lg:AT-ECG-source-1 ;
     lgo:sourceElement "/law/section[1]/paragraph[1]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/I/2001/152/P5"^^xsd:anyURI .
 
@@ -37,7 +84,7 @@ lg:AT-ECG-s5-1-q1
     lgo:officialLanguageVersion true ;
     lgo:quoteOf lg:AT-ECG-s5-1 ;
     lgo:retrievedOn "2026-11-02"^^xsd:date ;
-    lgo:sourceDocument lg:AT-ECG-source ;
+    lgo:sourceDocument lg:AT-ECG-source-1 ;
     lgo:sourceElement "/law/section[1]/paragraph[1]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/I/2001/152/P5"^^xsd:anyURI ;
     lgo:text """(1) Ein Diensteanbieter hat den Nutzern ständig zumindest folgende Informationen leicht und unmittelbar zugänglich zur Verfügung zu stellen:
@@ -55,7 +102,7 @@ lg:AT-ECG-s5-2
     lgo:citation "§ 5 Abs. 2 ECG" ;
     lgo:regulates lgv:PriceTransparency ;
     lgo:reviewStatus lgv:SourceChecked ;
-    lgo:sourceDocument lg:AT-ECG-source ;
+    lgo:sourceDocument lg:AT-ECG-source-1 ;
     lgo:sourceElement "/law/section[1]/paragraph[2]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/I/2001/152/P5"^^xsd:anyURI .
 
@@ -64,12 +111,37 @@ lg:AT-ECG-s5-2-q1
     lgo:officialLanguageVersion true ;
     lgo:quoteOf lg:AT-ECG-s5-2 ;
     lgo:retrievedOn "2026-11-02"^^xsd:date ;
-    lgo:sourceDocument lg:AT-ECG-source ;
+    lgo:sourceDocument lg:AT-ECG-source-1 ;
     lgo:sourceElement "/law/section[1]/paragraph[2]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/I/2001/152/P5"^^xsd:anyURI ;
     lgo:text "(2) Sofern in Diensten der Informationsgesellschaft Preise angeführt werden, sind diese so auszuzeichnen, dass sie ein durchschnittlich aufmerksamer Betrachter leicht lesen und zuordnen kann. Es muss eindeutig erkennbar sein, ob die Preise einschließlich der Umsatzsteuer sowie aller sonstigen Abgaben und Zuschläge ausgezeichnet sind (Bruttopreise) oder nicht. Darüber hinaus ist auch anzugeben, ob Versandkosten enthalten sind."@de .
 
-lg:AT-ECG-source
+lg:AT-ECG-s6-1
+    a lgo:Provision ;
+    eli:is_part_of lg:AT-ECG ;
+    lgo:citation "§ 6 Abs. 1 ECG" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking , lgv:Advertiser ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:AT-ECG-source-2 ;
+    lgo:sourceElement "/law/section[2]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/I/2001/152/P6"^^xsd:anyURI .
+
+lg:AT-ECG-s6-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:AT-ECG-s6-1 ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:sourceDocument lg:AT-ECG-source-2 ;
+    lgo:sourceElement "/law/section[2]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/I/2001/152/P6"^^xsd:anyURI ;
+    lgo:text """(1) Ein Diensteanbieter hat dafür zu sorgen, dass eine kommerzielle Kommunikation, die Bestandteil eines Dienstes der Informationsgesellschaft ist oder einen solchen Dienst darstellt, klar und eindeutig
+1. als solche erkennbar ist,
+2. die natürliche oder juristische Person, die die kommerzielle Kommunikation in Auftrag gegeben hat, erkennen lässt,
+3. Angebote zur Absatzförderung wie etwa Zugaben und Geschenke als solche erkennen lässt und einen einfachen Zugang zu den Bedingungen für ihre Inanspruchnahme enthält sowie
+4. Preisausschreiben und Gewinnspiele als solche erkennen lässt und einen einfachen Zugang zu den Teilnahmebedingungen enthält."""@de .
+
+lg:AT-ECG-source-1
     a lgo:SourceDocument ;
     dcterms:language "de"^^xsd:language ;
     lgo:annotatedFile "sources/at/ecg/ecg.law.xml" ;
@@ -81,4 +153,46 @@ lg:AT-ECG-source
     lgo:repositoryPath "sources/at/ecg/ecg-5.fragment.html" ;
     lgo:retrievedOn "2026-11-02"^^xsd:date ;
     lgo:sha256 "f1487ea1eb4299c2dc18f581e17ae5b9f13c16e8085d652cb9ecf7adffc90af4" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001703"^^xsd:anyURI .
+
+lg:AT-ECG-source-2
+    a lgo:SourceDocument ;
+    dcterms:language "de"^^xsd:language ;
+    lgo:annotatedFile "sources/at/ecg/ecg.law.xml" ;
+    lgo:authenticity lgv:Official ;
+    lgo:legalStatus "Consolidated version (Fassung vom 02.11.2026). The repeater id indexes the document's position in the section list, not the section number; if RIS reorders sections the hash check flags it and the selector must be re-picked."@en , "This fragment holds § 6 (Informationen über kommerzielle Kommunikation); only Abs. 1 is transcribed — the clear identifiability of commercial communication, the commissioning person, and the marking of promotions and prize draws with easy access to their conditions. Abs. 2 (other information duties unaffected) is not modelled."@en ;
+    lgo:licence lgv:OfficialWork ;
+    lgo:licenceBasis "§ 7 Abs. 1 UrhG (Austria): laws, ordinances and official decrees are free works" ;
+    lgo:mediaType "text/html" ;
+    lgo:repositoryPath "sources/at/ecg/ecg-6.fragment.html" ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:sha256 "79e63cb6580fc181ac92758c2933ca0e9b4dbc0b6223d6793f3a5e579e78f326" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001703"^^xsd:anyURI .
+
+lg:AT-ECG-source-3
+    a lgo:SourceDocument ;
+    dcterms:language "de"^^xsd:language ;
+    lgo:annotatedFile "sources/at/ecg/ecg.law.xml" ;
+    lgo:authenticity lgv:Official ;
+    lgo:legalStatus "Same consolidated page; this fragment holds § 11 (Vertragsbestimmungen und Geschäftsbedingungen): the contract terms and general conditions must be made available so the user can store and reproduce them, a duty that cannot be derogated to the user's detriment. Per OGH 4 Ob 59/14a it applies only where the website leads to the conclusion of contracts by electronic means (the fourth Abschnitt, 'Abschluss von Verträgen'); an advertising-only site is outside it."@en ;
+    lgo:licence lgv:OfficialWork ;
+    lgo:licenceBasis "§ 7 Abs. 1 UrhG (Austria): laws, ordinances and official decrees are free works" ;
+    lgo:mediaType "text/html" ;
+    lgo:repositoryPath "sources/at/ecg/ecg-11.fragment.html" ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:sha256 "e49b2ddcc189b325296027aa792378b89a4b4dd676c870089a6d36de6ccd249b" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001703"^^xsd:anyURI .
+
+lg:AT-ECG-source-4
+    a lgo:SourceDocument ;
+    dcterms:language "de"^^xsd:language ;
+    lgo:annotatedFile "sources/at/ecg/ecg.law.xml" ;
+    lgo:authenticity lgv:Official ;
+    lgo:legalStatus "Same consolidated page; this fragment holds § 26 (Verwaltungsübertretungen): a fine of up to EUR 3,000 for breaches of the information duties of §§ 5(1), 6, 9(1)/(2), 10(1) and 11; Abs. 2 rules out the offence where the act is a criminal offence or is punished more severely by other administrative penalty provisions. Only Abs. 1 is transcribed; the penalises links name the modelled provisions (§§ 5, 6 and 11 ECG), while the Ziffern also cover §§ 9 and 10 ECG, which are not transcribed."@en ;
+    lgo:licence lgv:OfficialWork ;
+    lgo:licenceBasis "§ 7 Abs. 1 UrhG (Austria): laws, ordinances and official decrees are free works" ;
+    lgo:mediaType "text/html" ;
+    lgo:repositoryPath "sources/at/ecg/ecg-26.fragment.html" ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:sha256 "894895fd08d27a615d3708c79828d1a3609888df49b39e8cf604159b9d7a5064" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001703"^^xsd:anyURI .

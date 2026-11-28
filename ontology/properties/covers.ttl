@@ -1,0 +1,9 @@
+@prefix lgo:     <https://legalgraph.org/ontology#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+
+lgo:covers a owl:ObjectProperty ;
+    rdfs:label "covers"@en ;
+    rdfs:comment "The jurisdiction whose members or licence holders the chamber, authority or register serves: a Land subdivision, a smaller district (an OLG-Bezirk, a Kammerbezirk), or the whole country for a federal body."@en ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( lgo:Chamber lgo:Authority lgo:Register ) ] ;
+    rdfs:range lgo:Jurisdiction .

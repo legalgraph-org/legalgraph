@@ -1,0 +1,26 @@
+@prefix lgo:  <https://legalgraph.org/ontology#> .
+@prefix lgv:  <https://legalgraph.org/vocab/> .
+@prefix lg:   <https://legalgraph.org/id/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# Cases of Swiss courts: case numbers, outcomes and the rules each decision shows at work.
+# Parties are named as the decisions name them; published Swiss decisions often anonymise
+# them (A.________ AG), and so do we.
+
+lg:CH-HGZH-2020-0311 lgo:caseNumber "HG170194-O" ;
+    lgo:hasOutcome lg:CH-HGZH-2020-0311-outcome-1 ;
+    lgo:illustrates lg:CH-R-provider-identification , lg:CH-R-ordering-steps , lg:CH-R-order-error-correction , lg:CH-R-order-confirmation ;
+    rdfs:comment "Beschluss und Urteil of 11 March 2020 (Handelsgericht des Kantons Zürich; SECO as the Swiss Confederation v. Viagogo AG, UWG): the leading case on UWG Art. 3 Abs. 1 lit. s. On the merits the court found violations it could prove: the platform's Impressen gave no e-mail address — a contact form does not satisfy the 'Kontaktadresse einschliesslich derjenigen der elektronischen Post' (Ziff. 1; II.5.7.3–4) — and the professional ticket sellers' identity, address and e-mail were not shown on the platform, a duty the court held the platform operator itself must implement because only it can (II.5.8.3–4). On the other Ziffern it found no violation it could prove: the order button 'Bestellung beenden ... und Tickets sichern!' was unambiguous and no particular button wording is prescribed, unlike § 312j BGB (Ziff. 2; II.5.6.3–4), and documented order flows showed a central overview of all contract-relevant points before purchase, so no breach of Ziff. 3 was proven (II.5.5.3–4). Every claim nevertheless failed: for the lit.-s claims the Bund lacked Aktivlegitimation under Art. 10 Abs. 3 UWG — a Bund action needs a public interest 'weit über den Einzelfall hinaus' and SECO had not shown it (II.5.7.4, 5.8.4). The action was dismissed; the CHF 9,000 court fee went to the state treasury and Viagogo recovered CHF 16,800 party costs. Appeal to the Bundesgericht: lg:CH-BGer-2020-1201."@en .
+
+lg:CH-HGZH-2020-0311-outcome-1 a lgo:Outcome ;
+    lgo:outcomeType lgv:FindingOfInfringement ;
+    lgo:against "Viagogo AG (defendant; online ticket-resale platform)" ;
+    lgo:statedIn lg:CH-HGZH-2020-0311-ii-5-7-4-1 ;
+    lgo:forBreachOf lg:CH-UWG-art3-1-s ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "The court held Viagogo violated UWG Art. 3 Abs. 1 lit. s Ziff. 1 — no e-mail address in the Impressen (a contact form does not suffice) and no identity/address/e-mail of the professional sellers on the platform — but dismissed the claim because the Bund lacked Aktivlegitimation under Art. 10 Abs. 3 UWG (II.5.7.4, II.5.8.4; Tenor Erkenntnis Ziff. 1). Party costs of CHF 16,800 were awarded to the defendant."@en .
+
+lg:CH-BGer-2020-1201 lgo:caseNumber "4A_235/2020" ;
+    lgo:illustrates lg:CH-R-provider-identification ;
+    rdfs:comment "Urteil of 1 December 2020 (Bundesgericht, I. zivilrechtliche Abteilung; appeal of Handelsgericht Zürich HG170194-O): SECO's appeal against the Viagogo judgment was dismissed as far as it could be entered — the Beschwerde did not satisfy the Rügeprinzip requirements of Art. 42/106 BGG. On standing the court confirmed the first instance: the Bund's Klageberechtigung under Art. 10 Abs. 3 lit. a/b UWG requires that the unfair practice's weight and significance reach 'weit über den Einzelfall hinaus' (quoting the Botschaft, BBl 2009 6181), and a worldwide internet offer alone does not suffice; the HGer had denied standing for the claims on the missing e-mail address in the Impressum (Rechtsbegehren Ziff. 2) and the missing contact details of professional sellers (Ziff. 7). Reporting the Handelsgericht's reasoning (E. 4.1), it noted that for lit. a a connecting point in Switzerland suffices — here the defendant's Swiss seat shown in the Impressum — but the persons affected must live abroad; in its own words the Bund's task is to protect Switzerland's reputation abroad, not to enforce Swiss fair-trading law worldwide against online offers run by companies established in Switzerland (E. 4.2). No court costs; the Confederation had to pay CHF 8,000 party costs. Text from the verbatim copy on entscheidsuche.ch, as the bger.ch page refuses automated access; authenticity NotVerified until the bger.ch page is saved by hand."@en .

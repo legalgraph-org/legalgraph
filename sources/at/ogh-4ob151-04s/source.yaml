@@ -1,0 +1,33 @@
+# OGH, Beschluss vom 18.08.2004 – 4 Ob 151/04s
+# (ECLI:AT:OGH0002:2004:0040OB00151.04S.0818.000): under the pre-2007 UWG a breach of § 5 ECG is
+# only a UWG violation if it can give the wrongdoer an unjustified advantage over lawful
+# competitors; for a free e-card service no such advantage was shown, so the securing request
+# was rightly dismissed and the revision inadmissible. The decision's Spruch and the holding
+# paragraphs of the Rechtliche Beurteilung are kept as RIS html-fragment originals and
+# transcribed in schemas/law.xsd, checked word for word.
+id: at/ogh-4ob151-04s
+title: OGH, Beschluss vom 18.08.2004 – 4 Ob 151/04s
+jurisdiction: AT
+language: de
+publisher: Oberster Gerichtshof, RIS Justiz (ris.bka.gv.at)
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG (Austria): court decisions are official works without copyright"
+originals:
+  - file: ogh-4ob151-04s-spruch.fragment.html
+    url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20040818_OGH0002_0040OB00151_04S0000_000"
+    fetch: html-fragment
+    selector: "#MainContent_DocumentRepeater_JustizDocumentData_0_SpruchContainer_0"
+    text_ignore: [".sr-only", ".onlyScreenreader"]
+    media_type: text/html
+    retrieved_on: 2026-11-28
+    sha256: 4bf3eb6b82e3fd630646585bb07ccaadd619932ebf9a7833a1baa1461fd6837f
+  - file: ogh-4ob151-04s-begruendung.fragment.html
+    url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20040818_OGH0002_0040OB00151_04S0000_000"
+    fetch: html-fragment
+    selector: "#MainContent_DocumentRepeater_JustizDocumentData_0_RechtlicheBeurteilungContainer_0"
+    text_ignore: [".sr-only", ".onlyScreenreader"]
+    media_type: text/html
+    retrieved_on: 2026-11-28
+    sha256: 4289f1b4d41204a45135f7b33f72f22a19dcc9e713dcb0cd1d0e6985a1d4f0f6
+annotated: ogh-4ob151-04s.law.xml

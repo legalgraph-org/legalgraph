@@ -1,0 +1,33 @@
+# OGH, Urteil vom 18.11.2008 – 4 Ob 186/08v
+# (ECLI:AT:OGH0002:2008:0040OB00186.08V.1118.000): breaches of the § 5 ECG and § 25 MedienG
+# information duties do not support a UWG injunction where the online service is free, so no
+# economic consumer interests are affected (§ 1 Abs. 1 Z 2 UWG); the § 25 MedienG disclosure is a
+# consumer-information rule, not a competition-protection rule. The decision's Spruch and the
+# holding paragraphs of the Rechtliche Beurteilung are kept as RIS html-fragment originals and
+# transcribed in schemas/law.xsd, checked word for word.
+id: at/ogh-4ob186-08v
+title: OGH, Urteil vom 18.11.2008 – 4 Ob 186/08v
+jurisdiction: AT
+language: de
+publisher: Oberster Gerichtshof, RIS Justiz (ris.bka.gv.at)
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG (Austria): court decisions are official works without copyright"
+originals:
+  - file: ogh-4ob186-08v-spruch.fragment.html
+    url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20081118_OGH0002_0040OB00186_08V0000_000"
+    fetch: html-fragment
+    selector: "#MainContent_DocumentRepeater_JustizDocumentData_0_SpruchContainer_0"
+    text_ignore: [".sr-only", ".onlyScreenreader"]
+    media_type: text/html
+    retrieved_on: 2026-11-28
+    sha256: 4113a0f9f381670090dd5e1c2f769271f1eccfdba6d6acd3464528168d98fb90
+  - file: ogh-4ob186-08v-begruendung.fragment.html
+    url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20081118_OGH0002_0040OB00186_08V0000_000"
+    fetch: html-fragment
+    selector: "#MainContent_DocumentRepeater_JustizDocumentData_0_RechtlicheBeurteilungContainer_0"
+    text_ignore: [".sr-only", ".onlyScreenreader"]
+    media_type: text/html
+    retrieved_on: 2026-11-28
+    sha256: c7c21ea168af7074208d3bec6abdfe00733451dd087b5b15035ca743d4f4c8ad
+annotated: ogh-4ob186-08v.law.xml

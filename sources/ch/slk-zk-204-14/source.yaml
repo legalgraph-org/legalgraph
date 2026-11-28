@@ -1,0 +1,45 @@
+# Schweizerische Lauterkeitskommission (SLK), Zweite Kammer, Beschluss vom
+# 5. November 2014 – Nr. 204/14 (Impressumspflicht – Angabe der E-Mail
+# Kontaktadresse): a complaint that the defendant's website gave no e-mail
+# address in its Impressum or contact section, contrary to Art. 3 Abs. 1 lit. s
+# UWG (SR 241). The Kammer dismissed the complaint: the Impressum duty reaches
+# only websites aimed at concluding contracts in electronic form, and a contact
+# form can serve the purpose of the "Kontaktadresse einschliesslich derjenigen
+# der elektronischen Post" just as well as a correct, complete e-mail address —
+# the UWG does not explicitly require an e-mail address. Whether the site was
+# aimed at electronic contracting was left open. The published PDF
+# (LK2051114.pdf) bundles the four decisions of the sitting; only Nr. 204/14 is
+# transcribed in schemas/law.xsd.
+#
+# PROVENANCE: the SLK's official publication on faire-werbung.ch, saved on
+# 2026-11-28. The SLK's site states that its published decisions may be
+# reproduced by third parties in full or in part provided the wording is
+# unaltered and the decision is cited with the SLK's name and case number —
+# hence `reuse-with-attribution`. The PDF's fonts carry no Unicode map, so the
+# original declares `pdf_encoding: mac_roman` (the codec of the bytes its pages
+# show). `legalgraph sources verify` checks each transcribed paragraph word for
+# word against the decoded text layer.
+#
+# CONTEXT: the Plenum rejected the recourse on 6 May 2015 (source
+# ch/slk-plenum-204-14), noting the question is disputed in the literature and
+# that no court decision was known to the SLK. The Handelsgericht des Kantons
+# Zürich later departed from this view in HG170194-O of 11 March 2020 (source
+# ch/hger-zh-hg170194-o): a contact form without an e-mail address does not
+# satisfy Art. 3 Abs. 1 lit. s UWG.
+id: ch/slk-zk-204-14
+title: "SLK, Zweite Kammer, 05.11.2014 – Nr. 204/14 (UWG Art. 3 Abs. 1 lit. s, E-Mail-Kontaktadresse)"
+jurisdiction: CH
+language: de
+publisher: Schweizerische Lauterkeitskommission
+kind: authored-xml
+licence: reuse-with-attribution
+licence_basis: "SLK website (faire-werbung.ch): 'Die durch die Schweizerische Lauterkeitskommission veröffentlichten Entscheide dürfen durch Dritte vollumfänglich oder auszugsweise reproduziert oder sonstwie genutzt werden, sofern der Wortlaut nicht abgeändert und der Beschluss unter Namensnennung der SLK mit Angabe der jeweiligen Fall-Nr. zitiert wird' — reproduction permitted with unaltered wording and attribution to the SLK and the case number"
+originals:
+  - file: slk-zk-204-14.pdf
+    url: "https://www.faire-werbung.ch/wp-content/uploads/2014/12/LK2051114.pdf"
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-11-28
+    sha256: b6db64a57bbf63343d2397bc9fa2c7a58dc8a706e3fc55c0356616439f14aad4
+    pdf_encoding: mac_roman
+annotated: slk-zk-204-14.law.xml

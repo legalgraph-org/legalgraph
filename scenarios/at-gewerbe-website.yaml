@@ -1,0 +1,44 @@
+name: Austrian trade licence holder (outside the Firmenbuch) with a website
+description: >
+  A sole trader in Austria who holds a Gewerbeberechtigung under the Gewerbeordnung but is
+  not entered in the Firmenbuch, with a business website that presents the services and a blog
+  carrying paid promotions and a newsletter sign-up. § 63 GewO — not the UGB — governs the
+  trade name on the website for this trader; § 5 and § 6 ECG apply as to any commercial digital
+  service.
+established_in: AT
+markets: [AT]
+facts:
+  - CommercialDigitalService
+  - HoldsAustrianTradeLicence
+  - PublishesCommercialContent
+  - ProcessesPersonalData
+  - ReliesOnConsent
+  - NonEssentialDeviceAccess
+obligations:
+  - AT-R-impressum
+  - AT-R-impressum-trade
+  - AT-R-commercial-communication
+  - AT-R-media-owner-disclosure
+  - AT-R-gewo-website-name
+  - AT-R-cookie-consent
+  - EU-R-privacy-information
+  - EU-R-privacy-information-consent
+  - EU-R-lawful-basis
+  - EU-R-consent-conditions
+  - EU-R-consent-separate
+  - EU-R-consent-no-tying
+  - EU-R-consent-specific
+  - EU-R-privacy-by-design
+  - EU-R-data-minimisation
+  - EU-R-processing-record
+  - EU-R-storage-limitation
+  - EU-R-access-request
+  - EU-R-rectification
+  - EU-R-erasure
+  - EU-R-restriction
+  - EU-R-portability
+  - EU-R-objection
+  - EU-R-data-security
+  - EU-R-breach-notification
+  - EU-R-processing-on-instructions
+  - EU-R-supervisory-authority-cooperation

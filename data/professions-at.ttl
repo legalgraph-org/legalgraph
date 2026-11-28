@@ -1,0 +1,446 @@
+@prefix lgo:  <https://legalgraph.org/ontology#> .
+@prefix lgv:  <https://legalgraph.org/vocab/> .
+@prefix lg:   <https://legalgraph.org/id/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# Austria: the chambers a regulated profession or licensed activity names in the
+# Impressum under § 5 Abs. 1 Z 6 ECG ("die zuständige Kammer"), checked against the
+# umbrella directories on 2026-11-28: wko.at (WKÖ structure and Landeskammer
+# contacts), oerak.at (ÖRAK member chambers), aerztekammer.at (ÖÄK member
+# Landesärztekammern and their impressa), ksw.or.at (WTBG 2017 § 151) and
+# organisation.ihr-notariat.at (ÖNK chamber organisation).
+#
+# Structure differs from Germany: the Wirtschaftskammerorganisation is one
+# federal body (WKÖ) with nine Landeskammern; the lawyers', doctors' and
+# notaries' professions each have per-Land chambers under a federal umbrella
+# (ÖRAK, ÖÄK, ÖNK) — except that the Notariatsordnung groups the Länder into
+# six Notariatskammern (Wien+Niederösterreich+Burgenland and Tirol+Vorarlberg
+# share one chamber each); the Steuerberater und Wirtschaftsprüfer have a
+# single federal chamber (KSW) with no Land chambers.
+#
+# For an Impressum the "zuständige Kammer" is the member Landeskammer (or the
+# single federal KSW), not the umbrella — except where a Land has no chamber of
+# its own for the profession, as with the combined Notariatskammern.
+
+# --- Wirtschaftskammerorganisation: WKÖ + nine Landeskammern -------------------
+
+lg:AT-Chamber-WKOE
+    a lgo:Chamber ;
+    rdfs:label "Wirtschaftskammer Österreich (WKÖ)"@en ;
+    lgo:covers lg:AT ;
+    lgo:seat "Vienna"@en ;
+    lgo:website "https://www.wko.at"^^xsd:anyURI ;
+    rdfs:comment "Federal Wirtschaftskammer and Dachverband of the nine Landeskammern (Wiedner Hauptstraße 63, 1045 Wien); the WKO structure page lists WKÖ plus the nine Landeskammern as the gesetzliche Interessenvertretung. Gewerbe matters, including naming the 'zuständige Kammer' under § 5 Abs. 1 Z 6 ECG, run through the Landeskammern (with Bezirksstellen below Land level)."@en ;
+    lgo:umbrellaBody true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-WKO-Wien
+    a lgo:Chamber ;
+    rdfs:label "Wirtschaftskammer Wien"@en ;
+    lgo:covers lg:AT-9 ;
+    lgo:seat "Vienna"@en ;
+    lgo:website "https://www.wko.at/wien"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-WKOE ;
+    rdfs:comment "Landeskammer for Vienna (Straße der Wiener Wirtschaft 1, 1020 Wien); Gewerbe matters in Vienna go through this chamber and its Bezirksstellen."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-WKO-NOE
+    a lgo:Chamber ;
+    rdfs:label "Wirtschaftskammer Niederösterreich"@en ;
+    lgo:covers lg:AT-3 ;
+    lgo:seat "St. Pölten"@en ;
+    lgo:website "https://www.wko.at/noe"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-WKOE ;
+    rdfs:comment "Landeskammer for Lower Austria (Wirtschaftskammer-Platz 1, 3100 St. Pölten)."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-WKO-OOE
+    a lgo:Chamber ;
+    rdfs:label "Wirtschaftskammer Oberösterreich"@en ;
+    lgo:covers lg:AT-4 ;
+    lgo:seat "Linz"@en ;
+    lgo:website "https://www.wko.at/ooe"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-WKOE ;
+    rdfs:comment "Landeskammer for Upper Austria (Hessenplatz 3, 4020 Linz)."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-WKO-SBG
+    a lgo:Chamber ;
+    rdfs:label "Wirtschaftskammer Salzburg"@en ;
+    lgo:covers lg:AT-5 ;
+    lgo:seat "Salzburg"@en ;
+    lgo:website "https://www.wko.at/sbg"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-WKOE ;
+    rdfs:comment "Landeskammer for Salzburg (Julius-Raab-Platz 1, 5027 Salzburg)."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-WKO-STMK
+    a lgo:Chamber ;
+    rdfs:label "Wirtschaftskammer Steiermark"@en ;
+    lgo:covers lg:AT-6 ;
+    lgo:seat "Graz"@en ;
+    lgo:website "https://www.wko.at/stmk"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-WKOE ;
+    rdfs:comment "Landeskammer for Styria (Körblergasse 111-113, 8010 Graz)."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-WKO-KTN
+    a lgo:Chamber ;
+    rdfs:label "Wirtschaftskammer Kärnten"@en ;
+    lgo:covers lg:AT-2 ;
+    lgo:seat "Klagenfurt am Wörthersee"@en ;
+    lgo:website "https://www.wko.at/ktn"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-WKOE ;
+    rdfs:comment "Landeskammer for Carinthia (Europaplatz 1, 9021 Klagenfurt am Wörthersee)."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-WKO-TIROL
+    a lgo:Chamber ;
+    rdfs:label "Wirtschaftskammer Tirol"@en ;
+    lgo:covers lg:AT-7 ;
+    lgo:seat "Innsbruck"@en ;
+    lgo:website "https://www.wko.at/tirol"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-WKOE ;
+    rdfs:comment "Landeskammer for Tyrol (Wilhelm-Greil-Straße 7, 6020 Innsbruck)."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-WKO-VBG
+    a lgo:Chamber ;
+    rdfs:label "Wirtschaftskammer Vorarlberg"@en ;
+    lgo:covers lg:AT-8 ;
+    lgo:seat "Feldkirch"@en ;
+    lgo:website "https://www.wko.at/vlbg"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-WKOE ;
+    rdfs:comment "Landeskammer for Vorarlberg (Wichnergasse 9, 6800 Feldkirch)."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-WKO-BG
+    a lgo:Chamber ;
+    rdfs:label "Wirtschaftskammer Burgenland"@en ;
+    lgo:covers lg:AT-1 ;
+    lgo:seat "Eisenstadt"@en ;
+    lgo:website "https://www.wko.at/bgld"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-WKOE ;
+    rdfs:comment "Landeskammer for Burgenland (Robert-Graf-Platz 1, 7000 Eisenstadt)."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+# --- Rechtsanwaltskammern: ÖRAK + nine Land chambers -----------------------------
+
+lg:AT-Chamber-OERAK
+    a lgo:Chamber ;
+    rdfs:label "Österreichischer Rechtsanwaltskammertag (ÖRAK)"@en ;
+    lgo:covers lg:AT ;
+    lgo:seat "Vienna"@en ;
+    lgo:website "https://www.oerak.at"^^xsd:anyURI ;
+    rdfs:comment "Dachorganisation of the nine Rechtsanwaltskammern; Körperschaft öffentlichen Rechts with seat in Wien (Wollzeile 1-3, 1010 Wien). The Impressum names the member Rechtsanwaltskammer, not the ÖRAK."@en ;
+    lgo:umbrellaBody true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-RAK-Wien
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer Wien"@en ;
+    lgo:covers lg:AT-9 ;
+    lgo:seat "Vienna"@en ;
+    lgo:website "https://www.rakwien.at"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-OERAK ;
+    rdfs:comment "Kammerkanzlei Ertlgasse 2/Ecke Rotenturmstraße, 1010 Wien; largest of the nine Austrian Rechtsanwaltskammern."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-RAK-NOE
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer Niederösterreich"@en ;
+    lgo:covers lg:AT-3 ;
+    lgo:seat "St. Pölten"@en ;
+    lgo:website "https://www.raknoe.at"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-OERAK ;
+    rdfs:comment "Kammerkanzlei Andreas-Hofer-Straße 6, 3100 St. Pölten."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-RAK-OOE
+    a lgo:Chamber ;
+    rdfs:label "Oberösterreichische Rechtsanwaltskammer"@en ;
+    lgo:covers lg:AT-4 ;
+    lgo:seat "Linz"@en ;
+    lgo:website "https://www.ooerak.at"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-OERAK ;
+    rdfs:comment "Kammerkanzlei Gruberstraße 21, 4020 Linz."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-RAK-SBG
+    a lgo:Chamber ;
+    rdfs:label "Salzburger Rechtsanwaltskammer"@en ;
+    lgo:covers lg:AT-5 ;
+    lgo:seat "Salzburg"@en ;
+    lgo:website "https://www.srak.at"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-OERAK ;
+    rdfs:comment "Kammerkanzlei Imbergstraße 31C, 5020 Salzburg."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-RAK-STMK
+    a lgo:Chamber ;
+    rdfs:label "Steiermärkische Rechtsanwaltskammer"@en ;
+    lgo:covers lg:AT-6 ;
+    lgo:seat "Graz"@en ;
+    lgo:website "https://www.rakstmk.at"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-OERAK ;
+    rdfs:comment "Kammerkanzlei Auersperggasse 11, 8010 Graz."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-RAK-KTN
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer für Kärnten"@en ;
+    lgo:covers lg:AT-2 ;
+    lgo:seat "Klagenfurt"@en ;
+    lgo:website "https://www.rechtsanwaelte-kaernten.at"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-OERAK ;
+    rdfs:comment "Kammerkanzlei Theatergasse 4, 9020 Klagenfurt."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-RAK-TIROL
+    a lgo:Chamber ;
+    rdfs:label "Tiroler Rechtsanwaltskammer"@en ;
+    lgo:covers lg:AT-7 ;
+    lgo:seat "Innsbruck"@en ;
+    lgo:website "https://www.tiroler-rak.at"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-OERAK ;
+    rdfs:comment "Kammerkanzlei Meraner Straße 3/III, 6020 Innsbruck."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-RAK-VBG
+    a lgo:Chamber ;
+    rdfs:label "Vorarlberger Rechtsanwaltskammer"@en ;
+    lgo:covers lg:AT-8 ;
+    lgo:seat "Feldkirch"@en ;
+    lgo:website "https://www.rechtsanwaelte-vorarlberg.at"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-OERAK ;
+    rdfs:comment "Kammerkanzlei Marktplatz 11, 6800 Feldkirch — the only Austrian Rechtsanwaltskammer not seated in its Landeshauptstadt."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-RAK-BG
+    a lgo:Chamber ;
+    rdfs:label "Rechtsanwaltskammer Burgenland"@en ;
+    lgo:covers lg:AT-1 ;
+    lgo:seat "Eisenstadt"@en ;
+    lgo:website "https://www.rechtsanwaltskammer.net"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-OERAK ;
+    rdfs:comment "Kammerkanzlei Marktstraße 3, 7000 Eisenstadt; chamber site is the generic domain rechtsanwaltskammer.net, confirmed via the ÖRAK directory."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+# --- Ärztekammern: ÖÄK + nine Landesärztekammern --------------------------------
+
+lg:AT-Chamber-OEAK
+    a lgo:Chamber ;
+    rdfs:label "Österreichische Ärztekammer (ÖÄK)"@en ;
+    lgo:covers lg:AT ;
+    lgo:seat "Vienna"@en ;
+    lgo:website "https://www.aerztekammer.at"^^xsd:anyURI ;
+    rdfs:comment "Öffentlich-rechtlicher Dachverband whose members are the nine Landesärztekammern (Ärztegesetz 1998 § 119); seat Weihburggasse 10-12, 1010 Wien. The Impressum names the member Landesärztekammer, not the ÖÄK."@en ;
+    lgo:umbrellaBody true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-AEK-Wien
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer für Wien"@en ;
+    lgo:covers lg:AT-9 ;
+    lgo:seat "Vienna"@en ;
+    lgo:website "https://www.aekwien.at"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-OEAK ;
+    rdfs:comment "KdÖR per ÄrzteG § 65; Weihburggasse 10-12, 1010 Wien (chamber impressum)."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-AEK-NOE
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer für Niederösterreich"@en ;
+    lgo:covers lg:AT-3 ;
+    lgo:seat "Vienna"@en ;
+    lgo:website "https://www.arztnoe.at"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-OEAK ;
+    rdfs:comment "KdÖR per ÄrzteG § 65; covers Lower Austria but its seat is in Wien (Wipplingerstraße 2, 1010 Wien, per the chamber's impressum) — not in St. Pölten."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-AEK-OOE
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer für Oberösterreich"@en ;
+    lgo:covers lg:AT-4 ;
+    lgo:seat "Linz"@en ;
+    lgo:website "https://www.aekooe.at"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-OEAK ;
+    rdfs:comment "KdÖR per ÄrzteG § 65; Dinghoferstraße 4, 4020 Linz (chamber impressum)."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-AEK-SBG
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer für Salzburg"@en ;
+    lgo:covers lg:AT-5 ;
+    lgo:seat "Salzburg"@en ;
+    lgo:website "https://www.aeksbg.at"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-OEAK ;
+    rdfs:comment "KdÖR per ÄrzteG § 65; Faberstraße 10, A-5020 Salzburg (chamber impressum; ÖÄK directory lists Bergstraße 14, 5024 Salzburg)."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-AEK-STMK
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer für Steiermark"@en ;
+    lgo:covers lg:AT-6 ;
+    lgo:seat "Graz"@en ;
+    lgo:website "https://www.aekstmk.or.at"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-OEAK ;
+    rdfs:comment "KdÖR per ÄrzteG § 65; Haus der Medizin, Kaiserfeldgasse 29, 8010 Graz (chamber impressum)."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-AEK-KTN
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer für Kärnten"@en ;
+    lgo:covers lg:AT-2 ;
+    lgo:seat "Klagenfurt"@en ;
+    lgo:website "https://www.aekktn.at"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-OEAK ;
+    rdfs:comment "KdÖR per ÄrzteG § 65; St. Veiter Straße 34/2, A-9020 Klagenfurt (chamber impressum). The site brands itself 'Kammer der Kärntner Ärztinnen und Ärzte'."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-AEK-TIROL
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer für Tirol"@en ;
+    lgo:covers lg:AT-7 ;
+    lgo:seat "Innsbruck"@en ;
+    lgo:website "https://www.aektirol.at"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-OEAK ;
+    rdfs:comment "KdÖR per ÄrzteG § 65; Anichstraße 7/IV, 6020 Innsbruck (chamber impressum)."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-AEK-VBG
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer für Vorarlberg"@en ;
+    lgo:covers lg:AT-8 ;
+    lgo:seat "Dornbirn"@en ;
+    lgo:website "https://www.arztinvorarlberg.at"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-OEAK ;
+    rdfs:comment "KdÖR per ÄrzteG § 65; Schulgasse 17, 6850 Dornbirn (chamber impressum) — seated in Dornbirn, not Bregenz."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-AEK-BG
+    a lgo:Chamber ;
+    rdfs:label "Ärztekammer für Burgenland"@en ;
+    lgo:covers lg:AT-1 ;
+    lgo:seat "Eisenstadt"@en ;
+    lgo:website "https://www.aekbgld.at"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-OEAK ;
+    rdfs:comment "KdÖR per ÄrzteG § 65; Johann Permayerstraße 3, A-7000 Eisenstadt (chamber impressum)."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+# --- Kammer der Steuerberater und Wirtschaftsprüfer: one federal chamber ------------
+
+lg:AT-Chamber-KSW
+    a lgo:Chamber ;
+    rdfs:label "Kammer der Steuerberater und Wirtschaftsprüfer (KSW)"@en ;
+    lgo:covers lg:AT ;
+    lgo:seat "Vienna"@en ;
+    lgo:website "https://ksw.or.at"^^xsd:anyURI ;
+    rdfs:comment "Single federal KdÖR for Steuerberater and Wirtschaftsprüfer, established by WTBG 2017 § 151 with seat in Wien (Am Belvedere 10/Top 4, 1100 Wien per the chamber's site); covers all of Austria — the Impressum names the KSW itself."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+# --- Notariatskammern: ÖNK + six Land chambers -----------------------------------
+
+lg:AT-Chamber-ONK
+    a lgo:Chamber ;
+    rdfs:label "Österreichische Notariatskammer (ÖNK)"@en ;
+    lgo:covers lg:AT ;
+    lgo:seat "Vienna"@en ;
+    lgo:website "https://organisation.ihr-notariat.at"^^xsd:anyURI ;
+    rdfs:comment "Gesetzliche Interessenvertretung of the Austrian notaries; KdÖR with seat in Wien (Landesgerichtsstraße 20, 1010 Wien). Built from delegates of the six Notariatskammern; may issue binding rules of professional practice. Site: the official Standesvertretung pages at organisation.ihr-notariat.at; the consumer portal is ihr-notariat.at."@en ;
+    lgo:umbrellaBody true ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-NK-WNB
+    a lgo:Chamber ;
+    rdfs:label "Notariatskammer für Wien, Niederösterreich und Burgenland"@en ;
+    lgo:covers lg:AT-9, lg:AT-3, lg:AT-1 ;
+    lgo:seat "Vienna"@en ;
+    lgo:memberOf lg:AT-Chamber-ONK ;
+    rdfs:comment "Combined chamber for Vienna, Lower Austria and Burgenland (Landesgerichtsstraße 20, 1010 Wien): the Notariatsordnung groups these three Länder into one Notariatskollegium, so there is no separate chamber per Land. No own website found; reached via the ÖNK directory and kammer-wnb@notar.or.at."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-NK-OOE
+    a lgo:Chamber ;
+    rdfs:label "Notariatskammer für Oberösterreich"@en ;
+    lgo:covers lg:AT-4 ;
+    lgo:seat "Linz"@en ;
+    lgo:memberOf lg:AT-Chamber-ONK ;
+    rdfs:comment "Schmiedegasse 20/5, 4040 Linz-Urfahr. No own website found; reached via the ÖNK directory and oberoesterreich@notariatskammer.at."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-NK-KTN
+    a lgo:Chamber ;
+    rdfs:label "Notariatskammer für Kärnten"@en ;
+    lgo:covers lg:AT-2 ;
+    lgo:seat "Klagenfurt"@en ;
+    lgo:memberOf lg:AT-Chamber-ONK ;
+    rdfs:comment "Lakeside B11a, 9020 Klagenfurt am Wörthersee. No own website found; reached via the ÖNK directory and office@ktn-notare.at."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-NK-STMK
+    a lgo:Chamber ;
+    rdfs:label "Notariatskammer für Steiermark"@en ;
+    lgo:covers lg:AT-6 ;
+    lgo:seat "Graz"@en ;
+    lgo:memberOf lg:AT-Chamber-ONK ;
+    rdfs:comment "Wielandgasse 36/III, 8010 Graz. No own website found; reached via the ÖNK directory and steiermark@notariatskammer.at."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-NK-SBG
+    a lgo:Chamber ;
+    rdfs:label "Notariatskammer für Salzburg"@en ;
+    lgo:covers lg:AT-5 ;
+    lgo:seat "Salzburg"@en ;
+    lgo:website "https://www.notariatskammer.at"^^xsd:anyURI ;
+    lgo:memberOf lg:AT-Chamber-ONK ;
+    rdfs:comment "Ignaz-Harrer-Straße 7, 5020 Salzburg; the only Notariatskammer with its own website (the notariatskammer.at domain is theirs — impressum names 'Notariatskammer für Salzburg')."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .
+
+lg:AT-Chamber-NK-TV
+    a lgo:Chamber ;
+    rdfs:label "Notariatskammer für Tirol und Vorarlberg"@en ;
+    lgo:covers lg:AT-7, lg:AT-8 ;
+    lgo:seat "Innsbruck"@en ;
+    lgo:memberOf lg:AT-Chamber-ONK ;
+    rdfs:comment "Combined chamber for Tyrol and Vorarlberg (Maximilianstraße 3, 6010 Innsbruck): the Notariatsordnung groups these two Länder into one Notariatskollegium. No own website found; reached via the ÖNK directory and tirol-vorarlberg@notariatskammer.at."@en ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date .

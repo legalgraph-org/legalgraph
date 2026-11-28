@@ -1,0 +1,42 @@
+@prefix lgo:  <https://legalgraph.org/ontology#> .
+@prefix lgs:  <https://legalgraph.org/shapes#> .
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+lgs:ProfessionShape a sh:NodeShape ;
+    sh:targetClass lgo:Profession ;
+    sh:property [
+        sh:path rdfs:label ;
+        sh:qualifiedValueShape [ sh:languageIn ( "en" ) ] ;
+        sh:qualifiedMinCount 1 ;
+        sh:message "A profession needs an English rdfs:label." ;
+    ] , [
+        sh:path lgo:protectedTitle ;
+        sh:minCount 1 ;
+        sh:datatype rdf:langString ;
+        sh:message "A profession needs its protected title as the statute words it (lgo:protectedTitle)." ;
+    ] , [
+        sh:path lgo:titleProtectedBy ;
+        sh:class lgo:Provision ;
+        sh:message "Where the title is protected by an extracted provision, the profession names it (lgo:titleProtectedBy); professions whose title protection is Land law (Architekt, beratender Ingenieur) have none yet and say so in their comment." ;
+    ] , [
+        sh:path lgo:memberChamber ;
+        sh:minCount 1 ;
+        sh:class lgo:Chamber ;
+        sh:message "A profession names at least one member chamber (lgo:memberChamber); where the chamber depends on the Land or district, one is given per covered jurisdiction." ;
+    ] , [
+        sh:path lgo:professionalRules ;
+        sh:or (
+            [ sh:class lgo:Provision ]
+            [ sh:class lgo:ExternalReference ]
+        ) ;
+    ] , [
+        sh:path lgo:listedIn ;
+        sh:class lgo:ExternalReference ;
+        sh:message "Registers or databases listing the profession as regulated (EU regprof) are lgo:listedIn, never lgo:professionalRules — the provider does not cite them in the Impressum." ;
+    ] , [
+        sh:path lgo:reviewStatus ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+    ] .

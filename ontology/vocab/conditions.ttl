@@ -168,6 +168,7 @@ lgv:LegalPerson a lgo:Condition ;
 lgv:RegisteredInPublicRegister a lgo:Condition ;
     skos:inScheme lgv:Conditions ;
     skos:prefLabel "Entered in a public register"@en ;
+    lgo:holdsWhenAny lgv:RegisteredInFirmenbuch , lgv:RegisteredInCommercialOrCooperativeRegister , lgv:RegisteredInCommercialRegister ;
     lgo:question "Is the business entered in a commercial, partnership, cooperative or association register?"@en .
 
 lgv:RegisteredInCommercialOrCooperativeRegister a lgo:Condition ;
@@ -180,20 +181,193 @@ lgv:RegisteredInFirmenbuch a lgo:Condition ;
     skos:prefLabel "Entered in the Austrian Firmenbuch"@en ;
     lgo:question "Is the business entered in the Austrian Firmenbuch (the commercial register for traders and companies)?"@en .
 
+lgv:HoldsAustrianTradeLicence a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Holds an Austrian trade licence (Gewerbeberechtigung)"@en ;
+    lgo:question "Does the business hold a trade licence under the Austrian Gewerbeordnung (a Gewerbeberechtigung, or a registered trade under § 15 GewO)?"@en .
+
 lgv:SendsRecurringElectronicMedium a lgo:Condition ;
     skos:inScheme lgv:Conditions ;
     skos:prefLabel "Sends a recurring electronic medium (newsletter at least four times a year)"@en ;
     lgo:question "Does the business send an electronic newsletter or a similar recurring electronic medium at least four times a calendar year in comparable design (§ 1(1) Z 5a lit. c MedienG)?"@en .
 
+lgv:RegisteredInCommercialRegister a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Entered in the Swiss commercial register (HReg)"@en ;
+    skos:altLabel "Eingetragen im Schweizer Handelsregister"@de ;
+    lgo:question "Is the business entered in the Swiss commercial register (Handelsregister, HReg)?"@en .
+
+lgv:OffersElectronicCommerce a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Offers goods, works or services in electronic commerce"@en ;
+    skos:altLabel "Anbietet Waren, Werke oder Leistungen im elektronischen Geschäftsverkehr"@de ;
+    lgo:question "Does the business offer goods, works or services in electronic commerce — an online shop or another ordering process concluded online (CH: UWG Art. 3 Abs. 1 lit. s; AT: §§ 9 ff ECG)?"@en .
+
 lgv:ActivityRequiresAuthorisation a lgo:Condition ;
     skos:inScheme lgv:Conditions ;
     skos:prefLabel "Activity requires official authorisation"@en ;
+    lgo:holdsWhenAny lgv:ConductsInsuranceIntermediation , lgv:ConductsFinancialAssetIntermediation ,
+        lgv:ConductsFeeBasedFinancialAdvice , lgv:ConductsRealEstateLoanIntermediation ,
+        lgv:ConductsRealEstateAndLoanServices , lgv:ConductsSecurityServices ;
     lgo:question "Does the activity need an official licence or authorisation?"@en .
 
 lgv:RegulatedProfession a lgo:Condition ;
     skos:inScheme lgv:Conditions ;
     skos:prefLabel "Regulated profession"@en ;
-    lgo:question "Is the service provided in a regulated profession (lawyer, doctor, architect, tax adviser…)?"@en .
+    lgo:holdsWhenAny lgv:HoldsProfessionRechtsanwalt , lgv:HoldsProfessionPatentanwalt ,
+        lgv:HoldsProfessionNotar , lgv:HoldsProfessionSteuerberater ,
+        lgv:HoldsProfessionSteuerbevollmaechtigter , lgv:HoldsProfessionWirtschaftspruefer ,
+        lgv:HoldsProfessionVereidigterBuchpruefer , lgv:HoldsProfessionArzt ,
+        lgv:HoldsProfessionZahnarzt , lgv:HoldsProfessionPsychotherapeut ,
+        lgv:HoldsProfessionTieraerzt , lgv:HoldsProfessionApotheker ,
+        lgv:HoldsProfessionArchitekt , lgv:HoldsProfessionBeratenderIngenieur ,
+        lgv:PractisesGesundheitshandwerk ;
+    lgo:question "Is your profession regulated — for example listed for your country in the EU Regulated Professions Database?"@en .
+
+# --- Regulated professions and licensed activities (Germany) -------------------------
+# One condition per profession or licensed activity, so the wizard can offer a list instead of a
+# bare yes/no. Each implies the general condition above (lgo:holdsWhenAny); a profession not in
+# the list is still covered by answering the general question. Which chamber applies depends on
+# the Land (or district) of the seat — the wizard asks for it as a jurisdiction answer, since the
+# conditions are yes/no facts. Where each condition comes from is in data/rules/conditions.ttl.
+
+lgv:HoldsProfessionRechtsanwalt a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Holds the title of Rechtsanwalt"@en ;
+    skos:altLabel "Führt die Berufsbezeichnung Rechtsanwalt"@de ;
+    lgo:question "Does the business provide legal services as a Rechtsanwalt / Rechtsanwältin (admitted lawyer)?"@en .
+
+lgv:HoldsProfessionPatentanwalt a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Holds the title of Patentanwalt"@en ;
+    skos:altLabel "Führt die Berufsbezeichnung Patentanwalt"@de ;
+    lgo:question "Does the business provide patent-attorney services as a Patentanwalt / Patentanwältin?"@en .
+
+lgv:HoldsProfessionNotar a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Holds the title of Notar"@en ;
+    skos:altLabel "Führt die Amtsbezeichnung Notar"@de ;
+    lgo:question "Does the business provide notarial services as a Notar / Notarin?"@en .
+
+lgv:HoldsProfessionSteuerberater a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Holds the title of Steuerberater"@en ;
+    skos:altLabel "Führt die Berufsbezeichnung Steuerberater"@de ;
+    lgo:question "Does the business provide tax-advisory services as a Steuerberater / Steuerberaterin?"@en .
+
+lgv:HoldsProfessionSteuerbevollmaechtigter a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Holds the title of Steuerbevollmächtigter"@en ;
+    skos:altLabel "Führt die Berufsbezeichnung Steuerbevollmächtigter"@de ;
+    lgo:question "Does the business provide tax services as a Steuerbevollmächtigter / Steuerbevollmächtigte (the second professional title of the StBerG)?"@en .
+
+lgv:HoldsProfessionWirtschaftspruefer a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Holds the title of Wirtschaftsprüfer"@en ;
+    skos:altLabel "Führt die Berufsbezeichnung Wirtschaftsprüfer"@de ;
+    lgo:question "Does the business provide audit services as a Wirtschaftsprüfer / Wirtschaftsprüferin?"@en .
+
+lgv:HoldsProfessionVereidigterBuchpruefer a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Holds the title of vereidigter Buchprüfer"@en ;
+    skos:altLabel "Führt die Berufsbezeichnung vereidigter Buchprüfer"@de ;
+    lgo:question "Does the business provide audit services as a vereidigter Buchprüfer / vereidigte Buchprüferin?"@en .
+
+lgv:HoldsProfessionArzt a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Holds the title of Arzt"@en ;
+    skos:altLabel "Führt die Berufsbezeichnung Arzt"@de ;
+    lgo:question "Does the business provide medical services as an Arzt / Ärztin (Approbation or Berufserlaubnis)?"@en .
+
+lgv:HoldsProfessionZahnarzt a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Holds the title of Zahnarzt"@en ;
+    skos:altLabel "Führt die Berufsbezeichnung Zahnarzt"@de ;
+    lgo:question "Does the business provide dental services as a Zahnarzt / Zahnärztin?"@en .
+
+lgv:HoldsProfessionPsychotherapeut a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Holds the title of Psychotherapeut"@en ;
+    skos:altLabel "Führt die Berufsbezeichnung Psychotherapeut"@de ;
+    lgo:question "Does the business provide psychotherapy as a Psychotherapeut / Psychotherapeutin (Approbation under the PsychThG)?"@en .
+
+lgv:HoldsProfessionTieraerzt a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Holds the title of Tierarzt"@en ;
+    skos:altLabel "Führt die Berufsbezeichnung Tierarzt"@de ;
+    lgo:question "Does the business provide veterinary services as a Tierarzt / Tierärztin?"@en .
+
+lgv:HoldsProfessionApotheker a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Holds the title of Apotheker"@en ;
+    skos:altLabel "Führt die Berufsbezeichnung Apotheker"@de ;
+    lgo:question "Does the business provide pharmaceutical services as an Apotheker / Apothekerin?"@en .
+
+lgv:HoldsProfessionArchitekt a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Holds the title of Architekt"@en ;
+    skos:altLabel "Führt die Berufsbezeichnung Architekt"@de ;
+    lgo:question "Does the business provide architectural services under the protected title Architekt / Architektin (Kammermitglied under Land law)?"@en .
+
+lgv:HoldsProfessionBeratenderIngenieur a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Holds the title of beratender Ingenieur"@en ;
+    skos:altLabel "Führt die Berufsbezeichnung beratender Ingenieur"@de ;
+    lgo:question "Does the business provide engineering services under the protected title beratender Ingenieur / beratende Ingenieurin (Kammermitglied under Land law)?"@en .
+
+lgv:HoldsProfessionHandwerksmeister a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Holds the title of Meister / Meisterin (craft master)"@en ;
+    skos:altLabel "Führt die Ausbildungsbezeichnung Meister/Meisterin"@de ;
+    lgo:question "Does the business practise a zulassungspflichtiges Handwerk (HwO Anlage A) as a Meister / Meisterin who passed the Meisterprüfung (§ 51 HwO)?"@en ;
+    skos:scopeNote "Deliberately not part of lgv:RegulatedProfession: whether § 5 Abs. 1 Nr. 5 DDG reaches every Anlage-A craft is disputed, and the craft bodies' own guidance (ZDH, HWK Leipzig, HWK Halle) limits it to the Gesundheitshandwerke (lgv:PractisesGesundheitshandwerk), against e-recht24's broader reading. For other crafts the graph states no duty; naming the Handwerkskammer is the ZDH's recommendation, which a generator may offer as optional."@en .
+
+lgv:PractisesGesundheitshandwerk a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Practises a Gesundheitshandwerk"@en ;
+    skos:altLabel "Übt ein Gesundheitshandwerk aus"@de ;
+    lgo:question "Is the business an Augenoptiker, Hörakustiker, Orthopädietechniker, Orthopädieschuhmacher or Zahntechniker (HwO Anlage A Nr. 33–37)?"@en ;
+    skos:definition "The five health crafts for which both readings of § 5 Abs. 1 Nr. 5 DDG agree that the chamber (the Handwerkskammer), the statutory title, Germany as the granting state and the Handwerksordnung as the professional rules belong in the Impressum (ZDH 'Praxis Recht: Impressumpflicht'; HWK zu Leipzig: 'Dies gilt nur für die Gesundheitshandwerke')."@en .
+
+# Licensed activities needing an Erlaubnis (GewO §§ 34a–34i): each implies
+# ActivityRequiresAuthorisation. The Erlaubnisbehörde depends on the Land — and sometimes the
+# municipality — so the wizard asks for it instead of the graph guessing.
+
+lgv:ConductsInsuranceIntermediation a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Acts as an insurance intermediary (§ 34d GewO)"@en ;
+    skos:altLabel "Tätig als Versicherungsvermittler (§ 34d GewO)"@de ;
+    lgo:question "Does the business act as a Versicherungsvermittler, Versicherungsberater or gebundener Vermittler (§ 34d GewO)?"@en .
+
+lgv:ConductsFinancialAssetIntermediation a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Acts as a financial-asset intermediary (§ 34f GewO)"@en ;
+    skos:altLabel "Tätig als Finanzanlagenvermittler (§ 34f GewO)"@de ;
+    lgo:question "Does the business act as a Finanzanlagenvermittler (§ 34f GewO)?"@en .
+
+lgv:ConductsFeeBasedFinancialAdvice a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Acts as a fee-based financial-asset adviser (§ 34h GewO)"@en ;
+    skos:altLabel "Tätig als Honorar-Finanzanlagenberater (§ 34h GewO)"@de ;
+    lgo:question "Does the business act as a Honorar-Finanzanlagenberater (§ 34h GewO)?"@en .
+
+lgv:ConductsRealEstateLoanIntermediation a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Acts as a real-estate-loan intermediary (§ 34i GewO)"@en ;
+    skos:altLabel "Tätig als Immobiliardarlehensvermittler (§ 34i GewO)"@de ;
+    lgo:question "Does the business act as an Immobiliardarlehensvermittler for consumer real-estate loans (§ 34i GewO)?"@en .
+
+lgv:ConductsRealEstateAndLoanServices a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Real-estate intermediation, development or property management (§ 34c GewO)"@en ;
+    skos:altLabel "Immobilien- oder Darlehensvermittlung, Bauträger-, Baubetreuer- oder Wohnimmobilienverwaltertätigkeit (§ 34c GewO)"@de ;
+    lgo:question "Does the business act as an Immobilienmakler, Darlehensvermittler (other than § 34i), Bauträger, Baubetreuer or Wohnimmobilienverwalter (§ 34c GewO)?"@en .
+
+lgv:ConductsSecurityServices a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Runs a security business (§ 34a GewO)"@en ;
+    skos:altLabel "Betreibt ein Bewachungsgewerbe (§ 34a GewO)"@de ;
+    lgo:question "Does the business run a Bewachungsgewerbe — guarding, protection or security services (§ 34a GewO)?"@en .
 
 lgv:HasVatId a lgo:Condition ;
     skos:inScheme lgv:Conditions ;

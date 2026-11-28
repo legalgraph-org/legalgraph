@@ -41,7 +41,7 @@ lgv:InfluencesPublicOpinion lgo:basedOn lg:AT-MEDIENG-s25-5 .
 # Unfair competition follows the market concerned (Article 6(1) Rome II); the BFSG covers services
 # provided to consumers (§ 1(3) BFSG, Article 2(2) European Accessibility Act).
 lgv:CompetesOnTheGermanMarket lgo:basedOn lg:EU-2007-864-art6-1 .
-lgv:PublishesCommercialContent lgo:basedOn lg:DE-DDG-s6-1 .
+lgv:PublishesCommercialContent lgo:basedOn lg:DE-DDG-s6-1 , lg:AT-ECG-s6-1 .
 lgv:CompetesOnTheAustrianMarket lgo:basedOn lg:EU-2007-864-art6-1 .
 lgv:BfsgApplies lgo:basedOn lg:DE-BFSG-s1-3 , lg:EU-2019-882-art2-2 .
 
@@ -55,9 +55,9 @@ lgv:JournalisticEditorialContent lgo:basedOn lg:DE-MStV-s18-2 .
 lgv:AudiovisualMediaService lgo:basedOn lg:DE-DDG-s5-1 .
 lgv:LegalPerson lgo:basedOn lg:DE-DDG-s5-1 , lg:DE-MStV-s18-1 .
 lgv:RegisteredInPublicRegister lgo:basedOn lg:DE-DDG-s5-1 .
-lgv:ActivityRequiresAuthorisation lgo:basedOn lg:DE-DDG-s5-1 .
-lgv:RegulatedProfession lgo:basedOn lg:DE-DDG-s5-1 .
-lgv:HasVatId lgo:basedOn lg:DE-DDG-s5-1 , lg:DE-UStG-s27a-1 .
+lgv:ActivityRequiresAuthorisation lgo:basedOn lg:DE-DDG-s5-1 , lg:AT-ECG-s5-1 .
+lgv:RegulatedProfession lgo:basedOn lg:DE-DDG-s5-1 , lg:AT-ECG-s5-1 .
+lgv:HasVatId lgo:basedOn lg:DE-DDG-s5-1 , lg:DE-UStG-s27a-1 , lg:AT-ECG-s5-1 .
 lgv:HasEconomicIdNumber lgo:basedOn lg:DE-DDG-s5-1 , lg:DE-AO-s139c-1 .
 lgv:InLiquidation lgo:basedOn lg:DE-DDG-s5-1 .
 lgv:SellsToConsumers lgo:basedOn lg:DE-VSBG-s36-1 .
@@ -87,8 +87,11 @@ lgv:EmailsOnlyExistingCustomers lgo:basedOn lg:DE-UWG-s7-3 .
 lgv:EmailsSpecificRecipients lgo:basedOn lg:DE-HGB-s37a-1 , lg:DE-HGB-s125-1 , lg:DE-GmbHG-s35a-1 , lg:DE-AktG-s80-1 , lg:DE-GenG-s25a-1 , lg:AT-UGB-s14-1 .
 lgv:OnlyRoutinePreprintedCorrespondence lgo:basedOn lg:DE-HGB-s37a-2 , lg:DE-HGB-s125-2 , lg:DE-GmbHG-s35a-2 , lg:DE-AktG-s80-2 , lg:DE-GenG-s25a-2 , lg:AT-UGB-s14-4 .
 lgv:RegisteredInCommercialOrCooperativeRegister lgo:basedOn lg:DE-HGB-s37a-1 , lg:DE-HGB-s125-1 , lg:DE-GmbHG-s35a-1 , lg:DE-AktG-s80-1 , lg:DE-GenG-s25a-1 .
-lgv:RegisteredInFirmenbuch lgo:basedOn lg:AT-UGB-s14-1 .
+lgv:RegisteredInFirmenbuch lgo:basedOn lg:AT-UGB-s14-1 , lg:AT-ECG-s5-1 .
+lgv:HoldsAustrianTradeLicence lgo:basedOn lg:AT-GEWO-1994-s63-1 , lg:AT-ECG-s5-1 .
 lgv:SendsRecurringElectronicMedium lgo:basedOn lg:AT-MEDIENG-s1-1-z5a .
+lgv:RegisteredInCommercialRegister lgo:basedOn lg:CH-OR-art931-1 , lg:CH-OR-art954a-1 .
+lgv:OffersElectronicCommerce lgo:basedOn lg:CH-UWG-art3-1-s , lg:AT-ECG-s11 .
 lgv:SellsOnlineToConsumers lgo:basedOn lg:DE-BGB-s312j-2 , lg:DE-BGB-s356a-1 , lg:EU-2011-83-art8-2 .
 lgv:ShowsPricesToConsumers lgo:basedOn lg:DE-PAngV-s3-1 .
 lgv:SellsGoodsByQuantity lgo:basedOn lg:DE-PAngV-s4-1 .
@@ -172,7 +175,7 @@ lgv:SellsToConsumersInQuebec lgo:offersIn lg:CA-QC ;
     lgo:basedOn lg:CA-QC-CPA-s54-4 .
 lgv:SellsToConsumersInCalifornia lgo:offersIn lg:US-CA ;
     lgo:basedOn lg:US-CA-CIV-s1789-3 , lg:US-CA-BPC-s17538-d , lg:US-CA-BPC-s17602-a1 .
-lgv:CompetesOnTheSwissMarket lgo:basedOn lg:CH-UWG-art3-1-s .
+lgv:CompetesOnTheSwissMarket lgo:basedOn lg:CH-UWG-art3-1-s , lg:CH-IPRG-art136-1 .
 lgv:OffersAutomaticRenewal lgo:basedOn lg:US-CA-BPC-s17602-a1 , lg:GB-DMCC-2024-s254-1 .
 lgv:DirectedToChildrenUnder13 lgo:basedOn lg:US-CFR-16-312-4-a .
 lgv:EngagesProcessors lgo:basedOn lg:EU-2016-679-art28-1 , lg:GB-UK-GDPR-art28-1 , lg:US-CA-CCPA-1798-140-ag-1 , lg:CH-DSG-art9-1 .
@@ -184,3 +187,31 @@ lgv:Microenterprise lgo:basedOn lg:EU-2019-882-art3-23 .
 lgv:LimitedLiabilityCompany lgo:basedOn lg:EU-2017-1132-art26-1 .
 lgv:StatesShareCapital lgo:basedOn lg:EU-2017-1132-art26-1-2 .
 lgv:FirstMakesPackagingAvailable lgo:basedOn lg:EU-2025-0040-art3-1-15 , lg:EU-2025-0040-art44-2 .
+
+# --- Regulated professions and licensed activities (Germany) -------------------------
+# Each specific condition comes from the provision that reserves the title or requires the
+# Erlaubnis, plus the DDG provision that makes it part of the Impressum.
+
+lgv:HoldsProfessionRechtsanwalt lgo:basedOn lg:DE-DDG-s5-1-nr5 , lg:DE-BRAO-s17-1 .
+lgv:HoldsProfessionPatentanwalt lgo:basedOn lg:DE-DDG-s5-1-nr5 , lg:DE-PAO-s24-1 .
+lgv:HoldsProfessionNotar lgo:basedOn lg:DE-DDG-s5-1-nr5 , lg:DE-BNotO-s52-1 .
+lgv:HoldsProfessionSteuerberater lgo:basedOn lg:DE-DDG-s5-1-nr5 , lg:DE-StBerG-s43-1 .
+lgv:HoldsProfessionSteuerbevollmaechtigter lgo:basedOn lg:DE-DDG-s5-1-nr5 , lg:DE-StBerG-s43-1 .
+lgv:HoldsProfessionWirtschaftspruefer lgo:basedOn lg:DE-DDG-s5-1-nr5 , lg:DE-WPO-s18-1 .
+lgv:HoldsProfessionVereidigterBuchpruefer lgo:basedOn lg:DE-DDG-s5-1-nr5 , lg:DE-WPO-s128-2 .
+lgv:HoldsProfessionArzt lgo:basedOn lg:DE-DDG-s5-1-nr5 , lg:DE-BÄO-s2a .
+lgv:HoldsProfessionZahnarzt lgo:basedOn lg:DE-DDG-s5-1-nr5 , lg:DE-ZHG-s1-1 .
+lgv:HoldsProfessionPsychotherapeut lgo:basedOn lg:DE-DDG-s5-1-nr5 , lg:DE-PsychThG-s1-1 .
+lgv:HoldsProfessionTieraerzt lgo:basedOn lg:DE-DDG-s5-1-nr5 , lg:DE-BTÄO-s3 .
+lgv:HoldsProfessionApotheker lgo:basedOn lg:DE-DDG-s5-1-nr5 , lg:DE-BApO-s3 .
+lgv:HoldsProfessionArchitekt lgo:basedOn lg:DE-DDG-s5-1-nr5 .
+lgv:HoldsProfessionBeratenderIngenieur lgo:basedOn lg:DE-DDG-s5-1-nr5 .
+lgv:HoldsProfessionHandwerksmeister lgo:basedOn lg:DE-HwO-s1-1 , lg:DE-HwO-s51-1 , lg:DE-HwO-s90-2 .
+lgv:PractisesGesundheitshandwerk lgo:basedOn lg:DE-DDG-s5-1-nr5 , lg:DE-HwO-s1-1 , lg:DE-HwO-s90-2 .
+
+lgv:ConductsInsuranceIntermediation lgo:basedOn lg:DE-DDG-s5-1-nr3 , lg:DE-GewO-s34d-1 , lg:DE-GewO-s11a-1 .
+lgv:ConductsFinancialAssetIntermediation lgo:basedOn lg:DE-DDG-s5-1-nr3 , lg:DE-GewO-s34f-1 , lg:DE-GewO-s11a-1 .
+lgv:ConductsFeeBasedFinancialAdvice lgo:basedOn lg:DE-DDG-s5-1-nr3 , lg:DE-GewO-s34h-1 , lg:DE-GewO-s11a-1 .
+lgv:ConductsRealEstateLoanIntermediation lgo:basedOn lg:DE-DDG-s5-1-nr3 , lg:DE-GewO-s34i-1 , lg:DE-GewO-s11a-1 .
+lgv:ConductsRealEstateAndLoanServices lgo:basedOn lg:DE-DDG-s5-1-nr3 , lg:DE-GewO-s34c-1 .
+lgv:ConductsSecurityServices lgo:basedOn lg:DE-DDG-s5-1-nr3 , lg:DE-GewO-s34a-1 , lg:DE-GewO-s11b-1 .

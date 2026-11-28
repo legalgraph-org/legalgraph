@@ -71,7 +71,14 @@ def test_a_directive_rule_names_the_national_provision(loaded) -> None:
     _, obligations = loaded
     rule = obligations["EU-R-service-provider-information"]
     assert rule.national("AT") == ["AT-ECG-s5-1"]
-    assert rule.national("DE") == ["DE-DDG-s5-1"]
+    assert rule.national("DE") == [
+        "DE-DDG-s5-1",
+        "DE-DDG-s5-1-nr3",
+        "DE-DDG-s5-1-nr5",
+        "DE-DDG-s5-1-nr5-a",
+        "DE-DDG-s5-1-nr5-b",
+        "DE-DDG-s5-1-nr5-c",
+    ]
     assert rule.national("MT") == ["MT-CAP426-art8C-1"]
     assert rule.national("NO") == ["NO-EHL-s8-1"] and rule.national(None) == []
 

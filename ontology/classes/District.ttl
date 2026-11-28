@@ -1,0 +1,14 @@
+@prefix lgo:     <https://legalgraph.org/ontology#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+
+lgo:District a owl:Class ;
+    rdfs:subClassOf lgo:Jurisdiction ;
+    rdfs:label "District"@en ;
+    rdfs:comment "A geographic area smaller than a subdivision that organises itself for professional-chamber purposes — the Bezirk of an Oberlandesgericht, a Kammerbezirk such as Westfalen-Lippe or Nordbaden. It enacts no law of its own; its boundaries follow the chamber's district, which corresponds with the court district only approximately."@en .
+
+lgo:liesIn a owl:ObjectProperty ;
+    rdfs:label "lies in"@en ;
+    rdfs:comment "The subdivision the district is part of."@en ;
+    rdfs:domain lgo:District ;
+    rdfs:range lgo:Subdivision .

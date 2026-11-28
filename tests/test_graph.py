@@ -31,7 +31,7 @@ def test_graph_is_valid(sources: Sources) -> None:
 def test_validation_catches_a_dangling_reference(sources: Sources, tmp_path: Path) -> None:
     (tmp_path / "bad.ttl").write_text(
         (DEFAULT_DATA_DIR / "jurisdictions.ttl").read_text()
-        + "\nmlg:XX-ACT a lgo:LegalAct ; lgo:jurisdiction lg:NOWHERE .\n"
+        + "\nlg:XX-ACT a lgo:LegalAct ; lgo:jurisdiction lg:NOWHERE .\n"
     )
     report = validate(Sources(data_dir=tmp_path, ontology_dir=sources.ontology_dir))
     assert any("NOWHERE" in error for error in report.errors)
@@ -119,6 +119,28 @@ def test_apply_writes_draft_translations(tmp_path: Path) -> None:
     title = localisation.translation_iri(str(LG["DE-TEST"]), str(ELI.title), literal.sha256)
     assert graph.value(title, LGO.translatedProperty) == ELI.title
     assert graph.value(title, LGO.text) == Literal("Test Act", lang="en")
+
+
+def test_translation_files_are_in_canonical_form() -> None:
+    """A hand edit or an ID rename must leave the files as the tool writes them, so the next tool run
+    does not reorder them; fix with `legalgraph translations normalise`."""
+    files = localisation.canonical(DEFAULT_DATA_DIR, localisation.read_translations(DEFAULT_DATA_DIR))
+    on_disk = set((DEFAULT_DATA_DIR / localisation.TRANSLATIONS_SUBDIR).glob("*.ttl"))
+    assert on_disk == set(files), "translation files differ from one per jurisdiction"
+    unsorted = [path.name for path, text in files.items() if path.read_text() != text]
+    assert not unsorted, f"not in canonical form, run `legalgraph translations normalise`: {unsorted}"
+
+
+def test_normalise_restores_canonical_form(tmp_path: Path) -> None:
+    directory = tmp_path / localisation.TRANSLATIONS_SUBDIR
+    directory.mkdir(parents=True)
+    entry = 'lg:DE-{n}-q1-en a lgo:Translation ; lgo:translationOf lg:DE-{n}-q1 ; lgo:text "{n}"@en .\n'
+    prefixes = "@prefix lg: <https://legalgraph.org/id/> .\n@prefix lgo: <https://legalgraph.org/ontology#> .\n"
+    (directory / "de.ttl").write_text(prefixes + entry.format(n="B") + entry.format(n="A"))
+    assert localisation.normalise(tmp_path) == [directory / "de.ttl"]
+    text = (directory / "de.ttl").read_text()
+    assert text.index("DE-A-q1-en") < text.index("DE-B-q1-en")
+    assert localisation.normalise(tmp_path) == []
 
 
 def test_an_official_language_version_needs_no_translation(sources: Sources) -> None:

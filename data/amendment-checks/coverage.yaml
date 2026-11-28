@@ -9,9 +9,14 @@
 # --- DE: gesetze-im-internet standangabe ---------------------------------------
 DE-AO: {kind: gesetze, arg: ao_1977}
 DE-AktG: {kind: gesetze, arg: aktg}
+DE-BApO: {kind: gesetze, arg: bapo}
 DE-BDSG: {kind: gesetze, arg: bdsg_2018}
 DE-BFSG: {kind: gesetze, arg: bfsg}
 DE-BGB: {kind: gesetze, arg: bgb}
+DE-BNotO: {kind: gesetze, arg: bnoto}
+DE-BRAO: {kind: gesetze, arg: brao}
+DE-BTÄO: {kind: gesetze, arg: bt_o}
+DE-BÄO: {kind: gesetze, arg: b_o}
 DE-DDG: {kind: gesetze, arg: ddg}
 DE-DLInfoV: {kind: gesetze, arg: dlinfov}
 DE-EGBGB: {kind: gesetze, arg: bgbeg}
@@ -21,14 +26,20 @@ DE-GewO: {kind: gesetze, arg: gewo}
 DE-GmbHG: {kind: gesetze, arg: gmbhg}
 DE-GenG: {kind: gesetze, arg: geng}
 DE-HGB: {kind: gesetze, arg: hgb}
+DE-HwO: {kind: gesetze, arg: hwo}
 DE-JMStV: {exempt: "gesetze-bayern.de is JavaScript-rendered"}
 DE-MStV: {exempt: "gesetze-bayern.de is JavaScript-rendered"}
+DE-PAO: {kind: gesetze, arg: patanwo}
 DE-PAngV: {kind: gesetze, arg: pangv_2022}
+DE-PsychThG: {kind: gesetze, arg: psychthg_2020}
+DE-StBerG: {kind: gesetze, arg: stberg}
 DE-TDDDG: {kind: gesetze, arg: ttdsg}
 DE-UStG: {kind: gesetze, arg: ustg_1980}
 DE-UWG: {kind: gesetze, arg: uwg_2004}
 DE-VerpackDG: {kind: gesetze, arg: verpackdg}
 DE-VSBG: {kind: gesetze, arg: vsbg}
+DE-WPO: {kind: gesetze, arg: wipro}
+DE-ZHG: {kind: gesetze, arg: zhg}
 
 # --- EU: Cellar notice=tree AMENDED_BY / REPEALED_BY ----------------------------
 EU-1993-13: {kind: cellar, arg: "31993L0013"}
@@ -91,6 +102,7 @@ FR-CONSO: {exempt: "legifrance.gouv.fr blocks programmatic access"}
 # --- AT: RIS GeltendeFassung ----------------------------------------------------
 AT-ECG: {kind: ris, arg: "20001703"}
 AT-FAGG: {kind: ris, arg: "20008847"}
+AT-GEWO-1994: {kind: ris, arg: "10007517"}
 AT-KSCHG: {kind: ris, arg: "10002462"}
 AT-MEDIENG: {kind: ris, arg: "10000719"}
 AT-TKG-2021: {kind: ris, arg: "20011678"}
@@ -101,6 +113,12 @@ CH-DSG: {kind: fedlex, arg: cc/2022/491}
 CH-FMG: {kind: fedlex, arg: cc/1997/2187_2187_2187}
 CH-OR: {kind: fedlex, arg: cc/27/317_321_377}
 CH-UWG: {kind: fedlex, arg: cc/1988/223_223_223}
+CH-HREGV: {kind: fedlex, arg: cc/2007/686}
+CH-IPRG: {kind: fedlex, arg: cc/1988/1776_1776_1776}
+CH-MWSTG: {kind: fedlex, arg: cc/2009/615}
+CH-MWSTV: {kind: fedlex, arg: cc/2009/828}
+CH-UIDG: {kind: fedlex, arg: cc/2010/705}
+CH-UIDV: {kind: fedlex, arg: cc/2011/81}
 
 # --- US / US-CA -----------------------------------------------------------------
 US-ADA: {kind: uscode, arg: "USCODE-2024-title42:USCODE-2024-title42-chap126-subchapIII-sec12182"}

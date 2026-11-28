@@ -1,0 +1,29 @@
+# Gewerbeordnung 1994 (§ 63): the trade-name and business-designation rules. § 63(1) obliges
+# traders who are natural persons and not entered in the Firmenbuch to state their name and the
+# location of their trade licence on a website; § 63(2) extends the rule sinngemäß to legal
+# persons not entered in the Firmenbuch; § 63(3) channels Firmenbuch-registered traders to the
+# UGB provisions (§§ 14, 17–37, 907(3)) while keeping § 63(1)'s penultimate and last sentences
+# applicable to them.
+# RIS serves the consolidated text as HTML only; the fragment holding § 63 is kept and the text
+# is transcribed in schemas/law.xsd, checked word for word against it.
+id: at/gewo-1994
+title: Gewerbeordnung 1994 (§ 63)
+jurisdiction: AT
+language: de
+publisher: Rechtsinformationssystem des Bundes (ris.bka.gv.at)
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 7 Abs. 1 UrhG (Austria): laws, ordinances and official decrees are free works"
+originals:
+  - file: gewo-63.fragment.html
+    url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007517"
+    fetch: html-fragment
+    selector: "#MainContent_DocumentRepeater_BundesnormenCompleteNormDocumentData_57_TextContainer_57"
+    text_ignore: [".sr-only", ".onlyScreenreader"]
+    media_type: text/html
+    notes:
+      - "Consolidated version (Fassung vom 25.11.2026). The repeater id indexes the document's position in the section list, not the section number; if RIS reorders sections the hash check flags it and the selector must be re-picked."
+      - "This fragment holds § 63 (Namensführung und Bezeichnung der Betriebsstätten). Abs. 4 (notification of name changes to the authority) is not transcribed."
+    retrieved_on: 2026-11-28
+    sha256: 5b8d6f226d9660ca8f0a6c0cc59c3c81de09119f4318e3067a80f4c9c4c64a1e
+annotated: gewo-1994.law.xml

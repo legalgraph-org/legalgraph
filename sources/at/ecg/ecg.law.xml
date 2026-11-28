@@ -29,4 +29,31 @@
     </paragraph>
     <paragraph num="(2)" lga:provision="AT-ECG-s5-2" lga:citation="§ 5 Abs. 2 ECG" lga:url="https://www.ris.bka.gv.at/eli/bgbl/I/2001/152/P5" lga:regulates="PriceTransparency">Sofern in Diensten der Informationsgesellschaft Preise angeführt werden, sind diese so auszuzeichnen, dass sie ein durchschnittlich aufmerksamer Betrachter leicht lesen und zuordnen kann. Es muss eindeutig erkennbar sein, ob die Preise einschließlich der Umsatzsteuer sowie aller sonstigen Abgaben und Zuschläge ausgezeichnet sind (Bruttopreise) oder nicht. Darüber hinaus ist auch anzugeben, ob Versandkosten enthalten sind.</paragraph>
   </section>
+
+  <section num="§ 6" title="Informationen über kommerzielle Kommunikation" source="ecg-6.fragment.html">
+    <paragraph num="(1)" lga:provision="AT-ECG-s6-1" lga:citation="§ 6 Abs. 1 ECG" lga:url="https://www.ris.bka.gv.at/eli/bgbl/I/2001/152/P6" lga:regulates="CommercialCommunication">Ein Diensteanbieter hat dafür zu sorgen, dass eine kommerzielle Kommunikation, die Bestandteil eines Dienstes der Informationsgesellschaft ist oder einen solchen Dienst darstellt, klar und eindeutig
+      <list>
+        <item num="1." lga:requires="AdvertisementMarking">als solche erkennbar ist,</item>
+        <item num="2." lga:requires="Advertiser">die natürliche oder juristische Person, die die kommerzielle Kommunikation in Auftrag gegeben hat, erkennen lässt,</item>
+        <item num="3." lga:requires="AdvertisementMarking">Angebote zur Absatzförderung wie etwa Zugaben und Geschenke als solche erkennen lässt und einen einfachen Zugang zu den Bedingungen für ihre Inanspruchnahme enthält sowie</item>
+        <item num="4." lga:requires="AdvertisementMarking">Preisausschreiben und Gewinnspiele als solche erkennen lässt und einen einfachen Zugang zu den Teilnahmebedingungen enthält.</item>
+      </list>
+    </paragraph>
+  </section>
+
+  <section num="§ 11" title="Vertragsbestimmungen und Geschäftsbedingungen" source="ecg-11.fragment.html">
+    <paragraph lga:provision="AT-ECG-s11" lga:citation="§ 11 ECG" lga:url="https://www.ris.bka.gv.at/eli/bgbl/I/2001/152/P11" lga:regulates="TermsAndConditions" lga:implements="EU-2000-31-art10-3" lga:requires="GeneralTermsAvailability">Ein Diensteanbieter hat die Vertragsbestimmungen und die allgemeinen Geschäftsbedingungen dem Nutzer so zur Verfügung zu stellen, dass er sie speichern und wiedergeben kann. Diese Verpflichtung kann nicht zum Nachteil des Nutzers abbedungen werden.</paragraph>
+  </section>
+
+  <section num="§ 26" title="Verwaltungsübertretungen" source="ecg-26.fragment.html">
+    <paragraph num="(1)" lga:provision="AT-ECG-s26-1" lga:citation="§ 26 Abs. 1 ECG" lga:url="https://www.ris.bka.gv.at/eli/bgbl/I/2001/152/P26" lga:penalises="AT-ECG-s5-1 AT-ECG-s6-1 AT-ECG-s11">Ein Diensteanbieter begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 000 Euro zu bestrafen, wenn er
+      <list>
+        <item num="1.">gegen seine allgemeinen Informationspflichten nach § 5 Abs. 1 verstößt,</item>
+        <item num="2.">gegen seine Informationspflichten für kommerzielle Kommunikation nach § 6 verstößt,</item>
+        <item num="3.">gegen seine Informationspflichten für Vertragsabschlüsse nach § 9 Abs. 1 verstößt oder entgegen § 9 Abs. 2 keinen elektronischen Zugang zu den freiwilligen Verhaltenskodizes, denen er sich unterwirft, angibt,</item>
+        <item num="4.">entgegen § 10 Abs. 1 keine technischen Mittel zur Erkennung und Berichtigung von Eingabefehlern zur Verfügung stellt oder</item>
+        <item num="5.">entgegen § 11 die Vertragsbestimmungen und die allgemeinen Geschäftsbedingungen nicht so zur Verfügung stellt, dass sie der Nutzer speichern und wiedergeben kann.</item>
+      </list>
+    </paragraph>
+  </section>
 </law>

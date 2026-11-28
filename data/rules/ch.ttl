@@ -9,7 +9,7 @@
 
 lg:CH-R-provider-identification a lgo:Obligation ;
     rdfs:label "Provider identification: name, address and e-mail"@en ;
-    rdfs:comment "Offering goods, works or services online without clear and complete details of identity and contact address, including an e-mail address, is unfair competition (Art. 3 Abs. 1 lit. s UWG). The UWG follows the market where the offer is made, so it reaches foreign sellers too."@en ;
+    rdfs:comment "Offering goods, works or services online without clear and complete details of identity and contact address, including an e-mail address, is unfair competition (UWG Art. 3 Abs. 1 lit. s Ziff. 1). Unfair-competition claims are governed by the law of the state on whose market the unfair act takes effect (IPRG Art. 136 Abs. 1), so the rule reaches foreign sellers whose offers affect the Swiss market. The duty falls in any case on those who offer commercially (gewerbsmässig), on their own site or on someone else's such as a platform (HGer des Kantons Zürich HG170194-O, II.5.7.3). The same judgment placed the details directly on the website, easy to find (typically under 'Impressum', 'Home' or 'Über uns'), visible before any contract, and counted the full company name (vollständige Firma) of a legal person among them. Unlike Art. 5(1) of the EU e-Commerce Directive, the Swiss text itself says nothing about the details being 'easily, directly and permanently accessible'; the placement requirement is the court's reading. On platform sellers the court decided against part of the literature, which it cites (Bühler in the Basler Kommentar; Bühlmann/Schüepp, Jusletter 16 April 2012), holding that their details must be shown to potential buyers from the outset, not only to the platform; the Bundesgericht did not reach the point, so it remains a cantonal holding. On scope, the literature (doctrine, not law) reads 'anbieten' in lit. s broadly: it covers not only a binding offer (Antrag) under the Code of Obligations but also an invitation to make an offer (invitatio ad offerendum), so a concrete presentation of goods a customer could order from counts (Bühlmann/Schüepp, Rz 21; Bratschi, Fragmentarische E-Commerce-Gesetzgebung, Rz 15–16). The limit is that the contract-initiating declaration must be able to be made on the platform itself: sites serving only advertising or information, where neither an order nor a binding offer can be placed, fall outside lit. s — though a shop whose contract is concluded by a later confirmation e-mail still counts, because the order is placed on the site (Bühlmann/Schüepp, Rz 26 and Fn. 28). Neither UWG lit. s nor any other sourced provision requires a UID or a VAT number on the site: the UID may be used but need not be shown (UIDG Art. 5 Abs. 3 is permissive), and the VAT number belongs on invoices (MWSTG Art. 26 Abs. 2). HGer des Kantons Zürich HG170194-O (11.03.2020, VIAGOGO) held that a contact form does not satisfy the e-mail requirement and that the duty covers sellers on third-party platforms, but dismissed SECO's claim because the Confederation lacked standing; BGer 4A_235/2020 (01.12.2020) dismissed SECO's appeal as far as it could be entered. The self-regulatory Lauterkeitskommission had taken the opposite view on contact forms — holding that a contact form can serve the e-mail-contact purpose as well as a complete e-mail address (SLK Zweite Kammer 5.11.2014 and Plenum 6.5.2015, Nr. 204/14, lg:CH-SLK-ZK-204-14, lg:CH-SLK-PLENUM-204-14) — but its decisions are industry recommendations, not law, and the Plenum conceded the question was disputed in the literature with no court decision known to it; the Handelsgericht's reading is the one a court has applied. On whether the duty reaches business social-media profiles rather than websites, the SLK has since decided once: in SLK Zweite Kammer 16.11.2022, Nr. 160/22 (lg:CH-SLK-ZK-160-22) it upheld a complaint that a Facebook page created to make sales carried none of the lit. s details, so the duty reached the page itself — again an industry recommendation, not law, and the only decision found on point."@en ;
     lgo:establishedBy lg:CH-UWG-art3-1-s ;
     lgo:bearer lgv:DigitalServiceProvider ;
     lgo:deonticType lgv:Must ;
@@ -21,7 +21,7 @@ lg:CH-R-provider-identification a lgo:Obligation ;
 
 lg:CH-R-privacy-information a lgo:Obligation ;
     rdfs:label "Privacy information: controller, purposes, recipients (Swiss DSG)"@en ;
-    rdfs:comment "Applies to anyone processing data of people in Switzerland, wherever established. The Swiss minimum is shorter than the GDPR's; a privacy policy written for the GDPR usually covers it, if it names the countries data goes to."@en ;
+    rdfs:comment "Applies to anyone processing data of people in Switzerland, wherever established. The Swiss minimum is shorter than the GDPR's; a privacy policy written for the GDPR usually covers it, if it names the countries data goes to. The controller's identity and contact details overlap the provider-identification notice (lg:CH-R-provider-identification): the privacy notice names the controller for the processing, the imprint names the provider for the service — on a Swiss site the same name, address and e-mail usually serve both."@en ;
     lgo:establishedBy lg:CH-DSG-art19-1 , lg:CH-DSG-art19-2 ;
     lgo:bearer lgv:Controller ;
     lgo:deonticType lgv:Must ;
@@ -125,4 +125,66 @@ lg:CH-R-email-marketing-consent a lgo:Obligation ;
     lgo:appliesWhen lgv:CompetesOnTheSwissMarket , lgv:SendsMarketingEmails ;
     lgo:unless lgv:EmailsOnlyExistingCustomers ;
     lgo:requiresAction lgv:ObtainConsentForEmailMarketing , lgv:ProvideValidUnsubscribeAddress ;
+    lgo:reviewStatus lgv:Draft .
+
+# --- Registered business name (OR Art. 931, 944–946, 950, 954a) --------------------
+
+lg:CH-R-registered-name-use a lgo:Obligation ;
+    rdfs:label "Use the registered business name in full and unaltered"@en ;
+    rdfs:comment "Anyone entered in the Swiss commercial register must state the registered business or other name in full and unaltered in correspondence, on order forms and invoices and in official communications (Bekanntmachungen) — OR Art. 954a Abs. 1. Shortened names, logos, trade names, brand names and similar may be added alongside, but not replace it (Abs. 2). The provision names correspondence, order forms, invoices and announcements; it does not mention websites in terms. That it reaches websites is no longer only our reading: the Federal Council's Botschaft introducing the provision (BBl 2002 3148, lg:CH-Botschaft-2002-3148) explains that the form of the correspondence is irrelevant and that the registered name must be used in a legally compliant manner on the Internet as well, and the commercial-register guidance of the Canton of Zurich lists websites among the covered uses (lg:CH-ZHHR-GUT-ZU-WISSEN). For anyone offering in electronic commerce the point is settled another way anyway: HGer des Kantons Zürich HG170194-O (II.5.7.3) counts a legal person's full company name among the details UWG Art. 3 Abs. 1 lit. s Ziff. 1 requires (lg:CH-R-provider-identification)."@en ;
+    lgo:establishedBy lg:CH-OR-art954a-1 , lg:CH-OR-art954a-2 ;
+    lgo:bearer lgv:Trader ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:CH ;
+    lgo:appliesWhen lgv:RegisteredInCommercialRegister ;
+    lgo:requiresDisclosureOf lgv:ProviderName ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:CH-R-registered-name-content a lgo:Obligation ;
+    rdfs:label "Registered name content: sole proprietor's surname; companies state their legal form"@en ;
+    rdfs:comment "What the registered name must contain, so the imprint can show the right name: a sole proprietor's business name must have the owner's family name, with or without first name, as its essential content — other family names must be distinguishable and no addition may suggest a partnership (OR Art. 945 Abs. 1–3); commercial enterprises and cooperatives choose their name freely subject to the general principles of name formation, but the name must indicate the legal form (Art. 950 Abs. 1–2, abbreviations per the Federal Council). Art. 931 sets who must register at all: a natural person whose business earned at least CHF 100,000 in the last financial year must register the sole proprietorship (liberal professions and farmers without a commercial business exempt); registration is otherwise voluntary. Art. 944 allows additions that are truthful and not deceptive; Art. 946 gives the registered name exclusivity at the same place."@en ;
+    lgo:establishedBy lg:CH-OR-art945-1 , lg:CH-OR-art945-2 , lg:CH-OR-art945-3 , lg:CH-OR-art950-1 , lg:CH-OR-art950-2 ;
+    lgo:bearer lgv:Trader ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:CH ;
+    lgo:appliesWhen lgv:RegisteredInCommercialRegister ;
+    lgo:requiresDisclosureOf lgv:ProviderName , lgv:LegalForm ;
+    lgo:reviewStatus lgv:Draft .
+
+# --- E-commerce duties (UWG Art. 3 Abs. 1 lit. s Ziff. 2–4) ------------------------
+
+lg:CH-R-ordering-steps a lgo:Obligation ;
+    rdfs:label "Indicate the technical steps leading to the contract"@en ;
+    rdfs:comment "Offering goods, works or services in electronic commerce without indicating the individual technical steps that lead to a contract is unfair competition (UWG Art. 3 Abs. 1 lit. s Ziff. 2). The purpose is to stop a customer giving a declaration of intent without realising it: the customer must recognise the phase of the ordering process and when a binding declaration is made. The provider can label the buttons unambiguously (Button-Lösung) or show the ordering phases in a bar with the current one highlighted; unlike § 312j BGB, Swiss law prescribes no particular button wording (HGer des Kantons Zürich HG170194-O, II.5.6.3). Breach of lit. s is unfair competition: the aggrieved can claim injunction, correction, damages or satisfaction under Art. 9 UWG, competitors, customers, consumer organisations and the Confederation may sue under Art. 10, and intentional breaches are prosecuted on complaint under Art. 23."@en ;
+    lgo:establishedBy lg:CH-UWG-art3-1-s ;
+    lgo:bearer lgv:Trader ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:CH ;
+    lgo:appliesWhen lgv:CompetesOnTheSwissMarket , lgv:OffersElectronicCommerce ;
+    lgo:requiresAction lgv:IndicateOrderingSteps ;
+    lgo:requiresDisclosureOf lgv:OrderingProcessInformation ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:CH-R-order-error-correction a lgo:Obligation ;
+    rdfs:label "Provide means to recognise and correct input errors before ordering"@en ;
+    rdfs:comment "Offering in electronic commerce without appropriate technical means to identify and correct input errors before the order is submitted is unfair competition (UWG Art. 3 Abs. 1 lit. s Ziff. 3). In practice the customer must be shown, before the purchase is confirmed, all contract-relevant points — the subject, the consideration and further points such as delivery costs — i.e. an order overview (HGer des Kantons Zürich HG170194-O, II.5.5.3). Same enforcement as the other lit. s duties: civil claims under Art. 9 UWG, standing under Art. 10, criminal prosecution on complaint under Art. 23."@en ;
+    lgo:establishedBy lg:CH-UWG-art3-1-s ;
+    lgo:bearer lgv:Trader ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:CH ;
+    lgo:appliesWhen lgv:CompetesOnTheSwissMarket , lgv:OffersElectronicCommerce ;
+    lgo:requiresAction lgv:EnableOrderErrorCorrection ;
+    lgo:requiresDisclosureOf lgv:ErrorCorrectionMeans ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:CH-R-order-confirmation a lgo:Obligation ;
+    rdfs:label "Confirm the customer's order immediately by electronic means"@en ;
+    rdfs:comment "Offering in electronic commerce without immediately confirming the customer's order by electronic means is unfair competition (UWG Art. 3 Abs. 1 lit. s Ziff. 4): the customer must receive an electronic confirmation that the order arrived. Same enforcement as the other lit. s duties: civil claims under Art. 9 UWG, standing under Art. 10, criminal prosecution on complaint under Art. 23."@en ;
+    lgo:establishedBy lg:CH-UWG-art3-1-s ;
+    lgo:bearer lgv:Trader ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:CH ;
+    lgo:appliesWhen lgv:CompetesOnTheSwissMarket , lgv:OffersElectronicCommerce ;
+    lgo:requiresAction lgv:ConfirmOrderElectronically ;
+    lgo:partOfDisclosure lgv:ContractConfirmation ;
     lgo:reviewStatus lgv:Draft .

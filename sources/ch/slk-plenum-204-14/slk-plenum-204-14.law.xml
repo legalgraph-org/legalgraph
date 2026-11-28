@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Schweizerische Lauterkeitskommission (SLK), Plenum, Beschluss vom 6. Mai 2015 – Nr. 204/14
+  (Impressumspflicht – Angabe der E-Mail Kontaktadresse), Rekurs. Industry self-regulation,
+  not state law: the SLK's "Entscheide" are recommendations, not binding judgments. The
+  published PDF (P060515.pdf) bundles the two recourses of the sitting; only Nr. 204/14 is
+  transcribed, in schemas/law.xsd. The words are the SLK's; only the structure is ours.
+  `legalgraph sources verify` checks each paragraph word for word against the PDF's decoded
+  text layer (pdf_encoding mac_roman: the font carries no Unicode map).
+
+  Held (Erw. 6, Beschluss): recourses to the Plenum lie only in cases of arbitrariness
+  (Art. 19 Abs. 1 lit. b Geschäftsreglement); none was found. The Plenum noted that the
+  question whether a contact form satisfies Art. 3 Abs. 1 lit. s UWG is disputed in the
+  literature ("In der Lehre ist umstritten"), that the legislative materials contain no
+  clarifying indications, and that no court decision on the interpretation of Art. 3
+  Abs. 1 lit. s UWG with regard to the details of electronic post were known to the SLK.
+  The recourse was rejected, upholding the Kammer's decision of 5 November 2014
+  (ch/slk-zk-204-14). The Handelsgericht des Kantons Zürich later departed from this view
+  in HG170194-O of 11 March 2020 (ch/hger-zh-hg170194-o).
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="CH-SLK-PLENUM-204-14" lga:jurisdiction="CH" lga:act-type="Guidelines"
+     lga:url="https://www.faire-werbung.ch/wp-content/uploads/2015/06/P060515.pdf">
+  <meta>
+    <title>Schweizerische Lauterkeitskommission, Plenum, 06.05.2015 – Nr. 204/14</title>
+    <short>SLK Plenum 204/14</short>
+    <date>2015-05-06</date>
+  </meta>
+
+  <section num="Nr. 204/14" title="Impressumspflicht – Angabe der E-Mail Kontaktadresse" source="slk-plenum-204-14.pdf">
+    <paragraph>Die Schweizerische Lauterkeitskommission, in Erwägung:</paragraph>
+    <paragraph num="1">Der Beschwerdeführer bemängelt, dass auf der Webseite der Beschwerdegegnerin weder im Impressum noch unter der Rubrik «Kontakt» oder sonstwo eine E-Mail-Adresse angegeben sei. Das verstosse gegen Art. 3 Abs. 1 lit. s des Bundesgesetzes gegen den unlauteren Wettbewerb (UWG).</paragraph>
+    <paragraph num="2">Die Beschwerdegegnerin macht geltend, dass das Impressum vollständig sei. Die Pflicht der Nennung einer E-Mail-Adresse entfalle aufgrund des Ausnahmetatbestandes von Art. 3 Abs. 2 UWG. Denn das Online-Kontaktformular diene der vergleichbaren individuellen Kommunikation.</paragraph>
+    <paragraph num="3">Die Beschwerde wurde mit Beschluss vom 19. November 2014 abgewiesen. Die Vorinstanz erachtete das Zurverfügungstellen eines Kontaktformulars als rechtskonform im Sinne von Art. 3 Abs. 1 lit. s UWG. Darüber hinaus liess sie offen, ob die beanstandete Webseite tatsächlich auf einen Vertragsschluss im Sinne eines elektronischen Rechtsgeschäftes ausgerichtet sei, was Voraussetzung für die Anwendung von Art. 3 Abs. 1 lit. s UWG ist.</paragraph>
+    <paragraph num="4">Gegen diesen Entscheid der Zweiten Kammer wurde vom Beschwerdeführer am 11. Dezember 2014 fristgerecht Rekurs eingereicht. Er macht insbesondere geltend, dass ein Kontaktformular den gesetzlichen Bestimmungen nicht genüge.</paragraph>
+    <paragraph num="5">Nach Art. 19 Abs. 1 lit. b des Geschäftsreglements der Lauterkeitskommission ist ein Rekurs nur in Fällen von Willkür möglich. Nach herrschender Rechtsprechung und Praxis der Lauterkeitskommission liegt Willkür dann vor, wenn die Erwägungen der Vorinstanz offenbar unhaltbar sind, zur tatsächlichen Situation im Widerspruch stehen, eine Norm oder einen unumstrittenen Rechtsgrundsatz krass verletzen, oder in stossender Weise dem Gerechtigkeitsgedanken zuwiderlaufen. Wie im Tätigkeitsbericht 2002 (Seite 8) ausgeführt, wurde der Rekurs nicht dazu geschaffen, die Schweizerische Lauterkeitskommission zu einer Wiedererwägung anzuhalten.</paragraph>
+    <paragraph num="6" lga:provision="CH-SLK-PLENUM-204-14-erw6"
+      lga:citation="SLK Plenum 6.5.2015, Nr. 204/14, Erw. 6"
+      lga:interprets="CH-UWG-art3-1-s"
+      lga:regulates="ProviderIdentification"
+      lga:url="https://www.faire-werbung.ch/wp-content/uploads/2015/06/P060515.pdf">Einen solchen Willkürgrund vermag das Plenum im angefochtenen Beschluss nicht zu erkennen. In der Lehre ist umstritten, ob ein Kontaktformular den Anforderungen von Art. 3 Abs. 1 lit. s UWG genügt. Es bestehen zu dieser Frage auch keine klärenden Hinweise in den Gesetzesmaterialien. Gerichtsentscheide zur Auslegung von Art. 3 Abs. 1 lit. s UWG mit Bezug auf die Frage der Angaben zur elektronischen Post sind der Lauterkeitskommission ebenfalls nicht bekannt. Im Lichte dessen können die vorinstanzlichen Erwägungen nicht als willkürlich beurteilt werden.</paragraph>
+    <paragraph>beschliesst:</paragraph>
+    <paragraph lga:provision="CH-SLK-PLENUM-204-14-beschluss"
+      lga:citation="SLK Plenum 6.5.2015, Nr. 204/14, Beschluss"
+      lga:applies="CH-UWG-art3-1-s"
+      lga:regulates="ProviderIdentification"
+      lga:url="https://www.faire-werbung.ch/wp-content/uploads/2015/06/P060515.pdf">Der Rekurs wird abgewiesen.</paragraph>
+  </section>
+</law>

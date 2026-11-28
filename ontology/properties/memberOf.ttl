@@ -1,0 +1,9 @@
+@prefix lgo:     <https://legalgraph.org/ontology#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+
+lgo:memberOf a owl:ObjectProperty ;
+    rdfs:label "member of"@en ;
+    rdfs:comment "The member belongs to the grouping body: a country to the organisation it is a member of or bound by through an agreement (for example EEA states through the EEA Agreement); a regional chamber to its federal umbrella (a Rechtsanwaltskammer to the BRAK)."@en ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( lgo:Country lgo:Chamber ) ] ;
+    rdfs:range [ a owl:Class ; owl:unionOf ( lgo:SupranationalOrganisation lgo:Chamber ) ] .

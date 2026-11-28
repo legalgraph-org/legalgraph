@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Oberster Gerichtshof, Urteil vom 18. November 2008 – 4 Ob 186/08v, the paragraphs the graph quotes,
+  written in schemas/law.xsd from the RIS Entscheidungstext page. The words are the
+  court's; only the structure is ours. `legalgraph sources verify` checks each
+  paragraph against the page's text.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="AT-OGH-2008-1118" lga:jurisdiction="AT" lga:act-type="Judgment"
+     lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&amp;Dokumentnummer=JJT_20081118_OGH0002_0040OB00186_08V0000_000">
+  <meta>
+    <title>Oberster Gerichtshof, Urteil vom 18. November 2008 – 4 Ob 186/08v</title>
+    <date>2008-11-18</date>
+  </meta>
+
+  <section num="Spruch" title="Spruch" source="ogh-4ob186-08v-spruch.fragment.html">
+    <paragraph lga:provision="AT-OGH-2008-1118-tenor-1" lga:citation="OGH 4 Ob 186/08v, Spruch" lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&amp;Dokumentnummer=JJT_20081118_OGH0002_0040OB00186_08V0000_000" lga:regulates="ProviderIdentification UnfairCommercialPractices">Dem Revisionsrekurs wird nicht Folge gegeben.</paragraph>
+  </section>
+
+  <section num="Rechtliche Beurteilung" title="Rechtliche Beurteilung (§ 1 Abs. 1 Z 2 UWG iVm § 5 Abs. 1 ECG, § 25 MedienG)" source="ogh-4ob186-08v-begruendung.fragment.html">
+    <paragraph lga:provision="AT-OGH-2008-1118-i1" lga:citation="OGH 4 Ob 186/08v, Rechtliche Beurteilung" lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&amp;Dokumentnummer=JJT_20081118_OGH0002_0040OB00186_08V0000_000" lga:explains="UnfairCommercialPractices">Berührt eine Handlung, Unterlassung oder sonstige Verhaltensweise oder Erklärung eines Unternehmers - mag sie an sich auch gegen berufliche Sorgfaltspflichten verstoßen - abstrakt und nach objektiven Kriterien beurteilt das wirtschaftliche Verbraucherverhalten nicht und ist sie daher nicht geeignet, geschäftliche Entscheidungen eines Verbrauchers zu dessen Nachteil zu beeinflussen, so handelt es sich weder um eine unlautere Geschäftspraktik nach der Generalklausel des § 1 Abs 1 Z 2 UWG, noch um den Sonderfall einer irreführenden Geschäftspraktik nach § 2 UWG. Diese Sach- und Rechtslage besteht gewöhnlich dann, wenn das Verhalten eines Unternehmers nicht geeignet ist, geldwerte Veränderungen im Vermögen eines Verbrauchers herbeizuführen.</paragraph>
+    <paragraph lga:provision="AT-OGH-2008-1118-i2" lga:citation="OGH 4 Ob 186/08v, Rechtliche Beurteilung" lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&amp;Dokumentnummer=JJT_20081118_OGH0002_0040OB00186_08V0000_000" lga:explains="UnfairCommercialPractices">4.1. Nach diesen Grundsätzen begründen die den Beklagten zur Last gelegten Verstöße gegen bestimmte gesetzlich determinierte Informationspflichten im Verhältnis zwischen Unternehmern und Verbrauchern keinen lauterkeitsrechtlichen Unterlassungsanspruch.</paragraph>
+    <paragraph lga:provision="AT-OGH-2008-1118-i3" lga:citation="OGH 4 Ob 186/08v, Rechtliche Beurteilung" lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&amp;Dokumentnummer=JJT_20081118_OGH0002_0040OB00186_08V0000_000" lga:applies="AT-ECG-s5-1" lga:explains="UnfairCommercialPractices">4.3. Das von der Erstbeklagten angebotene „online-Fernsehen" kann von Nutzern unentgeltlich abgerufen werden. Der Mediendienst bietet - ähnlich einer Lokalzeitung - Berichte und Informationen über Stadtentwicklung, Kultur, Wirtschaft, Tourismus und Sport; dass der Dienst selbst etwa auch Kaufangebote präsentiert habe, steht nicht fest. Unter diesen Umständen ist weder die Entscheidung des Verbrauchers, den online-Dienst der Erstbeklagten zu nutzen, mit finanziellem Aufwand für ihn verbunden, noch wird ihm im Zuge der Nutzung unmittelbar die Möglichkeit eröffnet, entgeltliche Geschäfte abzuschließen. Das Verhalten des diensteanbietenden Unternehmers (einschließlich der allfälligen Verletzung ihn bindender Informationspflichten) betrifft demnach hier keine wirtschaftlichen Interessen des Verbrauchers.</paragraph>
+    <paragraph lga:provision="AT-OGH-2008-1118-i4" lga:citation="OGH 4 Ob 186/08v, Rechtliche Beurteilung" lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&amp;Dokumentnummer=JJT_20081118_OGH0002_0040OB00186_08V0000_000" lga:applies="AT-MEDIENG-s25-2" lga:explains="UnfairCommercialPractices">4.4. § 25 MedienG enthält Bestimmungen zur Offenlegung der Eigentums- und Beteiligungsverhältnisse periodischer Medien. Den Medienkonsumenten sollen die Eigentums- und Einflussverhältnisse und die damit zu vermutenden wirtschaftlichen Interessen transparent gemacht werden ( Noll in Berka/Höhne/Noll/Polley , MedienG² § 25 Rz 1).</paragraph>
+    <paragraph lga:provision="AT-OGH-2008-1118-i5" lga:citation="OGH 4 Ob 186/08v, Rechtliche Beurteilung" lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&amp;Dokumentnummer=JJT_20081118_OGH0002_0040OB00186_08V0000_000" lga:applies="AT-MEDIENG-s25-2" lga:explains="UnfairCommercialPractices">4.5. Es mag nun zwar für die Entscheidung eines Verbrauchers, ob er den Dienst der Erstbeklagten nutzen soll oder nicht, eine Rolle spielen, wie sich die Eigentums- und Einflussverhältnisse dieses Dienstes darstellen. Es gilt aber auch in diesem Zusammenhang, dass auf Grund der Unentgeltlichkeit der Nutzung keine wirtschaftlichen Verbraucherinteressen mit dieser Entscheidung verbunden sind, weil nicht erkennbar ist, inwieweit sie geeignet sein könnte, geldwerte Veränderungen im Vermögen des Verbrauchers auszulösen. Auch eine allfällige Verletzung des § 25 MedG (oder des in Ansehung bestimmter Informationen sinngleichen § 14 Abs 1 UGB) kann daher den geltend gemachten lauterkeitsrechtlichen Unterlassungsanspruch nicht tragen.</paragraph>
+  </section>
+</law>

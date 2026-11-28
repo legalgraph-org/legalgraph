@@ -1,0 +1,48 @@
+@prefix lgo:     <https://legalgraph.org/ontology#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+lgo:Profession a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "Regulated profession"@en ;
+    rdfs:comment "A profession whose title or practice the law reserves to qualified persons (in the EU sense of Article 3(1)(a) of Directive 2005/36/EC, which replaced Directives 89/48/EEC and 92/51/EEC that § 5 Abs. 1 Nr. 5 DDG still cites): Rechtsanwalt, Arzt, Steuerberater. Modelled for Germany; the same shape fits Austria and Switzerland."@en .
+
+lgo:protectedTitle a owl:DatatypeProperty ;
+    rdfs:label "protected title"@en ;
+    rdfs:comment "The professional title as the statute words it, in the statute's language: the title a business practising the profession must give in its Impressum (DDG § 5 Abs. 1 Nr. 5 lit. b)."@en ;
+    rdfs:domain lgo:Profession ;
+    rdfs:range rdf:langString .
+
+lgo:titleProtectedBy a owl:ObjectProperty ;
+    rdfs:label "title protected by"@en ;
+    rdfs:comment "The provision that reserves the title to authorised persons: the title may be used only by those admitted, appointed or licensed (for example § 17 Abs. 1 BRAO for 'Rechtsanwalt')."@en ;
+    rdfs:domain lgo:Profession ;
+    rdfs:range lgo:Provision .
+
+lgo:memberChamber a owl:ObjectProperty ;
+    rdfs:label "member chamber"@en ;
+    rdfs:comment "A chamber whose members practise the profession; the chamber named in the Impressum (DDG § 5 Abs. 1 Nr. 5 lit. a) is the member chamber of the state or district where the business is established. A federal umbrella organisation is lgo:umbrellaChamber, not this."@en ;
+    rdfs:domain lgo:Profession ;
+    rdfs:range lgo:Chamber .
+
+lgo:umbrellaChamber a owl:ObjectProperty ;
+    rdfs:label "umbrella chamber"@en ;
+    rdfs:comment "The federal Dachorganisation the member chambers belong to (BRAK, BStBK, BNotK, BTK). Recorded for context; the Impressum names the member chamber, not the umbrella."@en ;
+    rdfs:domain lgo:Profession ;
+    rdfs:range lgo:Chamber .
+
+lgo:professionalRules a owl:ObjectProperty ;
+    rdfs:label "professional rules"@en ;
+    rdfs:comment "The rules governing the profession's practice that the Impressum points to (DDG § 5 Abs. 1 Nr. 5 lit. c): provisions of the profession's statute plus the chamber's codes of conduct as link-only references."@en ;
+    rdfs:domain lgo:Profession ;
+    rdfs:range [ a owl:Class ; owl:unionOf ( lgo:Provision lgo:ExternalReference ) ] .
+
+lgo:listedIn a owl:ObjectProperty ;
+    rdfs:label "listed in"@en ;
+    rdfs:comment "A public register or database in which the profession appears as regulated (for example the EU Regulated Professions Database). Discovery aid only: it is not a rule the provider cites in the Impressum, so it is not lgo:professionalRules."@en ;
+    rdfs:domain lgo:Profession ;
+    rdfs:range lgo:ExternalReference .
+
+

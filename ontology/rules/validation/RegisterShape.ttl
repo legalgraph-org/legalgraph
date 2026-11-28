@@ -1,0 +1,40 @@
+@prefix lgo:  <https://legalgraph.org/ontology#> .
+@prefix lgs:  <https://legalgraph.org/shapes#> .
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+lgs:RegisterShape a sh:NodeShape ;
+    sh:targetClass lgo:Register ;
+    sh:property [
+        sh:path rdfs:label ;
+        sh:qualifiedValueShape [ sh:languageIn ( "en" ) ] ;
+        sh:qualifiedMinCount 1 ;
+        sh:message "A register needs an English rdfs:label." ;
+    ] , [
+        sh:path lgo:keptBy ;
+        sh:minCount 1 ;
+        sh:or (
+            [ sh:class lgo:Authority ]
+            [ sh:class lgo:Chamber ]
+        ) ;
+        sh:message "A register names the body that keeps it (lgo:keptBy): an authority or a chamber." ;
+    ] , [
+        sh:path lgo:covers ;
+        sh:minCount 1 ;
+        sh:class lgo:Jurisdiction ;
+    ] , [
+        sh:path lgo:website ;
+        sh:datatype xsd:anyURI ;
+    ] ;
+    sh:sparql [
+        sh:message "A directory node marked SourceChecked needs the date its official source was checked (lgo:retrievedOn)." ;
+        sh:select """
+            PREFIX lgo: <https://legalgraph.org/ontology#>
+            PREFIX lgv: <https://legalgraph.org/vocab/>
+            SELECT $this WHERE {
+                $this lgo:reviewStatus lgv:SourceChecked .
+                FILTER NOT EXISTS { $this lgo:retrievedOn ?d }
+            }
+        """ ;
+    ] .

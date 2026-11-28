@@ -25,3 +25,8 @@ uv run legalgraph translations apply worklist.json --translated-by <model-or-nam
 the translation file if needed, add `lgo:reviewedBy "Your Name"` and set
 `lgo:reviewStatus lgv:Reviewed`. A translation is a reading aid: the source-language quote is what
 the law says.
+
+The files are written in a fixed order (by IRI), and a test checks that they stay in it. After
+editing a translation file by hand, or renaming an ID across the data, run
+`uv run legalgraph translations normalise`; otherwise the next `apply` reorders the file and the
+reordering shows up as a large diff in an unrelated change.

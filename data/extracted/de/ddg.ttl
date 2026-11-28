@@ -117,6 +117,119 @@ lg:DE-DDG-s5-1
     lgo:sourceElement "/dokumente/norm[8]/textdaten[1]/text[1]/Content[1]/P[1]" ;
     lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__5.html"^^xsd:anyURI .
 
+lg:DE-DDG-s5-1-nr3
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 5 Abs. 1 Nr. 3 DDG" ;
+    lgo:implements lg:EU-2000-31-art5-1 ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:SupervisoryAuthority ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[8]/textdaten[1]/text[1]/Content[1]/P[1]/DL[1]/DD[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__5.html"^^xsd:anyURI .
+
+lg:DE-DDG-s5-1-nr3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s5-1-nr3 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[8]/textdaten[1]/text[1]/Content[1]/P[1]/DL[1]/DD[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__5.html"^^xsd:anyURI ;
+    lgo:text "soweit der Dienst im Rahmen einer Tätigkeit angeboten oder erbracht wird, die der behördlichen Zulassung bedarf, Angaben zur zuständigen Aufsichtsbehörde,"@de .
+
+lg:DE-DDG-s5-1-nr5
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 5 Abs. 1 Nr. 5 DDG" ;
+    lgo:implements lg:EU-2000-31-art5-1 ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:ProfessionalBody , lgv:ProfessionalRules , lgv:ProfessionalTitle ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[8]/textdaten[1]/text[1]/Content[1]/P[1]/DL[1]/DD[5]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__5.html"^^xsd:anyURI .
+
+lg:DE-DDG-s5-1-nr5-a
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 5 Abs. 1 Nr. 5 lit. a DDG" ;
+    lgo:implements lg:EU-2000-31-art5-1 ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:ProfessionalBody ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[8]/textdaten[1]/text[1]/Content[1]/P[1]/DL[1]/DD[5]/LA[1]/DL[1]/DD[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__5.html"^^xsd:anyURI .
+
+lg:DE-DDG-s5-1-nr5-a-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s5-1-nr5-a ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[8]/textdaten[1]/text[1]/Content[1]/P[1]/DL[1]/DD[5]/LA[1]/DL[1]/DD[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__5.html"^^xsd:anyURI ;
+    lgo:text "die Kammer, der die Diensteanbieter angehören,"@de .
+
+lg:DE-DDG-s5-1-nr5-b
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 5 Abs. 1 Nr. 5 lit. b DDG" ;
+    lgo:implements lg:EU-2000-31-art5-1 ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:ProfessionalTitle ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[8]/textdaten[1]/text[1]/Content[1]/P[1]/DL[1]/DD[5]/LA[1]/DL[1]/DD[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__5.html"^^xsd:anyURI .
+
+lg:DE-DDG-s5-1-nr5-b-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s5-1-nr5-b ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[8]/textdaten[1]/text[1]/Content[1]/P[1]/DL[1]/DD[5]/LA[1]/DL[1]/DD[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__5.html"^^xsd:anyURI ;
+    lgo:text "die gesetzliche Berufsbezeichnung und den Staat, in dem die Berufsbezeichnung verliehen worden ist,"@de .
+
+lg:DE-DDG-s5-1-nr5-c
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 5 Abs. 1 Nr. 5 lit. c DDG" ;
+    lgo:implements lg:EU-2000-31-art5-1 ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:ProfessionalRules ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[8]/textdaten[1]/text[1]/Content[1]/P[1]/DL[1]/DD[5]/LA[1]/DL[1]/DD[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__5.html"^^xsd:anyURI .
+
+lg:DE-DDG-s5-1-nr5-c-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s5-1-nr5-c ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[8]/textdaten[1]/text[1]/Content[1]/P[1]/DL[1]/DD[5]/LA[1]/DL[1]/DD[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__5.html"^^xsd:anyURI ;
+    lgo:text "die Bezeichnung der berufsrechtlichen Regelungen und die Angabe, wie diese Regelungen zugänglich sind,"@de .
+
+lg:DE-DDG-s5-1-nr5-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s5-1-nr5 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[8]/textdaten[1]/text[1]/Content[1]/P[1]/DL[1]/DD[5]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__5.html"^^xsd:anyURI ;
+    lgo:text """soweit der Dienst angeboten oder erbracht wird in Ausübung eines Berufs im Sinne von Artikel 1 Buchstabe d der Richtlinie 89/48/EWG des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (ABl. L 19 vom 24.1.1989, S. 16), oder im Sinne von Artikel 1 Buchstabe f der Richtlinie 92/51/EWG des Rates vom 18. Juni 1992 über eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG (ABl. L 209 vom 24.7.1992, S. 25; L 17 vom 25.1.1995, S. 20), die zuletzt durch die Richtlinie 2006/100/EG (ABl. L 363 vom 20.12.2006, S. 141) geändert worden ist, Angaben über
+a) die Kammer, der die Diensteanbieter angehören,
+b) die gesetzliche Berufsbezeichnung und den Staat, in dem die Berufsbezeichnung verliehen worden ist,
+c) die Bezeichnung der berufsrechtlichen Regelungen und die Angabe, wie diese Regelungen zugänglich sind,"""@de .
+
 lg:DE-DDG-s5-1-q1
     a lgo:Quote ;
     lgo:officialLanguageVersion true ;

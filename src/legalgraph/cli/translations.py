@@ -1,4 +1,4 @@
-"""English translations: check, export a worklist, apply a filled-in worklist."""
+"""English translations: check, export a worklist, apply a filled-in worklist, normalise."""
 
 from datetime import date
 from pathlib import Path
@@ -12,7 +12,7 @@ from legalgraph.load import Sources
 
 @cli.group()
 def translations() -> None:
-    """English translations: check, export a worklist, apply a filled-in worklist."""
+    """English translations: check, export a worklist, apply a filled-in worklist, normalise."""
 
 
 @translations.command("check")
@@ -52,3 +52,14 @@ def translations_apply(sources: Sources, worklist: Path, translated_by: str, met
         raise click.ClickException(f"{len(missing)} item(s) have no translation, e.g. {missing[0]}")
     for path in localisation.apply(sources.data_dir, items, translated_by, method, date.today()):
         click.echo(f"✔ Wrote {path}")
+
+
+@translations.command("normalise")
+@click.pass_obj
+def translations_normalise(sources: Sources) -> None:
+    """Rewrite data/translations/en/ in the order the tool writes it. Run after a hand edit or an ID rename."""
+    written = localisation.normalise(sources.data_dir)
+    for path in written:
+        click.echo(f"✔ Rewrote {path}")
+    if not written:
+        click.echo("✔ Already in canonical form.")

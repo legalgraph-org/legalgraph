@@ -1,0 +1,10 @@
+@prefix lgo:     <https://legalgraph.org/ontology#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+lgo:seat a owl:DatatypeProperty ;
+    rdfs:label "seat"@en ;
+    rdfs:comment "The city where the body's seat (Sitz) is, as the official directory gives it."@en ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( lgo:Chamber lgo:Authority ) ] ;
+    rdfs:range rdf:langString .

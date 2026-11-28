@@ -286,7 +286,7 @@ lgv:OrderButton a lgo:LegalConcept ;
 lgv:WithdrawalFunction a lgo:LegalConcept ;
     skos:inScheme lgv:ConsumerLawConcepts ;
     skos:prefLabel "Withdrawal function"@en , "Widerrufsbutton"@de ;
-    skos:definition "A function on the online interface, labelled “withdraw from contract here” (“Vertrag widerrufen”), with which consumers can withdraw from a distance contract during the withdrawal period. Required since 19 June 2026 (Article 11a CRD; § 356a BGB)."@en .
+    skos:definition "A function on the online interface, labelled “withdraw from contract here” (“Vertrag widerrufen”), with which consumers can withdraw from a distance contract during the withdrawal period. The Directive's date is 19 June 2026 (Article 11a CRD; Germany, § 356a BGB); national start dates differ — Austria applies it to contracts concluded from 1 October 2026 (§ 20 Abs. 5 FAGG)."@en .
 
 lgv:Accessibility a lgo:LegalConcept ;
     skos:inScheme lgv:ConsumerLawConcepts ;

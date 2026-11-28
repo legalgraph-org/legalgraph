@@ -40,8 +40,8 @@ lg:AT-R-pre-contract-information a lgo:Obligation ;
 # --- Withdrawal function on the online interface (§ 13a FAGG, Article 11a CRD) ---------------
 
 lg:AT-R-withdrawal-function a lgo:Obligation ;
-    rdfs:label "Withdrawal button on the online interface (since 19 June 2026)"@en ;
-    rdfs:comment "A distance contract concluded through an online interface needs a withdrawal function labelled “Vertrag widerrufen” or equally clear wording, prominent and available throughout the withdrawal period. It lets the consumer send an online withdrawal with their name, the contract and the channel for the confirmation, through a confirmation function, and the trader confirms receipt without delay on a durable medium, with the declaration's content and the date and time it arrived (§ 13a Abs. 1–5 FAGG). A withdrawal sent this way before the period ends is in time (Abs. 6)."@en ;
+    rdfs:label "Withdrawal button on the online interface (contracts from 1 October 2026)"@en ;
+    rdfs:comment "A distance contract concluded through an online interface needs a withdrawal function labelled “Vertrag widerrufen” or equally clear wording, prominent and available throughout the withdrawal period. It lets the consumer send an online withdrawal with their name, the contract and the channel for the confirmation, through a confirmation function, and the trader confirms receipt without delay on a durable medium, with the declaration's content and the date and time it arrived (§ 13a Abs. 1–5 FAGG). A withdrawal sent this way before the period ends is in time (Abs. 6). Austria transposed Article 11a CRD late: § 13a came into force on 1 October 2026 and applies to contracts concluded after 30 September 2026 (§ 20 Abs. 5 FAGG, as amended by BGBl. I Nr. 59/2026), not from the Directive's 19 June 2026."@en ;
     lgo:establishedBy lg:AT-FAGG-s13a-1 , lg:AT-FAGG-s13a-2 , lg:AT-FAGG-s13a-3 , lg:AT-FAGG-s13a-4 , lg:AT-FAGG-s13a-5 ;
     lgo:bearer lgv:Trader ;
     lgo:deonticType lgv:Must ;
@@ -87,7 +87,7 @@ lg:AT-R-unfair-terms a lgo:Obligation ;
 
 lg:AT-R-media-owner-disclosure a lgo:Obligation ;
     rdfs:label "Media owner disclosure: name, business purpose, residence or seat"@en ;
-    rdfs:comment "Every website of an owner established in Austria, private ones included: § 25 MedienG applies to periodical electronic media, and Abs. 5 keeps the disclosure this short for sites limited to the owner's personal life or self-presentation. It may be published together with the e-Commerce imprint of § 5 ECG (Abs. 1). A recurring e-mail newsletter is a 'wiederkehrendes elektronisches Medium' — a periodical electronic medium under § 1(1) Z 5a lit. c MedienG once it goes out at least four times a calendar year in comparable design — so this disclosure duty reaches the newsletter itself, in or via the medium (§ 25(1) MedienG)."@en ;
+    rdfs:comment "Every website of an owner established in Austria, private ones included: § 25 MedienG applies to periodical electronic media, and Abs. 5 keeps the disclosure this short for sites limited to the owner's personal life or self-presentation. It may be published together with the e-Commerce imprint of § 5 ECG (Abs. 1). A recurring e-mail newsletter is a 'wiederkehrendes elektronisches Medium' — a periodical electronic medium under § 1(1) Z 5a lit. c MedienG once it goes out at least four times a calendar year in comparable design — so this disclosure duty reaches the newsletter itself, in or via the medium (§ 25(1) MedienG). Non-compliance with the disclosure duties is a Verwaltungsübertretung under § 27(1) Z 1 MedienG, fine up to EUR 20,000 (Z 3 was repealed by BGBl. I Nr. 21/2026)."@en ;
     lgo:establishedBy lg:AT-MEDIENG-s25-1 , lg:AT-MEDIENG-s25-5 ;
     lgo:bearer lgv:DigitalServiceProvider ;
     lgo:deonticType lgv:Must ;
@@ -168,7 +168,7 @@ lg:AT-R-adr-information-after-complaint a lgo:Obligation ;
 
 lg:AT-R-impressum a lgo:Obligation ;
     rdfs:label "Impressum: name, address and fast electronic contact"@en ;
-    rdfs:comment "Every information-society service established in Austria. § 5(1) ECG asks for the provider's name or firm, the geographic address of its establishment, details for rapid and direct contact including the email address, the Firmenbuch number and court where registered, the supervisory authority where the activity is supervised, chamber or professional-body details for regulated trades, and the VAT ID where held. The details must be constantly, easily and directly available; they need not sit under an 'Impressum' heading (OGH 4 Ob 211/13b), and the email address alone is not enough — at least one other individual communication channel is required (OGH 4 Ob 219/03i)."@en ;
+    rdfs:comment "Every information-society service established in Austria. § 5(1) ECG asks for the provider's name or firm, the geographic address of its establishment, and details for rapid and direct contact including the email address; the details must be constantly, easily and directly available, they need not sit under an 'Impressum' heading (OGH 4 Ob 211/13b), and the email address alone is not enough — at least one other individual communication channel is required (OGH 4 Ob 219/03i). The conditional items of § 5(1) Z 4–7 — the Firmenbuch number and court where entered, the supervisory authority where the activity is subject to official supervision, the chamber and professional details for providers subject to trade or professional rules, and the VAT ID where held — are modelled by the sibling rules AT-R-impressum-register, -authorisation, -profession, -trade and -vat. Missing items also count on linked social-media pages the site sends visitors to (OGH 4 Ob 59/14a), and such a breach supports an injunction under § 1(1) Z 1 UWG (Rechtsbruch) and as a misleading omission (OGH 4 Ob 59/14a) — but not where the service is free and touches no economic interest of consumers (OGH 4 Ob 186/08v). Non-compliance is a Verwaltungsübertretung under § 26(1) Z 1 ECG, fine up to EUR 3,000."@en ;
     lgo:refines lg:EU-R-service-provider-information ;
     lgo:establishedBy lg:AT-ECG-s5-1 ;
     lgo:bearer lgv:DigitalServiceProvider ;
@@ -177,6 +177,122 @@ lg:AT-R-impressum a lgo:Obligation ;
     lgo:appliesWhen lgv:EstablishedInAustria , lgv:CommercialDigitalService ;
     lgo:partOfDisclosure lgv:ProviderIdentification ;
     lgo:requiresDisclosureOf lgv:ProviderName , lgv:GeographicAddress , lgv:EmailAddress , lgv:RapidContact ;
+    lgo:reviewStatus lgv:Draft .
+
+# The conditional items of § 5(1) ECG, modelled as their own rules like the other member states':
+# each refines the matching EU provider-information rule and applies only where its Ziffer's
+# condition holds.
+
+lg:AT-R-impressum-register a lgo:Obligation ;
+    rdfs:label "Impressum: Firmenbuch number and court"@en ;
+    rdfs:comment "§ 5(1) Z 4 ECG: 'sofern vorhanden' — where held, the Firmenbuch number and the Firmenbuchgericht. Only traders entered in the Firmenbuch have them, so the condition is the Firmenbuch entry itself, not any public register."@en ;
+    lgo:refines lg:EU-R-service-provider-information-register ;
+    lgo:establishedBy lg:AT-ECG-s5-1 ;
+    lgo:bearer lgv:DigitalServiceProvider ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:AT ;
+    lgo:appliesWhen lgv:EstablishedInAustria , lgv:CommercialDigitalService , lgv:RegisteredInFirmenbuch ;
+    lgo:partOfDisclosure lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:RegisterEntry ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:AT-R-impressum-authorisation a lgo:Obligation ;
+    rdfs:label "Impressum: supervisory authority"@en ;
+    rdfs:comment "§ 5(1) Z 5 ECG asks for the supervisory authority 'soweit die Tätigkeit einer behördlichen Aufsicht unterliegt' — where the activity is subject to official supervision. The provision's wording is broader than the Directive's 'subject to authorisation' it transposes, but the supervised activities are the licensed ones, so the checklist's authorisation question is the proxy; the WKO recommends naming the competent Gewerbebehörde in any case, a recommendation beyond the statutory text."@en ;
+    lgo:refines lg:EU-R-service-provider-information-authorisation ;
+    lgo:establishedBy lg:AT-ECG-s5-1 ;
+    lgo:bearer lgv:DigitalServiceProvider ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:AT ;
+    lgo:appliesWhen lgv:EstablishedInAustria , lgv:CommercialDigitalService , lgv:ActivityRequiresAuthorisation ;
+    lgo:partOfDisclosure lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:SupervisoryAuthority ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:AT-R-impressum-profession a lgo:Obligation ;
+    rdfs:label "Impressum: chamber, professional title and professional rules"@en ;
+    rdfs:comment "§ 5(1) Z 6 ECG: for a provider subject to trade or professional rules (gewerbe- oder berufsrechtlichen Vorschriften), the chamber, professional association or similar body it belongs to, the professional title and the member state that granted it, and an indication of the applicable trade or professional rules with access to them. The trigger is wider than the Directive's regulated professions: it reaches every provider subject to trade rules, so holders of an Austrian trade licence are modelled separately by AT-R-impressum-trade; this rule covers the regulated professions with their own chambers and statutes (Rechtsanwälte, Ärzte, Ziviltechniker, Steuerberater and the like)."@en ;
+    lgo:refines lg:EU-R-service-provider-information-profession ;
+    lgo:establishedBy lg:AT-ECG-s5-1 ;
+    lgo:bearer lgv:DigitalServiceProvider ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:AT ;
+    lgo:appliesWhen lgv:EstablishedInAustria , lgv:CommercialDigitalService , lgv:RegulatedProfession ;
+    lgo:partOfDisclosure lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:ProfessionalBody , lgv:ProfessionalTitle , lgv:ProfessionalRules ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:AT-R-impressum-trade a lgo:Obligation ;
+    rdfs:label "Impressum: chamber and trade for trade-licence holders"@en ;
+    rdfs:comment "§ 5(1) Z 6 ECG applies to any provider 'der gewerbe- oder berufsrechtlichen Vorschriften unterliegt'. A holder of a trade licence under the Gewerbeordnung is subject to trade rules, so our reading is that Z 6 reaches every Gewerbetreibender, not only the regulated professions of the EU sister rule: the chamber it belongs to (as a trader, the Wirtschaftskammer; the WKO says at least the Landeskammer should be named), the trade as its professional title with the member state that granted it, and a reference to the applicable trade rules with access to them. Which rules must be cited is partly open: specific statutes and Ausübungsregeln (for example the Maklergesetz) count in any case, while whether the Gewerbeordnung itself must be cited is, in the WKO's words, 'nicht endgültig geklärt'. The WKO is the chamber's own guidance, not law."@en ;
+    lgo:establishedBy lg:AT-ECG-s5-1 ;
+    lgo:bearer lgv:DigitalServiceProvider ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:AT ;
+    lgo:appliesWhen lgv:EstablishedInAustria , lgv:CommercialDigitalService , lgv:HoldsAustrianTradeLicence ;
+    lgo:partOfDisclosure lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:ProfessionalBody , lgv:ProfessionalTitle , lgv:ProfessionalRules ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:AT-R-impressum-vat a lgo:Obligation ;
+    rdfs:label "Impressum: VAT identification number"@en ;
+    rdfs:comment "§ 5(1) Z 7 ECG: 'sofern vorhanden' — where held, the Umsatzsteuer-Identifikationsnummer. Only businesses that have a USt-IdNr must show it (in practice those with cross-border EU supplies); a domestic-only business with just a Steuernummer does not."@en ;
+    lgo:refines lg:EU-R-service-provider-information-vat ;
+    lgo:establishedBy lg:AT-ECG-s5-1 ;
+    lgo:bearer lgv:DigitalServiceProvider ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:AT ;
+    lgo:appliesWhen lgv:EstablishedInAustria , lgv:CommercialDigitalService , lgv:HasVatId ;
+    lgo:partOfDisclosure lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:VatId ;
+    lgo:reviewStatus lgv:Draft .
+
+# --- Commercial communication (§ 6 ECG) ---------------------------------------------------
+
+lg:AT-R-commercial-communication a lgo:Obligation ;
+    rdfs:label "Commercial communication: identifiable as advertising, naming the advertiser"@en ;
+    rdfs:comment "Commercial communication that is part of an information-society service must be clearly recognisable as such, show who commissioned it, and mark sales promotions and prize competitions as such with easy access to their conditions (§ 6(1) ECG). The sister provision of § 22 MStV / § 6 DDG. A breach is a Verwaltungsübertretung under § 26(1) Z 2 ECG, fine up to EUR 3,000."@en ;
+    lgo:establishedBy lg:AT-ECG-s6-1 ;
+    lgo:bearer lgv:DigitalServiceProvider ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:AT ;
+    lgo:appliesWhen lgv:EstablishedInAustria , lgv:CommercialDigitalService , lgv:PublishesCommercialContent ;
+    lgo:partOfDisclosure lgv:CommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking , lgv:Advertiser ;
+    lgo:requiresAction lgv:LabelCommercialCommunication ;
+    lgo:reviewStatus lgv:Draft .
+
+# --- Contract terms in storable form (§ 11 ECG, Article 10(3) ECD) ---------------------------
+
+lg:AT-R-contract-terms-storable a lgo:Obligation ;
+    rdfs:label "Contract terms and general conditions storable and reproducible"@en ;
+    rdfs:comment "Where the website can lead to a contract being concluded electronically, the service provider must make the contract terms and the general terms and conditions available so the user can store and reproduce them; the duty cannot be waived to the user's detriment (§ 11 ECG, the Austrian transposition of art. 10(3) of the e-Commerce Directive). The duty is owed to every user, business customers included, not only to consumers. This rule models the consumer case, as lg:EU-R-contract-terms-storable does; the same duty applies to business customers. OGH 4 Ob 59/14a: a purely advertising site on which no contract can be concluded electronically is outside §§ 9 ff ECG, so § 11 does not apply there (4 Ob 80/03y). Breach is a Verwaltungsübertretung under § 26(1) Z 5 ECG, fine up to EUR 3,000."@en ;
+    lgo:establishedBy lg:AT-ECG-s11 ;
+    lgo:bearer lgv:DigitalServiceProvider ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:AT ;
+    lgo:refines lg:EU-R-contract-terms-storable ;
+    lgo:appliesWhen lgv:EstablishedInAustria , lgv:CommercialDigitalService , lgv:OffersElectronicCommerce , lgv:SellsOnlineToConsumers ;
+    lgo:requiresDisclosureOf lgv:GeneralTermsAvailability ;
+    lgo:requiresAction lgv:ProvideContractTermsInStorableForm ;
+    lgo:reviewStatus lgv:Draft .
+
+# --- Trade name on the website (§ 63 GewO) ---------------------------------------------------
+# For traders who are not entered in the Firmenbuch, § 63(1) GewO asks for the name and the seat
+# of the trade licence on the website itself; § 63(2) extends it to non-registered legal persons.
+# Firmenbuch-registered traders follow the UGB instead (§ 63(3)) — see AT-R-company-website.
+
+lg:AT-R-gewo-website-name a lgo:Obligation ;
+    rdfs:label "Name and trade-licence seat on the website (traders outside the Firmenbuch)"@en ;
+    rdfs:comment "§ 63(1) GewO names the website explicitly: a sole trader not entered in the Firmenbuch must state their name and the Standort der Gewerbeberechtigung on 'einer Website' (also on business letters and order forms addressed to a specific recipient); in other business communication, notably announcements, abbreviations and other designations are allowed if distinctive and not misleading, but a bare telephone number, post-office box or e-mail address without identifying terms does not mark the business. The duties under §§ 5 and 6 ECG are unaffected. § 63(2) applies the same rule sinngemäß to legal persons not entered in the Firmenbuch, using the statutory or articles' name; § 63(3) channels Firmenbuch-registered traders to the UGB disclosure instead."@en ;
+    lgo:establishedBy lg:AT-GEWO-1994-s63-1 , lg:AT-GEWO-1994-s63-2 ;
+    lgo:bearer lgv:Trader ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:AT ;
+    lgo:appliesWhen lgv:EstablishedInAustria , lgv:HoldsAustrianTradeLicence ;
+    lgo:unless lgv:RegisteredInFirmenbuch ;
+    lgo:partOfDisclosure lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:ProviderName , lgv:GeographicAddress ;
     lgo:reviewStatus lgv:Draft .
 
 # --- Email marketing (§ 174 TKG 2021, the Austrian transposition of ePrivacy art. 13) ---

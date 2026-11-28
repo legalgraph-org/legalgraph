@@ -1,0 +1,27 @@
+# Swiss Federal Act on Private International Law (Bundesgesetz über das Internationale
+# Privatrecht, IPRG; SR 291), consolidated version of 1 January 2026: official XML (Akoma
+# Ntoso) from Fedlex, the Federal Chancellery's publication platform. German, French and
+# Italian are authentic; German is annotated. Fedlex also publishes an English translation
+# (for information only, no legal force) but its XML nests the marginal chapter headings
+# differently from the German text, so it cannot be aligned provision by provision and is
+# not kept as a parallel. Art. 136 is the conflict-of-laws rule for unfair competition:
+# claims are governed by the law of the state on whose market the unfair act produces its
+# effect, so the UWG reaches foreign sellers whose offers take effect on the Swiss market;
+# Art. 133 Abs. 3 is reserved. Only Art. 133 Abs. 3 and Art. 136 are annotated.
+id: ch/iprg
+title: Federal Act on Private International Law (IPRG), consolidated version of 1 January 2026
+jurisdiction: CH
+language: de
+publisher: Swiss Federal Chancellery, Fedlex
+kind: official-xml
+licence: official-work
+licence_basis: "Art. 5 Abs. 1 URG (Switzerland): laws and ordinances are not protected by copyright"
+originals:
+  - file: fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20260101-de-xml-3.xml
+    page: https://www.fedlex.admin.ch/eli/cc/1988/1776_1776_1776/de
+    url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20260101-de-xml-3.xml
+    fetch: file
+    media_type: application/xml
+    retrieved_on: 2026-11-28
+    sha256: 3651f38282edcb4c40feb1527588ca9df531e262b2472bd9300fda00a6eee680
+annotated: fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20260101-de-xml-3.annotated.xml

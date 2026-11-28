@@ -330,3 +330,161 @@ lg:UA a lgo:Country ;
     lgo:officialLanguage "uk"^^xsd:language ;
     skos:exactMatch <http://publications.europa.eu/resource/authority/country/UKR> ;
     rdfs:comment "EU candidate country since 2022, aligning its law with the EU's (consumer rights, personal data, media). Laws are published by the Verkhovna Rada on zakon.rada.gov.ua, in Ukrainian; English versions there are unofficial."@en .
+
+# --- German Länder (ISO 3166-2:DE-*): chambers and licensed-activity authorities are organised per Land.
+
+lg:DE-BW a lgo:Subdivision ;
+    rdfs:label "Baden-Württemberg"@en ;
+    lgo:isoCode "DE-BW" ;
+    lgo:subdivisionOf lg:DE ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:DE-BY a lgo:Subdivision ;
+    rdfs:label "Bavaria"@en ;
+    lgo:isoCode "DE-BY" ;
+    lgo:subdivisionOf lg:DE ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:DE-BE a lgo:Subdivision ;
+    rdfs:label "Berlin"@en ;
+    lgo:isoCode "DE-BE" ;
+    lgo:subdivisionOf lg:DE ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:DE-BB a lgo:Subdivision ;
+    rdfs:label "Brandenburg"@en ;
+    lgo:isoCode "DE-BB" ;
+    lgo:subdivisionOf lg:DE ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:DE-HB a lgo:Subdivision ;
+    rdfs:label "Bremen"@en ;
+    lgo:officialLanguage "de"^^xsd:language ;
+    lgo:isoCode "DE-HB" ;
+    lgo:subdivisionOf lg:DE .
+
+lg:DE-HH a lgo:Subdivision ;
+    rdfs:label "Hamburg"@en ;
+    lgo:isoCode "DE-HH" ;
+    lgo:subdivisionOf lg:DE ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:DE-HE a lgo:Subdivision ;
+    rdfs:label "Hesse"@en ;
+    lgo:isoCode "DE-HE" ;
+    lgo:subdivisionOf lg:DE ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:DE-MV a lgo:Subdivision ;
+    rdfs:label "Mecklenburg-Vorpommern"@en ;
+    lgo:isoCode "DE-MV" ;
+    lgo:subdivisionOf lg:DE ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:DE-NI a lgo:Subdivision ;
+    rdfs:label "Lower Saxony"@en ;
+    lgo:isoCode "DE-NI" ;
+    lgo:subdivisionOf lg:DE ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:DE-NW a lgo:Subdivision ;
+    rdfs:label "North Rhine-Westphalia"@en ;
+    lgo:isoCode "DE-NW" ;
+    lgo:subdivisionOf lg:DE ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:DE-RP a lgo:Subdivision ;
+    rdfs:label "Rhineland-Palatinate"@en ;
+    lgo:isoCode "DE-RP" ;
+    lgo:subdivisionOf lg:DE ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:DE-SL a lgo:Subdivision ;
+    rdfs:label "Saarland"@en ;
+    lgo:isoCode "DE-SL" ;
+    lgo:subdivisionOf lg:DE ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:DE-SN a lgo:Subdivision ;
+    rdfs:label "Saxony"@en ;
+    lgo:isoCode "DE-SN" ;
+    lgo:subdivisionOf lg:DE ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:DE-ST a lgo:Subdivision ;
+    rdfs:label "Saxony-Anhalt"@en ;
+    lgo:isoCode "DE-ST" ;
+    lgo:subdivisionOf lg:DE ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:DE-SH a lgo:Subdivision ;
+    rdfs:label "Schleswig-Holstein"@en ;
+    lgo:isoCode "DE-SH" ;
+    lgo:subdivisionOf lg:DE ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:DE-TH a lgo:Subdivision ;
+    rdfs:label "Thuringia"@en ;
+    lgo:isoCode "DE-TH" ;
+    lgo:subdivisionOf lg:DE ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+# --- Austrian Bundesländer (ISO 3166-2:AT-*): chambers are organised per Land.
+# Unlike ISO 3166-2:DE the Austrian codes are numeric (AT-1 to AT-9, matching the
+# Statistik Austria Gemeindeschlüssel prefix); the node ids mirror the ISO code
+# exactly, as the DE-* ids do, so lg:AT-2 is Carinthia (Kärnten) and lg:AT-9 is
+# Vienna (Wien). English names per ISO 3166-2 / the EDM reference list.
+
+lg:AT-1 a lgo:Subdivision ;
+    rdfs:label "Burgenland"@en ;
+    lgo:isoCode "AT-1" ;
+    lgo:subdivisionOf lg:AT ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:AT-2 a lgo:Subdivision ;
+    rdfs:label "Carinthia"@en ;
+    lgo:isoCode "AT-2" ;
+    lgo:subdivisionOf lg:AT ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:AT-3 a lgo:Subdivision ;
+    rdfs:label "Lower Austria"@en ;
+    lgo:isoCode "AT-3" ;
+    lgo:subdivisionOf lg:AT ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:AT-4 a lgo:Subdivision ;
+    rdfs:label "Upper Austria"@en ;
+    lgo:isoCode "AT-4" ;
+    lgo:subdivisionOf lg:AT ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:AT-5 a lgo:Subdivision ;
+    rdfs:label "Salzburg"@en ;
+    lgo:isoCode "AT-5" ;
+    lgo:subdivisionOf lg:AT ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:AT-6 a lgo:Subdivision ;
+    rdfs:label "Styria"@en ;
+    lgo:isoCode "AT-6" ;
+    lgo:subdivisionOf lg:AT ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:AT-7 a lgo:Subdivision ;
+    rdfs:label "Tyrol"@en ;
+    lgo:isoCode "AT-7" ;
+    lgo:subdivisionOf lg:AT ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:AT-8 a lgo:Subdivision ;
+    rdfs:label "Vorarlberg"@en ;
+    lgo:isoCode "AT-8" ;
+    lgo:subdivisionOf lg:AT ;
+    lgo:officialLanguage "de"^^xsd:language .
+
+lg:AT-9 a lgo:Subdivision ;
+    rdfs:label "Vienna"@en ;
+    lgo:isoCode "AT-9" ;
+    lgo:subdivisionOf lg:AT ;
+    lgo:officialLanguage "de"^^xsd:language .

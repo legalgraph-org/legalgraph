@@ -12,8 +12,15 @@ facts:
   - TransfersOutsideSwitzerland
   - NonEssentialDeviceAccess
   - TransfersOutsideEEA
+  - OffersElectronicCommerce
+  - RegisteredInCommercialRegister
 obligations:
   - CH-R-provider-identification
+  - CH-R-registered-name-use
+  - CH-R-registered-name-content
+  - CH-R-ordering-steps
+  - CH-R-order-error-correction
+  - CH-R-order-confirmation
   - CH-R-privacy-information
   - CH-R-privacy-information-abroad
   - CH-R-data-security

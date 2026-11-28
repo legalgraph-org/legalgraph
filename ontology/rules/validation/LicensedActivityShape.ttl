@@ -1,0 +1,26 @@
+@prefix lgo:  <https://legalgraph.org/ontology#> .
+@prefix lgs:  <https://legalgraph.org/shapes#> .
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+lgs:LicensedActivityShape a sh:NodeShape ;
+    sh:targetClass lgo:LicensedActivity ;
+    sh:property [
+        sh:path rdfs:label ;
+        sh:qualifiedValueShape [ sh:languageIn ( "en" ) ] ;
+        sh:qualifiedMinCount 1 ;
+        sh:message "A licensed activity needs an English rdfs:label." ;
+    ] , [
+        sh:path lgo:requiredBy ;
+        sh:minCount 1 ;
+        sh:class lgo:Provision ;
+        sh:message "A licensed activity names the provision that requires the Erlaubnis (lgo:requiredBy)." ;
+    ] , [
+        sh:path lgo:authorisationAuthority ;
+        sh:minCount 1 ;
+        sh:class lgo:Authority ;
+        sh:message "A licensed activity names the authority that grants the Erlaubnis (lgo:authorisationAuthority), or the pattern node where it depends on the Land or municipality." ;
+    ] , [
+        sh:path lgo:register ;
+        sh:class lgo:Register ;
+    ] .

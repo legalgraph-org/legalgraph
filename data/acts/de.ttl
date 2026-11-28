@@ -7,7 +7,9 @@
 
 # Germany: the Impressum (§ 5 DDG, § 18 MStV, § 2 DL-InfoV), editorial responsibility (§ 18 MStV),
 # the consumer dispute resolution notice (§§ 36, 37 VSBG), the numbers they refer to (§ 27a UStG,
-# § 139c AO) and enforcement through unfair competition law (§§ 3a, 5a, 5b UWG).
+# § 139c AO) and enforcement through unfair competition law (§§ 3a, 5a, 5b UWG). The bottom section
+# adds the federal statutes that define the regulated professions whose members must give the
+# professional particulars of § 5 Abs. 1 Nr. 3 and Nr. 5 DDG.
 #
 # All German acts are extracted from the law texts in sources/de/ (see data/extracted/de/).
 # This file only adds what those texts do not say: English titles, dates and explanations.
@@ -57,7 +59,15 @@ lg:DE-UWG-s5b-1
     rdfs:comment "In an invitation to purchase, the trader's identity and address are material information; leaving them out is misleading by omission under § 5a UWG."@en .
 
 lg:DE-GewO
-    eli:title "Trade Regulation Act"@en .
+    eli:title "Trade Regulation Act"@en ;
+    rdfs:comment "§§ 34d, 34f and 34i require a trade licence (Erlaubnis) for insurance intermediaries, financial-investment intermediaries and real-estate-loan intermediaries. § 34d names the competent Industrie- und Handelskammer itself; §§ 34f and 34i say only 'der zuständigen Behörde', which Land law designates (an IHK in some Länder, a Gewerbeamt or district authority in others). The authority to show under § 5 Abs. 1 Nr. 3 DDG therefore depends on the activity and, outside § 34d, on the Land."@en .
+
+lg:DE-GewO-s34d-1
+    rdfs:comment "Insurance and reinsurance intermediaries need a licence from the competent Industrie- und Handelskammer before acting."@en .
+lg:DE-GewO-s34f-1
+    rdfs:comment "Financial-investment intermediaries (Finanzanlagenvermittler) advising on or brokering open and closed investment funds and other investments within the exemptions of § 2 Abs. 6 Satz 1 Nr. 8 KWG and § 3 Abs. 1 Satz 1 Nr. 11 WpIG need a licence from the competent authority, which Land law designates."@en .
+lg:DE-GewO-s34i-1
+    rdfs:comment "Real-estate-loan intermediaries need a licence under § 34i; exceptions for occasional or ancillary activity and for employees of credit institutions are in Abs. 4 and 5."@en .
 
 lg:DE-DLInfoV
     eli:title "Ordinance on Information Obligations for Service Providers"@en ;
@@ -149,3 +159,58 @@ lg:DE-GenG
     lgo:shortName "GenG" ;
     lgo:reviewStatus lgv:SourceChecked ;
     rdfs:comment "§ 25a requires the cooperative's legal form and seat, the register court of its seat and the cooperative-register number, and all managing directors (plus the supervisory-board chair where one exists) on every business letter directed at a specific addressee, in any form; capital details are mandatory whenever capital is mentioned. The Abs. 2 exemption (pre-printed forms in an existing business relationship only) and the Abs. 3 order-form rule mirror § 37a HGB."@en .
+
+# --- DDG § 5 Abs. 1 Nr. 3 and Nr. 5 sub-provisions (additions to data/extracted/de/ddg.ttl) ----
+
+lg:DE-DDG-s5-1-nr3
+    rdfs:comment "For services that require authorisation, the provider must name the competent authority or single contact point. The authorisation requirement itself comes from the profession statutes below or from Land law."@en .
+
+lg:DE-DDG-s5-1-nr5
+    rdfs:comment "The regulated-profession trigger refers to Directives 89/48/EEC and 92/51/EEC, which were replaced by Directive 2005/36/EC on the recognition of professional qualifications; the German transposition is the Professional Qualifications Assessment Act (BQFG) and the profession statutes."@en .
+
+lg:DE-DDG-s5-1-nr5-a
+    rdfs:comment "The chamber or similar body the provider belongs to (e.g. Rechtsanwaltskammer, Steuerberaterkammer, IHK for licensed trades)."@en .
+lg:DE-DDG-s5-1-nr5-b
+    rdfs:comment "The statutory professional title and the Member State that awarded it."@en .
+lg:DE-DDG-s5-1-nr5-c
+    rdfs:comment "The designation of the professional rules that apply (Berufsordnung, Satzung der Kammer, or the rules set by the competent authority)."@en .
+
+# --- Regulated professions: federal statutes (additions to data/extracted/de/) -------------------
+# Each act contributes the provisions that define the profession, protect its title, point to the
+# professional rules and name the professional body. Chambers and the detailed codes themselves are
+# issued under Land law or by the chambers and are not part of these sources.
+
+lg:DE-BRAO
+    eli:title "Lawyers' Act"@en ;
+    rdfs:comment "Rechtsanwalt is a free profession exercised as an independent organ of the administration of justice. The regional Rechtsanwaltskammern (§ 60) are supervised by the state; the Bundesrechtsanwaltskammer (§ 175) coordinates them and issues the Berufsordnung für Rechtsanwälte (BORA) through its Satzungsversammlung (§ 191a). The Fachanwalt specialisation rules are the FAO (§ 43c)."@en .
+lg:DE-PAO
+    eli:title "Patent Attorney Act"@en ;
+    rdfs:comment "Patentanwalt is a free profession. The regional Patentanwaltskammern (§ 53) form the professional body; the Satzungskompetenz of § 52a empowers the Patentanwaltskammer to issue its Berufsordnung."@en .
+lg:DE-BNotO
+    eli:title "Federal Notaries Act"@en ;
+    rdfs:comment "Notar is a public office (Amt), not a free profession: notaries are appointed by the state. Notarkammern are formed per Higher Regional Court district (§ 65), the Bundesnotarkammer (§ 76) is a corporation under public law (§ 77). The professional rules are the act itself (§ 14 ff.) and chamber statutes."@en .
+lg:DE-StBerG
+    eli:title "Tax Advisory Act"@en ;
+    rdfs:comment "Steuerberater and Steuerbevollmächtigter are free professions; only Steuerberater may use the title (§ 43). Regional Steuerberaterkammern (§ 73) form the Bundessteuerberaterkammer (§ 85), whose Satzungsversammlung issues the Berufsordnung für Steuerberater (BOStB) under § 85a Abs. 2 Nr. 2. The tax-adviser examination rules are the DVStB ordinance."@en .
+lg:DE-WPO
+    eli:title "Auditors' Act"@en ;
+    rdfs:comment "Wirtschaftsprüfer and vereidigter Buchprüfer (WPO § 128) are free professions organised in the Wirtschaftsprüferkammer (§ 4), a single federal chamber which also issues the Berufssatzung (§ 57 Abs. 3). Professional rules are set in the act itself (§ 43 ff.)."@en .
+lg:DE-BÄO
+    eli:title "Federal Medical Practitioners Act"@en ;
+    rdfs:comment "Only approbierte physicians may use the title 'Arzt' (§ 2a); the Approbation is granted by the competent authority of the Land (§ 12). The chambers (Ärztekammern) and the Berufsordnung are Land law; the MBÄO is only a model ordinance."@en .
+lg:DE-ZHG
+    eli:title "Dental Practitioners Act"@en ;
+    rdfs:comment "The Approbation as Zahnarzt entitles the holder to use the title (§ 1 Abs. 1) and is granted by the competent authority of the Land (§ 16). Chambers (Zahnärztekammern) and professional rules are Land law."@en .
+lg:DE-PsychThG
+    eli:title "Psychotherapists Act"@en ;
+    rdfs:comment "Psychotherapeutin/Psychotherapeut is a protected title requiring Approbation or permission under § 1; transitional titles in § 26. The Psychotherapeutenkammern are Land-law bodies; the act contains no chamber provisions."@en .
+lg:DE-BTÄO
+    eli:title "Federal Veterinarians Act"@en ;
+    rdfs:comment "Only approbierte veterinarians may use the title 'Tierarzt' (§ 3); the Approbation is granted by the competent authority of the Land (§ 13). Chambers (Tierärztekammern) are Land law."@en .
+lg:DE-BApO
+    eli:title "Federal Pharmacists Act"@en ;
+    rdfs:comment "Only approbierte pharmacists may use the title 'Apotheker' (§ 3); the Approbation is granted by the competent authority of the Land (§ 12). Apothekerkammern are Land-law bodies."@en .
+
+lg:DE-HwO
+    eli:title "Crafts Code"@en ;
+    rdfs:comment "Regulates the self-employed operation of the zulassungspflichtige Handwerke listed in Anlage A (Nr. 1–53): only persons entered in the Handwerksrolle may operate one (§ 1 Abs. 1), the Handwerkskammer of the Kammerbezirk leads the register (§ 6) and every craft business belongs to it (§ 90 Abs. 2). Entry normally requires the Meisterprüfung (§ 7 Abs. 1a), with an experience route (§ 7b) and exceptions (§§ 8, 9); the Handwerkskarte is issued on entry (§ 10 Abs. 2). The protected title 'Meister/Meisterin' with the craft name is reserved to those who passed the Meisterprüfung (§ 51 Abs. 1). The Handwerkskammern are Körperschaften des öffentlichen Rechts established by Land Rechtsverordnung (§ 90 Abs. 5); their Satzung and the Meisterprüfungs-Verordnungen issued under §§ 42 and 45 set the detailed rules. Operating a listed craft without Handwerksrolle entry and misusing the Meister title are Ordnungswidrigkeiten (§ 117). Zulassungsfreie Handwerke and handwerksähnliche Gewerbe are listed in Anlage B and need no licence (§ 18)."@en .

@@ -1,0 +1,41 @@
+# Bundesgericht, Urteil vom 1. Dezember 2020 – 4A_235/2020:
+# the appeal of the State Secretariat for Economic Affairs (SECO) against the
+# Handelsgericht des Kantons Zürich judgment HG170194-O of 11 March 2020 (the
+# Viagogo UWG case, a separate source ch/hger-zh-hg170194-o). The BGer dismissed
+# the appeal as far as it could be entered: the Beschwerde did not meet the
+# substantiation requirements (E. 1), and on the merits the Aktivlegitimation of
+# the Bund under Art. 10 Abs. 3 UWG fails for the challenged Rechtsbegehren —
+# the worldwide online offer alone does not suffice, and for Rechtsbegehren 2, 6
+# and 7 the Vorinstanz had (rightly) denied standing (E. 4). The reasoning the
+# graph quotes is transcribed in schemas/law.xsd: the Tenor ("Demnach erkennt
+# das Bundesgericht"), the Aktivlegitimation section (E. 4 with the Botschaft
+# BBl 2009 6181 quote), the costs paragraph (E. 11) and the Sachverhalt parties.
+#
+# PROVENANCE: entscheidsuche.ch is a case-law search portal that republishes
+# the BGer's decisions verbatim. The canonical official page
+# https://www.bger.ch/de/entscheide/2020/1201/4A_235_2020 is behind an
+# Incapsula bot check, so the page was saved on 2026-11-28 from
+# https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-235-2020_2020-12-01.html
+# (div.content > div.para structure) and is kept whole. It is a verbatim mirror,
+# not the court's own publication: official: false, so the source document's
+# authenticity is NotVerified. `legalgraph sources verify` checks each
+# transcribed paragraph word for word against the saved page's text.
+id: ch/bger-4a235-2020
+title: "Bundesgericht, Urteil vom 01.12.2020 – 4A_235/2020 (UWG, Viagogo; Aktivlegitimation)"
+jurisdiction: CH
+language: de
+publisher: Bundesgericht, I. zivilrechtliche Abteilung; text from entscheidsuche.ch (verbatim copy of the bger.ch publication)
+kind: authored-xml
+licence: official-work
+licence_basis: "Art. 5 Abs. 1 lit. c URG (Switzerland): Entscheidungen von Behörden und öffentlichen Verwaltungen are not protected by copyright; a Gerichtsentscheid is an official decision of a state organ; the kept page is a verbatim mirror of the official bger.ch publication"
+originals:
+  - file: bger-4a235-2020.html
+    url: "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-235-2020_2020-12-01.html"
+    fetch: file
+    media_type: text/html
+    official: false
+    notes:
+      - "Verbatim mirror of the official Bundesgericht publication. Canonical official page: https://www.bger.ch/de/entscheide/2020/1201/4A_235_2020 (refuses automated access behind an Incapsula check; not bypassed). Copy saved from https://entscheidsuche.ch/ on 2026-11-28. NOT byte-official: the court's own publication is the bger.ch page."
+    retrieved_on: 2026-11-28
+    sha256: 0cb3cf219495efd8ca14a017cbaef07799a99046ec658e5b1bde8b830d613827
+annotated: bger-4a235-2020.law.xml

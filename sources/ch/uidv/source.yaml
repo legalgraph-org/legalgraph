@@ -1,0 +1,28 @@
+# Swiss Ordinance on the Unique Business Identification Number (Verordnung zum
+# Unternehmens-Identifikationsnummer, UIDV; SR 431.031), consolidated version of
+# 15 July 2026: official XML (Akoma Ntoso) from Fedlex, the Federal Chancellery's
+# publication platform. German, French and Italian are authentic; German is kept.
+# Fedlex publishes no English version of this ordinance (eli/cc/2011/81/en returns
+# 404), so there is no parallel. The ordinance is purely procedural — registration of
+# UID services, reporting and correction of UID data, operation of the UID register,
+# bulk queries and data protection. It contains no provision on displaying the UID to
+# the public or on websites; for that, UIDG Art. 5 (permissive use), the commercial
+# register provisions (HRegV) and the VAT invoice rules (MWSTG Art. 26) apply. No
+# provisions are annotated.
+id: ch/uidv
+title: Ordinance on the Unique Business Identification Number (UIDV), consolidated version of 15 July 2026
+jurisdiction: CH
+language: de
+publisher: Swiss Federal Chancellery, Fedlex
+kind: official-xml
+licence: official-work
+licence_basis: "Art. 5 Abs. 1 URG (Switzerland): laws and ordinances are not protected by copyright"
+originals:
+  - file: fedlex-data-admin-ch-eli-cc-2011-81-20260715-de-xml.xml
+    page: https://www.fedlex.admin.ch/eli/cc/2011/81/de
+    url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20260715/de/xml/fedlex-data-admin-ch-eli-cc-2011-81-20260715-de-xml.xml
+    fetch: file
+    media_type: application/xml
+    retrieved_on: 2026-11-28
+    sha256: 370fcc90931fad8a6adf71288e5f855d763463e2b389c9d0a87f07b0dae3da46
+annotated: fedlex-data-admin-ch-eli-cc-2011-81-20260715-de-xml.annotated.xml

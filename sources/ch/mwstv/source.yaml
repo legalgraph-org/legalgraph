@@ -1,0 +1,41 @@
+# Swiss Value Added Tax Ordinance (Mehrwertsteuerverordnung, MWSTV; SR 641.201),
+# consolidated version of 28 October 2026: official XML (Akoma Ntoso) from Fedlex, the
+# Federal Chancellery's publication platform. German, French and Italian are authentic;
+# German is annotated. The English text is Fedlex's translation, published for information
+# only (authentic: false), kept as a parallel version — but Fedlex has not yet published
+# the English text of the current consolidation (under preparation), so the parallel is
+# the previous consolidation of 1 January 2025; the annotated provisions (Art. 57, Art.
+# 103) are worded identically in both versions. Art. 57 lets till receipts up to 400 francs
+# omit recipient details (relating to MWSTG Art. 26 Abs. 3); Art. 103 requires the reporting
+# procedure (Art. 38 MWSTG) to be noted on invoices. Neither adds a VAT-number display
+# duty. Only Art. 57 and Art. 103 are annotated.
+id: ch/mwstv
+title: Value Added Tax Ordinance (MWSTV), consolidated version of 28 October 2026
+jurisdiction: CH
+language: de
+publisher: Swiss Federal Chancellery, Fedlex
+kind: official-xml
+licence: official-work
+licence_basis: "Art. 5 Abs. 1 URG (Switzerland): laws and ordinances are not protected by copyright"
+originals:
+  - file: fedlex-data-admin-ch-eli-cc-2009-828-20261028-de-xml.xml
+    page: https://www.fedlex.admin.ch/eli/cc/2009/828/de
+    url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20261028/de/xml/fedlex-data-admin-ch-eli-cc-2009-828-20261028-de-xml.xml
+    fetch: file
+    media_type: application/xml
+    retrieved_on: 2026-11-28
+    sha256: a5dbebac10c0370cf9b1419be3e44f3c554ac18d4c4627308506460025d0ad20
+  - file: fedlex-data-admin-ch-eli-cc-2009-828-20250101-en-xml-5.xml
+    role: parallel
+    language: en
+    authentic: false
+    page: https://www.fedlex.admin.ch/eli/cc/2009/828/en
+    url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20250101/en/xml/fedlex-data-admin-ch-eli-cc-2009-828-20250101-en-xml-5.xml
+    fetch: file
+    media_type: application/xml
+    notes:
+      - "English translation published by the Federal Chancellery for information. It has no legal force; only the German, French and Italian texts are authentic."
+      - "English text of the previous consolidation (in force 1 January 2025). Fedlex lists the English version of 28 October 2026 as under preparation and not yet available; the annotated provisions are unchanged between the two versions."
+    retrieved_on: 2026-11-28
+    sha256: 1eda765eeb9bc209e7d060e3ada0b0da783cbeea6a3e606fb841b37ef0359eac
+annotated: fedlex-data-admin-ch-eli-cc-2009-828-20261028-de-xml.annotated.xml

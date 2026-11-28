@@ -408,3 +408,18 @@ lgv:LabelCommercialCommunication a lgo:Action ;
     skos:inScheme lgv:Actions ;
     skos:prefLabel "Label commercial communication clearly as such"@en ;
     skos:definition "Make paid promotions and sponsored content recognisable as advertising at first glance, identify who it is for, and make the commercial purpose apparent without doubt."@en .
+
+lgv:IndicateOrderingSteps a lgo:Action ;
+    skos:inScheme lgv:Actions ;
+    skos:prefLabel "Indicate the technical steps leading to the contract"@en , "Auf die technischen Schritte zum Vertragsabschluss hinweisen"@de ;
+    skos:definition "Show the customer the individual technical steps that lead to a contract being concluded, so they can recognise in which phase of the ordering process they are and when a binding declaration is made (UWG Art. 3 Abs. 1 lit. s Ziff. 2). Unambiguously labelled buttons or a bar showing the ordering phases both do this; no particular button wording is prescribed (HGer des Kantons Zürich HG170194-O, II.5.6.3)."@en .
+
+lgv:EnableOrderErrorCorrection a lgo:Action ;
+    skos:inScheme lgv:Actions ;
+    skos:prefLabel "Provide technical means to recognise and correct input errors before the order"@en , "Technische Mittel zur Erkennung und Korrektur von Eingabefehlern bereitstellen"@de ;
+    skos:definition "Give the customer appropriate technical means to identify and correct input errors before submitting the order — in practice an order overview of the contract-relevant points before the purchase is confirmed (UWG Art. 3 Abs. 1 lit. s Ziff. 3)."@en .
+
+lgv:ConfirmOrderElectronically a lgo:Action ;
+    skos:inScheme lgv:Actions ;
+    skos:prefLabel "Confirm the customer's order immediately by electronic means"@en , "Bestellung des Kunden unverzüglich auf elektronischem Wege bestätigen"@de ;
+    skos:definition "Provide immediate electronic confirmation that the customer's order has been received (UWG Art. 3 Abs. 1 lit. s Ziff. 4)."@en .

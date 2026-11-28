@@ -1,0 +1,43 @@
+@prefix lgo:  <https://legalgraph.org/ontology#> .
+@prefix lgs:  <https://legalgraph.org/shapes#> .
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+lgs:ChamberShape a sh:NodeShape ;
+    sh:targetClass lgo:Chamber ;
+    sh:property [
+        sh:path rdfs:label ;
+        sh:qualifiedValueShape [ sh:languageIn ( "en" ) ] ;
+        sh:qualifiedMinCount 1 ;
+        sh:message "A chamber needs an English rdfs:label (the official name works as the English label)." ;
+    ] , [
+        sh:path lgo:covers ;
+        sh:minCount 1 ;
+        sh:class lgo:Jurisdiction ;
+        sh:message "A chamber says which jurisdiction it covers (lgo:covers): a Land, a district, or the country." ;
+    ] , [
+        sh:path lgo:seat ;
+        sh:datatype rdf:langString ;
+    ] , [
+        sh:path lgo:website ;
+        sh:datatype xsd:anyURI ;
+    ] , [
+        sh:path lgo:memberOf ;
+        sh:class lgo:Chamber ;
+    ] , [
+        sh:path lgo:codeOfConduct ;
+        sh:class lgo:ExternalReference ;
+    ] ;
+    sh:sparql [
+        sh:message "A directory node marked SourceChecked needs the date its official source was checked (lgo:retrievedOn)." ;
+        sh:select """
+            PREFIX lgo: <https://legalgraph.org/ontology#>
+            PREFIX lgv: <https://legalgraph.org/vocab/>
+            SELECT $this WHERE {
+                $this lgo:reviewStatus lgv:SourceChecked .
+                FILTER NOT EXISTS { $this lgo:retrievedOn ?d }
+            }
+        """ ;
+    ] .

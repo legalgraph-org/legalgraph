@@ -55,3 +55,26 @@ lg:AT-BVwG-2024-0913 lgo:caseNumber "W298 2274626-1/8E" ;
     lgo:ecli "ECLI:AT:BVWG:2024:W298.2274626.1.00" ;
     lgo:illustrates lg:EU-R-lawful-basis ;
     rdfs:comment "BVwG (13 September 2024), upholding the DSB order against a website using Google reCAPTCHA without the visitor's consent: the party had never consented and was not even informed that reCAPTCHA was used, so no effective consent existed. Art. 6(1)(f) GDPR does not help the operator either — applying C-252/21, the reCAPTCHA cookies are not necessary for operating the site and the legitimate interest was neither communicated nor strictly necessary, so consent had to be obtained (the complaint was dismissed; revision to the VwGH not admitted under Art. 133(4) B-VG). The court decided under the GDPR alone; it does not apply § 165(3) TKG 2021. The complainant had opened only the 'Mitglied werden' page with its form. Parties are anonymised in the published decision."@en .
+
+lg:AT-OGH-2008-1118 lgo:caseNumber "4 Ob 186/08v" ;
+    lgo:ecli "ECLI:AT:OGH0002:2008:0040OB00186.08V.1118.000" ;
+    lgo:illustrates lg:AT-R-impressum , lg:AT-R-media-owner-disclosure ;
+    rdfs:comment "OGH, 18 November 2008. The claimant sued the operator of a free 'online-Fernsehen' local-information service for missing § 5(1) ECG and media-law particulars as an unfair practice under § 1(1) Z 2 UWG. The Court held that breaches of statutory information duties found no Lauterkeitsrecht Unterlassungsanspruch where the consumer's economic interests are untouched: the service was free, using it involved no financial outlay and no opportunity to conclude paid transactions arose during use — no geldwerte Veränderung im Vermögen. The same holds for § 25 MedienG ownership disclosure and for the sinngleiche § 14(1) UGB. The claimant's Revisionsrekurs in the provisional-measures proceedings failed (nicht Folge gegeben)."@en .
+
+lg:AT-OGH-2004-0818 lgo:caseNumber "4 Ob 151/04s" ;
+    lgo:ecli "ECLI:AT:OGH0002:2004:0040OB00151.04S.0818.000" ;
+    lgo:illustrates lg:AT-R-impressum ;
+    rdfs:comment "OGH, Beschluss of 18 August 2004, rejecting the claimant's Revisionsrekurs (zurückgewiesen). Claims that missing § 5(1) ECG and media-law particulars on a free e-card website were unfair competition failed: a statutory breach is only wettbewerbswidrig when it secures the offender a 'sachlich nicht gerechtfertigten Vorsprung' over law-abiding competitors — a showing the claimant did not make (distinguished from 4 Ob 233/03y). Unlike in 4 Ob 59/14a, the defendant's name was on the site."@en .
+
+lg:AT-OGH-2014-0624 lgo:caseNumber "4 Ob 59/14a" ;
+    lgo:ecli "ECLI:AT:OGH0002:2014:0040OB00059.14A.0624.000" ;
+    lgo:hasOutcome lg:AT-OGH-2014-0624-outcome-1 ;
+    lgo:illustrates lg:AT-R-impressum ;
+    rdfs:comment "OGH, 24 June 2014, Revisionsrekurs partially granted. A travel-agency website with linked Facebook and Google+ pages omitted the § 5(1) Z 1, 4, 5 and 6 ECG particulars (company name, Firmenbuch number and court, supervisory authority, chamber or professional body and the applicable trade rules). The Court held that missing items on the linked platforms count — direct entry to those platforms bypasses the site's own pages — and that the breach fulfils § 1(1) Z 1 UWG (Rechtsbruch) and is also misleading (Irreführungstatbestand), because exercising contractual rights is a 'geschäftliche Entscheidung' (§ 1(4) Z 7 UWG) that the missing details influence. Interim injunction granted ordering the defendant to cease providing the service without the § 5 ECG information. § 11 ECG does not apply: an advertising-only site on which no contract can be concluded electronically is outside §§ 9 ff ECG (4 Ob 80/03y)."@en .
+
+lg:AT-OGH-2014-0624-outcome-1 a lgo:Outcome ;
+    lgo:outcomeType lgv:Injunction ;
+    lgo:against "The defendant travel-agency website operator (anonymised in the published decision)" ;
+    lgo:statedIn lg:AT-OGH-2014-0624-tenor-2 ;
+    lgo:forBreachOf lg:AT-ECG-s5-1 ;
+    lgo:reviewStatus lgv:SourceChecked .

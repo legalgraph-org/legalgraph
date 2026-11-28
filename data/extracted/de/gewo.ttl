@@ -21,6 +21,212 @@ lg:DE-GewO
     lgo:sourceDocument lg:DE-GewO-source ;
     lgo:sourceUrl "https://www.gesetze-im-internet.de/gewo/"^^xsd:anyURI .
 
+lg:DE-GewO-s11a-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-GewO ;
+    lgo:citation "§ 11a Abs. 1 GewO" ;
+    lgo:defines lgv:LicenceDetails ;
+    lgo:requiresDisclosureOf lgv:LicenceDetails , lgv:SupervisoryAuthority ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-GewO-source ;
+    lgo:sourceElement "/dokumente/norm[18]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/gewo/__11a.html"^^xsd:anyURI .
+
+lg:DE-GewO-s11a-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-GewO-s11a-1 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-GewO-source ;
+    lgo:sourceElement "/dokumente/norm[18]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/gewo/__11a.html"^^xsd:anyURI ;
+    lgo:text "(1) Jede Industrie- und Handelskammer (Registerbehörde) führt ein Register der nach § 34d Absatz 10 Satz 1, § 34f Absatz 5, § 34h Absatz 1 Satz 4 und § 34i Absatz 8 Eintragungspflichtigen. Die örtliche Zuständigkeit richtet sich nach dem Landesrecht. Zweck des Registers ist es insbesondere, der Allgemeinheit, vor allem Anlegern und Versicherungsunternehmen sowie Darlehensnehmern und Darlehensgebern, die Überprüfung der Zulassung sowie des Umfangs der zugelassenen Tätigkeit der Eintragungspflichtigen zu ermöglichen. Die Registerbehörden bedienen sich bei der Führung des Registers der in § 32 Abs. 2 des Umweltauditgesetzes bezeichneten gemeinsamen Stelle (gemeinsame Stelle). Die Registerbehörde unterliegt der Aufsicht der obersten Landesbehörde."@de .
+
+lg:DE-GewO-s11b-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-GewO ;
+    lgo:citation "§ 11b Abs. 1 GewO" ;
+    lgo:defines lgv:LicenceDetails ;
+    lgo:requiresDisclosureOf lgv:LicenceDetails , lgv:SupervisoryAuthority ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-GewO-source ;
+    lgo:sourceElement "/dokumente/norm[19]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/gewo/__11b.html"^^xsd:anyURI .
+
+lg:DE-GewO-s11b-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-GewO-s11b-1 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-GewO-source ;
+    lgo:sourceElement "/dokumente/norm[19]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/gewo/__11b.html"^^xsd:anyURI ;
+    lgo:text "(1) Beim Statistischen Bundesamt (Registerbehörde) wird ein Bewacherregister eingerichtet und geführt, in dem zum Zweck der Unterstützung der für den Vollzug des § 34a zuständigen Behörden Daten zu Gewerbetreibenden nach § 34a Absatz 1 Satz 1, Wachpersonen nach § 34a Absatz 1a Satz 1 und mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen elektronisch auswertbar zu erfassen sind. Das Bewacherregister ist räumlich, organisatorisch und personell von den Bereichen, die Aufgaben der Bundesstatistik wahrnehmen, getrennt zu führen."@de .
+
+lg:DE-GewO-s34a-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-GewO ;
+    lgo:citation "§ 34a Abs. 1 GewO" ;
+    lgo:defines lgv:LicenceDetails ;
+    lgo:requiresDisclosureOf lgv:LicenceDetails , lgv:SupervisoryAuthority ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-GewO-source ;
+    lgo:sourceElement "/dokumente/norm[53]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/gewo/__34a.html"^^xsd:anyURI .
+
+lg:DE-GewO-s34a-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-GewO-s34a-1 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-GewO-source ;
+    lgo:sourceElement "/dokumente/norm[53]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/gewo/__34a.html"^^xsd:anyURI ;
+    lgo:text """(1) Wer gewerbsmäßig Leben oder Eigentum fremder Personen bewachen will (Bewachungsgewerbe), bedarf der Erlaubnis der zuständigen Behörde. Die Erlaubnis kann mit Auflagen verbunden werden, soweit dies zum Schutz der Allgemeinheit oder der Auftraggeber erforderlich ist; unter denselben Voraussetzungen sind auch die nachträgliche Aufnahme, Änderung und Ergänzung von Auflagen zulässig. Die Erlaubnis ist zu versagen, wenn
+1. Tatsachen die Annahme rechtfertigen, dass der Antragsteller oder eine der mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen die für den Gewerbebetrieb erforderliche Zuverlässigkeit nicht besitzt,
+2. der Antragsteller in ungeordneten Vermögensverhältnissen lebt,
+3. der Antragsteller oder eine mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragte Person nicht durch eine vor der Industrie- und Handelskammer erfolgreich abgelegte Prüfung nachweist, dass er die für die Ausübung des Bewachungsgewerbes notwendige Sachkunde über die rechtlichen und fachlichen Grundlagen besitzt; für juristische Personen gilt dies für die gesetzlichen Vertreter, soweit sie mit der Durchführung von Bewachungsaufgaben direkt befasst sind oder keine mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragte Person einen Sachkundenachweis hat, oder
+4. der Antragsteller den Nachweis einer Haftpflichtversicherung nicht erbringt.
+Die erforderliche Zuverlässigkeit liegt in der Regel nicht vor, wenn der Antragsteller oder eine der mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Person
+1. Mitglied in einem Verein, der nach dem Vereinsgesetz als Organisation unanfechtbar verboten wurde oder der einem unanfechtbaren Betätigungsverbot nach dem Vereinsgesetz unterliegt, war und seit der Beendigung der Mitgliedschaft zehn Jahre noch nicht verstrichen sind,
+2. Mitglied in einer Partei, deren Verfassungswidrigkeit das Bundesverfassungsgericht nach § 46 des Bundesverfassungsgerichtsgesetzes in der Fassung der Bekanntmachung vom 11. August 1993 (BGBl. I S. 1473), das zuletzt durch Artikel 8 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, festgestellt hat, war und seit der Beendigung der Mitgliedschaft zehn Jahre noch nicht verstrichen sind,
+3. einzeln oder als Mitglied einer Vereinigung Bestrebungen und Tätigkeiten im Sinne des § 3 Absatz 1 des Bundesverfassungsschutzgesetzes vom 20. Dezember 1990 (BGBl. I S. 2954, 2970), das zuletzt durch Artikel 1 des Gesetzes vom 26. Juli 2016 (BGBl. I S. 1818) geändert worden ist, verfolgt oder unterstützt oder in den letzten fünf Jahren verfolgt oder unterstützt hat,
+4. in den letzten fünf Jahren vor Stellung des Antrags wegen Versuchs oder Vollendung einer der nachstehend aufgeführten Straftaten zu einer Freiheitsstrafe, Jugendstrafe, Geldstrafe von mindestens 90 Tagessätzen oder mindestens zweimal zu einer geringeren Geldstrafe rechtskräftig verurteilt worden ist oder bei dem die Verhängung von Jugendstrafe ausgesetzt worden ist, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre noch nicht verstrichen sind:
+a) Verbrechen im Sinne von § 12 Absatz 1 des Strafgesetzbuches,
+b) Straftat gegen die sexuelle Selbstbestimmung, des Menschenhandels oder der Förderung des Menschenhandels, der vorsätzlichen Körperverletzung, Freiheitsberaubung, des Diebstahls, der Unterschlagung, Erpressung, des Betrugs, der Untreue, Hehlerei, Urkundenfälschung, des Landfriedensbruchs oder Hausfriedensbruchs oder des Widerstands gegen oder des tätlichen Angriffs auf Vollstreckungsbeamte oder gegen oder auf Personen, die Vollstreckungsbeamten gleichstehen,
+c) Vergehen gegen das Betäubungsmittelgesetz, Arzneimittelgesetz, Waffengesetz, Sprengstoffgesetz, Aufenthaltsgesetz, Arbeitnehmerüberlassungsgesetz oder das Schwarzarbeitsbekämpfungsgesetz oder
+d) staatsschutzgefährdende oder gemeingefährliche Straftat.
+Zur Überprüfung der Zuverlässigkeit hat die Behörde mindestens einzuholen:
+1. eine Auskunft aus dem Gewerbezentralregister nach § 150 Absatz 1,
+2. eine unbeschränkte Auskunft nach § 41 Absatz 1 Nummer 9 des Bundeszentralregistergesetzes,
+3. eine Stellungnahme der für den Wohnort zuständigen Behörde der Landespolizei, einer zentralen Polizeidienststelle oder des jeweils zuständigen Landeskriminalamts, ob und welche tatsächlichen Anhaltspunkte bekannt sind, die Bedenken gegen die Zuverlässigkeit begründen können, soweit Zwecke der Strafverfolgung oder Gefahrenabwehr einer Übermittlung der tatsächlichen Anhaltspunkte nicht entgegenstehen und
+4. über die Schnittstelle des Bewacherregisters zum Bundesamt für Verfassungsschutz nach § 11b eine Stellungnahme der für den Sitz der zuständigen Behörde zuständigen Landesbehörde für Verfassungsschutz zu Erkenntnissen, die für die Beurteilung der Zuverlässigkeit von Bedeutung sein können.
+Die zuständige Behörde darf die übermittelten Daten verarbeiten, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben der Überwachung der Gewerbetreibenden erforderlich ist. Übermittlungsregelungen nach anderen Gesetzen bleiben unberührt. § 1 des Sicherheitsüberprüfungsgesetzes vom 20. April 1994 (BGBl. I S. 867), das zuletzt durch Artikel 4 des Gesetzes vom 18. Juli 2017 (BGBl. I S. 2732) geändert worden ist, bleibt unberührt. Haben sich der Antragsteller oder eine der mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen während der letzten drei Jahre vor der Überprüfung der Zuverlässigkeit nicht im Inland oder einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum aufgehalten und kann ihre Zuverlässigkeit deshalb nicht oder nicht ausreichend nach Satz 5 festgestellt werden, so ist die Erlaubnis nach Absatz 1 zu versagen. Die zuständige Behörde hat den Gewerbetreibenden und die mit der Leitung des Betriebes oder einer Zweigniederlassung beauftragten Personen in regelmäßigen Abständen, spätestens jedoch nach Ablauf von fünf Jahren, auf ihre Zuverlässigkeit zu überprüfen."""@de .
+
+lg:DE-GewO-s34c-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-GewO ;
+    lgo:citation "§ 34c Abs. 1 GewO" ;
+    lgo:defines lgv:LicenceDetails ;
+    lgo:requiresDisclosureOf lgv:LicenceDetails , lgv:SupervisoryAuthority ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-GewO-source ;
+    lgo:sourceElement "/dokumente/norm[55]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/gewo/__34c.html"^^xsd:anyURI .
+
+lg:DE-GewO-s34c-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-GewO-s34c-1 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-GewO-source ;
+    lgo:sourceElement "/dokumente/norm[55]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/gewo/__34c.html"^^xsd:anyURI ;
+    lgo:text """(1) Wer gewerbsmäßig
+1. den Abschluss von Verträgen über Grundstücke, grundstücksgleiche Rechte, gewerbliche Räume oder Wohnräume vermitteln oder die Gelegenheit zum Abschluss solcher Verträge nachweisen,
+2. den Abschluss von Darlehensverträgen, mit Ausnahme von Verträgen im Sinne des § 34i Absatz 1 Satz 1, vermitteln oder die Gelegenheit zum Abschluss solcher Verträge nachweisen,
+3. Bauvorhaben
+a) als Bauherr im eigenen Namen für eigene oder fremde Rechnung vorbereiten oder durchführen und dazu Vermögenswerte von Erwerbern, Mietern, Pächtern oder sonstigen Nutzungsberechtigten oder von Bewerbern um Erwerbs- oder Nutzungsrechte verwenden,
+b) als Baubetreuer im fremden Namen für fremde Rechnung wirtschaftlich vorbereiten oder durchführen,
+4. das gemeinschaftliche Eigentum von Wohnungseigentümern im Sinne des § 1 Absatz 2, 3, 5 und 6 des Wohnungseigentumsgesetzes oder für Dritte Mietverhältnisse über Wohnräume im Sinne des § 549 des Bürgerlichen Gesetzbuchs verwalten (Wohnimmobilienverwalter)
+will, bedarf der Erlaubnis der zuständigen Behörde. Die Erlaubnis kann inhaltlich beschränkt und mit Auflagen verbunden werden, soweit dies zum Schutze der Allgemeinheit oder der Auftraggeber erforderlich ist; unter denselben Voraussetzungen ist auch die nachträgliche Aufnahme, Änderung und Ergänzung von Auflagen zulässig."""@de .
+
+lg:DE-GewO-s34d-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-GewO ;
+    lgo:citation "§ 34d Abs. 1 GewO" ;
+    lgo:defines lgv:LicenceDetails ;
+    lgo:requiresDisclosureOf lgv:LicenceDetails , lgv:SupervisoryAuthority ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-GewO-source ;
+    lgo:sourceElement "/dokumente/norm[56]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/gewo/__34d.html"^^xsd:anyURI .
+
+lg:DE-GewO-s34d-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-GewO-s34d-1 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-GewO-source ;
+    lgo:sourceElement "/dokumente/norm[56]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/gewo/__34d.html"^^xsd:anyURI ;
+    lgo:text """(1) Wer gewerbsmäßig den Abschluss von Versicherungs- oder Rückversicherungsverträgen vermitteln will (Versicherungsvermittler), bedarf nach Maßgabe der folgenden Bestimmungen der Erlaubnis der zuständigen Industrie- und Handelskammer. Versicherungsvermittler ist, wer
+1. als Versicherungsvertreter eines oder mehrerer Versicherungsunternehmen oder eines Versicherungsvertreters damit betraut ist, Versicherungsverträge zu vermitteln oder abzuschließen oder
+2. als Versicherungsmakler für den Auftraggeber die Vermittlung oder den Abschluss von Versicherungsverträgen übernimmt, ohne von einem Versicherungsunternehmen oder einem Versicherungsvertreter damit betraut zu sein.
+Als Versicherungsmakler gilt, wer gegenüber dem Versicherungsnehmer den Anschein erweckt, er erbringe seine Leistungen als Versicherungsmakler. Die Tätigkeit als Versicherungsvermittler umfasst auch
+1. das Mitwirken bei der Verwaltung und Erfüllung von Versicherungsverträgen, insbesondere im Schadensfall,
+2. wenn der Versicherungsnehmer einen Versicherungsvertrag unmittelbar oder mittelbar über die Website oder das andere Medium abschließen kann,
+a) die Bereitstellung von Informationen über einen oder mehrere Versicherungsverträge auf Grund von Kriterien, die ein Versicherungsnehmer über eine Website oder andere Medien wählt, sowie
+b) die Erstellung einer Rangliste von Versicherungsprodukten, einschließlich eines Preis- und Produktvergleichs oder eines Rabatts auf den Preis eines Versicherungsvertrags.
+In der Erlaubnis nach Satz 1 ist anzugeben, ob sie einem Versicherungsvertreter oder einem Versicherungsmakler erteilt wird. Einem Versicherungsvermittler ist es untersagt, Versicherungsnehmern, versicherten Personen oder Bezugsberechtigten aus einem Versicherungsvertrag Sondervergütungen zu gewähren oder zu versprechen. Die §§ 48b und 50a Absatz 1, 2 und 4 des Versicherungsaufsichtsgesetzes sind entsprechend anzuwenden. Die einem Versicherungsmakler erteilte Erlaubnis umfasst die Befugnis, Dritte, die nicht Verbraucher sind, bei der Vereinbarung, Änderung oder Prüfung von Versicherungsverträgen gegen gesondertes Entgelt rechtlich zu beraten; diese Befugnis zur Beratung erstreckt sich auch auf Beschäftigte von Unternehmen in den Fällen, in denen der Versicherungsmakler das Unternehmen berät."""@de .
+
+lg:DE-GewO-s34f-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-GewO ;
+    lgo:citation "§ 34f Abs. 1 GewO" ;
+    lgo:defines lgv:LicenceDetails ;
+    lgo:requiresDisclosureOf lgv:LicenceDetails , lgv:SupervisoryAuthority ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-GewO-source ;
+    lgo:sourceElement "/dokumente/norm[58]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/gewo/__34f.html"^^xsd:anyURI .
+
+lg:DE-GewO-s34f-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-GewO-s34f-1 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-GewO-source ;
+    lgo:sourceElement "/dokumente/norm[58]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/gewo/__34f.html"^^xsd:anyURI ;
+    lgo:text """(1) Wer im Umfang der Bereichsausnahmen des § 2 Absatz 6 Satz 1 Nummer 8 des Kreditwesengesetzes oder des § 3 Absatz 1 Satz 1 Nummer 11 des Wertpapierinstitutsgesetzes gewerbsmäßig zu
+1. Anteilen oder Aktien an inländischen offenen Investmentvermögen, offenen EU-Investmentvermögen oder ausländischen offenen Investmentvermögen, die nach dem Kapitalanlagegesetzbuch vertrieben werden dürfen,
+2. Anteilen oder Aktien an inländischen geschlossenen Investmentvermögen, geschlossenen EU-Investmentvermögen oder ausländischen geschlossenen Investmentvermögen, die nach dem Kapitalanlagegesetzbuch vertrieben werden dürfen,
+3. Vermögensanlagen im Sinne des § 1 Absatz 2 des Vermögensanlagengesetzes
+Anlagevermittlung im Sinne des § 1 Absatz 1a Nummer 1 des Kreditwesengesetzes oder des § 2 Absatz 2 Nummer 3 des Wertpapierinstitutsgesetzes oder Anlageberatung im Sinne des § 1 Absatz 1a Nummer 1a des Kreditwesengesetzes oder des § 2 Absatz 2 Nummer 4 des Wertpapierinstitutsgesetzes erbringen will (Finanzanlagenvermittler), bedarf der Erlaubnis der zuständigen Behörde. Die Erlaubnis kann inhaltlich beschränkt oder mit Auflagen verbunden werden, soweit dies zum Schutz der Allgemeinheit oder der Anleger erforderlich ist; unter denselben Voraussetzungen sind auch die nachträgliche Aufnahme, Änderung und Ergänzung von Auflagen zulässig. Die Erlaubnis nach Satz 1 kann auf die Anlageberatung zu und die Vermittlung von Verträgen über den Erwerb von einzelnen Kategorien von Finanzanlagen nach Nummer 1, 2 oder 3 beschränkt werden."""@de .
+
+lg:DE-GewO-s34h-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-GewO ;
+    lgo:citation "§ 34h Abs. 1 GewO" ;
+    lgo:defines lgv:LicenceDetails ;
+    lgo:requiresDisclosureOf lgv:LicenceDetails , lgv:SupervisoryAuthority ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-GewO-source ;
+    lgo:sourceElement "/dokumente/norm[60]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/gewo/__34h.html"^^xsd:anyURI .
+
+lg:DE-GewO-s34h-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-GewO-s34h-1 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-GewO-source ;
+    lgo:sourceElement "/dokumente/norm[60]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/gewo/__34h.html"^^xsd:anyURI ;
+    lgo:text "(1) Wer im Umfang der Bereichsausnahmen des § 2 Absatz 6 Satz 1 Nummer 8 des Kreditwesengesetzes oder des § 3 Absatz 1 Satz 1 Nummer 11 des Wertpapierinstitutsgesetzes gewerbsmäßig zu Finanzanlagen im Sinne des § 34f Absatz 1 Nummer 1, 2 oder 3 Anlageberatung im Sinne des § 1 Absatz 1a Nummer 1a des Kreditwesengesetzes oder des § 2 Absatz 2 Nummer 4 des Wertpapierinstitutsgesetzes erbringen will, ohne von einem Produktgeber eine Zuwendung zu erhalten oder von ihm in anderer Weise abhängig zu sein (Honorar-Finanzanlagenberater), bedarf der Erlaubnis der zuständigen Behörde. Die Erlaubnis kann inhaltlich beschränkt oder mit Auflagen verbunden werden, soweit dies zum Schutz der Allgemeinheit oder der Anleger erforderlich ist; unter denselben Voraussetzungen sind auch die nachträgliche Aufnahme, Änderung und Ergänzung von Auflagen zulässig. Die Erlaubnis kann auf die Beratung zu einzelnen Kategorien von Finanzanlagen nach § 34f Absatz 1 Nummer 1, 2 oder 3 beschränkt werden. § 34f Absatz 2 bis 6 ist entsprechend anzuwenden. Wird die Erlaubnis unter Vorlage der Erlaubnisurkunde nach § 34f Absatz 1 Satz 1 beantragt, so erfolgt keine Prüfung der Zuverlässigkeit, der Vermögensverhältnisse und der Sachkunde. Die Erlaubnis nach § 34f Absatz 1 Satz 1 erlischt mit der Erteilung der Erlaubnis nach Satz 1."@de .
+
+lg:DE-GewO-s34i-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-GewO ;
+    lgo:citation "§ 34i Abs. 1 GewO" ;
+    lgo:defines lgv:LicenceDetails ;
+    lgo:requiresDisclosureOf lgv:LicenceDetails , lgv:SupervisoryAuthority ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-GewO-source ;
+    lgo:sourceElement "/dokumente/norm[61]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/gewo/__34i.html"^^xsd:anyURI .
+
+lg:DE-GewO-s34i-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-GewO-s34i-1 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-GewO-source ;
+    lgo:sourceElement "/dokumente/norm[61]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/gewo/__34i.html"^^xsd:anyURI ;
+    lgo:text "(1) Wer gewerbsmäßig den Abschluss von Immobiliar-Verbraucherdarlehensverträgen im Sinne des § 491 Absatz 3 des Bürgerlichen Gesetzbuchs oder entsprechende entgeltliche Finanzierungshilfen im Sinne des § 506 des Bürgerlichen Gesetzbuchs vermitteln will oder Dritte zu solchen Verträgen beraten will (Immobiliardarlehensvermittler), bedarf der Erlaubnis der zuständigen Behörde. Die Erlaubnis kann inhaltlich beschränkt und mit Nebenbestimmungen verbunden werden, soweit dies zum Schutz der Allgemeinheit oder der Darlehensnehmer erforderlich ist; unter derselben Voraussetzung ist auch die nachträgliche Aufnahme, Änderung und Ergänzung von Nebenbestimmungen zulässig."@de .
+
 lg:DE-GewO-s6c
     a lgo:Provision ;
     eli:is_part_of lg:DE-GewO ;

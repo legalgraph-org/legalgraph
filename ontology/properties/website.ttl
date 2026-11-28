@@ -1,0 +1,10 @@
+@prefix lgo:     <https://legalgraph.org/ontology#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+lgo:website a owl:DatatypeProperty ;
+    rdfs:label "website"@en ;
+    rdfs:comment "The body's own website, as listed by its umbrella organisation or official directory."@en ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( lgo:Chamber lgo:Authority lgo:Register ) ] ;
+    rdfs:range xsd:anyURI .

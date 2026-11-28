@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  § 63 Gewerbeordnung 1994 (Namensführung und Bezeichnung der Betriebsstätten), the
+  paragraphs the graph quotes, written in schemas/law.xsd from the RIS
+  GeltendeFassung page. The words are the statute's; only the structure is ours.
+  `legalgraph sources verify` checks each paragraph against the fragment's text.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="AT-GEWO-1994" lga:jurisdiction="AT" lga:act-type="Statute"
+     lga:url="https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=10007517">
+  <meta>
+    <title>Gewerbeordnung 1994 (§ 63)</title>
+    <date>1994-12-15</date>
+  </meta>
+
+  <section num="§ 63" title="Namensführung und Bezeichnung der Betriebsstätten" source="gewo-63.fragment.html">
+    <paragraph num="(1)" lga:provision="AT-GEWO-1994-s63-1" lga:citation="§ 63 Abs. 1 GewO" lga:url="https://www.ris.bka.gv.at/eli/bgbl/1994/194/P63" lga:regulates="ProviderIdentification" lga:requires="ProviderName GeographicAddress" lga:refers-to="AT-ECG-s5-1 AT-ECG-s6-1">Gewerbetreibende, die natürliche Personen und keine im Firmenbuch eingetragene Unternehmer sind, haben sich bei der äußeren Bezeichnung der Betriebsstätten und bei der Abgabe der Unterschrift ihres Namens zu bedienen. Auf Geschäftsbriefen und Bestellscheinen, die auf Papier oder in sonstiger Weise an einen bestimmten Empfänger gerichtet sind, sowie auf einer Website haben sie ihren Namen und den Standort der Gewerbeberechtigung anzugeben. Im übrigen Geschäftsverkehr, insbesondere in Ankündigungen, dürfen Abkürzungen des Namens oder andere Bezeichnungen verwendet werden, wenn die verwendeten Ausdrücke zur Kennzeichnung des Unternehmens geeignet sind und Unterscheidungskraft besitzen. Die Ausdrücke dürfen keine Angaben enthalten, die geeignet sind, über geschäftliche Verhältnisse, die für die angesprochenen Verkehrskreise wesentlich sind, irrezuführen. Die sich aus den §§ 5 und 6 ECG, BGBl. I Nr. 152/2001 ergebenden Verpflichtungen werden durch diese Bestimmungen nicht berührt. Nicht zur Kennzeichnung des Unternehmens geeignet ist die bloße Angabe einer Telefonnummer, eines Postfaches oder die Angabe von E-Mail-Adressen, die keine kennzeichnungskräftigen Ausdrücke enthalten.</paragraph>
+    <paragraph num="(2)" lga:provision="AT-GEWO-1994-s63-2" lga:citation="§ 63 Abs. 2 GewO" lga:url="https://www.ris.bka.gv.at/eli/bgbl/1994/194/P63" lga:regulates="ProviderIdentification" lga:refers-to="AT-GEWO-1994-s63-1">Gewerbetreibende, die juristische Personen und nicht in das Firmenbuch eingetragen sind, haben sich zur äußeren Bezeichnung der Betriebsstätten und bei Abgabe der Unterschrift im Geschäftsverkehr ihres gesetzlichen oder in den Statuten festgelegten Namens zu bedienen. Im Übrigen gilt Abs. 1 sinngemäß.</paragraph>
+    <paragraph num="(3)" lga:provision="AT-GEWO-1994-s63-3" lga:citation="§ 63 Abs. 3 GewO" lga:url="https://www.ris.bka.gv.at/eli/bgbl/1994/194/P63" lga:regulates="ProviderIdentification" lga:refers-to="AT-UGB-s14-1 AT-GEWO-1994-s63-1">Für Gewerbetreibende, die in das Firmenbuch eingetragene Unternehmer sind, gelten §§ 14 und 17 bis 37 sowie 907 Abs. 3 des Unternehmensgesetzbuches – UGB, BGBl. I Nr. 120/2005 . Absatz 1 vorletzter und letzter Satz ist auch auf diese Gewerbetreibenden anzuwenden.</paragraph>
+  </section>
+</law>

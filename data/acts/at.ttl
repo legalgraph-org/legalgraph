@@ -43,6 +43,16 @@ lg:AT-UGB a lgo:LegalAct ;
     lgo:reviewStatus lgv:SourceChecked ;
     rdfs:comment "§ 14 is the Austrian imprint duty for companies in the Firmenbuch: Firma, Rechtsform, Sitz, Firmenbuchnummer, winding-up and Firmenbuchgericht on business letters, order forms and websites, and capital details where capital is stated (§ 14(2)). Routine notices and reports in an existing business relationship that customarily go on pre-printed forms are exempt (§ 14(4)); order forms never are. Non-compliance is sanctioned by the Firmenbuchgericht with a coercive fine (§ 14(5))."@en .
 
+lg:AT-GEWO-1994 a lgo:LegalAct ;
+    eli:title "Gewerbeordnung 1994"@de , "Trade Regulation Act 1994"@en ;
+    lgo:shortName "GewO 1994" ;
+    lgo:actType lgv:Statute ;
+    lgo:jurisdiction lg:AT ;
+    eli:date_document "1994-12-15"^^xsd:date ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1994/194"^^xsd:anyURI ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "§ 63 is the trade-name and business-designation rule. Traders who are natural persons and not entered in the Firmenbuch must give their name and the seat of their trade licence on a website (§ 63(1)); § 63(2) applies the same rule sinngemäß to legal persons outside the Firmenbuch, and § 63(3) channels Firmenbuch-registered traders to the UGB disclosure instead."@en .
+
 lg:AT-TKG-2021 a lgo:LegalAct ;
     eli:title "Telekommunikationsgesetz 2021"@de , "Telecommunications Act 2021"@en ;
     lgo:shortName "TKG 2021" ;

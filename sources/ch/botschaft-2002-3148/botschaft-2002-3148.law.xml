@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Bundesrat, Botschaft zur Revision des Obligationenrechts (GmbH-Recht sowie Anpassungen im
+  Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht) vom 19. Dezember 2001,
+  BBl 2002 3148 — the Federal Council's dispatch to Parliament. Legislative material, not law:
+  the passages the graph quotes are the official explanation of the new Art. 954a OR
+  (Firmengebrauchspflicht), on BBl page 3242, written in schemas/law.xsd from the Botschaft's
+  PDF. The words are the Botschaft's; only the structure is ours. `legalgraph sources verify`
+  checks each paragraph word for word against the PDF's text layer.
+
+  The key sentence is in the second paragraph: the form of the correspondence is irrelevant
+  for the duty, and the registered name must in particular also be used in a legally
+  compliant manner on the Internet — the legislator's own statement that Art. 954a reaches
+  websites. The Botschaft explains the Entwurf; the provision enacted is Art. 954a OR
+  (in force 1 January 2008), so the provisions here lga:interprets the enacted articles.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="CH-Botschaft-2002-3148" lga:jurisdiction="CH" lga:act-type="Guidelines"
+     lga:url="https://www.fedlex.admin.ch/eli/fga/2002/443/de">
+  <meta>
+    <title>Bundesrat, Botschaft zur Revision des Obligationenrechts (GmbH-Recht), BBl 2002 3148</title>
+    <short>Botschaft OR-Revision 2002</short>
+    <date>2001-12-19</date>
+  </meta>
+
+  <section num="Art. 954a (neu)" title="Firmengebrauchspflicht" source="botschaft-2002-3148.pdf">
+    <paragraph lga:provision="CH-Botschaft-2002-3148-art954a-1"
+      lga:citation="Botschaft BBl 2002 3148, zu Art. 954a (neu) Firmengebrauchspflicht"
+      lga:interprets="CH-OR-art954a-1"
+      lga:url="https://www.fedlex.admin.ch/eli/fga/2002/443/de">Artikel 326ter des Strafgesetzbuches sanktioniert die Verwendung von Firmen, die nicht mit dem im Handelsregister eingetragenen Wortlaut übereinstimmen und die irreführen können. Die zivilrechtliche Firmengebrauchspflicht ist jedoch im geltenden Obligationenrecht nicht ausdrücklich festgehalten, da sie wohl als selbstverständlich erachtet wurde. Im nur unvollständig kodifizierten, alten Rechtsbereich des Firmenrechts ist der Firmengebrauchspflicht bisher gewohnheitsrechtlicher Charakter beizumessen. Mit Blick auf die Strafnorm wurde sie vor wenigen Jahren in der Handelsregisterverordnung erwähnt (s. Art. 47 HRegV). Es erscheint aber angezeigt, die Firmengebrauchspflicht im Gesetz inhaltlich klar zu umschreiben.</paragraph>
+    <paragraph lga:provision="CH-Botschaft-2002-3148-art954a-2"
+      lga:citation="Botschaft BBl 2002 3148, zu Art. 954a (neu) Firmengebrauchspflicht"
+      lga:interprets="CH-OR-art954a-1"
+      lga:url="https://www.fedlex.admin.ch/eli/fga/2002/443/de">Nach Absatz 1 der vorliegenden Bestimmung muss die im Handelsregister eingetragene Firma in der Geschäftskorrespondenz, auf Bestellscheinen und Rechnungen sowie in öffentlichen Bekanntmachungen vollständig und unverändert angegeben werden. Der Form der Korrespondenz kann für die Massgeblichkeit der Firmengebrauchspflicht keine Relevanz zukommen; die eingetragene Firma muss insbesondere auch im Internet in rechtskonformer Weise verwendet werden.</paragraph>
+    <paragraph lga:provision="CH-Botschaft-2002-3148-art954a-3"
+      lga:citation="Botschaft BBl 2002 3148, zu Art. 954a (neu) Firmengebrauchspflicht"
+      lga:interprets="CH-OR-art954a-1 CH-OR-art954a-2"
+      lga:url="https://www.fedlex.admin.ch/eli/fga/2002/443/de">Aus der Firmengebrauchspflicht ergeben sich für die Praxis im Rahmen einer seriösen Geschäftstätigkeit kaum Einschränkungen: Der Entwurf stellt in Absatz 2 klar, dass Kurzbezeichnungen, Logos, Geschäftsbezeichnungen, Enseignes und ähnliche Angaben selbstverständlich auch zukünftig verwendet werden dürfen. Einzige Voraussetzung ist, dass in den von Absatz 1 umschriebenen Texten zugleich die im Handelsregister eingetragene Firma angegeben wird.</paragraph>
+  </section>
+</law>

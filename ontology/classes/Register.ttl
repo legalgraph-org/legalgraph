@@ -1,0 +1,13 @@
+@prefix lgo:     <https://legalgraph.org/ontology#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+
+lgo:Register a owl:Class ;
+    rdfs:label "Register"@en ;
+    rdfs:comment "A public register where licence holders or chamber members can be looked up: the Rechtsanwaltsregister, the WPK Berufsregister, the Vermittlerregister under § 11a GewO. The Impressum or a customer can point to it."@en .
+
+lgo:keptBy a owl:ObjectProperty ;
+    rdfs:label "kept by"@en ;
+    rdfs:comment "The body that keeps and publishes the register: an authority (the DIHK as gemeinsame Registerstelle for the Vermittlerregister) or a chamber (BRAK for the Rechtsanwaltsregister, WPK for its Berufsregister)."@en ;
+    rdfs:domain lgo:Register ;
+    rdfs:range [ a owl:Class ; owl:unionOf ( lgo:Authority lgo:Chamber ) ] .

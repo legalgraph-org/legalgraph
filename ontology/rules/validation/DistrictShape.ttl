@@ -1,0 +1,29 @@
+@prefix lgo:  <https://legalgraph.org/ontology#> .
+@prefix lgs:  <https://legalgraph.org/shapes#> .
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+lgs:DistrictShape a sh:NodeShape ;
+    sh:targetClass lgo:District ;
+    sh:property [
+        sh:path rdfs:label ;
+        sh:qualifiedValueShape [ sh:languageIn ( "en" ) ] ;
+        sh:qualifiedMinCount 1 ;
+        sh:message "A district needs an English rdfs:label." ;
+    ] , [
+        sh:path lgo:liesIn ;
+        sh:minCount 1 ;
+        sh:class lgo:Subdivision ;
+        sh:message "A district says which subdivision it lies in (lgo:liesIn)." ;
+    ] ;
+    sh:sparql [
+        sh:message "A directory node marked SourceChecked needs the date its official source was checked (lgo:retrievedOn)." ;
+        sh:select """
+            PREFIX lgo: <https://legalgraph.org/ontology#>
+            PREFIX lgv: <https://legalgraph.org/vocab/>
+            SELECT $this WHERE {
+                $this lgo:reviewStatus lgv:SourceChecked .
+                FILTER NOT EXISTS { $this lgo:retrievedOn ?d }
+            }
+        """ ;
+    ] .

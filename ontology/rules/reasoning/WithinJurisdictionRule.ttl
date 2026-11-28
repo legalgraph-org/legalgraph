@@ -13,6 +13,6 @@ lgs:WithinJurisdictionRule a sh:NodeShape ;
         sh:construct """
             PREFIX lgo: <https://legalgraph.org/ontology#>
             CONSTRUCT { $this lgo:within ?outer . }
-            WHERE { $this (lgo:memberOf|lgo:subdivisionOf)* ?outer . }
+            WHERE { $this (lgo:memberOf|lgo:subdivisionOf|lgo:liesIn)* ?outer . }
         """ ;
     ] .

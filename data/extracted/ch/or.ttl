@@ -569,6 +569,412 @@ lg:CH-OR-art40f-4-q1-en
     lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_40_f"^^xsd:anyURI ;
     lgo:text "4 The customer does not owe the supplier any further compensation."@en .
 
+lg:CH-OR-art931-1
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-OR ;
+    lgo:citation "Art. 931 Abs. 1 OR" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[1]/level[5]/level[3]/level[1]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_931"^^xsd:anyURI .
+
+lg:CH-OR-art931-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-OR-art931-1 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[1]/level[5]/level[3]/level[1]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_931"^^xsd:anyURI ;
+    lgo:text "1 Eine natürliche Person, die ein Gewerbe betreibt, das im letzten Geschäftsjahr einen Umsatzerlös von mindestens 100 000 Franken erzielt hat, muss ihr Einzelunternehmen am Ort der Niederlassung ins Handelsregister eintragen lassen. Von dieser Pflicht ausgenommen sind die Angehörigen der freien Berufe sowie die Landwirte, falls sie kein nach kaufmännischer Art geführtes Gewerbe betreiben."@de .
+
+lg:CH-OR-art931-1-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-OR-art931-1-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-OR-art931-1 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[1]/level[5]/level[3]/level[1]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_931"^^xsd:anyURI ;
+    lgo:text "1 A natural person who operates a business that in the most recent financial year achieved revenues of at least 100 000 francs must have their sole proprietorships entered in the commercial register at the place of foundation. Exempted from this obligation are members of the liberal professions and farmers who do not operate a commercial business."@en .
+
+lg:CH-OR-art931-2
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-OR ;
+    lgo:citation "Art. 931 Abs. 2 OR" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[1]/level[5]/level[3]/level[1]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_931"^^xsd:anyURI .
+
+lg:CH-OR-art931-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-OR-art931-2 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[1]/level[5]/level[3]/level[1]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_931"^^xsd:anyURI ;
+    lgo:text "2 Zweigniederlassungen sind ins Handelsregister des Ortes einzutragen, an dem sie sich befinden."@de .
+
+lg:CH-OR-art931-2-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-OR-art931-2-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-OR-art931-2 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[1]/level[5]/level[3]/level[1]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_931"^^xsd:anyURI ;
+    lgo:text "2 Branch offices must be entered in the commercial register of the place where they are located."@en .
+
+lg:CH-OR-art931-3
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-OR ;
+    lgo:citation "Art. 931 Abs. 3 OR" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[1]/level[5]/level[3]/level[1]/article[1]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_931"^^xsd:anyURI .
+
+lg:CH-OR-art931-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-OR-art931-3 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[1]/level[5]/level[3]/level[1]/article[1]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_931"^^xsd:anyURI ;
+    lgo:text "3 Einzelunternehmen und Zweigniederlassungen, die nicht zur Eintragung verpflichtet sind, haben das Recht, sich eintragen zu lassen."@de .
+
+lg:CH-OR-art931-3-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-OR-art931-3-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-OR-art931-3 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[1]/level[5]/level[3]/level[1]/article[1]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_931"^^xsd:anyURI ;
+    lgo:text "3 Sole proprietorships and branch offices that are not required to register are nonetheless entitled to be registered."@en .
+
+lg:CH-OR-art944-1
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-OR ;
+    lgo:citation "Art. 944 Abs. 1 OR" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[1]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_944"^^xsd:anyURI .
+
+lg:CH-OR-art944-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-OR-art944-1 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[1]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_944"^^xsd:anyURI ;
+    lgo:text "1 Jede Firma darf, neben dem vom Gesetze vorgeschriebenen wesentlichen Inhalt, Angaben enthalten, die zur näheren Umschreibung der darin erwähnten Personen dienen oder auf die Natur des Unternehmens hinweisen oder eine Phantasiebezeichnung darstellen, vorausgesetzt, dass der Inhalt der Firma der Wahrheit entspricht, keine Täuschungen verursachen kann und keinem öffentlichen Interesse zuwiderläuft."@de .
+
+lg:CH-OR-art944-1-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-OR-art944-1-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-OR-art944-1 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[1]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_944"^^xsd:anyURI ;
+    lgo:text "1 In addition to the essential content required by law, each business name may contain information which serves to describe the persons mentioned in greater detail, an allusion to the nature of the company or an invented name provided that the content of the business name is truthful, cannot be misleading and does not run counter to any public interest."@en .
+
+lg:CH-OR-art944-2
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-OR ;
+    lgo:citation "Art. 944 Abs. 2 OR" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[1]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_944"^^xsd:anyURI .
+
+lg:CH-OR-art944-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-OR-art944-2 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[1]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_944"^^xsd:anyURI ;
+    lgo:text "2 Der Bundesrat kann Vorschriften darüber erlassen, in welchem Umfange nationale und territoriale Bezeichnungen bei der Bildung von Firmen verwendet werden dürfen."@de .
+
+lg:CH-OR-art944-2-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-OR-art944-2-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-OR-art944-2 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[1]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_944"^^xsd:anyURI ;
+    lgo:text "2 The Federal Council may enact provisions regulating the permissible scope for use of national and territorial designations in business names."@en .
+
+lg:CH-OR-art945-1
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-OR ;
+    lgo:citation "Art. 945 Abs. 1 OR" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:ProviderName ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[2]/level[1]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_945"^^xsd:anyURI .
+
+lg:CH-OR-art945-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-OR-art945-1 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[2]/level[1]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_945"^^xsd:anyURI ;
+    lgo:text "1 Wer als alleiniger Inhaber ein Geschäft betreibt, muss den wesentlichen Inhalt seiner Firma aus dem Familiennamen mit oder ohne Vornamen bilden."@de .
+
+lg:CH-OR-art945-1-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-OR-art945-1-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-OR-art945-1 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[2]/level[1]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_945"^^xsd:anyURI ;
+    lgo:text "1 A person operating a business as sole proprietor must use his family name, with or without first name, as the essential content of his business name."@en .
+
+lg:CH-OR-art945-2
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-OR ;
+    lgo:citation "Art. 945 Abs. 2 OR" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:ProviderName ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[2]/level[1]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_945"^^xsd:anyURI .
+
+lg:CH-OR-art945-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-OR-art945-2 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[2]/level[1]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_945"^^xsd:anyURI ;
+    lgo:text "2 Enthält die Firma weitere Familiennamen, so muss aus ihr hervorgehen, welches der Familienname des Inhabers ist."@de .
+
+lg:CH-OR-art945-2-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-OR-art945-2-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-OR-art945-2 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[2]/level[1]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_945"^^xsd:anyURI ;
+    lgo:text "2 If the business name contains other family names, it must indicate which one is the proprietor’s family name."@en .
+
+lg:CH-OR-art945-3
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-OR ;
+    lgo:citation "Art. 945 Abs. 3 OR" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[2]/level[1]/article[1]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_945"^^xsd:anyURI .
+
+lg:CH-OR-art945-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-OR-art945-3 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[2]/level[1]/article[1]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_945"^^xsd:anyURI ;
+    lgo:text "3 Der Firma darf kein Zusatz beigefügt werden, der ein Gesellschaftsverhältnis andeutet."@de .
+
+lg:CH-OR-art945-3-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-OR-art945-3-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-OR-art945-3 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[2]/level[1]/article[1]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_945"^^xsd:anyURI ;
+    lgo:text "3 The business name must not have any kind of suffix or ending which suggests constitution as a company or partnership."@en .
+
+lg:CH-OR-art946-1
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-OR ;
+    lgo:citation "Art. 946 Abs. 1 OR" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[2]/level[2]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_946"^^xsd:anyURI .
+
+lg:CH-OR-art946-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-OR-art946-1 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[2]/level[2]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_946"^^xsd:anyURI ;
+    lgo:text "1 Eine im Handelsregister eingetragene Einzelfirma darf von keinem andern Geschäftsinhaber an demselben Orte verwendet werden, selbst dann nicht, wenn er den gleichen Vor- und Familiennamen hat, mit dem die ältere Firma gebildet worden ist."@de .
+
+lg:CH-OR-art946-1-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-OR-art946-1-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-OR-art946-1 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[2]/level[2]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_946"^^xsd:anyURI ;
+    lgo:text "1 The name of a sole proprietorship entered in the commercial register may not be used by another business proprietor in the same location even if he has the same first name and family name from which the older business name is formed."@en .
+
+lg:CH-OR-art946-2
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-OR ;
+    lgo:citation "Art. 946 Abs. 2 OR" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[2]/level[2]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_946"^^xsd:anyURI .
+
+lg:CH-OR-art946-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-OR-art946-2 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[2]/level[2]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_946"^^xsd:anyURI ;
+    lgo:text "2 Der neue Geschäftsinhaber hat in einem solchen Falle seinem Namen in der Firma einen Zusatz beizufügen, durch den diese deutlich von der älteren Firma unterschieden wird."@de .
+
+lg:CH-OR-art946-2-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-OR-art946-2-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-OR-art946-2 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[2]/level[2]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_946"^^xsd:anyURI ;
+    lgo:text "2 In such a case, the owner of the newer business must add a suffix or ending to his own name to produce a business name which is clearly distinct from the older business name."@en .
+
+lg:CH-OR-art946-3
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-OR ;
+    lgo:citation "Art. 946 Abs. 3 OR" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[2]/level[2]/article[1]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_946"^^xsd:anyURI .
+
+lg:CH-OR-art946-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-OR-art946-3 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[2]/level[2]/article[1]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_946"^^xsd:anyURI ;
+    lgo:text "3 Gegenüber einer an einem andern Orte eingetragenen Einzelfirma bleiben die Ansprüche aus unlauterem Wettbewerb vorbehalten."@de .
+
+lg:CH-OR-art946-3-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-OR-art946-3-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-OR-art946-3 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[2]/level[2]/article[1]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_946"^^xsd:anyURI ;
+    lgo:text "3 Claims in respect of unfair competition against sole proprietorships registered in other locations are reserved."@en .
+
+lg:CH-OR-art950-1
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-OR ;
+    lgo:citation "Art. 950 Abs. 1 OR" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:LegalForm , lgv:ProviderName ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[3]/level[1]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_950"^^xsd:anyURI .
+
+lg:CH-OR-art950-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-OR-art950-1 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[3]/level[1]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_950"^^xsd:anyURI ;
+    lgo:text "1 Handelsgesellschaften und Genossenschaften können unter Wahrung der allgemeinen Grundsätze der Firmenbildung ihre Firma frei wählen. In der Firma muss die Rechtsform angegeben werden."@de .
+
+lg:CH-OR-art950-1-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-OR-art950-1-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-OR-art950-1 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[3]/level[1]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_950"^^xsd:anyURI ;
+    lgo:text "1 Commercial enterprises and cooperatives are free to choose their business name subject to the general principles on the composition of business names. The business name must indicate the legal form."@en .
+
+lg:CH-OR-art950-2
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-OR ;
+    lgo:citation "Art. 950 Abs. 2 OR" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[3]/level[1]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_950"^^xsd:anyURI .
+
+lg:CH-OR-art950-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-OR-art950-2 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[3]/level[1]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_950"^^xsd:anyURI ;
+    lgo:text "2 Der Bundesrat legt fest, welche Abkürzungen der Rechtsformen zulässig sind."@de .
+
+lg:CH-OR-art950-2-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-OR-art950-2-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-OR-art950-2 ;
+    lgo:retrievedOn "2026-11-14"^^xsd:date ;
+    lgo:sourceDocument lg:CH-OR-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/part[4]/title[2]/level[1]/level[3]/level[1]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_950"^^xsd:anyURI ;
+    lgo:text "2 The Federal Council shall specify which abbreviations of legal forms are permitted."@en .
+
 lg:CH-OR-art954a-1
     a lgo:Provision ;
     eli:is_part_of lg:CH-OR ;

@@ -1,0 +1,9 @@
+@prefix lgo:     <https://legalgraph.org/ontology#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+
+lgo:register a owl:ObjectProperty ;
+    rdfs:label "register"@en ;
+    rdfs:comment "The public register where members of the profession or holders of the authorisation can be looked up (Rechtsanwaltsregister, the WPK Berufsregister, the Vermittlerregister)."@en ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( lgo:Profession lgo:LicensedActivity ) ] ;
+    rdfs:range lgo:Register .

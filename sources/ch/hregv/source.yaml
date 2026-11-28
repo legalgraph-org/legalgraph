@@ -1,0 +1,28 @@
+# Swiss Commercial Register Ordinance (Handelsregisterverordnung, HRegV; SR 221.411),
+# consolidated version of 1 October 2026: official XML (Akoma Ntoso) from Fedlex, the
+# Federal Chancellery's publication platform. German, French and Italian are
+# authentic; German is kept. Fedlex publishes no English version of this ordinance, so
+# there is no parallel. The ordinance requires the UID (Unternehmens-
+# Identifikationsnummer) to be part of commercial register entries — Art. 116 Abs. 1
+# assigns it at the latest upon entry in the day's register and Abs. 2 makes it
+# permanent and unchangeable; the entry-content articles (e.g. Art. 38 for sole
+# traders) list "die Firma und die Unternehmens-Identifikationsnummer" — but it
+# contains no provision obliging a business to display its UID on a website or in
+# general correspondence. Only Art. 116 Abs. 1–2 are annotated.
+id: ch/hregv
+title: Commercial Register Ordinance (HRegV), consolidated version of 1 October 2026
+jurisdiction: CH
+language: de
+publisher: Swiss Federal Chancellery, Fedlex
+kind: official-xml
+licence: official-work
+licence_basis: "Art. 5 Abs. 1 URG (Switzerland): laws and ordinances are not protected by copyright"
+originals:
+  - file: fedlex-data-admin-ch-eli-cc-2007-686-20261001-de-xml.xml
+    page: https://www.fedlex.admin.ch/eli/cc/2007/686/de
+    url: https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/686/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2007-686-20261001-de-xml.xml
+    fetch: file
+    media_type: application/xml
+    retrieved_on: 2026-11-28
+    sha256: 230050488a432a9c98767b540df40df0221ebc0070f63bad86340dbc18e978ab
+annotated: fedlex-data-admin-ch-eli-cc-2007-686-20261001-de-xml.annotated.xml

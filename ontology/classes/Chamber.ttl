@@ -1,0 +1,19 @@
+@prefix lgo:     <https://legalgraph.org/ontology#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+
+lgo:Chamber a owl:Class ;
+    rdfs:label "Professional chamber"@en ;
+    rdfs:comment "A public-law body (Körperschaft des öffentlichen Rechts) that organises a regulated profession, or the federal Dachorganisation of such bodies: Rechtsanwaltskammer, Notarkammer, Landeskammer der Psychotherapeutinnen und Psychotherapeuten, Landestierärztekammer, Landesapothekerkammer, Steuerberaterkammer, Wirtschaftsprüferkammer, Patentanwaltskammer, Industrie- und Handelskammer."@en .
+
+lgo:codeOfConduct a owl:ObjectProperty ;
+    rdfs:label "code of conduct"@en ;
+    rdfs:comment "The chamber's own professional rules (Berufsordnung, Satzung) as a link-only reference: a chamber's code is a source of its own kind, labelled as one, not stored as law. Where a state's chamber has its own code, it is attached here, not to the profession."@en ;
+    rdfs:domain lgo:Chamber ;
+    rdfs:range lgo:ExternalReference .
+
+lgo:umbrellaBody a owl:DatatypeProperty ;
+    rdfs:label "umbrella body"@en ;
+    rdfs:comment "True for a federal Dachorganisation or Arbeitsgemeinschaft whose members are the regional chambers (BRAK, BStBK, BNotK, BTK, BÄK, BZÄK, BAK, BPtK). The Impressum names the member chamber, never the umbrella; single federal chambers (WPK, Patentanwaltskammer) are not umbrella bodies."@en ;
+    rdfs:domain lgo:Chamber ;
+    rdfs:range <http://www.w3.org/2001/XMLSchema#boolean> .

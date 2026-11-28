@@ -1,0 +1,18 @@
+# Official XML from gesetze-im-internet.de (Federal Ministry of Justice).
+id: de/bt_o
+title: "Bundes-Tierärzteordnung"
+jurisdiction: DE
+language: de
+publisher: Bundesministerium der Justiz, gesetze-im-internet.de
+kind: official-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: laws, ordinances and official decrees are official works without copyright"
+originals:
+  - file: BJNR004160965.xml
+    url: https://www.gesetze-im-internet.de/bt_o/xml.zip
+    fetch: zip-member
+    member: BJNR004160965.xml
+    media_type: application/xml
+    retrieved_on: 2026-11-28
+    sha256: 70ff9919fd9694c43855b28821d077cd0b81cbd4bbbea65101982c66fbac7084
+annotated: BJNR004160965.xml.annotated.xml

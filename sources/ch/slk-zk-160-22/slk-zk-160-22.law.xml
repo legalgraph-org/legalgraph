@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Schweizerische Lauterkeitskommission (SLK), Zweite Kammer, Beschluss vom 16. November 2022 –
+  Nr. 160/22 (Impressumspflicht – Fehlende Angaben einer Facebook Webshop-Anbieterin).
+  Industry self-regulation, not state law: the SLK is the self-regulatory body of the Swiss
+  communications industry and its "Entscheide" are recommendations, not binding judgments. The
+  published PDF (LK2161122.pdf) bundles the decisions of the sitting; only Nr. 160/22 is
+  transcribed, in schemas/law.xsd. The words are the SLK's; only the structure is ours.
+  `legalgraph sources verify` checks each paragraph word for word against the PDF's decoded
+  text layer.
+
+  Held (Erw. 4–5, Beschluss): a Facebook page the respondent created to make sales offers
+  goods, works or services in electronic commerce, so the provider-identification duty of
+  Art. 3 Abs. 1 lit. s UWG applies to the profile itself — clear and complete identity and
+  contact details including the e-mail address (the SLK also cites its own Grundsatz Nr. C.2
+  Abs. 2 Ziff. 1 on distance selling). The complaint was upheld and the respondent was
+  recommended to meet its information duties in future distance selling.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="CH-SLK-ZK-160-22" lga:jurisdiction="CH" lga:act-type="Guidelines"
+     lga:url="https://www.faire-werbung.ch/wp-content/uploads/2023/01/LK2161122.pdf">
+  <meta>
+    <title>Schweizerische Lauterkeitskommission, Zweite Kammer, 16.11.2022 – Nr. 160/22</title>
+    <short>SLK Zweite Kammer 160/22</short>
+    <date>2022-11-16</date>
+  </meta>
+
+  <section num="Nr. 160/22" title="Impressumspflicht – Fehlende Angaben einer Facebook Webshop-Anbieterin" source="slk-zk-160-22.pdf">
+    <paragraph>Die Zweite Kammer, in Erwägung:</paragraph>
+    <paragraph num="1">Der Beschwerdeführer beanstandet, dass die Beschwerdegegnerin auf ihrer gewerblichen Facebookseite kein Impressum angebe. Die Facebookseite sei nicht privater Natur, sondern ziele auf eine Gewinnerzielung ab, weshalb eine Impressumspflicht bestehe.</paragraph>
+    <paragraph num="2">Die Beschwerdegegnerin führt aus, dass sie die Facebookseite erstellt habe, um privat Verkäufe zu tätigen. Sie sei keine Firma. Dass es beim Verkauf über eine Facebookseite ein Impressum brauche, sei ihr nicht bewusst gewesen. Die Seite habe sie mittlerweile «geparkt» und sei nicht mehr aktiv.</paragraph>
+    <paragraph num="3">Soweit die Beschwerdegegnerin ausführt, die Facebookseite sei mittlerweile inaktiv, ist sie darauf hinzuweisen, dass eine Nichtanhandnahme gemäss Art. 9 Abs. 1 Ziff. 2 des Geschäftsreglements der Lauterkeitskommission nur dann in Betracht gezogen werden kann, wenn eindeutig ist, dass eine beanstandete Massnahme der kommerziellen Kommunikation nicht wieder aufgenommen wird. Da die Beschwerdegegnerin nicht glaubhaft aufgezeigt hat, dass die Facebookseite nicht mehr reaktiviert werde, ist die Beschwerde anhand zu nehmen.</paragraph>
+    <paragraph num="4" lga:provision="CH-SLK-ZK-160-22-erw4"
+      lga:citation="SLK Zweite Kammer 16.11.2022, Nr. 160/22, Erw. 4"
+      lga:interprets="CH-UWG-art3-1-s"
+      lga:regulates="ProviderIdentification"
+      lga:url="https://www.faire-werbung.ch/wp-content/uploads/2023/01/LK2161122.pdf">Gemäss Art. 3 Abs. 1 lit. s des Gesetzes gegen unlauteren Wettbewerb, UWG, handelt unlauter, wer Waren, Werke oder Leistungen im elektronischen Geschäftsverkehr anbietet und es dabei unterlässt, klare und vollständige Angaben über seine Identität und seine Kontaktadresse einschliesslich derjenigen der elektronischen Post zu machen. Zudem ist Fernabsatz gemäss Grundsatz Nr. C.2 Abs. 2 Ziff. 1 der Lauterkeitskommission unlauter, sofern nicht die Identität und die Kontaktdaten der Anbieterin (Name, Firma, Post- und E-Mailadresse) angegeben werden.</paragraph>
+    <paragraph num="5" lga:provision="CH-SLK-ZK-160-22-erw5"
+      lga:citation="SLK Zweite Kammer 16.11.2022, Nr. 160/22, Erw. 5"
+      lga:applies="CH-UWG-art3-1-s"
+      lga:regulates="ProviderIdentification"
+      lga:url="https://www.faire-werbung.ch/wp-content/uploads/2023/01/LK2161122.pdf">Die Beschwerdegegnerin hat nach eigenen Ausführungen die Facebookseite erstellt, um Verkäufe zu tätigen. Dabei hat sie es unterlassen, die Angaben gemäss Art. 3 Abs. 1 lit. s UWG und Grundsatz Nr. C.2 Abs. 2 Ziff. 1 der Lauterkeitskommission zu machen. Vor diesem Hintergrund ist die Beschwerde gutzuheissen.</paragraph>
+    <paragraph>beschliesst:</paragraph>
+    <paragraph lga:provision="CH-SLK-ZK-160-22-beschluss"
+      lga:citation="SLK Zweite Kammer 16.11.2022, Nr. 160/22, Beschluss"
+      lga:applies="CH-UWG-art3-1-s"
+      lga:regulates="ProviderIdentification"
+      lga:url="https://www.faire-werbung.ch/wp-content/uploads/2023/01/LK2161122.pdf">Die Beschwerde wird gutgeheissen. Der Beschwerdegegnerin wird empfohlen, inskünftig im Fernabsatz ihren Informationspflichten nachzukommen.</paragraph>
+  </section>
+</law>

@@ -1,0 +1,864 @@
+# English translations. Managed by `legalgraph translations apply`.
+# After a hand edit or an ID rename, run `legalgraph translations normalise`.
+# To review one: correct lgo:text if needed, add lgo:reviewedBy and set lgo:reviewStatus lgv:Reviewed.
+
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix eli: <http://data.europa.eu/eli/ontology#> .
+@prefix lg: <https://legalgraph.org/id/> .
+@prefix lgo: <https://legalgraph.org/ontology#> .
+@prefix lgv: <https://legalgraph.org/vocab/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+lg:CH-BGer-2020-1201-e-11-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "3b3d45d8da36f0b509fa81192f9e61198277e99876562ca2c538cf05484907a9" ;
+    lgo:text "11. The appeal must be dismissed in so far as it can be entered into. No court costs are imposed on the appellant for the proceedings before the Federal Supreme Court (Art. 66(4) BGG), but she must pay compensation to the respondent in accordance with the outcome of the proceedings (Art. 68(2) BGG)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-e-11-q1 .
+
+lg:CH-BGer-2020-1201-e-4-1-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "bc7250ffab13708fc5978c85537a56da20267f13de28f922561145607c6df655" ;
+    lgo:text "4.1. The lower court pointed out that under Art. 10(3) UWG the Confederation may bring an action under Art. 9(1) and (2) UWG if it considers this necessary to protect the public interest, namely if (a) Switzerland's reputation abroad is threatened or impaired and the persons affected in their economic interests are domiciled abroad; or (b) the interests of several persons or of a group of members of a branch of industry or other collective interests are threatened or impaired. It held that, in assessing whether a need for protection exists, case law and doctrine grant the Confederation a wide margin of discretion. It remained for the court to examine whether the bringing of the action constituted an abuse of discretion. The burden of proving the proper exercise of discretion (such as proof that collective interests are impaired or threatened) lay with the Confederation."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-e-4-1-1-q1 .
+
+lg:CH-BGer-2020-1201-e-4-1-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "85511a563e38ffbf26e4708be8275bae5f685b28dfc1251ac56bee0cc24d1261" ;
+    lgo:text "No high requirements should be attached to the existence of standing. In particular, the Confederation may regularly consider an action necessary where the unfair conduct occurs with a certain frequency or affects a large number of persons. Since in both cases what matters is whether the conduct has affected or could affect a large number of persons, the nature and number of complaints by affected persons have an indicatory effect; that is, proof can typically be provided by submitting as evidence \"a certain number\" of complaints from affected persons. Neither the Act nor court practice provides for a minimum number. According to the dispatch on the 2009 UWG revision, bringing an action would only be realistic from around twenty complaints, if only for resource reasons (dispatch of 2 September 2009 on the amendment of the Federal Act against Unfair Competition [UWG], BBl 2009 6181). However, a public interest may also exist and justify bringing an action where the number is small. How numerous the complaints must be depends not least on the gravity of the violation; in serious cases, a single complaint or a small number of violations may possibly suffice. Reports from authorities, organisations etc. may also be considered as indications of a public interest."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-e-4-1-2-q1 .
+
+lg:CH-BGer-2020-1201-e-4-1-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0108e14e251570519bd71a1614e62e0d4551d1861253569e00ab295cc7aae612" ;
+    lgo:text "A case under Art. 10(3)(a) UWG exists, among other things, where the good reputation of Switzerland as a business location is impaired or threatened by unfair conduct. The introduction of this right of action had been prompted by complaints from foreign companies that certain actors had for years abused Switzerland's good reputation for the worldwide dissemination of their dubious offers of telex and telefax directories, private patent and trademark registers, etc. Some of these firms had in fact been domiciled in Switzerland; others had operated from Switzerland using postal box addresses. Foreign companies had not understood why the Swiss authorities did not act ex officio. However, since there was usually no fraud for want of fraudulent intent, this had not been possible. At the same time, for foreign injured parties it had regularly not been worthwhile to bring a civil action given the effort involved. In such cases there had been a lack of effective legal protection. Under the ratio legis of the provision, a connecting factor in Switzerland (domicile/postal box/correspondence address/acting from Switzerland) that can be perceived by those affected suffices for the link to Switzerland, since on mere suspicion of unfair conduct Switzerland's reputation is already at risk. An additional explicit reference to Switzerland through corresponding advertising or a specific disparagement or threat to Switzerland is not required."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-e-4-1-3-q1 .
+
+lg:CH-BGer-2020-1201-e-4-1-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5cfb47bbbc1dd5091a2128697ce7d3f63e1e43dc70f577e0b0115a6e8f3071f9" ;
+    lgo:text "In the present case, the respondent's seat in Switzerland remained undisputed; it was apparent from the details in the imprint on the majority of the websites and also appeared in media reports. There is thus in principle a connection to Switzerland. Irrelevant to standing is whether the criticism of the respondent's conduct is justified. In addition to the threat to or impairment of Switzerland's reputation abroad, for the application of lit. (a) the persons affected in their economic interests must be domiciled abroad, which means domicile/seat/residence/habitual abode. Their complaints, submitted to demonstrate a large number of affected persons, need not come from several countries, and no particular number of complaints per country is prescribed."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-e-4-1-4-q1 .
+
+lg:CH-BGer-2020-1201-e-4-1-5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "cca45e344d194bb1bd28393beb0ec797d932ad40734f93b11eb62f66050e9a03" ;
+    lgo:text "Without a foreign connection, the Confederation may furthermore bring an action where collective interests within the country are threatened (lit. (b)). According to the dispatch, this means that a business practice infringes or is liable to infringe the economic interests of a large number of persons or of a greater number of victims. What matters is that the unfair practice, in its weight and significance, reaches far beyond the individual case and appears to call for a fundamental clarification (with reference to the dispatch, loc. cit., BBl 2009 6180 ff.). Here too, what is decisive is not only the number of affected persons but also the gravity of the violation or of its effects and the likelihood of a continuation or repetition of the unfair conduct."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-e-4-1-5-q1 .
+
+lg:CH-BGer-2020-1201-e-4-1-6-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c4afc68d12c9063d8cb98465d0cae0f854eee8328abc7cc3ca4aa98a69c897f9" ;
+    lgo:text "Where claims are joined in an objective joinder - since the claims could also have been asserted separately - proof of the proper exercise of discretion must be provided for each claim individually. Accordingly, in the present case too - in so far as necessary - it must be examined separately for each individual claim whether the nature and gravity of the allegations, the number of complaints and the other reports justified the Confederation, within the framework of its discretion, in bringing an action to protect a public interest. It should be noted in this regard that the respondent's worldwide internet offering alone does not suffice for the existence of standing."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-e-4-1-6-q1 .
+
+lg:CH-BGer-2020-1201-e-4-2-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "cc51b6860a725e9ae8a6243b5dd84db83aa2d8077dc21f777e3d14ef23d9ba37" ;
+    lgo:text "4.2. The appellant submits that the respondent is the owner of the nearly 70 domain names concerned, on which it has made its ticket resale platform available worldwide; furthermore, it offers its platform on the website \"www.A.________.com\" to an international audience. Since the respondent is domiciled in Switzerland, a sufficient connection to Switzerland is thus given and Switzerland's reputation abroad is at least threatened, so that her legitimacy to bring the action under Art. 10(3)(a) UWG exists. The respondent rightly objects, however, that the introduction of the Confederation's right of action was intended to prevent unfair practices committed from Switzerland that endanger Switzerland's reputation, and not to introduce the extraterritorial applicability of the UWG in a general manner. The task of the Confederation consists in protecting Switzerland's reputation abroad and not in the unconditional worldwide enforcement of Swiss unfair competition law in relation to online offerings operated through companies established in Switzerland. In this respect, the lower court - contrary to the view taken in the appeal - cannot be accused of violating federal law when it held that the respondent's worldwide internet offering alone did not suffice for the appellant's standing."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-e-4-2-1-q1 .
+
+lg:CH-BGer-2020-1201-e-4-2-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4e9033b0610eb294cabde5885a4c63c97d54994df5c1fef87940a30f394fa0e8" ;
+    lgo:text "The lower court denied the appellant's standing in relation to claim no. 2 (absence of an email address in the imprint), claim no. 6 (use of the wording \"keine Warteschlangen\") and claim no. 7 (missing contact details of commercial providers), but left the question open in other respects. The appellant does not fundamentally dispute that the requirements of standing must be met for all claims. In connection with the Confederation's entitlement to bring an action under Art. 10(3)(b) UWG, she accuses the lower court of an incorrect interpretation of that provision, in that the contested decision wrongly presupposed that the unfair practice \"reaches far beyond the individual case\" in its weight and significance. She points out, correctly in principle, that the dispatch quoted in the contested decision merely mentions that the unfair practice \"reaches beyond the individual case\" in its weight and significance (dispatch, loc. cit., BBl 2009 6181). However, she is unable to show in what respect the contested decision violates federal law in its result. In so far as she addresses the claims in question at all, she merely submits her own view of the matter to the Federal Supreme Court in appellate fashion. She is thus unable to show that the specific reasoning of the contested decision on standing is contrary to federal law."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-e-4-2-2-q1 .
+
+lg:CH-BGer-2020-1201-e-4-2-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "6d107fdad7b808c47d0a99f6ab232b11f08152d63b417b9167b137ff9f221cce" ;
+    lgo:text "The newly submitted evidence in the form of tables and a statistic, with which the appellant now evaluates the numerous complaints submitted with the action and the reply and assigns them to the various claims, is new and therefore inadmissible (Art. 99(1) BGG). The content of the complaints and letters received from foreign authorities and organisations, like the political initiative now advanced before the Federal Supreme Court in the form of a parliamentary interpellation in Switzerland, would have had to be set out in more detail in the cantonal proceedings."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-e-4-2-3-q1 .
+
+lg:CH-BGer-2020-1201-e-4-2-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b90804434716ad46563723ca7cd0ac1a3459b525b44937a6b046b9ccef7f420b" ;
+    lgo:text "Furthermore, the lower court cannot be accused of violating federal law when it held that even a small number could constitute a public interest justifying the bringing of an action and, in this connection, pointed out that the required number of existing complaints depends not least on the gravity of the violation, since in serious cases a single complaint or a small number may suffice (see e.g. TANJA DOMEJ, in: Heizmann/Loacker [eds.], UWG-Kommentar, 2018, N. 43 on Art. 10 UWG; DAVID RÜETSCHI, in: Basler Kommentar, Bundesgesetz über den unlauteren Wettbewerb [UWG], 2013, N. 37 on Art. 10 UWG). The appellant herself indeed concedes that the nature and gravity of the allegations may play a role where only a few addressees are affected by an unfair business practice."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-e-4-2-4-q1 .
+
+lg:CH-BGer-2020-1201-e-4-3-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2a7c204c151a029b48f771d1162e0d927db090dbdeaa49653ca510c9b82ed7d3" ;
+    lgo:text "4.3. Regarding the statement \"keine Warteschlangen\" used in the Google ads for \"www.A.________.ch\" (claim no. 2), the lower court held that the appellant would have had to prove the correct exercise of discretion in connection with standing. Since the use of \"keine Warteschlangen\" in Google ads was not objected to in any of the complaints submitted, no other reports existed, it was not sufficient that the internet offering was directed at the public, and precisely because the allegation did not appear to be very grave, a public interest - about which the appellant had moreover said nothing - in such a claim had to be denied."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-e-4-3-1-q1 .
+
+lg:CH-BGer-2020-1201-e-4-3-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "443526dd15db42379f5563b8f7500c400f56244b29eb01b7797cf8bb25bf22f4" ;
+    lgo:text "The appellant also wrongly submits in this connection that standing under Art. 10(3) UWG must be affirmed solely on the ground that the allegedly misleading statement on the internet is addressed to a large number of persons. The appellant cannot show that the lower court's factual finding - that the statement in question was not objected to in any of the complaints submitted and that no other reports exist - is contrary to federal law. Under these circumstances it is not apparent, and is not set out by the appellant before the Federal Supreme Court either, why there should be a public interest in a corresponding action under Art. 10(3) UWG."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-e-4-3-2-q1 .
+
+lg:CH-BGer-2020-1201-e-4-4-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "38845a5a73b0ac211ff9d0cf3c6c05c0792bcacc2ba5b93eb2be91411786bb92" ;
+    lgo:text "4.4. Regarding the indication of an email address in the imprint of the platform (claim no. 6), the lower court likewise denied the appellant's standing. The Confederation's right of action recedes into the background in the case of a violation of Art. 3(1)(s) no. 1 UWG; in the normal case such violations hardly affect public interests. The existence of standing, in particular proof of the correct exercise of discretion regarding the decision to bring the action, would have had to be provided by the appellant. Among other things, she did not set out why a protectable public interest should exist. In particular, she did not set out to what extent the economic interests of users were impaired by the missing indication, and - apart from the assertion that the internet offering was directed at the public and a letter from the Verbraucherzentrale Bayern - she submitted only very few complaints that actually criticised the missing indication of an email address of the respondent on each of the various websites, two of which came from Switzerland. Although a UWG violation exists, it is not to be regarded as grave, since a contact option via the contact form is available for existing customers and therefore probably only a few customers complained about the absence of the email address. Accordingly, a larger number of complaints would have been necessary for standing based on Art. 10(3)(a) and (b) UWG. For this allegation alone the appellant could not have brought an action, as it would not have served the protection of the public interest. The action must therefore be dismissed as regards claim no. 6 for lack of standing."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-e-4-4-1-q1 .
+
+lg:CH-BGer-2020-1201-e-4-4-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "afad115503dc33b736c5b42c5ef3ce43dc8e9a32a39ee5e7b2f8fa2622c673a3" ;
+    lgo:text "The appellant again wrongly submits that standing under Art. 10(3) UWG must be affirmed solely on the ground that the respondent's online platform is generally accessible on the internet. Nor can she show before the Federal Supreme Court that she had sufficiently set out in the cantonal proceedings why a protectable public interest should have existed with regard to the concrete form of contact. Rather, she calls into question the findings of the contested decision regarding the number of complaints submitted, without however raising a sufficiently substantiated objection to the facts. Contrary to what the appellant appears to assume, the lower court did not exclude that the Confederation's right of action can also apply in relation to Art. 3(1)(s) no. 1 UWG, but required a sufficiently concrete interest in this respect, which does not violate Art. 10(3) UWG. With her general remarks on the significance of Art. 3(1)(s) UWG, the appellant cannot show that the contested decision violates federal law in its result. Furthermore, she criticises the lower court's reasoning that the violation in question \"is not to be regarded as very grave\", but does not address the lower court's reasoning that the absence of the email address weighs less heavily for customers because in the concrete case a contact option via the online form was available."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-e-4-4-2-q1 .
+
+lg:CH-BGer-2020-1201-e-4-5-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2d682052746d0f112aa0cff6ac2ac804f6962475fead3cc5be26875276287c24" ;
+    lgo:text "4.5. Claim no. 7 (details of the commercial ticket providers) was likewise dismissed by the lower court for lack of the appellant's standing. She had not set out why a protectable public interest should exist. In particular, there were no complaints criticising the failure to disclose the details of the commercial providers (i.e. the sellers of the tickets). Among other things, the lower court pointed out that the letters from the British Competition & Markets Authority (CMA) and the Verbraucherzentrale Bayern did not suffice."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-e-4-5-1-q1 .
+
+lg:CH-BGer-2020-1201-e-4-5-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7950d9a258f8ae00bf15166ee3b97cabdd8ffc784f1dcf9eeddeac7d09b4d5f3" ;
+    lgo:text "In so far as the appellant once again invokes that it is sufficient for her right of action that the internet offering in question is addressed to a large number of persons in numerous language regions of the world, she cannot be followed in this connection either. Nor can she show a violation of federal law by arguing that the letters from the CMA and the Verbraucherzentrale Bayern \"[are] indeed reports that can be taken into account within the framework of the right of action under Art. 10(3) UWG\". Contrary to what the appellant appears to assume, the lower court did not regard the two letters as inadmissible, but held that they did not suffice with regard to the Confederation's right of action. With her abstract legal remarks on Art. 3(1)(s) UWG she also cannot show in this connection that the lower court is to be accused of disregarding the statutory requirements for entitlement to bring an action under Art. 10(3) UWG."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-e-4-5-2-q1 .
+
+lg:CH-BGer-2020-1201-e-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "22b814c0f841c1918b3da7eb6d9a377b4a6b87c5b36874caf9c59274bfcf75e4" ;
+    lgo:text "4. The appellant complains that the lower court set excessively high requirements for proving standing and thereby violated Art. 10(3) UWG."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-e-4-q1 .
+
+lg:CH-BGer-2020-1201-sachverhalt-aa-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "301f63ccffbdb7e9151c10f5c6673bb5f2849455eac704ec99dddae2c582d817" ;
+    lgo:text "A.a. The A.________ AG (defendant, respondent) is a company under Swiss law with its seat in U.________ whose purpose is to provide services in the field of the distribution of tickets and related areas. It operates online platforms on which it enables, for a fee, the processing of purchase transactions for tickets between third parties."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-sachverhalt-aa-q1 .
+
+lg:CH-BGer-2020-1201-sachverhalt-gegenstand-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d460a69f01568a627bfaefa1186538419e329bd8580a70b7d59209c78e266f65" ;
+    lgo:text "Appeal against the order and the judgment of the Commercial Court of the Canton of Zurich of 11 March 2020 (HG170194-O)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-sachverhalt-gegenstand-q1 .
+
+lg:CH-BGer-2020-1201-tenor-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5f296d97748745bcdc0cc9469eda996af0ae4a18d48cb0bf73cbfac9d46f729e" ;
+    lgo:text "1. The appeal is dismissed in so far as it can be entered into."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-tenor-1-q1 .
+
+lg:CH-BGer-2020-1201-tenor-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "3464fdfec7648a3c97c0f004f93fcddae3339b46e04f5b7404f72e775e2892e1" ;
+    lgo:text "2. No court costs are levied."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-tenor-2-q1 .
+
+lg:CH-BGer-2020-1201-tenor-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5aa6638ed806927f42996509c55485a3ff5891c754ec72aeedce6ee243fa6e95" ;
+    lgo:text "3. The appellant must compensate the respondent with CHF 8,000 for the proceedings before the Federal Supreme Court."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-tenor-3-q1 .
+
+lg:CH-BGer-2020-1201-tenor-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "cfa2aabfa48cd4fb6c0e20a5fb4a21658848f947f541f45f5c643b263be086f2" ;
+    lgo:text "4. This judgment will be communicated to the parties and to the Commercial Court of the Canton of Zurich in writing."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201-tenor-4-q1 .
+
+lg:CH-BGer-2020-1201-title-4dd3a871903d-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4dd3a871903d3a2396525cbe5be27fa91401201ed3f555c3364686796dbfd6ea" ;
+    lgo:text "Federal Supreme Court, judgment of 1 December 2020 – 4A_235/2020"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-BGer-2020-1201 .
+
+lg:CH-Botschaft-2002-3148-art954a-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "fa2e4942d0ba398c27b9f7f8e317d2310c24f516af72b056acabca4540c71569" ;
+    lgo:text "Article 326ter of the Criminal Code penalises the use of business names that do not correspond to the wording entered in the commercial register and that can mislead. The civil-law duty to use the registered name is, however, not expressly laid down in the current Code of Obligations, as it was presumably regarded as a matter of course. In the old area of firm law, which is only incompletely codified, the duty to use the firm name has hitherto been of a customary-law character. With regard to the criminal provision, it was mentioned a few years ago in the Commercial Register Ordinance (see Art. 47 HRegV). It does, however, appear appropriate to define the duty to use the firm name clearly in the statute."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-Botschaft-2002-3148-art954a-1-q1 .
+
+lg:CH-Botschaft-2002-3148-art954a-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "ca3f9c588bca5cb2ff59e73fbd675aee5f5d20ba77128be4f1f12072b0174c71" ;
+    lgo:text "Under paragraph 1 of the present provision, the name entered in the commercial register must be stated in full and unaltered in business correspondence, on order forms and invoices and in official announcements. The form of the correspondence cannot be relevant for the applicability of the duty to use the firm name; the registered name must in particular also be used on the Internet in a legally compliant manner."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-Botschaft-2002-3148-art954a-2-q1 .
+
+lg:CH-Botschaft-2002-3148-art954a-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "bf7e074af145bd3c5cd2982283aef8c97f87bb6943cee3e08876e4ec49b5414f" ;
+    lgo:text "The duty to use the firm name entails hardly any restrictions for practice within the framework of a proper business activity: paragraph 2 of the draft makes clear that short designations, logos, business names, signs (enseignes) and similar particulars may of course continue to be used. The only requirement is that the name entered in the commercial register is also stated in the texts described in paragraph 1."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-Botschaft-2002-3148-art954a-3-q1 .
+
+lg:CH-Botschaft-2002-3148-title-a20d53f4bf83-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a20d53f4bf83ef7e46b067e307305583a0300469c91923900fc987e81e3803d7" ;
+    lgo:text "Federal Council, Dispatch on the revision of the Code of Obligations (GmbH law), BBl 2002 3148"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-Botschaft-2002-3148 .
+
+lg:CH-HGZH-2020-0311-beschluss-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c2e5c1fda2c9d91158403e50bb01bf05db0d021a497dbe23e7f757e21dd5007c" ;
+    lgo:text """1. With regard to the following original claims, the proceedings are closed in whole or in part as having been disposed of by withdrawal of the action:
+a) original claim 1 (in full),
+b) original claim 3 (in full),
+c) original claim 4 (in full),
+d) original claim 5 (info button - when selected or touched, a specific suggested text with highlights appears; notice that it is possible that the ticket may not even have been purchased by the seller at the time of sale),
+e) original claim 6 (in full), and
+f) original claim 11 (prohibition - without obliging persons offering tickets commercially to state their full name or firm, their contact address and their email address - of offering the use of an online platform for the purchase/sale of tickets to persons worldwide)."""@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-beschluss-1-q1 .
+
+lg:CH-HGZH-2020-0311-beschluss-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0ed363c2327b18075fc58bfe2f4e449f07a7b64b32ad59c947ddbaa51a326f96" ;
+    lgo:text """2. The following claims are not entered into in whole or in part:
+a) claim 1, in so far as it concerns \"in the language selected by the user\",
+b) claim 2, in so far as it concerns \"all tickets are covered by our guarantee\", \"in the language selected by the user\" and \"to be used for offering tickets, in particular in connection with\",
+c) claim 5, in so far as it concerns \"in the language selected by him\",
+d) claim 6, in so far as it concerns the provision of an \"Impressum\" section on the home page immediately near the \"Über uns\" notice and the stating there of the defendant's firm name and contact address,
+e) claim 8, in so far as it concerns \"etc.\" and \"and the language selected by the user\",
+f) claim 9
+g) claim 11, in so far as it concerns the authorisation to publish a press release and to publish the judgment in French, English and Italian."""@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-beschluss-2-q1 .
+
+lg:CH-HGZH-2020-0311-beschluss-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a9d6fb581a101055f8be5963dd1f0bcef7df088e935a8ca3b83292b8ae745265" ;
+    lgo:text "3. With regard to claim no. 2, in so far as it concerns \"offiziell\" and \"Offizielle A._____ Seite-A._____\", the proceedings are closed as having become devoid of subject matter."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-beschluss-3-q1 .
+
+lg:CH-HGZH-2020-0311-beschluss-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a16be4054b4bc6bdc3aab77717b5b576be907f7fa4333a608091ca256fdd3669" ;
+    lgo:text "4. The consequences for costs and compensation, the written notification, and the instructions on legal remedies are governed by the following judgment."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-beschluss-4-q1 .
+
+lg:CH-HGZH-2020-0311-erkennt-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8b0cb0fc5d1f717e327aa690126e3c637f93038e762c6b54746ec41e544e3b85" ;
+    lgo:text "1. The action is dismissed."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-erkennt-1-q1 .
+
+lg:CH-HGZH-2020-0311-erkennt-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e0a23d605450693ff836ad5e94e1c3f11bbe806542e893860ae15a72b29d6330" ;
+    lgo:text "2. The court fee is set at CHF 9,000."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-erkennt-2-q1 .
+
+lg:CH-HGZH-2020-0311-erkennt-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b971e87904b8fa92bac44fc135ba280ddd9e234d64c03349608c99fc76256a7b" ;
+    lgo:text "3. The court costs are charged to the state treasury."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-erkennt-3-q1 .
+
+lg:CH-HGZH-2020-0311-erkennt-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2447598bd31681139908913669670b5ee7ef4db0f74b0277502299cc8192acc2" ;
+    lgo:text "4. The plaintiff is ordered to pay the defendant a party compensation in the amount of CHF 16,800."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-erkennt-4-q1 .
+
+lg:CH-HGZH-2020-0311-erkennt-5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "97c29d5a9be737fe3c914b4494de537138e9568d9b77c2cbd39089064d16470a" ;
+    lgo:text "5. Written notifications are made to the parties; to the defendant with duplicates of file items 42 and 43 enclosed."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-erkennt-5-q1 .
+
+lg:CH-HGZH-2020-0311-erkennt-6-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "49dc769a85a725566a90822807699061253ef42643fe92559493fe02e7216e08" ;
+    lgo:text "6. An appeal on points of federal law against this decision must be filed with the Swiss Federal Supreme Court, 1000 Lausanne 14, within 30 days of service. The admissibility and form of such an appeal are governed by Art. 72 ff. (appeal in civil matters) or Art. 113 ff. (subsidiary constitutional complaint) in conjunction with Art. 42 and 90 ff. of the Federal Supreme Court Act (BGG)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-erkennt-6-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-10-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "1299c168858590f26d0712cf206d7f8987dd6db07b4905e4244890c371bfcfb0" ;
+    lgo:text "The action must be dismissed. For none of the claims can both a UWG violation and the plaintiff's standing be affirmed. Consequently, neither the enforcement claim (claim no. 10) nor the claim for publication of the judgment (claim no. 11) can be granted."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-10-1-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-10-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "bfa91b0389168da1b143591247048def49a8cba8576b05ac0e156fd31935590c" ;
+    lgo:text "Where a UWG violation is denied, the question of standing may be left open. The question of passive standing in relation to A._____.fr, A._____.es, A._____.be and A._____.com may likewise be left open. It should be noted only in passing that the plaintiff's allegations mostly relate to the platform www.A._____.ch. With regard to the other platforms, the action would in large part already have to be dismissed for the sole reason that there is no (complete and coherent) statement of facts."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-10-2-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-5-3-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "fb29294f23117910a15a1ce45e775aacdaff89e5229d490642e068b8dc494b28" ;
+    lgo:text "Pursuant to Art. 3(1)(s) no. 3 UWG, anyone who offers goods, works or services online and in doing so fails to provide suitable technical means by which input errors can be identified and corrected before the order is submitted acts unfairly. This means, among other things, that all points relevant to the contract must be displayed to the customer before the order is submitted, i.e. the subject matter, the consideration and other points such as shipping costs. In other words, an order overview must be displayed before conclusion of the purchase (PROBST, loc. cit., Art. 3(1)(s) N 28; cf. VASELLA, loc. cit., Art. 3(1)(s) and (2) N 48 ff.). The provision is lex specialis to Art. 3(1)(b) UWG (PROBST, loc. cit., Art. 3(1)(s) N 8)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-5-3-1-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-5-4-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "04576291a81ce2d16a76eff3102fe75c68363363ce90bf8348775208ff748ce0" ;
+    lgo:text "The defendant offers services in electronic commerce (see section II.1). The plaintiff alleges that the overview is partially missing. A general absence of an overview can therefore not be assumed from the outset. Furthermore, there are complaints alleging or implying the absence of the overview in individual purchases (cf. section II.5.5.2 plaintiff; see also section II.3.2). As set out in section II.5.1.3, these are mere assertions. They are disputed by the defendant. The asserted facts cannot be proven with the evidence offered. There are no fully documented purchase processes in the file that prove the absence of an overview (e.g. file item 22/147.2 contains only [partially cropped] screenshots of the beginning, not the end of the ordering process and is therefore unsuitable as evidence). Moreover, the complaints are countered by the test purchase, in which an order overview with all details was undisputedly displayed before the purchase was triggered (file item 21 para. 787; file item 22/236 p. 18-21; file item 25 para. 465). As the defendant correctly sets out, the other purchase processes documented by screenshots (file item 3/23; file item 11/17) also show that a summary with all details was displayed before each purchase (file item 10 para. 255; file item 25 para. 165 ff., esp. 170) - and indeed already before the action was filed (file item 10 para. 88; cf. file item 3/23). These summaries are also centrally placed and the font size is not smaller than that of all other text elements. In view of these documented purchase processes - even in the event that the content of two complaints were confirmed by their authors as witnesses (E._____; file item 21 para. 571; I._____, file item 21 para. 386) - the court could not, on the basis of the assertions in the complaints that cannot be substantiated by purchase processes, come to the conclusion that no serious doubts remained regarding the factual assertion to be proven by the plaintiff that centrally placed overviews were not visible before conclusion of the purchase contract, since the complaints could be isolated cases that do not justify an action to protect the public interest and would appear disproportionate, or could concern persons who are not average addressees and simply overlooked the overall overview. No taking of evidence is required; translations are also not to be obtained (see section II.5.1.3). A violation of Art. 3(1)(s) no. 3 UWG on account of the (partial) absence of an overall overview cannot be established. This assessment is also not changed by the plaintiff's blanket assertion that the defendant constantly adapts the platforms (inter alia file item 21 para. 803). There is a lack of concrete, substantiated assertions regarding changes to the overall overview."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-5-4-1-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-5-4-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "51d31cb1b59a95c181d62b39f8b447334d5dda804c2097e7f937b6ab6be25530" ;
+    lgo:text "Furthermore, the plaintiff asserts that if an overview appears, it is written smaller than the rest of the text and gets lost in the design of the website. This is disputed by the defendant and was not substantiated by the plaintiff. A violation of Art. 3(1)(s) no. 3 UWG on account of an insufficient overview is therefore already ruled out for lack of substantiation (see section II.3.1); no taking of evidence is required. In any event, the overviews contained in the purchase processes documented by the parties (file item 3/23 last page; file item 11/17 p. 3; file item 22/236 pp. 18-21) would suffice anyway, since they are centrally placed, broken down into components, and the total price is highlighted. Average addressees do not overlook them."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-5-4-2-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-5-4-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "de0975999f5bdbeb3c13ede99befec73f676cf0481d8def9d3fc273e38b7cd65" ;
+    lgo:text "The action is to be dismissed as regards claim no. 4. There is no room for an additional examination under Art. 2 and Art. 3(1)(b) UWG. In any event, proof of the aforementioned facts would also be required to fulfil these elements, which for the reasons stated cannot succeed. Moreover, an examination of the further denials (cf. file item 25 para. 163 ff., 166) is in principle dispensed with. In addition, standing would also have to be denied, since the alleged violations as a rule hardly affect public interests (BÜHLER, in: HILTY/ARPAGAUS [eds.], Basler Kommentar, Bundesgesetz gegen den unlauteren Wettbewerb (UWG), 2013, Art. 3(1)(s) N 45) and corresponding submissions by the plaintiff are lacking."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-5-4-3-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-6-3-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "61679124d2940e1bfeb5edfa5be76d4341335d581f84eb8c47d9f5367e111255" ;
+    lgo:text "Pursuant to Art. 3(1)(s) no. 2 UWG, anyone who offers goods, works or services online and in doing so fails to indicate the individual technical steps that lead to conclusion of a contract acts unfairly in particular. The purpose of the provision is to prevent a customer from making a declaration of intent without being aware of it. The provision requires the steps leading to conclusion of the contract to be identified so that the customer can recognise at any time in which phase of the ordering process they are and when a legally binding declaration of intent is definitively made. To this end, the provider can label the corresponding buttons clearly (button solution). Unlike German law (§ 312j BGB), Swiss law does not prescribe a specific design of the button. That is, there are no substantive requirements for the wording of the corresponding identification. Another solution is to display the individual ordering phases in a bar and highlight the current phase (flow diagram) (VASELLA, loc. cit., Art. 3(1)(s) and (2) N 45 ff.; BÜHLER, loc. cit., Art. 3(1)(s) N 28 ff.; PROBST, loc. cit., Art. 3(1)(s) N 27). The provision is lex specialis to Art. 3(1)(b) UWG (PROBST, loc. cit., Art. 3(1)(s) N 8)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-6-3-1-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-6-4-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "17e8206abbd7d129b1059462c0d1b93db42fbe592939342626f2bb23e84a8b72" ;
+    lgo:text "The defendant offers services in electronic commerce (see section II.1). What is disputed is whether it violates Art. 3(1)(s) no. 2 UWG because - as the plaintiff alleges - a purchase is regularly concluded without clicking the button and the existing button is misleadingly designed."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-6-4-1-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-6-4-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f1d63fce719a97f1a1c20ae20c15894f31d17230202538a1a13e9e51652d80e1" ;
+    lgo:text "It is undisputed that a button «Bestellung beenden ... und Ticket sichern!» is at least sometimes present on the platform. This is also shown by the screenshots of the test purchase and of two other documented purchase processes (file item 10 para. 88, 255; file item 21 para. 787; file item 25 para. 173, 465; cf. file item 22/236 p. 21; file item 11/17; file item 3/23). The button is undisputedly located below the order overview with all details (file item 21 para. 787; file item 25 para. 173, 465). On account of its position alone, it is already clear to the average consumer that activating it expresses the will to purchase. The wording «Bestellung beenden ... und Ticket sichern!» is also unambiguous for the average consumer. All parts of it are clearly recognisable on the submitted screenshots (file item 22/236 p. 21; file item 11/17; file item 3/23). «Bestellung beenden ... » - already on account of its position, reinforced by the addition «und Ticket sichern!» - is not misunderstood by average addressees as a button for aborting the order. The design is neither deceptive nor misleading, and the button is not overlooked by average addressees. Nor is the choice of green colour for the button misleading; for the average addressee it is a further indication of an order button. Confirmation buttons are often designed in this colour. There is no UWG violation. Moreover, the plaintiff's submissions contain no complaint regarding the design of the order button or a mistake about its meaning (cf. file item 25 para. 473)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-6-4-2-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-6-4-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "448ccdfe3f103d98e2cd73f9a90cd99b16f0efb7be6050655b721cfbafa71c5d" ;
+    lgo:text "Nor can a UWG violation be affirmed with regard to the allegation of the regular conclusion of a purchase contract without activating the order button. The defendant would have had to set out in a substantiated manner and - since it is disputed - prove that it occurs regularly that the purchase is made without the customers activating the button. She cannot succeed in this, since she submits no documentation of such processes. Such a sequence cannot be proven with the few complaints submitted alone (cf. in particular file item 21 para. 152, 158 ff., 238, 386, 554, 572 ff., 624, 627, 710 ff., 732 f., 758; file item 2 para. III.74 ff.; see also section II.3.2), since these are ultimately party assertions and have the probative value of party statements (see section II.5.1.3). They cannot be substantiated with the additionally offered evidence, since none shows the complete ordering process in a form accessible to objective examination. These complaints are countered by screenshots of documented purchase processes (file item 3/23; file item 11/17), from which the button is clearly visible, and by a test purchase in which clicking the button was undisputedly necessary to trigger the purchase (file item 22/236, see section II.5.6.1). In view of these documented purchase processes - even in the event of an examination of three complaint authors (I._____; file item 21 para. 158 f., 386; E._____; file item 21 para. 571 f.; F._____; file item 21 para. 589) - the regular proof regarding the fact that purchase contracts are regularly concluded without activation of the order button could not be provided. Moreover, these could be isolated cases on account of which an order would be disproportionate and which moreover would not justify an action to protect the public interest, or could concern persons who are not average addressees and simply overlooked the button. In this situation the court cannot come to the conclusion that no serious doubts remain regarding the factual assertion to be proven by the plaintiff that the purchase is regularly triggered without clicking the button. This assessment is also not changed by the plaintiff's blanket assertion that the defendant constantly adapts the platforms (inter alia file item 21 para. 803). There is a lack of concrete, substantiated assertions regarding changes to the order button. The action is to be dismissed as regards claim no. 5."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-6-4-3-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-6-4-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4cf00f54476bd7c28ee13a7d9d424bbd346da68a538af6aae7bde39f43667ef8" ;
+    lgo:text "There is no room for an additional examination under Art. 2 and Art. 3(1)(b) UWG. In any event, proof of the aforementioned facts would also be required for the fulfilment of these elements with regard to the second allegation, which for the reasons stated cannot succeed. Furthermore, an examination of the further denials (file item 25 para. 89, 99, 171 ff.) can in principle be dispensed with. In addition, standing would also not exist, since the alleged violations as a rule hardly affect public interests (BÜHLER, in: HILTY/ARPAGAUS [eds.], Basler Kommentar, Bundesgesetz gegen den unlauteren Wettbewerb (UWG), 2013, Art. 3(1)(s) N 45) and corresponding submissions by the plaintiff are lacking. With regard to the allegation of the misleading design of the button, standing would have to be denied, since there are no complaints in this respect. The fact that the internet offering is directed at the public does not suffice."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-6-4-4-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-7-3-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c699b3047f02ced14f98aca9dfc7033c20500b61182bd3750f3718fd0a6e83e4" ;
+    lgo:text "Pursuant to Art. 3(1)(s) no. 1 UWG, anyone who offers goods, works or services online and in doing so fails to provide clear and complete details of their identity and their contact address including that of electronic mail acts unfairly in particular. This is intended to counteract unscrupulous offerings by anonymous providers or providers concealing their identity (PROBST, loc. cit., Art. 3(1)(s) N 23)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-7-3-1-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-7-3-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c55a228effa0727afb97865fc536b69b6907c1aee6a8572d55328ec067466600" ;
+    lgo:text "The information must in any event be provided by the persons who commercially offer goods, works or services in electronic commerce (cf. BÜHLER, loc. cit., Art. 3(1)(s) N 17), whether on their own website or on that of another, e.g. an online platform. In the latter scenario - since the information serves to strengthen consumers' trust in online commerce through transparency - it must be provided on the website from the outset not only to the platform operator but also to potential contracting parties (cf. same conclusion: Munich Regional Court I of 4 June 2019, 33 O 6588/17 p. 40). This also because otherwise Art. 3(1)(s) no. 1 UWG could be circumvented by commercially offering via a third party's online platform. Concerns of platform operators that fewer purchases might be processed through them because direct contact with the commercial providers by consumers thereby becomes possible do not weigh heavily enough to permit a teleological reduction of the provision (contra BÜHLER, loc. cit., Art. 3(1)(s) N 27; BÜHLMANN/SCHÜEPP, Impressumspflicht für Angebote auf Online-Auktionsplattformen, in: Jusletter 16 April 2012 p. 10). Commercial providers will hardly be interested in entering into direct contact with various private customers and handling the sales themselves, since they presumably use another's platform precisely to avoid this and do not operate their own online sales portal."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-7-3-2-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-7-3-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "ea428ceb0d6bd0deb22d89251bb4744c20383b13bc870ab186312aa7288c193a" ;
+    lgo:text "The clear and complete information must be provided - easily visible - directly on the website, typically under the icons \"Impressum\", \"Home\" or \"Über uns\" (BÜHLER, loc. cit. Art. 3(1)(s) N 25; PROBST, loc. cit., Art. 3(1)(s) N 26); so that it is visible already before conclusion of a contract. For legal persons, this information includes in any event the full company name (PROBST, loc. cit., Art. 3(1)(s) N 23; BÜHLER, loc. cit., Art. 3(1)(s) N 23; VASELLA, loc. cit., Art. 3(1)(s) and (2) N 37). Furthermore, the contact address must be stated, in each case for service by regular post and by electronic mail (BÜHLER, loc. cit., Art. 3(1)(s) N 24; PROBST, loc. cit. Art. 3(1)(s) N 25; VASELLA, loc. cit., Art. 3(1)(s) and (2) N 38 ff.). While the SLK has considered the provision of a contact form as an alternative to stating an email address to be sufficient (SLK decision no. 204/14 of 30 June 2015 p. 4; VASELLA, loc. cit., Art. 3(1)(s) and (2) N 40), the prevailing doctrine is unanimously of the opinion that a contact form does not suffice and that stating an email address is mandatory (BÜHLER, loc. cit., Art. 3(1)(s) N 26; PROBST, loc. cit., Art. 3(1)(s) N 25; VASELLA, loc. cit., Art. 3(1)(s) and (2) N 39 ff.; KUT/STAUBER, Die UWG-Revision vom 17. Juni 2011 im Überblick, in: Jusletter 20 February 2012, p. 11). The Federal Supreme Court has - as far as is apparent - not yet expressed an opinion on this."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-7-3-3-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-7-3-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "6cd33ebbd45dd93d870f9a7b5b9a4032fd3a5f88ab6933962000f2ac949e5b1c" ;
+    lgo:text "The Act must be interpreted from itself, that is, according to its wording, meaning and purpose and the values underlying it on the basis of a teleological method of interpretation. A pragmatic methodological pluralism prevails; there is no hierarchical order of priority of the individual elements of interpretation (BGE 142 III 557 para. 8.3 with further references). The starting point of every interpretation is the wording of the provision (BGE 136 V 216 para. 5.1). If the wording of a legal rule is clear, it may only be departed from if there are weighty reasons that it does not reflect the true meaning of the provision. Such weighty reasons may arise from the legislative history, from the meaning and purpose of the provision and from the context with other statutory provisions. What is decisive is not the superficially clear wording of a norm, but the true legal meaning, which is to be determined by the recognised rules of interpretation (BGE 111 Ia 29 para. 3b with further references)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-7-3-4-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-7-3-5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a008b1ebb16a98701793f5fa82d0d9c9daae029d2562b9a4eb7760a00e7859ed" ;
+    lgo:text "The wording \"seine Kontaktadresse einschliesslich derjenigen der elektronischen Post\" (\"its contact address including that of electronic mail\") makes it clear that an address must also be stated for electronic mail. Only an email address can be meant, since for the other electronic means of communication there are no addresses but user names (Twitter, Skype) (cf. VASELLA, loc. cit., Art. 3(1)(s) and (2) N 39). No address appears on contact forms either. The legislative history of the provision gives no indication that would permit a different interpretation. Since it was added by the Legal Committee of the Council of States, nothing can be found on this in the dispatch of 2 September 2009 on the revision of the UWG (cf. BÜHLER, loc. cit., Art. 3(1)(s) N 5 with further references; cf. https://www.parlament.ch/de/ratsbetrieb/amtliches-bulletin/amtliches-bulletin-die-verhandlungen?SubjectId=18323; accessed 7 August 2019 [Bürgi]) and the parliamentary records also contain nothing helpful for the interpretation (cf. https://www.parlament.ch/de/ratsbetrieb/amtliches-bulletin/amtliches-bulletin-die-verhandlungen?SubjectId=18323; accessed 7 August 2019). The records merely show that this provision was already contained in the draft of the Federal Act on Electronic Commerce, which was not adopted (https://www.parlament.ch/de/ratsbetrieb/amtliches-bulletin/amtliches-bulletin-die-verhandlungen?SubjectId=18323; accessed 7 August 2019 [Bürgi]; cf. also BÜHLER, loc. cit., Art. 3(1)(s) N 4). But even in that draft and its accompanying report there are no more detailed explanations. The parliamentary records merely reveal that the provision is modelled on an analogous requirement in the EU Directive on electronic commerce 2000/31/EC (Art. 5(1)(c)) (cf. https://www.parlament.ch/de/ratsbetrieb/amtliches-bulletin/amtliches-bulletin-die-verhandlungen?SubjectId=18323; accessed 7 August 2019 [Leuthard]). In this connection it is worth noting that the Berlin Regional Court, on the basis of § 5(1) no. 2 of the Telemediengesetz implementing that directive, held that the requirement to state the \"address of electronic mail\" meant stating the email address (KG Berlin 5 U 32/12 of 7 May 2013). The meaning and purpose of the norm, namely the prevention of unfair business conduct in electronic commerce by introducing clear requirements (cf. https://www.parlament.ch/de/ratsbetrieb/amtliches-bulletin/amtliches-bulletin-die-verhandlungen?SubjectId=18323; accessed 7 August 2019 [Bürgi]) and the strengthening of consumers' trust in electronic commerce (BÜHLER, loc. cit., Art. 3(1)(s) N 22), also do not permit any deviation from the clear wording. Only if a potential contracting party can be contacted can the consumer obtain information, ask questions and lodge complaints (BÜHLER, loc. cit., Art. 3(1)(s) N 22). A form cannot be equated with an email address. In a contact form the space is limited by a certain number of characters, mandatory information must be provided, the website must be sought out and visited (BÜHLER, loc. cit., Art. 3(1)(s) N 26; PROBST, loc. cit., Art. 3(1)(s) N 25). Furthermore, a copy of the form sent cannot be saved or forwarded directly. Often the sending of attachments is also not possible (VASELLA, loc. cit., Art. 3(1)(s) and (2) N 40). It is thus not possible to make contact with the (potential) contracting party in the same way, especially before, but also after, conclusion of the contract. This applies in particular where a login and thus a user profile is required for this. The fact that managing emails may be more cumbersome for providers than a contact form does not justify departing from the provision. Moreover, no weighty reasons for deviating from the wording arise from the systematics either. Consequently, stating an email address as the contact address is mandatory. It is not prohibited to additionally place a contact form on the website."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-7-3-5-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-7-3-6-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "84fc96e7ef983ed7b03a945ccf6fa6c6e04fc6817bee6c20b4988faeeab02094" ;
+    lgo:text "The provision is lex specialis to Art. 3(1)(b) UWG (PROBST, loc. cit., Art. 3(1)(s) N 8)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-7-3-6-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-7-4-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "cf96baff38af9ce335b02df3152d3ce8be4886236f008ce8f3b3f90bd69c855e" ;
+    lgo:text "Since stating the email address is mandatory, the defendant violates Art. 3(1)(s) no. 1 UWG by offering services in electronic commerce in connection with the processing of purchase transactions on its platform without stating an email address (see section II.1). It is irrelevant that, according to the defendant's assertions, other ticket providers also violate Art. 3(1)(s) no. 1 UWG. An order in the sense of the claim would, however, only be issued if, among other things, the plaintiff's standing also existed. As mentioned, the Confederation's right of action recedes into the background in the case of a violation of Art. 3(1)(s) UWG. As a rule, such violations hardly affect public interests (BÜHLER, loc. cit., Art. 3(1)(s) N 45). The existence of standing, in particular proof of the correct exercise of discretion regarding the decision to bring the action, would have had to be provided by the plaintiff (see section II.4.2). However, among other things she has not set out why a protectable public interest should exist. In particular, she has not set out to what extent the economic interests of users are impaired by the missing indication, and - apart from the assertion that the internet offering is directed at the public and a letter from J._____ - she has submitted only very few complaints that actually criticise the missing statement of an email address of the defendant on each of the various websites (see file item 2 para. III.231 [Spain]; cf. file item 3/107; file item 21 para. 557, 591, 619 [France], 623 [France], 717 f. [Belgium]; cf. file item 22/150; file item 22/159; file item 22/169; file item 22/170; file item 22/198; file item 22/246 Belgium [4 complaints; complaint 179 says nothing about the absence of an email address, \"cannot be contacted\" is very generally worded], see also section II.3.2), two of which come from Switzerland. The alleged failure of the defendant to answer emails or problems of service cannot be equated with this. On the country websites for Spain, France and Belgium, moreover, the defendant's seat in Switzerland is not stated in the imprint (cf. section II.1 and II.4.2). Although a UWG violation exists, it is not to be regarded as very grave, since a contact option via the contact form is available for existing customers and therefore probably only a few customers complained about the absence of the email address. Accordingly, a larger number of complaints would have been necessary for standing based on Art. 10(3)(a) and (b) UWG. For this allegation alone the plaintiff could not have brought an action, as it would not have served the protection of the public interest. The action must therefore be dismissed as regards claim no. 6 for lack of standing. An examination of the further denials (file item 25 para. 179 f.), in particular the partially disputed passive standing, can therefore be dispensed with."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-7-4-1-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-8-3-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "777cad91ef8ddcc5cf4d821c6dc8faa329cd1e2ab396a775c579e91fc0f36940" ;
+    lgo:text "5.8.3. Legal (see section II.5.7.3)"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-8-3-1-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-8-4-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "157175625c4bba06e4b956fb41ad811cb44232a501e5d16c69c3b05d0663af45" ;
+    lgo:text "Since the details of the commercial ticket providers (full name or firm and the contact address and email address) are undisputedly absent on the websites and these details - since they offer tickets in electronic commerce - are mandatory pursuant to the foregoing legal considerations in section II.5.7.3, a violation of Art. 3(1)(s) no. 1 UWG exists. Irrelevant is the objective understanding, i.e. whether the absence of the information would be an incompleteness for the respective average consumers. This balancing was already anticipated in the standardisation of Art. 3(1)(s) no. 1 UWG (see section II.5.1.2). While in principle the commercial ticket providers themselves must provide the information, technically only the defendant can implement this on its platforms. Accordingly, the defendant could be directly obliged to provide the information of the commercial ticket providers on its websites. According to its own submissions, it has knowledge of the aforementioned details of the providers, since these must be stated to it (cf. file item 10 para. 185; file item 25 para. 233). An additional examination under Art. 2 and Art. 3(1)(b) UWG is dispensed with."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-8-4-1-q1 .
+
+lg:CH-HGZH-2020-0311-ii-5-8-4-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2f9e6da5f55ffbe63982547633a95f31358b98c0326ab8b3f182904366f333ed" ;
+    lgo:text "The action is nevertheless to be dismissed as regards claim no. 7, since standing is lacking. Proof of the correct exercise of discretion regarding the decision to bring the action would have had to be provided by the plaintiff. However, she has not set out why a protectable public interest should exist, whereby in the case of a violation of Art. 3(1)(s) UWG as a rule hardly any public interests are affected anyway (BÜHLER, loc. cit., Art. 3(1)(s) N 45). In particular, there are no complaints criticising the failure to disclose the details of the commercial providers (cf. file item 25 para. 187; see section II.3.2 and 4.2). Letters from K._____ and J._____ (cf. file item 21 para. 54, 773) as well as the fact that the internet offering is directed at the public do not suffice. An examination of the further denials (file item 25 para. 185 f.), in particular the partially disputed passive standing, can therefore be dispensed with."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-5-8-4-2-q1 .
+
+lg:CH-HGZH-2020-0311-ii-6-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "51e24702edc7a810a4d4973bda84b7f43d7369ffc02b3e98bbafa358c926ff5c" ;
+    lgo:text "Due to the partial withdrawal of the action, the action has in part become devoid of subject matter and is to be struck out. Furthermore, the claims partly lack definiteness and there is a lack of legal interest, so that the action is not to be entered into or is to be struck out as devoid of subject matter in this respect. In substantive terms, the plaintiff - who, as the party seeking legal protection, bears the burden of allegation, substantiation and proof - has not succeeded in demonstrating for each of the claims both a UWG violation and her standing in a manner sufficient in law. Unsuitable evidence is not to be taken. Theoretical remarks combined with incomplete, unsubstantiated assertions, mostly concerning individual cases, do not suffice in particular to demonstrate UWG violations. The action is to be dismissed."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311-ii-6-1-q1 .
+
+lg:CH-HGZH-2020-0311-title-a4aab0b3fbc6-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a4aab0b3fbc6fc7d135587f82a1bc7e2a3c631e599e5bdd3811b5716ce0b7714" ;
+    lgo:text "Commercial Court of the Canton of Zurich, order and judgment of 11 March 2020 – HG170194-O"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HGZH-2020-0311 .
+
+lg:CH-HREGV-art116-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "59cbac3f14ccd87a77b66d1171f7347435074df925c8f0b02390999157a86501" ;
+    lgo:text "1 If a legal entity does not have an enterprise identification number, one shall be allocated to it no later than at the time of entry in the commercial register."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HREGV-art116-1-q1 .
+
+lg:CH-HREGV-art116-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a7eef125357108ee3779efff898ee81b871a20857918f308dfe0360472a4b66a" ;
+    lgo:text "2 The enterprise identification number identifies a legal entity permanently. It is unchangeable."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HREGV-art116-2-q1 .
+
+lg:CH-HREGV-title-f2abfdfb7537-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f2abfdfb75377638913be5bb2f3ec42b190935661767ab2e71f47b6a2213fcee" ;
+    lgo:text "Commercial Register Ordinance of 17 October 2007 (HRegV)"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-HREGV .
+
+lg:CH-IPRG-art133-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "6fb6651b5564234dda0940dd18e9e667b8954cafae18f4778f0f0616822e32f8" ;
+    lgo:text "3 If an unlawful act infringes a legal relationship existing between the tortfeasor and the injured party, claims arising from the unlawful act, notwithstanding paragraphs 1 and 2, are governed by the law to which the pre-existing legal relationship is subject."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-IPRG-art133-3-q1 .
+
+lg:CH-IPRG-art136-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d8e3db9997a2d9a5409dde1fbe5f5b112ca3f83adbd4d91c8a9d5cf48f856a99" ;
+    lgo:text "1 Claims arising from unfair competition are governed by the law of the state on whose market the unfair act produces its effects."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-IPRG-art136-1-q1 .
+
+lg:CH-IPRG-art136-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "9d95cb21d2c99c04aff3effee3622c049390e67dd955f48e80856062e9de7e62" ;
+    lgo:text "2 If the infringement of rights is directed exclusively against the operational interests of the injured party, the law of the state in which the affected establishment is located applies."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-IPRG-art136-2-q1 .
+
+lg:CH-IPRG-art136-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "6fdb0eb6ad3ccd08b1cbe11affc4e6f6b46bb9d9a579a3d4a839452e4f99dd47" ;
+    lgo:text "3 Article 133(3) is reserved."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-IPRG-art136-3-q1 .
+
+lg:CH-MWSTV-title-edc8a2363658-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "edc8a2363658fdcab6ae2725ebf523ee4589c6444f7d2df7199112a1763c3901" ;
+    lgo:text "Value Added Tax Ordinance of 27 November 2009 (MWSTV)"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-MWSTV .
+
+lg:CH-SLK-PLENUM-204-14-beschluss-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "96c2575bb16a4e8593348054d662b896a61d38dd99b7608e26dd8de3494afd05" ;
+    lgo:text "The recourse is dismissed."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-SLK-PLENUM-204-14-beschluss-q1 .
+
+lg:CH-SLK-PLENUM-204-14-erw6-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "14a44c57b212c4c4726b592f219c0bde9171593c56812de89ad9f1be4ffa16dd" ;
+    lgo:text "6 The plenum cannot identify such a ground of arbitrariness in the contested decision. It is disputed in the literature whether a contact form satisfies the requirements of Art. 3(1)(s) UWG. There are also no clarifying indications on this question in the legislative materials. The Lauterkeitskommission is likewise not aware of any court decisions on the interpretation of Art. 3(1)(s) UWG with regard to the details of electronic post. In the light of this, the findings of the lower instance cannot be regarded as arbitrary."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-SLK-PLENUM-204-14-erw6-q1 .
+
+lg:CH-SLK-PLENUM-204-14-title-6472ae7a697d-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "6472ae7a697dea73ef7c2e891dde87eb726d4669990357d2757b4dd6238e5ae2" ;
+    lgo:text "Swiss Fair Trading Commission, Plenary Session, 06.05.2015 – No. 204/14"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-SLK-PLENUM-204-14 .
+
+lg:CH-SLK-ZK-160-22-beschluss-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "34a4de8cb3c77f0999c35ab0303e2af12a3667b0980451bc6c00d92cdd1feed8" ;
+    lgo:text "The complaint is upheld. The respondent is recommended to comply with its information duties in future distance selling."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-SLK-ZK-160-22-beschluss-q1 .
+
+lg:CH-SLK-ZK-160-22-erw4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "aebc8b493b2dd2e0ba46020a5b61c3cf684a8a46fe2b008edf5e23c7cef7b4ad" ;
+    lgo:text "4 Under Art. 3(1)(s) of the Federal Act against Unfair Competition (UWG), anyone who offers goods, works or services in electronic commerce acts unfairly if, in doing so, they fail to provide clear and complete information about their identity and their contact address, including that of electronic post. Moreover, under Grundsatz No. C.2(2)(1) of the Lauterkeitskommission, distance selling is unfair unless the seller's identity and contact details (name, firm, postal and e-mail address) are given."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-SLK-ZK-160-22-erw4-q1 .
+
+lg:CH-SLK-ZK-160-22-erw5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "fe24697e93cb2201845f6d7876fb8e339e86fe410f9c453d96a9ca50b17250b1" ;
+    lgo:text "5 According to its own submissions, the respondent created the Facebook page in order to make sales. In doing so it omitted to provide the information required by Art. 3(1)(s) UWG and Grundsatz No. C.2(2)(1) of the Lauterkeitskommission. Against this background the complaint is to be upheld."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-SLK-ZK-160-22-erw5-q1 .
+
+lg:CH-SLK-ZK-160-22-title-5cad92152ec6-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5cad92152ec6137f33e20e688e304f83d2786986938ed5e7dc291f4ed7be81f8" ;
+    lgo:text "Swiss Fair Trading Commission, Second Chamber, 16.11.2022 – No. 160/22"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-SLK-ZK-160-22 .
+
+lg:CH-SLK-ZK-204-14-beschluss-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f016e006bbdf9ab1279fa5d772147b25316680ccdac1519586a67e58ba6a13ee" ;
+    lgo:text "The complaint is dismissed."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-SLK-ZK-204-14-beschluss-q1 .
+
+lg:CH-SLK-ZK-204-14-erw4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "ae6672d0b473b8ca13186c6f7429fb3f7b1b9f38d1ed7f696c08748e7cd58d2e" ;
+    lgo:text "4 The imprint duty accordingly applies only to websites that are aimed at concluding a contract in electronic form, the contract having to be concluded on a corresponding platform on the Internet itself and not through the exchange of e-mails (cf. the exception in Art. 3(2) UWG). Whether the respondent has aimed its website at enabling electronic contracts to be concluded can be left open, since the complaint is to be dismissed for the following reasons."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-SLK-ZK-204-14-erw4-q1 .
+
+lg:CH-SLK-ZK-204-14-erw5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e14a4a90520769d45b741e3af22ab4a1a0d6ef6a749d2d161526a4d3cf9d48c6" ;
+    lgo:text "5 The technical steps mentioned in Art. 3(1)(s) UWG are necessary in order to take account of the particular circumstances of the exchange of declarations of intent in electronic commerce. The provision of the 'contact address including that of electronic post' serves the purpose of being able to contact the operator of the website that actually exists, i.e. the contractual partner, before or after conclusion of the contract. The UWG does not explicitly require the provision of an e-mail address in this respect. In the view of the Lauterkeitskommission, a contact form can serve the purpose of this provision just as well as the provision of a correct and complete e-mail address. Especially for large providers, the use of a contact form can moreover offer the advantage that incoming enquiries can be allocated and answered more precisely and efficiently than if a general e-mail address were given."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-SLK-ZK-204-14-erw5-q1 .
+
+lg:CH-SLK-ZK-204-14-erw6-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "04afd2ef7b13cb94c2cf3593222d83581097a76647a2246d2e130d56bb7072ac" ;
+    lgo:text "6 For these reasons the Lauterkeitskommission cannot identify any unfair conduct in the present case. The complaint is therefore to be dismissed."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-SLK-ZK-204-14-erw6-q1 .
+
+lg:CH-SLK-ZK-204-14-title-9f27caba4648-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "9f27caba4648562e73837bed1ed6540bc95668836bb760c130f1039987331b66" ;
+    lgo:text "Swiss Fair Trading Commission, Second Chamber, 05.11.2014 – No. 204/14"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-SLK-ZK-204-14 .
+
+lg:CH-UIDV-title-b78b132bf473-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b78b132bf473e90fef4f17bd0b935a27ff6b41425bf41e974d4c152c6a401a85" ;
+    lgo:text "Ordinance of 26 January 2011 on the Enterprise Identification Number (UIDV)"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-11-28"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:CH-UIDV .

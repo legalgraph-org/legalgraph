@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Oberster Gerichtshof, Beschluss vom 18. August 2004 – 4 Ob 151/04s, the paragraphs the graph quotes,
+  written in schemas/law.xsd from the RIS Entscheidungstext page. The words are the
+  court's; only the structure is ours. `legalgraph sources verify` checks each
+  paragraph against the page's text.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="AT-OGH-2004-0818" lga:jurisdiction="AT" lga:act-type="Judgment"
+     lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&amp;Dokumentnummer=JJT_20040818_OGH0002_0040OB00151_04S0000_000">
+  <meta>
+    <title>Oberster Gerichtshof, Beschluss vom 18. August 2004 – 4 Ob 151/04s</title>
+    <date>2004-08-18</date>
+  </meta>
+
+  <section num="Spruch" title="Spruch" source="ogh-4ob151-04s-spruch.fragment.html">
+    <paragraph lga:provision="AT-OGH-2004-0818-tenor-1" lga:citation="OGH 4 Ob 151/04s, Spruch" lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&amp;Dokumentnummer=JJT_20040818_OGH0002_0040OB00151_04S0000_000" lga:regulates="ProviderIdentification UnfairCommercialPractices">1. Der Revisionsrekurs der klagenden Partei wird zurückgewiesen.</paragraph>
+  </section>
+
+  <section num="Rechtliche Beurteilung" title="Rechtliche Beurteilung (§ 5 Abs. 1 ECG)" source="ogh-4ob151-04s-begruendung.fragment.html">
+    <paragraph lga:provision="AT-OGH-2004-0818-i1" lga:citation="OGH 4 Ob 151/04s, Rechtliche Beurteilung" lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&amp;Dokumentnummer=JJT_20040818_OGH0002_0040OB00151_04S0000_000" lga:explains="UnfairCommercialPractices">Eine Gesetzesverletzung ist nach Lehre und Rechtsprechung nur dann sittenwidrig, wenn sie geeignet ist, dem gesetzwidrig Handelnden einen sachlich nicht gerechtfertigten Vorsprung vor den gesetzestreuen Mitbewerbern zu verschaffen (stRsp ÖBl 2000, 64 - VIAGRA; MR 2002, 42 - Prominentenzahnarzt; ÖBl 2004, 67 - Veranstaltungshinweise uva; Koppensteiner, Österreichisches und europäisches Wettbewerbsrecht3 § 33 Rz 101 mwN in FN 311).</paragraph>
+    <paragraph lga:provision="AT-OGH-2004-0818-i2" lga:citation="OGH 4 Ob 151/04s, Rechtliche Beurteilung" lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&amp;Dokumentnummer=JJT_20040818_OGH0002_0040OB00151_04S0000_000" lga:applies="AT-ECG-s5-1" lga:explains="UnfairCommercialPractices">Nach dem bescheinigten Sachverhalt enthält die Website des Beklagten im Impressum Angaben über seinen Namen und seine Postanschrift. Es ist nun nicht zu erkennen, welche nachteiligen Folgen im Wettbewerb der Beklagte dadurch vermeidet, dass seine Website folgende (weitere) Angaben nicht enthält; Telefon- und Faxnummer, Kammer oder Berufsverband, dem er allenfalls angehört, Berufsbezeichnung und Mitgliedsstaat, in dem diese ihm verliehen worden ist, Hinweis auf die anwendbaren gewerbe- oder berufsrechtlichen Vorschriften und Zugang zu diesen Umsatzsteuer-Identifikationsnummern. Die Klägerin hat dazu auch kein konkretes Vorbringen erstattet, sondern sich mit einer pauschalen Behauptung begnügt. Aus einer allgemeinen Rechtswidrigkeit kann aber noch nicht automatisch auf eine wettbewerbsrechtliche Sittenwidrigkeit geschlossen werden (Koppensteiner aaO).</paragraph>
+    <paragraph lga:provision="AT-OGH-2004-0818-i3" lga:citation="OGH 4 Ob 151/04s, Rechtliche Beurteilung" lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&amp;Dokumentnummer=JJT_20040818_OGH0002_0040OB00151_04S0000_000" lga:applies="AT-ECG-s5-1" lga:explains="UnfairCommercialPractices">Anders als in dem erst jüngst zu 4 Ob 233/03y entschiedenen Fall, wo ein Rechtsanwalt, der ein bedenkliches Gewinnspiel bewarb, seine Kanzleianschrift nicht angab, kann dem Beklagten hier nicht vorgeworfen werden, er verhindere auf Grund fehlender Informationen eine sofortige und mühelose Kontaktaufnahme durch die angesprochenen Verkehrskreise und entziehe sich auf diese Weise möglichen Anfragen und Beschwerden. Auch ist nicht zu erkennen, dass die Rechtsverfolgung gegenüber dem Beklagten durch den behaupteten Gesetzesverstoß erschwert würde (vgl ÖBl 1992, 203 - Offenlegung zu § 25 MedG; ÖBl 1993, 66 - Impressum zu § 24 MedG).</paragraph>
+    <paragraph lga:provision="AT-OGH-2004-0818-i4" lga:citation="OGH 4 Ob 151/04s, Rechtliche Beurteilung" lga:url="https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&amp;Dokumentnummer=JJT_20040818_OGH0002_0040OB00151_04S0000_000" lga:explains="UnfairCommercialPractices">Fehlt es damit schon an der Eignung des beanstandeten Verhaltens, sich einen sachlich nicht gerechtfertigten Vorsprung vor gesetzestreuen Mitbewerbern zu verschaffen, hat das Rekursgericht den Sicherungsantrag im Ergebnis zu Recht abgewiesen; auf die im Rechtsmittel aufgeworfenen Fragen kommt es nicht weiter an.</paragraph>
+  </section>
+</law>

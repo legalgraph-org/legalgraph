@@ -1,0 +1,21 @@
+@prefix lgo:     <https://legalgraph.org/ontology#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+
+lgo:LicensedActivity a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "Licensed activity"@en ;
+    rdfs:comment "A commercial activity (Gewerbe or Dienstleistung) that needs an official authorisation under a statute — the DDG § 5 Abs. 1 Nr. 3 case, not the regulated-profession case of Nr. 5: Versicherungsvermittler (§ 34d GewO), Finanzanlagenvermittler (§ 34f GewO), Immobiliardarlehensvermittler (§ 34i GewO), Immobilienmakler and other § 34c GewO activities, the Bewachungsgewerbe (§ 34a GewO)."@en .
+
+lgo:requiredBy a owl:ObjectProperty ;
+    rdfs:label "required by"@en ;
+    rdfs:comment "The provision that makes exercising the activity subject to an Erlaubnis (for example § 34d Abs. 1 GewO)."@en ;
+    rdfs:domain lgo:LicensedActivity ;
+    rdfs:range lgo:Provision .
+
+lgo:authorisationAuthority a owl:ObjectProperty ;
+    rdfs:label "authorisation authority"@en ;
+    rdfs:comment "The body that grants the Erlaubnis: the zuständige Industrie- und Handelskammer for § 34d GewO, the local Gewerbebehörde for § 34c GewO in most Länder. Where the authority depends on the municipality, the authority node says so (lgo:variesByMunicipality) and the generator asks for it."@en ;
+    rdfs:domain lgo:LicensedActivity ;
+    rdfs:range lgo:Authority .

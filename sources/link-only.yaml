@@ -424,3 +424,174 @@
         finding: "For express consent the banner must require an active click or mark; where a pre-selected option may be deselected, doing so must be no more complicated than selecting it, mandatory and optional fields must be clearly distinguishable, and the visual design must not lead to confusion, oversight or omission."
         interprets: [CH-FMG-art45c-1]
         regulates: [Consent]
+
+- id: ch-zh-gut-zu-wissen-handelsregister
+  title: "Gut zu wissen zum Handelsregister"
+  publisher: "Kanton Zürich (page of the canton; the commercial register guidance names the Handelsregisteramt Kanton Zürich)"
+  url: "https://www.zh.ch/de/wirtschaft-arbeit/handelsregister/gut-zu-wissen.html"
+  why_link_only: "cantonal authority guidance page; no legal notice found that allows republishing it, so its point is stated in our words and the page is linked"
+  claim: "Guidance, not binding on courts: the Canton of Zurich's 'good to know' page on the commercial register for founders — after registration the firm name must be used as it stands in the register, in full and unaltered."
+  supports: [CH-OR-art954a-1]
+  local_copy:
+    url: "https://www.zh.ch/de/wirtschaft-arbeit/handelsregister/gut-zu-wissen.html"
+    file: gut-zu-wissen.html
+    retrieved_on: 2026-11-28
+    sha256: 961dab2f3351448dbf2540deb5b0d88679ddd87192b27e271fb5fb5bd78aea58
+  guidance:
+    id: CH-ZHHR-GUT-ZU-WISSEN
+    short_name: "Kanton Zürich, Gut zu wissen HR"
+    title_en: "Canton of Zurich, 'Good to know' on the commercial register"
+    jurisdiction: CH
+    language: de
+    findings:
+      - id: CH-ZHHR-gut-zu-wissen-webseiten
+        locator: "Abschnitt «Nach der Eintragung», Liste der Verwendungszwecke"
+        finding: "After registration the firm name must be used as it stands in the commercial register: always stated in full and unaltered, as Art. 954a OR requires. The guidance lists the uses the duty covers — letters, e-mails, order forms, invoices and websites."
+        interprets: [CH-OR-art954a-1]
+        regulates: [ProviderIdentification]
+
+# --- German professional codes of conduct and chamber guidance -------------------------
+# A chamber's own code (Berufsordnung, Satzung) is a source of its own kind: linked, labelled as
+# the chamber's code, never stored as law. Official statute texts are in sources/de/.
+
+- id: de-dihk-laenderzustaendigkeiten-34c
+  title: "Länderzuständigkeiten für die Erlaubnis nach § 34c GewO"
+  publisher: "Deutsche Industrie- und Handelskammer (DIHK)"
+  url: "https://www.dihk.de/resource/blob/11362/4aae3d9c71dbff5a2f46345a1e3f575e/recht-laenderzustaendigkeiten-immobilienmakler-34c-data.pdf"
+  date: 2021-09-01
+  why_link_only: "DIHK overview table (Stand September 2021) naming the Erlaubnisbehörde per Land for § 34c GewO; a compilation, not law — linked because the graph states the result per Land and the table can change"
+  claim: "For § 34c GewO the Erlaubnisbehörde is the IHK in Baden-Württemberg, Bayern, Niedersachsen and Schleswig-Holstein; the Bezirksämter in Berlin and Hamburg; Gewerbeämter in Brandenburg, Mecklenburg-Vorpommern, Rheinland-Pfalz, Saxony-Anhalt and Thuringia; the Ortspolizeibehörde in Bremen; Kreisordnungsbehörden in North Rhine-Westphalia; Landkreise and kreisfreie Städte (plus the Regionalverband Saarbrücken and the Landeshauptstadt) in Hesse and Saarland; Kreisgewerbebehörden in Saxony."
+  supports: [DE-Activity-GeWo-34c]
+
+- id: de-dihk-laenderzustaendigkeiten-34d
+  title: "Länderzuständigkeiten für die Erlaubnis nach § 34d GewO"
+  publisher: "Deutsche Industrie- und Handelskammer (DIHK)"
+  url: "https://www.dihk.de/resource/blob/11320/b028969fe4f413b90fb484fbecab45b0/laenderzustaendigkeiten-versicherungsvermittler-34d-data.pdf"
+  date: 2018-08-08
+  why_link_only: "DIHK overview table (Stand 08.08.2018) naming the Erlaubnisbehörde per Land for § 34d GewO; a compilation, not law — linked because the graph states the result per Land and the table can change"
+  claim: "For § 34d GewO the Erlaubnisbehörde is the IHK in every Land; only Berlin (Bezirksämter), Hamburg (HK Hamburg), Bremen (Handelskammer Bremen – IHK), Brandenburg, Mecklenburg-Vorpommern, Rhineland-Palatinate, Saarland, Saxony-Anhalt and Thuringia name non-IHK bodies in the table."
+  supports: [DE-Activity-Versicherungsvermittlung]
+
+- id: de-dihk-laenderzustaendigkeiten-34f-h
+  title: "Länderzuständigkeiten für die Erlaubnis nach §§ 34f und 34h GewO"
+  publisher: "Deutsche Industrie- und Handelskammer (DIHK)"
+  url: "https://www.dihk.de/resource/blob/4956/7dfda74a8788b5e00add968e8e258745/laenderzustaendigkeiten-fav-hof-34f-data.pdf"
+  date: 2018-08-08
+  why_link_only: "DIHK overview table (Stand 08.08.2018) naming the Erlaubnisbehörde per Land for §§ 34f and 34h GewO; a compilation, not law — linked because the graph states the result per Land and the table can change"
+  claim: "For §§ 34f and 34h GewO the Erlaubnisbehörde is the IHK in Baden-Württemberg, Bavaria, Bremen, Hamburg, Hesse, Mecklenburg-Vorpommern, Lower Saxony, North Rhine-Westphalia and Schleswig-Holstein; the Bezirksamt in Berlin; Gewerbeämter in Brandenburg, Rhineland-Palatinate, Saarland, Saxony-Anhalt and Thuringia; Landkreise/kreisfreie Städte in Saarland, Saxony and Saxony-Anhalt."
+  supports: [DE-Activity-Finanzanlagenvermittlung, DE-Activity-Honorar-Finanzanlagenberatung]
+
+- id: de-dihk-laenderzustaendigkeiten-34i
+  title: "Länderzuständigkeiten für die Erlaubnis nach § 34i GewO"
+  publisher: "Deutsche Industrie- und Handelskammer (DIHK)"
+  url: "https://www.dihk.de/resource/blob/11284/05c845c7ad4f7c17e3d27d5f2610d7d7/laenderzustaendigkeiten-immobiliardarlehensvermittler-34i-data.pdf"
+  date: 2018-08-08
+  why_link_only: "DIHK overview table (Stand 08.08.2018) naming the Erlaubnisbehörde per Land for § 34i GewO; a compilation, not law — linked because the graph states the result per Land and the table can change"
+  claim: "For § 34i GewO the Erlaubnisbehörde is the IHK in Baden-Württemberg, Bavaria, Bremen, Hamburg, Mecklenburg-Vorpommern, Lower Saxony, North Rhine-Westphalia and Schleswig-Holstein; the Ordnungsamt in Berlin; Gewerbeämter in Brandenburg, Rhineland-Palatinate, Saxony-Anhalt and Thuringia; Landkreise/kreisfreie Städte in Hesse, Saarland, Saxony and Saxony-Anhalt."
+  supports: [DE-Activity-Immobiliardarlehensvermittlung]
+
+- id: de-bora
+  title: "Berufsordnung für Rechtsanwälte (BORA), Fassung vom 01.12.2025"
+  publisher: "Bundesrechtsanwaltskammer (BRAK)"
+  url: "https://www.brak.de/fileadmin/02_fuer_anwaelte/berufsrecht/033-BORA_Stand_01.12.2025.pdf"
+  date: 2025-12-01
+  why_link_only: "the BRAK's own code of conduct for Rechtsanwälte (Satzungsrecht under BRAO § 59a); a chamber code is a source of its own kind — linked and labelled, never stored as law"
+  claim: "BORA sets the professional duties of Rechtsanwälte (independence, client information, advertising, fee rules); it is issued by the BRAK's Satzungsversammlung under BRAO § 59a and applies through the Rechtsanwaltskammern."
+  supports: [DE-BRAO-s59a-1, DE-Profession-Rechtsanwalt]
+
+- id: de-fao
+  title: "Fachanwältin- und Fachanwaltsordnung (FAO), Fassung vom 01.10.2026"
+  publisher: "Bundesrechtsanwaltskammer (BRAK)"
+  url: "https://www.brak.de/fileadmin/02_fuer_anwaelte/berufsrecht/29_-_FAO_Stand_01.10.2026.pdf"
+  date: 2026-10-01
+  why_link_only: "the BRAK's Fachanwaltsordnung under BRAO § 43c; a chamber code is a source of its own kind — linked and labelled, never stored as law"
+  claim: "The FAO sets the specialisation titles (Fachanwalt) a Rechtsanwalt may carry and the knowledge and experience each requires."
+  supports: [DE-BRAO-s43c-1, DE-Profession-Rechtsanwalt]
+
+- id: de-brak-berufsrecht
+  title: "Allgemeine Informationen zum Berufsrecht"
+  publisher: "Bundesrechtsanwaltskammer (BRAK)"
+  url: "https://www.brak.de/anwaltschaft/berufsrecht/allgemeine-informationen/"
+  why_link_only: "BRAK guidance page collecting the statutes and codes of conduct of the legal profession; a chamber's guidance, not law"
+  claim: "The BRAK collects the professional law of lawyers — BRAO, BORA, FAO and related statutes — and links their current versions."
+  supports: [DE-BRAO-s59a-1]
+
+- id: de-brak-informationspflichten
+  title: "Berufsrechtliche Informationspflichten"
+  publisher: "Bundesrechtsanwaltskammer (BRAK)"
+  url: "https://www.brak.de/anwaltschaft/berufsrecht/berufsrechtliche-informationspflichten/"
+  why_link_only: "BRAK guidance page on the information duties of Rechtsanwälte (DL-InfoV and related rules); chamber guidance, not law"
+  claim: "Rechtsanwältinnen und Rechtsanwälte must give service-information under the Dienstleistungs-Informationspflichten-Verordnung and the rules BRAO/BORA attach to it; the page collects the current requirements."
+  supports: [DE-DDG-s5-1-nr5-c]
+
+- id: de-bostb
+  title: "Berufsordnung der Bundessteuerberaterkammer (BOStB), inkl. Fachberaterordnung"
+  publisher: "Bundessteuerberaterkammer (BStBK)"
+  url: "https://www.bstbk.de/de/themen/berufsrecht"
+  why_link_only: "the BStBK's Satzung under StBerG § 85a — the code of conduct for Steuerberater and Steuerbevollmächtigte; a chamber code is a source of its own kind — linked and labelled, never stored as law"
+  claim: "The BOStB sets the rights and duties of Steuerberater and Steuerbevollmächtigte (independence, confidentiality, advertising, cooperation); the BStBK issues it as Satzung under StBerG § 85a."
+  supports: [DE-StBerG-s85a-2, DE-Profession-Steuerberater, DE-Profession-Steuerbevollmaechtigter]
+
+- id: de-papop
+  title: "Berufsordnung der Patentanwälte (PApO)"
+  publisher: "Patentanwaltskammer"
+  url: "https://patentanawltkammer.de/de/patentanwaelte/berufsordnung.html"
+  why_link_only: "the Patentanwaltskammer's Berufsordnung under PAO § 52a; a chamber code is a source of its own kind — linked and labelled, never stored as law"
+  claim: "The PApO sets the professional duties of Patentanwältinnen und Patentanwälte; the Patentanwaltskammer issues it under PAO § 52a."
+  supports: [DE-PAO-s52a-1, DE-Profession-Patentanwalt]
+
+- id: de-wpo-berufssatzung
+  title: "Berufssatzung für Wirtschaftsprüfer/vereidigte Buchprüfer (BS WP/vBP)"
+  publisher: "Wirtschaftsprüferkammer (WPK)"
+  url: "https://www.wpk.de/fileadmin/documents/Wissen/Rechtsvorschriften/BS-WPvBP.pdf"
+  why_link_only: "the WPK's Berufssatzung under WPO § 57 Abs. 3; a chamber code is a source of its own kind — linked and labelled, never stored as law"
+  claim: "The BS WP/vBP sets the professional duties of Wirtschaftsprüfer and vereidigte Buchprüfer; the WPK issues it under WPO § 57 Abs. 3."
+  supports: [DE-WPO-s57-3, DE-Profession-Wirtschaftspruefer, DE-Profession-VereidigterBuchpruefer]
+
+- id: de-baeck-muster-bo
+  title: "(Muster-)Berufsordnung für die in Deutschland tätigen Ärztinnen und Ärzte (MBO-Ä)"
+  publisher: "Bundesärztekammer (BÄK)"
+  url: "https://www.bundesaerztekammer.de/themen/recht/berufsrecht"
+  why_link_only: "the BÄK's model professional code; the binding code is each Landesärztekammer's own Berufsordnung under Land law — a model, linked and labelled, never stored as law"
+  claim: "The MBO-Ä is the model Berufsordnung the Landesärztekammern adopt (with Land-law deviations) under their Kammer-/Heilberufsgesetze; it only gains legal force when a Kammer adopts it as Satzung and the Land approves it."
+  supports: [DE-Profession-Arzt]
+
+- id: de-bzaek-muster-berufsordnung
+  title: "Musterberufsordnung der Bundeszahnärztekammer (MBO-ZÄ)"
+  publisher: "Bundeszahnärztekammer (BZÄK)"
+  url: "https://www.bzaek.de/recht/musterberufsordnung/musterberufsordnung-der-bundeszahnaerztekammer-wortlaut.html"
+  why_link_only: "the BZÄK's model professional code; the binding code is each Landes-Zahnärztekammer's own Berufsordnung under Land law — a model, linked and labelled, never stored as law"
+  claim: "The MBO-ZÄ is the model Berufsordnung the (Landes-)Zahnärztekammern adopt under their Kammer-/Heilberufsgesetze."
+  supports: [DE-Profession-Zahnarzt]
+
+- id: de-btk-musterordnungen
+  title: "Musterordnungen (Musterberufsordnung, Muster-Klinikrichtlinie, Muster-Weiterbildungsordnung)"
+  publisher: "Bundestierärztekammer (BTK)"
+  url: "https://www.bundestieraerztekammer.de/btk/musterordnungen/"
+  why_link_only: "the BTK's model orders; the binding code is each Landes-/Tierärztekammer's own Berufsordnung under Land law — models, linked and labelled, never stored as law"
+  claim: "The BTK's Musterordnungen are models the Landes-/Tierärztekammern may adopt; they have no legal force of their own (BTK is an e.V., not a KdöR)."
+  supports: [DE-Profession-Tieraerzt]
+
+- id: de-regprof
+  title: "Regulated professions database (regprof)"
+  publisher: "European Commission, DG GROW"
+  url: "https://ec.europa.eu/growth/tools-databases/regprof/professions/bycountry"
+  why_link_only: "the EU's public database of regulated professions; the entries are maintained by the Member States and change as they notify changes — linked as official Commission guidance, not stored, and not law: the legal test stays Directive 2005/36/EC (Art. 3(1)(a)) and § 5 Abs. 1 Nr. 5 DDG. Completeness varies by country because each state maintains its own entries"
+  claim: "The regprof database lists professions a Member State regulates, with the competent authority and applicable rules. It is a discovery aid for the wizard's profession list, not a source of the Impressum content itself."
+  supports: [DE-Profession-Rechtsanwalt, DE-Profession-Patentanwalt, DE-Profession-Notar, DE-Profession-Steuerberater, DE-Profession-Steuerbevollmaechtigter, DE-Profession-Wirtschaftspruefer, DE-Profession-VereidigterBuchpruefer, DE-Profession-Arzt, DE-Profession-Zahnarzt, DE-Profession-Psychotherapeut, DE-Profession-Tieraerzt, DE-Profession-Apotheker, DE-Profession-Architekt, DE-Profession-BeratenderIngenieur, DE-Profession-Handwerksmeister]
+
+- id: de-amvo
+  title: "Allgemeine Meisterprüfungsordnung (AMVO)"
+  publisher: "Bundesrepublik Deutschland (gesetze-im-internet.de)"
+  url: "https://www.gesetze-im-internet.de/amstprv/"
+  why_link_only: "federal Rechtsverordnung issued under § 45 HwO setting the general examination and procedural rules of the Meisterprüfung; linked as the profession's secondary rule set — the graph cites the HwO provisions it implements rather than storing the whole Verordnung"
+  claim: "The AMVO (Allgemeine Meisterprüfungsordnung) governs the general requirements and procedure of the Meisterprüfung for zulassungspflichtige Handwerke under § 45 HwO."
+  supports: [DE-Profession-Handwerksmeister]
+
+- id: de-mpverfv
+  title: "Meisterprüfungsverfahrensverordnung (MPVerfV)"
+  publisher: "Bundesrepublik Deutschland (gesetze-im-internet.de)"
+  url: "https://www.gesetze-im-internet.de/mpverfv/"
+  why_link_only: "federal Rechtsverordnung issued under § 45 HwO regulating the examination procedure of the Meisterprüfung (registration, examination boards, certificates); linked as the profession's secondary rule set rather than stored as a separate sourced act"
+  claim: "The MPVerfV (Meisterprüfungsverfahrensverordnung) regulates the procedure of the Meisterprüfung — registration for examination parts, the Meisterprüfungsausschuss, certificates and repetitions — under § 45 HwO."
+  supports: [DE-Profession-Handwerksmeister]

@@ -21,7 +21,7 @@ lg:CH-UWG a lgo:LegalAct ;
     lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de"^^xsd:anyURI ;
     rdfs:seeAlso <https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/en> ;
     lgo:reviewStatus lgv:SourceChecked ;
-    rdfs:comment "Swiss unfair competition act (SR 241), consolidated text of 1 January 2025 sourced from Fedlex (sources/ch/uwg, data/extracted/ch/uwg.ttl). Art. 3 Abs. 1 lit. s makes it unfair to offer goods, works or services in electronic commerce without clear and complete identity and contact details including email, without indicating the technical steps leading to a contract, without appropriate means to recognise and correct input errors before ordering, and without confirming the customer's order immediately by electronic means — the Swiss online provider-information rule."@en .
+    rdfs:comment "Swiss unfair competition act (SR 241), consolidated text of 1 January 2025 sourced from Fedlex (sources/ch/uwg, data/extracted/ch/uwg.ttl). Art. 3 Abs. 1 lit. s makes it unfair to offer goods, works or services in electronic commerce without clear and complete identity and contact details including email, without indicating the technical steps leading to a contract, without appropriate means to recognise and correct input errors before ordering, and without confirming the customer's order immediately by electronic means — the Swiss online provider-information rule. Lit. s was added by Parliament in the 2012 revision (in force 1 April 2012; the 2009 Botschaft, BBl 2009 6151, does not contain it — legislative material, not law); enforcement runs through civil claims under Art. 9, standing for competitors, customers, consumer organisations and the Confederation under Art. 10, and criminal prosecution on complaint under Art. 23."@en .
 
 # --- DSG (additions to data/extracted/ch/dsg.ttl) ---------------------------------
 
@@ -59,3 +59,71 @@ lg:CH-OR
     rdfs:seeAlso <https://www.fedlex.admin.ch/eli/cc/27/317_321_377/en> ;
     lgo:reviewStatus lgv:SourceChecked ;
     rdfs:comment "Swiss obligations law (SR 220). The Widerrufsrecht (right of withdrawal) in Art. 40a–40f applies only where the offer was made at the customer's workplace or home, in public transport or streets, at a promotional event tied to an excursion, or by telephone or comparable simultaneous oral means — an online purchase carries no statutory withdrawal right. Art. 40d requires the provider to inform the customer in writing or another text-provable form of the right, its form and period. Art. 954a obliges anyone entered in the commercial register to state the registered business or other name in full and unaltered in correspondence, on order forms and invoices and in announcements (Bekanntmachungen); shortened names, logos and similar may be added but not replace it."@en .
+
+# --- IPRG, UIDG, MWSTG (data/extracted/ch/{iprg,uidg,mwstg}.ttl) -----------------
+
+lg:CH-IPRG
+    eli:title "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"@de , "Federal Act on Private International Law (PILA)"@en ;
+    lgo:shortName "IPRG" ;
+    eli:id_local "SR 291" ;
+    lgo:actType lgv:Statute ;
+    lgo:jurisdiction lg:CH ;
+    eli:date_document "1987-12-18"^^xsd:date ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/1776_1776_1776/de"^^xsd:anyURI ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "Swiss private international law (SR 291). Art. 136 is the unfair-competition conflicts rule: claims from unfair competition are governed by the law of the state on whose market the unfair act takes effect (Abs. 1); where the violation affects exclusively the victim's business interests, the law of the victim's state applies (Abs. 2). This is the sourced basis for the UWG rules' reach to foreign sellers whose offers affect the Swiss market. The Fedlex English XML structures chapter headings differently, so this source is German-only."@en .
+
+lg:CH-UIDG
+    eli:title "Bundesgesetz vom 18. Juni 2010 über die Unternehmens-Identifikationsnummer (UIDG)"@de , "Federal Act on the Enterprise Identification Number (UIDG)"@en ;
+    lgo:shortName "UIDG" ;
+    eli:id_local "SR 431.03" ;
+    lgo:actType lgv:Statute ;
+    lgo:jurisdiction lg:CH ;
+    eli:date_document "2010-06-18"^^xsd:date ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2010/705/de"^^xsd:anyURI ;
+    rdfs:seeAlso <https://www.fedlex.admin.ch/eli/cc/2010/705/en> ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "Swiss enterprise identification number act (SR 431.03). Art. 5 Abs. 3 is permissive — UID units may use their UID in dealings with each other and with a UID office, subject to special statutes — so no provision requires the UID to be shown on websites, in correspondence or on invoices. The UID is assigned on commercial-register entry (HRegV Art. 116) and is public register data."@en .
+
+lg:CH-MWSTG
+    eli:title "Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (MWSTG)"@de , "Federal Act on Value Added Tax (VAT Act, MWSTG)"@en ;
+    lgo:shortName "MWSTG" ;
+    eli:id_local "SR 641.20" ;
+    lgo:actType lgv:Statute ;
+    lgo:jurisdiction lg:CH ;
+    eli:date_document "2009-06-12"^^xsd:date ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2009/615/de"^^xsd:anyURI ;
+    rdfs:seeAlso <https://www.fedlex.admin.ch/eli/cc/2009/615/en> ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "Swiss VAT act (SR 641.20). Art. 26 governs invoices: on request the supplier must issue an invoice identifying both parties, the nature of the supply, the supplier's name and place of business, the note that the supplier is entered in the register of taxable persons and the number under which it is entered (the VAT number), the date, the scope of the supply, the consideration and the tax rate and amount. The VAT number is an invoice duty, not a website or correspondence duty."@en .
+
+# --- Guidance --------------------------------------------------------------------
+
+lg:CH-SECO-onlinehandel a lgo:Guidance ;
+    eli:title "SECO: Online-Handel — Pflichten von Anbietern im elektronischen Geschäftsverkehr"@de , "SECO: Online trade — duties of providers in electronic commerce"@en ;
+    lgo:shortName "SECO Online-Handel" ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:CH ;
+    lgo:sourceUrl "https://www.seco.admin.ch/de/onlinehandel"^^xsd:anyURI ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "The State Secretariat for Economic Affairs' official guidance page on online trade restates the four duties of UWG Art. 3 Abs. 1 lit. s: clear and complete identity and contact details including e-mail, indication of the technical steps to a contract, means to recognise and correct input errors before ordering, and immediate electronic confirmation of the order. Guidance, not law."@en .
+
+# The three SLK decisions below are industry self-regulation, not state law: the
+# Schweizerische Lauterkeitskommission is the self-regulatory body of the Swiss
+# communications industry and its "Entscheide" are recommendations, not binding
+# judgments. They are stored as sources under sources/ch/slk-* (the SLK permits
+# reproduction with attribution) and modelled as lgo:Guidance because they state
+# how the body reads the law; no lgo:Obligation rules are drawn from them. The
+# Botschaft is legislative material, not law either.
+
+lg:CH-SLK-ZK-204-14
+    rdfs:comment "The Swiss Fair Trading Commission's (Schweizerische Lauterkeitskommission) Second Chamber decision of 5 November 2014, case no. 204/14 — industry self-regulation, not state law. It held that the impressum duty of UWG Art. 3 Abs. 1 lit. s reaches only websites aimed at concluding contracts in electronic form, and that a contact form can serve the e-mail-contact purpose as well as a correct, complete e-mail address; whether the site was aimed at electronic contracting was left open and the complaint was dismissed. The Handelsgericht des Kantons Zürich later took the opposite view on contact forms in HG170194-O (11.03.2020)."@en .
+
+lg:CH-SLK-ZK-160-22
+    rdfs:comment "The SLK Second Chamber's decision of 16 November 2022, case no. 160/22 — industry self-regulation, not state law. A complainant objected that the respondent's commercial Facebook page carried no Impressum; the respondent said she had created the page for private sales and had since parked it. The Kammer upheld the complaint: a Facebook page created to make sales offers goods, works or services in electronic commerce, so the details required by Art. 3 Abs. 1 lit. s UWG and Grundsatz Nr. C.2 Abs. 2 Ziff. 1 (identity and contact details, including the e-mail address) were owed, and their absence from the page was unfair. The Kammer did not address the respondent's point that she was no company selling privately, nor any linked website. It is the only SLK decision found on a business social-media profile; an industry recommendation, not a binding judgment."@en .
+
+lg:CH-SLK-PLENUM-204-14
+    rdfs:comment "The SLK Plenum's decision of 6 May 2015 on the recourse against case no. 204/14 — industry self-regulation, not state law. Recourses to the Plenum lie only in cases of arbitrariness; none was found. The Plenum noted that the question whether a contact form satisfies UWG Art. 3 Abs. 1 lit. s is disputed in the literature, that the legislative materials contain no clarifying indications, and that no court decision on the point was known to it; the recourse was rejected, upholding the Kammer's decision."@en .
+
+lg:CH-Botschaft-2002-3148
+    rdfs:comment "The Federal Council's dispatch (Botschaft) of 19 December 2001 to Parliament on the revision of the Code of Obligations (GmbH law), BBl 2002 3148 — legislative material, not law: the official explanation of the new Art. 954a OR. It states that the form of the correspondence is irrelevant for the duty to use the registered name and that the registered name must be used in a legally compliant manner on the Internet as well, which is why its provisions lgo:interprets the enacted article rather than standing as law themselves."@en .

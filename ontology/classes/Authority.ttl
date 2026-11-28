@@ -1,0 +1,13 @@
+@prefix lgo:     <https://legalgraph.org/ontology#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+
+lgo:Authority a owl:Class ;
+    rdfs:label "Authority"@en ;
+    rdfs:comment "A state body that grants licences, supervises a licensed activity or keeps a register: an Aufsichtsbehörde, a Gewerbebehörde, a register-führende Stelle, BaFin."@en .
+
+lgo:variesByMunicipality a owl:DatatypeProperty ;
+    rdfs:label "varies by municipality"@en ;
+    rdfs:comment "True when the competent authority depends on the municipality or Kreis rather than on the Land (for example the Gewerbeamt for § 34c GewO in most Länder): the generator must ask for the municipality instead of guessing."@en ;
+    rdfs:domain lgo:Authority ;
+    rdfs:range <http://www.w3.org/2001/XMLSchema#boolean> .

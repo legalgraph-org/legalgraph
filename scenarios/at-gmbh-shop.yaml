@@ -19,6 +19,7 @@ facts:
   - HasVatId
   - SellsToConsumers
   - SellsOnlineToConsumers
+  - OffersElectronicCommerce
   - SellsProductsOnline
   - ProcessesPersonalData
   - ReliesOnConsent
@@ -26,8 +27,8 @@ facts:
   - EmailsSpecificRecipients
 obligations:
   - AT-R-impressum
-  - EU-R-service-provider-information-register
-  - EU-R-service-provider-information-vat
+  - AT-R-impressum-register
+  - AT-R-impressum-vat
   - AT-R-pre-contract-information
   - AT-R-withdrawal-function
   - AT-R-company-website
@@ -42,7 +43,7 @@ obligations:
   - AT-R-unfair-terms
   - EU-R-consent-separate
   - EU-R-consent-no-tying
-  - EU-R-contract-terms-storable
+  - AT-R-contract-terms-storable
   - EU-R-privacy-by-design
   - EU-R-data-minimisation
   - EU-R-processing-record
@@ -70,6 +71,3 @@ obligations:
   - EU-R-restriction
   - EU-R-processing-on-instructions
   - EU-R-supervisory-authority-cooperation
-national:
-  EU-R-service-provider-information-register: [AT-ECG-s5-1]
-  EU-R-service-provider-information-vat: [AT-ECG-s5-1]

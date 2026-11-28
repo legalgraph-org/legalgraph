@@ -17,7 +17,7 @@ lg:AT-MEDIENG
     lgo:actType lgv:Statute ;
     lgo:jurisdiction lg:AT ;
     lgo:reviewStatus lgv:SourceChecked ;
-    lgo:sourceDocument lg:AT-MEDIENG-source-1 , lg:AT-MEDIENG-source-2 , lg:AT-MEDIENG-source-3 ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-1 , lg:AT-MEDIENG-source-2 , lg:AT-MEDIENG-source-3 , lg:AT-MEDIENG-source-4 ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314"^^xsd:anyURI .
 
 lg:AT-MEDIENG-s1-1-z5a
@@ -167,6 +167,28 @@ lg:AT-MEDIENG-s25-5-q1
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P25"^^xsd:anyURI ;
     lgo:text "(5) Für ein Medium im Sinne von § 1 Abs. 1 Z 5a lit. b und c, das keinen über die Darstellung des persönlichen Lebensbereichs oder die Präsentation des Medieninhabers hinausgehenden Informationsgehalt aufweist, der geeignet ist, die öffentliche Meinungsbildung zu beeinflussen, sind nur der Name oder die Firma, gegebenenfalls der Unternehmensgegenstand, sowie der Wohnort oder der Sitz des Medieninhabers anzugeben. Abs. 3 und 4 finden auf solche Medien keine Anwendung."@de .
 
+lg:AT-MEDIENG-s27-1
+    a lgo:Provision ;
+    eli:is_part_of lg:AT-MEDIENG ;
+    lgo:citation "§ 27 Abs. 1 MedienG" ;
+    lgo:penalises lg:AT-MEDIENG-s24-3 , lg:AT-MEDIENG-s24-4 , lg:AT-MEDIENG-s25-1 , lg:AT-MEDIENG-s25-2 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-4 ;
+    lgo:sourceElement "/law/section[4]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P27"^^xsd:anyURI .
+
+lg:AT-MEDIENG-s27-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:AT-MEDIENG-s27-1 ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-4 ;
+    lgo:sourceElement "/law/section[4]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P27"^^xsd:anyURI ;
+    lgo:text """(1) Eine Verwaltungsübertretung begeht und ist hiefür von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 20 000 Euro zu bestrafen, wer
+1. der ihm obliegenden Pflicht zur Veröffentlichung eines Impressums oder der im § 25 Abs. 2 und 3 bezeichneten Angaben nicht oder nicht rechtzeitig nachkommt oder bei Veröffentlichung unrichtige oder unvollständige Angaben macht oder seine Auskunftspflicht verletzt;
+2. als Medieninhaber oder verantwortlicher Beauftragter bewirkt, dass Ankündigungen, Empfehlungen, sonstige Beiträge und Berichte entgegen den Vorschriften des § 26 Abs. 1 veröffentlicht werden."""@de .
+
 lg:AT-MEDIENG-source-1
     a lgo:SourceDocument ;
     dcterms:language "de"^^xsd:language ;
@@ -207,4 +229,18 @@ lg:AT-MEDIENG-source-3
     lgo:repositoryPath "sources/at/mediengesetz/medieng-24.fragment.html" ;
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sha256 "3c000ce027b957978d5c01031a6536ae30bafa4d992f0528b5a8471abaf9927b" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000719"^^xsd:anyURI .
+
+lg:AT-MEDIENG-source-4
+    a lgo:SourceDocument ;
+    dcterms:language "de"^^xsd:language ;
+    lgo:annotatedFile "sources/at/mediengesetz/mediengesetz.law.xml" ;
+    lgo:authenticity lgv:Official ;
+    lgo:legalStatus "Same consolidated page; this fragment holds § 27 (Verwaltungsübertretung): a fine of up to EUR 20,000 for breach of the § 24 Impressum or § 25(2)/(3) disclosure duties (Z 1) or for publishing paid-content announcements contrary to § 26(1) (Z 2; Z 3 was repealed by BGBl. I Nr. 21/2026). Only Abs. 1 is transcribed; the penalises links name the modelled provisions (§ 24(3) MedienG and § 25 MedienG), while Z 2's target § 26(1) MedienG is not transcribed."@en ;
+    lgo:licence lgv:OfficialWork ;
+    lgo:licenceBasis "§ 7 Abs. 1 UrhG (Austria): laws, ordinances and official decrees are free works" ;
+    lgo:mediaType "text/html" ;
+    lgo:repositoryPath "sources/at/mediengesetz/medieng-27.fragment.html" ;
+    lgo:retrievedOn "2026-11-28"^^xsd:date ;
+    lgo:sha256 "cd63e9ed1be9765a5859d5be5336dc46f7fe570ec8cae075259cd94953fa86f4" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000719"^^xsd:anyURI .

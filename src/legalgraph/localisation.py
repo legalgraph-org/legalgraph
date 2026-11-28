@@ -29,6 +29,7 @@ from legalgraph.turtle import serialize
 TRANSLATIONS_SUBDIR = Path("translations") / "en"
 METHODS = {"machine": LGV.MachineTranslation, "human": LGV.HumanTranslation, "official": LGV.OfficialTranslation}
 HEADER = """English translations. Managed by `legalgraph translations apply`.
+After a hand edit or an ID rename, run `legalgraph translations normalise`.
 To review one: correct lgo:text if needed, add lgo:reviewedBy and set lgo:reviewStatus lgv:Reviewed."""
 
 
@@ -159,12 +160,48 @@ def read_worklist(path: Path) -> list[WorkItem]:
     return [WorkItem(**entry) for entry in json.loads(path.read_text())]
 
 
+def read_translations(data_dir: Path) -> Graph:
+    translations = Graph()
+    for path in sorted((data_dir / TRANSLATIONS_SUBDIR).glob("*.ttl")):
+        translations.parse(path, format="turtle")
+    return translations
+
+
+def canonical(data_dir: Path, translations: Graph) -> dict[Path, str]:
+    """The translation files as the tool writes them: one per jurisdiction, in the writer's order.
+    A file edited by hand or by a rename must match this byte for byte (tested)."""
+    by_file: dict[str, Graph] = {}
+    for node in translations.subjects(RDF.type, LGO.Translation):
+        part = by_file.setdefault(jurisdiction_of(str(node)), Graph())
+        for triple in translations.triples((node, None, None)):
+            part.add(triple)
+    directory = data_dir / TRANSLATIONS_SUBDIR
+    return {directory / f"{name}.ttl": serialize(part, HEADER) for name, part in sorted(by_file.items())}
+
+
+def write(data_dir: Path, translations: Graph) -> list[Path]:
+    """Write the translation files in canonical form, removing any file left with no translation."""
+    files = canonical(data_dir, translations)
+    directory = data_dir / TRANSLATIONS_SUBDIR
+    directory.mkdir(parents=True, exist_ok=True)
+    for stale in set(directory.glob("*.ttl")) - set(files):
+        stale.unlink()
+    written = []
+    for path, text in files.items():
+        if not path.exists() or path.read_text() != text:
+            path.write_text(text)
+            written.append(path)
+    return written
+
+
+def normalise(data_dir: Path) -> list[Path]:
+    """Rewrite the translation files in canonical form, after a hand edit or an ID rename."""
+    return write(data_dir, read_translations(data_dir))
+
+
 def apply(data_dir: Path, items: list[WorkItem], translated_by: str, method: str, on: date) -> list[Path]:
     """Merge filled-in work items into the tool-managed translation files. New translations are Draft."""
-    directory = data_dir / TRANSLATIONS_SUBDIR
-    translations = Graph()
-    for path in sorted(directory.glob("*.ttl")):
-        translations.parse(path, format="turtle")
+    translations = read_translations(data_dir)
 
     for item in items:
         if not item.translation:
@@ -182,15 +219,4 @@ def apply(data_dir: Path, items: list[WorkItem], translated_by: str, method: str
         translations.add((node, LGO.sourceTextSha256, Literal(item.sha256)))
         translations.add((node, LGO.reviewStatus, LGV.Draft))
 
-    by_file: dict[str, Graph] = {}
-    for node in translations.subjects(RDF.type, LGO.Translation):
-        part = by_file.setdefault(jurisdiction_of(str(node)), Graph())
-        for triple in translations.triples((node, None, None)):
-            part.add(triple)
-    directory.mkdir(parents=True, exist_ok=True)
-    written = []
-    for name, part in sorted(by_file.items()):
-        path = directory / f"{name}.ttl"
-        path.write_text(serialize(part, HEADER))
-        written.append(path)
-    return written
+    return write(data_dir, translations)

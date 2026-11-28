@@ -1,0 +1,30 @@
+# Bundesrat, Botschaft zur Revision des Obligationenrechts (GmbH-Recht sowie Anpassungen im
+# Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht) vom 19. Dezember 2001,
+# BBl 2002 3148 (publiziert 22. April 2002): the Federal Council's dispatch to Parliament
+# explaining the bill that introduced Art. 954a OR (in force 1 January 2008). Legislative
+# material, not law: on the new Firmengebrauchspflicht it states that the form of the
+# correspondence is irrelevant and that the registered name must in particular also be used
+# in a legally compliant manner on the Internet ("die eingetragene Firma muss insbesondere
+# auch im Internet in rechtskonformer Weise verwendet werden", BBl 2002 3242). The passage
+# the graph quotes is transcribed in schemas/law.xsd; `legalgraph sources verify` checks each
+# paragraph word for word against the PDF's text layer.
+#
+# PROVENANCE: official PDF of the Botschaft as published in the Bundesblatt, from Fedlex
+# (https://www.fedlex.admin.ch/eli/fga/2002/443/de). The commentary on Art. 954a (neu)
+# Firmengebrauchspflicht sits on BBl page 3242 (PDF page 95).
+id: ch/botschaft-2002-3148
+title: "Botschaft des Bundesrates zur OR-Revision (GmbH-Recht), BBl 2002 3148 – Erläuterungen zu Art. 954a (neu) Firmengebrauchspflicht"
+jurisdiction: CH
+language: de
+publisher: Swiss Federal Chancellery, Fedlex (Botschaft des Bundesrates, BBl)
+kind: authored-xml
+licence: official-work
+licence_basis: "Art. 5 Abs. 1 lit. c URG (Switzerland): a Botschaft is the Federal Council's official report to Parliament, published in the Bundesblatt; Berichte von Behörden und öffentlichen Verwaltungen are not protected by copyright"
+originals:
+  - file: botschaft-2002-3148.pdf
+    url: "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/fga/2002/443/de/pdf-a/fedlex-data-admin-ch-eli-fga-2002-443-de-pdf-a.pdf"
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-11-28
+    sha256: 1afce88e3904311cf58d716e8d70b322f2530efe54e895152181d3f5bb3e121a
+annotated: botschaft-2002-3148.law.xml

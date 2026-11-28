@@ -21,6 +21,268 @@ lg:CH-UWG
     lgo:sourceDocument lg:CH-UWG-source , lg:CH-UWG-source-en ;
     lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de"^^xsd:anyURI .
 
+lg:CH-UWG-art10-1
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-UWG ;
+    lgo:citation "Art. 10 Abs. 1 UWG" ;
+    lgo:enforces lgv:ProviderIdentification ;
+    lgo:refersTo lg:CH-UWG-art9-1 , lg:CH-UWG-art9-2 , lg:CH-UWG-art9-3 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[2]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_10"^^xsd:anyURI .
+
+lg:CH-UWG-art10-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-UWG-art10-1 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[2]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_10"^^xsd:anyURI ;
+    lgo:text "1 Die Klagen gemäss Artikel 9 stehen ebenso den Kunden zu, die durch unlauteren Wettbewerb in ihren wirtschaftlichen Interessen bedroht oder verletzt sind."@de .
+
+lg:CH-UWG-art10-1-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-UWG-art10-1-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-UWG-art10-1 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[2]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_10"^^xsd:anyURI ;
+    lgo:text "1 The actions under Article 9 are also available to customers whose economic interests are threatened or damaged by unfair competition."@en .
+
+lg:CH-UWG-art10-2
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-UWG ;
+    lgo:citation "Art. 10 Abs. 2 UWG" ;
+    lgo:enforces lgv:ProviderIdentification ;
+    lgo:refersTo lg:CH-UWG-art9-1 , lg:CH-UWG-art9-2 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[2]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_10"^^xsd:anyURI .
+
+lg:CH-UWG-art10-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-UWG-art10-2 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[2]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_10"^^xsd:anyURI ;
+    lgo:text """2 Ferner können nach Artikel 9 Absätze 1 und 2 klagen:
+a. Berufs- und Wirtschaftsverbände, die nach den Statuten zur Wahrung der wirtschaftlichen Interessen ihrer Mitglieder befugt sind;
+b. Organisationen von gesamtschweizerischer oder regionaler Bedeutung, die sich statutengemäss dem Konsumentenschutz widmen;
+c. …"""@de .
+
+lg:CH-UWG-art10-2-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-UWG-art10-2-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-UWG-art10-2 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[2]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_10"^^xsd:anyURI ;
+    lgo:text """2 In addition, the following entities may bring actions under Article 9 paragraphs 1 and 2:
+a. professional and trade associations which are authorised under their articles to safeguard the economic interests of their members;
+b. organisations of national or regional importance which, in accordance with their articles, are dedicated to consumer protection;
+c. ..."""@en .
+
+lg:CH-UWG-art10-3
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-UWG ;
+    lgo:citation "Art. 10 Abs. 3 UWG" ;
+    lgo:enforces lgv:ProviderIdentification ;
+    lgo:refersTo lg:CH-UWG-art9-1 , lg:CH-UWG-art9-2 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[2]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_10"^^xsd:anyURI .
+
+lg:CH-UWG-art10-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-UWG-art10-3 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[2]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_10"^^xsd:anyURI ;
+    lgo:text """3 Nach Artikel 9 Absätze 1 und 2 kann auch der Bund klagen, wenn er es zum Schutz des öffentlichen Interesses als nötig erachtet, namentlich wenn:
+a. das Ansehen der Schweiz im Ausland bedroht oder verletzt ist und die in ihren wirtschaftlichen Interessen betroffenen Personen im Ausland ansässig sind; oder
+b. die Interessen mehrerer Personen oder einer Gruppe von Angehörigen einer Branche oder andere Kollektivinteressen bedroht oder verletzt sind."""@de .
+
+lg:CH-UWG-art10-3-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-UWG-art10-3-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-UWG-art10-3 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[2]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_10"^^xsd:anyURI ;
+    lgo:text """3 The Confederation may also bring actions under Article 9 paragraphs 1 and 2 if it regards it as necessary in order to protect the public interest, and in particular if:
+a. Switzerland's reputation abroad is threatened or damaged and the persons whose economic interests are affected are based abroad; or
+b. the interests of several persons or of a group of members of an industry or other collective interests are threatened or damaged."""@en .
+
+lg:CH-UWG-art10-4
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-UWG ;
+    lgo:citation "Art. 10 Abs. 4 UWG" ;
+    lgo:regulates lgv:UnfairCommercialPractices ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[2]/paragraph[4]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_10"^^xsd:anyURI .
+
+lg:CH-UWG-art10-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-UWG-art10-4 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[2]/paragraph[4]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_10"^^xsd:anyURI ;
+    lgo:text "4 Sofern der Schutz des öffentlichen Interesses es erfordert, kann der Bundesrat unter Nennung der entsprechenden Firmen die Öffentlichkeit über unlautere Verhaltensweisen informieren. Bei Wegfall des öffentlichen Interesses werden entsprechende Publikationen gelöscht."@de .
+
+lg:CH-UWG-art10-4-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-UWG-art10-4-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-UWG-art10-4 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[2]/paragraph[4]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_10"^^xsd:anyURI ;
+    lgo:text "4 Where required in order to protect the public interest, the Federal Council shall inform the public about unfair practices, and name the businesses concerned. Where there is no longer a public interest, the publications concerned shall be deleted."@en .
+
+lg:CH-UWG-art10-5
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-UWG ;
+    lgo:citation "Art. 10 Abs. 5 UWG" ;
+    lgo:regulates lgv:UnfairCommercialPractices ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[2]/paragraph[5]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_10"^^xsd:anyURI .
+
+lg:CH-UWG-art10-5-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-UWG-art10-5 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[2]/paragraph[5]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_10"^^xsd:anyURI ;
+    lgo:text "5 Bei Klagen des Bundes ist dieses Gesetz im Sinne von Artikel 18 des Bundesgesetzes vom 18. Dezember 1987 über das internationale Privatrecht zwingend anzuwenden."@de .
+
+lg:CH-UWG-art10-5-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-UWG-art10-5-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-UWG-art10-5 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[2]/paragraph[5]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_10"^^xsd:anyURI ;
+    lgo:text "5 In the case of actions by the Confederation, the application of this Act is mandatory in accordance with Article 18 of the Federal Act of 18 December 1987 on Private International Law."@en .
+
+lg:CH-UWG-art23-1
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-UWG ;
+    lgo:citation "Art. 23 Abs. 1 UWG" ;
+    lgo:penalises lg:CH-UWG-art3-1-o , lg:CH-UWG-art3-1-s ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[5]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_23"^^xsd:anyURI .
+
+lg:CH-UWG-art23-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-UWG-art23-1 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[5]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_23"^^xsd:anyURI ;
+    lgo:text "1 Wer vorsätzlich unlauteren Wettbewerb nach Artikel 3, 4, 5 oder 6 begeht, wird auf Antrag mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft."@de .
+
+lg:CH-UWG-art23-1-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-UWG-art23-1-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-UWG-art23-1 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[5]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_23"^^xsd:anyURI ;
+    lgo:text "1 Any person who wilfully competes unfairly in terms of Articles 3, 4, 5 or 6 shall on complaint be liable to a custodial sentence not exceeding three years or a monetary penalty."@en .
+
+lg:CH-UWG-art23-2
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-UWG ;
+    lgo:citation "Art. 23 Abs. 2 UWG" ;
+    lgo:refersTo lg:CH-UWG-art10-1 , lg:CH-UWG-art10-2 , lg:CH-UWG-art10-3 , lg:CH-UWG-art10-4 , lg:CH-UWG-art10-5 , lg:CH-UWG-art9-1 , lg:CH-UWG-art9-2 , lg:CH-UWG-art9-3 ;
+    lgo:regulates lgv:UnfairCommercialPractices ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[5]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_23"^^xsd:anyURI .
+
+lg:CH-UWG-art23-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-UWG-art23-2 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[5]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_23"^^xsd:anyURI ;
+    lgo:text "2 Strafantrag stellen kann, wer nach den Artikeln 9 und 10 zur Zivilklage berechtigt ist."@de .
+
+lg:CH-UWG-art23-2-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-UWG-art23-2-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-UWG-art23-2 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[5]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_23"^^xsd:anyURI ;
+    lgo:text "2 Any person who has the right under Articles 9 or 10 to bring civil proceedings may file a criminal complaint."@en .
+
+lg:CH-UWG-art23-3
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-UWG ;
+    lgo:citation "Art. 23 Abs. 3 UWG" ;
+    lgo:regulates lgv:UnfairCommercialPractices ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[5]/article[1]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_23"^^xsd:anyURI .
+
+lg:CH-UWG-art23-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-UWG-art23-3 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[5]/article[1]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_23"^^xsd:anyURI ;
+    lgo:text "3 Der Bund hat im Verfahren die Rechte eines Privatklägers."@de .
+
+lg:CH-UWG-art23-3-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-UWG-art23-3-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-UWG-art23-3 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[5]/article[1]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_23"^^xsd:anyURI ;
+    lgo:text "3 The Confederation has the rights of a private claimant in the proceedings."@en .
+
 lg:CH-UWG-art3-1-o
     a lgo:Provision ;
     eli:is_part_of lg:CH-UWG ;
@@ -92,6 +354,105 @@ lg:CH-UWG-art3-1-s-q1-en
 2. to indicate the individual technical steps that lead to a contract being concluded,
 3. to provide suitable technical means for identifying and correcting input errors before submitting the order,
 4. to provide immediate online confirmation of the customer's order;"""@en .
+
+lg:CH-UWG-art9-1
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-UWG ;
+    lgo:citation "Art. 9 Abs. 1 UWG" ;
+    lgo:enforces lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_9"^^xsd:anyURI .
+
+lg:CH-UWG-art9-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-UWG-art9-1 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_9"^^xsd:anyURI ;
+    lgo:text """1 Wer durch unlauteren Wettbewerb in seiner Kundschaft, seinem Kredit oder beruflichen Ansehen, in seinem Geschäftsbetrieb oder sonst in seinen wirtschaftlichen Interessen bedroht oder verletzt wird, kann dem Richter beantragen:
+a. eine drohende Verletzung zu verbieten;
+b. eine bestehende Verletzung zu beseitigen;
+c. die Widerrechtlichkeit einer Verletzung festzustellen, wenn sich diese weiterhin störend auswirkt."""@de .
+
+lg:CH-UWG-art9-1-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-UWG-art9-1-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-UWG-art9-1 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_9"^^xsd:anyURI ;
+    lgo:text """1 Any person who is threatened with or sustains damage to their customer base, their credit or professional reputation, their business operations or otherwise to their economic interests as a result of unfair competition may request the court:
+a. to prohibit imminent damage;
+b. to redress existing damage;
+c. to determine the illegality of the damage if this is continuing to have a disruptive effect."""@en .
+
+lg:CH-UWG-art9-2
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-UWG ;
+    lgo:citation "Art. 9 Abs. 2 UWG" ;
+    lgo:enforces lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_9"^^xsd:anyURI .
+
+lg:CH-UWG-art9-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-UWG-art9-2 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_9"^^xsd:anyURI ;
+    lgo:text "2 Er kann insbesondere verlangen, dass eine Berichtigung oder das Urteil Dritten mitgeteilt oder veröffentlicht wird."@de .
+
+lg:CH-UWG-art9-2-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-UWG-art9-2-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-UWG-art9-2 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_9"^^xsd:anyURI ;
+    lgo:text "2 They may in particular request that notice of any correction or the judgment be given to third parties or be published."@en .
+
+lg:CH-UWG-art9-3
+    a lgo:Provision ;
+    eli:is_part_of lg:CH-UWG ;
+    lgo:citation "Art. 9 Abs. 3 UWG" ;
+    lgo:enforces lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[1]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_9"^^xsd:anyURI .
+
+lg:CH-UWG-art9-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CH-UWG-art9-3 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[1]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_9"^^xsd:anyURI ;
+    lgo:text "3 Er kann ausserdem nach Massgabe des Obligationenrechts auf Schadenersatz und Genugtuung sowie auf Herausgabe eines Gewinnes entsprechend den Bestimmungen über die Geschäftsführung ohne Auftrag klagen."@de .
+
+lg:CH-UWG-art9-3-q1-en
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CH-UWG-art9-3-q1 ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CH-UWG-art9-3 ;
+    lgo:retrievedOn "2026-11-15"^^xsd:date ;
+    lgo:sourceDocument lg:CH-UWG-source-en ;
+    lgo:sourceElement "/akomaNtoso/act[1]/body[1]/chapter[2]/section[2]/article[1]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de#art_9"^^xsd:anyURI ;
+    lgo:text "3 They may also bring an action pursuant to the Code of Obligations for damages and satisfaction and for delivery of profits in accordance with the provisions on agency without authority."@en .
 
 lg:CH-UWG-source
     a lgo:SourceDocument ;
