@@ -715,8 +715,6 @@ lg:DE-Chamber-BRAK
     lgo:website "https://www.brak.de"^^xsd:anyURI ;
     lgo:codeOfConduct lg:ref-de-bora ;
     lgo:codeOfConduct lg:ref-de-fao ;
-    lgo:codeOfConduct lg:ref-de-brak-berufsrecht ;
-    lgo:codeOfConduct lg:ref-de-brak-informationspflichten ;
     rdfs:comment "Bundesrechtsanwaltskammer (BRAK) — Federal Dachorganisation of the 28 Rechtsanwaltskammern (BRAO § 175); KdöR per BRAO § 62. The Impressum names the member Rechtsanwaltskammer, not the BRAK. Verified against brak.de on 2026-11-28."@en ;
     lgo:umbrellaBody true ;
     lgo:reviewStatus lgv:SourceChecked ;

@@ -8,7 +8,7 @@ lgo:Chamber a owl:Class ;
 
 lgo:codeOfConduct a owl:ObjectProperty ;
     rdfs:label "code of conduct"@en ;
-    rdfs:comment "The chamber's own professional rules (Berufsordnung, Satzung) as a link-only reference: a chamber's code is a source of its own kind, labelled as one, not stored as law. Where a state's chamber has its own code, it is attached here, not to the profession."@en ;
+    rdfs:comment "The chamber's own professional rules (Berufsordnung, Satzung) as a link-only reference: a chamber's code is a source of its own kind, labelled as one, not stored as law. Where a state's chamber has its own code, it is attached here, not to the profession. A chamber's information or guidance pages are not codes of conduct: they are plain link-only references attached with lgo:supports."@en ;
     rdfs:domain lgo:Chamber ;
     rdfs:range lgo:ExternalReference .
 

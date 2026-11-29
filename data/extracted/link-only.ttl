@@ -728,7 +728,7 @@ lg:ref-de-brak-berufsrecht
     dcterms:title "Allgemeine Informationen zum Berufsrecht" ;
     lgo:linkOnlyReason "BRAK guidance page collecting the statutes and codes of conduct of the legal profession; a chamber's guidance, not law" ;
     lgo:sourceUrl "https://www.brak.de/anwaltschaft/berufsrecht/allgemeine-informationen/"^^xsd:anyURI ;
-    lgo:supports lg:DE-BRAO-s59a-1 ;
+    lgo:supports lg:DE-BRAO-s59a-1 , lg:DE-Profession-Rechtsanwalt ;
     rdfs:comment "The BRAK collects the professional law of lawyers — BRAO, BORA, FAO and related statutes — and links their current versions."@en .
 
 lg:ref-de-brak-informationspflichten
@@ -737,7 +737,7 @@ lg:ref-de-brak-informationspflichten
     dcterms:title "Berufsrechtliche Informationspflichten" ;
     lgo:linkOnlyReason "BRAK guidance page on the information duties of Rechtsanwälte (DL-InfoV and related rules); chamber guidance, not law" ;
     lgo:sourceUrl "https://www.brak.de/anwaltschaft/berufsrecht/berufsrechtliche-informationspflichten/"^^xsd:anyURI ;
-    lgo:supports lg:DE-DDG-s5-1-nr5-c ;
+    lgo:supports lg:DE-DDG-s5-1-nr5-c , lg:DE-Profession-Rechtsanwalt ;
     rdfs:comment "Rechtsanwältinnen und Rechtsanwälte must give service-information under the Dienstleistungs-Informationspflichten-Verordnung and the rules BRAO/BORA attach to it; the page collects the current requirements."@en .
 
 lg:ref-de-btk-musterordnungen
