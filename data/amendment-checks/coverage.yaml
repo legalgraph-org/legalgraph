@@ -28,7 +28,9 @@ DE-GenG: {kind: gesetze, arg: geng}
 DE-HGB: {kind: gesetze, arg: hgb}
 DE-HwO: {kind: gesetze, arg: hwo}
 DE-JMStV: {exempt: "gesetze-bayern.de is JavaScript-rendered"}
+DE-KIMIG: {kind: gesetze, arg: ki-mig}
 DE-MStV: {exempt: "gesetze-bayern.de is JavaScript-rendered"}
+DE-OWiG: {kind: gesetze, arg: owig_1968}
 DE-PAO: {kind: gesetze, arg: patanwo}
 DE-PAngV: {kind: gesetze, arg: pangv_2022}
 DE-PsychThG: {kind: gesetze, arg: psychthg_2020}
@@ -36,6 +38,7 @@ DE-StBerG: {kind: gesetze, arg: stberg}
 DE-TDDDG: {kind: gesetze, arg: ttdsg}
 DE-UStG: {kind: gesetze, arg: ustg_1980}
 DE-UWG: {kind: gesetze, arg: uwg_2004}
+DE-UWG-Reform-2020: {exempt: "amending act of 26 Nov 2020 (BGBl. I 2020 Nr. 56 S. 2568); not a standalone norm on gesetze-im-internet.de — historical, fully absorbed into the consolidated UWG"}
 DE-VerpackDG: {kind: gesetze, arg: verpackdg}
 DE-VSBG: {kind: gesetze, arg: vsbg}
 DE-WPO: {kind: gesetze, arg: wipro}
@@ -72,6 +75,7 @@ EU-2023-2854: {kind: cellar, arg: "32023R2854"}
 EU-2024-900: {kind: cellar, arg: "32024R0900"}
 EU-2024-1689: {kind: cellar, arg: "32024R1689"}
 EU-2024-3228: {kind: cellar, arg: "32024R3228"}
+EU-2026-1744: {kind: cellar, arg: "32026R1744"}
 EU-COM-2025-837: {exempt: "a COM proposal is not an enacted act; proposals are not amended"}
 
 # --- GB: legislation.gov.uk outstanding changes + annotations -------------------

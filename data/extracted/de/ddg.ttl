@@ -64,6 +64,31 @@ lg:DE-DDG-s3-2-q1
     lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__3.html"^^xsd:anyURI ;
     lgo:text "(2) Der freie Verkehr von digitalen Diensten, die innerhalb des Geltungsbereichs der Richtlinien 2000/31/EG und 2010/13/EU in Deutschland von Diensteanbietern, die in einem anderen Mitgliedstaat niedergelassen sind, geschäftsmäßig angeboten oder verbreitet werden, wird vorbehaltlich der Absätze 5 bis 7 nicht eingeschränkt."@de .
 
+lg:DE-DDG-s33-10
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 33 Abs. 10 DDG" ;
+    lgo:refersTo lg:DE-OWiG-s36-1 ;
+    lgo:regulates lgv:FineAuthority ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[48]/textdaten[1]/text[1]/Content[1]/P[12]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__33.html"^^xsd:anyURI .
+
+lg:DE-DDG-s33-10-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s33-10 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[48]/textdaten[1]/text[1]/Content[1]/P[12]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__33.html"^^xsd:anyURI ;
+    lgo:text """(10) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist in den Fällen
+1. des Absatzes 2 Nummer 3 Buchstabe a und Nummer 4 Buchstabe a, der Absätze 4, 5 Nummer 1 bis 5, 7 bis 22, 24, 25 und 27 bis 33, der Absätze 5a und 5b Nummer 1 die Koordinierungsstelle für digitale Dienste,
+2. des Absatzes 2 Nummer 2a, 3 Buchstabe b und Nummer 4 Buchstabe b sowie der Absätze 2a, 3 und 5b Nummer 2 und 3 die Bundesnetzagentur,
+3. des Absatzes 5 Nummer 6 die Bundeszentrale für Kinder- und Jugendmedienschutz, soweit sie nach § 12 Absatz 2 Satz 1 für die Durchsetzung des Artikels 14 Absatz 3 der Verordnung (EU) 2022/2065 zuständig ist,
+4. des Absatzes 5 Nummer 23 und 26 der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit."""@de .
+
 lg:DE-DDG-s33-2-1
     a lgo:Provision ;
     eli:is_part_of lg:DE-DDG ;

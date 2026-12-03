@@ -595,3 +595,193 @@
   why_link_only: "federal Rechtsverordnung issued under § 45 HwO regulating the examination procedure of the Meisterprüfung (registration, examination boards, certificates); linked as the profession's secondary rule set rather than stored as a separate sourced act"
   claim: "The MPVerfV (Meisterprüfungsverfahrensverordnung) regulates the procedure of the Meisterprüfung — registration for examination parts, the Meisterprüfungsausschuss, certificates and repetitions — under § 45 HwO."
   supports: [DE-Profession-Handwerksmeister]
+
+# --- European Commission guidance on the AI Act's Article 50 transparency obligations -----------
+
+- id: eu-ai-act-art50-guidelines
+  title: "Guidelines on the implementation of the transparency obligations for certain AI systems under Article 50 of Regulation (EU) 2024/1689 (the AI Act)"
+  publisher: "European Commission (AI Office / DG CONNECT)"
+  url: "https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems"
+  date: 2026-07-20
+  why_link_only: "Commission guidance published on the Commission's website (Communication C(2026) 7702); its points are stated in our words and the guidelines are linked, with the English PDF kept in sources/.local for checking"
+  claim: "Guidance, not binding text: how the Commission reads the Article 50 transparency obligations — who is a provider or deployer, what counts as a deep fake, when the human-review exception applies, how codes of practice demonstrate compliance, and the application dates including the Digital Omnibus transitional period."
+  supports: [EU-2024-1689-art3-60, EU-2024-1689-art50-2, EU-2024-1689-art50-4, EU-2024-1689-art50-7, EU-2024-1689-art99-4, EU-2024-1689-art111-4, EU-2024-1689-art113-3]
+  local_copy:
+    url: "https://ec.europa.eu/newsroom/dae/redirection/document/131215"
+    file: guidelines-art50-en.pdf
+    retrieved_on: 2026-12-02
+    sha256: 9198d83876dcdffadce77078a468a426cb2fb9859aefcb6080aee6f9fe089bf3
+  guidance:
+    id: EU-AI-ACT-ART50-GUIDELINES
+    short_name: "Commission guidelines on Article 50 AI Act"
+    title_en: "Guidelines on transparency obligations for providers and deployers of AI systems (Article 50 AI Act)"
+    jurisdiction: EU
+    language: en
+    findings:
+      - id: EU-AI-ACT-50-GUIDELINES-dates
+        locator: "(153)–(154)"
+        finding: "Article 50 applies from 2 August 2026. The Omnibus transitional rule is narrow: only providers of generative AI systems placed on the market before that date get until 2 December 2026 to comply with the Article 50(2) marking and detection duty, and a system that is partly interactive and partly generative gets the transition only for the marking, not for the interaction disclosure. Content generated before 2 August 2026 does not have to be marked or labelled retroactively, though deployers are encouraged to label it where possible; text generated before that date but published on or after it must be labelled."
+        interprets: [EU-2024-1689-art50-2, EU-2024-1689-art50-4, EU-2024-1689-art111-4, EU-2024-1689-art113-3]
+        regulates: [AiGeneratedContent, AiTransparency, StaggeredApplication]
+      - id: EU-AI-ACT-50-GUIDELINES-deepfake-criteria
+        locator: "6.1.1, (113)–(116)"
+        finding: "A deep fake needs four cumulative criteria: AI-generated or manipulated image, audio or video content that appreciably resembles an existing subject — a person, object, place, entity or event, actual or plausibly possible — and that would falsely appear to a person to be authentic or truthful, assessed objectively in the deployment context and for the intended audience; photorealism is not required. An AI image of a product in an advertisement that misleads about the product's actual appearance can be a deep fake; a real product shown against an AI-generated background need not be."
+        interprets: [EU-2024-1689-art3-60, EU-2024-1689-art50-4]
+        regulates: [DeepFake, AiGeneratedContent]
+      - id: EU-AI-ACT-50-GUIDELINES-human-review
+        locator: "6.2.3, (133)–(138)"
+        finding: "The Article 50(4) exception for AI-generated or manipulated text on matters of public interest needs two cumulative conditions: substantive human review or editorial control — a deliberate examination that can reject the substance, including fact-checking, so spell-checks and other superficial or purely formal checks do not count, and AI edits substantive enough to change the reviewed content afterwards void the exception — and editorial responsibility, meaning a person or entity with the authority and ultimate legal responsibility for the publication, whose identity and contact should be publicly available."
+        interprets: [EU-2024-1689-art50-4]
+        regulates: [AiGeneratedContent]
+      - id: EU-AI-ACT-50-GUIDELINES-marks-not-enough
+        locator: "6.1.2 and 6.2"
+        finding: "Deployers cannot rely on the provider's machine-readable marks under Article 50(2) alone to satisfy their own Article 50(4) disclosure duty: they must still inform people that the content is AI-generated or manipulated, for example through a visible label, unless an exception applies."
+        interprets: [EU-2024-1689-art50-2, EU-2024-1689-art50-4]
+        regulates: [AiGeneratedContent, AiTransparency]
+      - id: EU-AI-ACT-50-GUIDELINES-codes-of-practice
+        locator: "8.1, (145)–(150)"
+        finding: "Adherence to an adequate code of practice is a way to demonstrate compliance with the Article 50(2), (4) and (5) obligations; providers and deployers that do not sign must show by other means that their measures are adequate, which the market surveillance authorities assess individually."
+        interprets: [EU-2024-1689-art50-2, EU-2024-1689-art50-4, EU-2024-1689-art50-5, EU-2024-1689-art50-7]
+        regulates: [AiGeneratedContent, AiTransparency]
+      - id: EU-AI-ACT-50-GUIDELINES-penalties
+        locator: "8.3, (152)"
+        finding: "Non-compliance with the Article 50 transparency obligations can be fined up to EUR 15 million or 3% of total worldwide annual turnover for the preceding financial year, whichever is higher; proportionality is taken into account for SMEs and small mid-cap enterprises."
+        interprets: [EU-2024-1689-art99-4, EU-2024-1689-art50-1, EU-2024-1689-art50-2, EU-2024-1689-art50-3, EU-2024-1689-art50-4, EU-2024-1689-art50-5]
+
+- id: eu-ai-act-art50-faq
+  title: "FAQs: Transparency obligations under Article 50 of the AI Act"
+  publisher: "European Commission (AI Office / DG CONNECT)"
+  url: "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+  date: 2026-07-24
+  why_link_only: "Commission Q&A page on the AI Act's transparency obligations; its points are stated in our words and the page is linked, with the HTML kept in sources/.local for checking"
+  claim: "Q&A, not binding text: plain-language answers on who must do what under Article 50 — providers' machine-readable marking, deployers' labelling of deepfakes and public-interest text, the emotion-recognition notice, the human-review exception, enforcement and fines."
+  supports: [EU-2024-1689-art50-1, EU-2024-1689-art50-2, EU-2024-1689-art50-3, EU-2024-1689-art50-4, EU-2024-1689-art50-5, EU-2024-1689-art99-4]
+  local_copy:
+    url: "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+    file: transparency-obligations-art50-faq.html
+    retrieved_on: 2026-12-02
+    sha256: 390efe4d50723d61d44c538c1878aed705c047c7c6150f0400b5892ccaa0445e
+  guidance:
+    id: EU-AI-ACT-ART50-FAQ
+    short_name: "Commission Q&A on Article 50 AI Act"
+    title_en: "FAQs: Transparency obligations under Article 50 of the AI Act"
+    jurisdiction: EU
+    language: en
+    findings:
+      - id: EU-AI-ACT-50-FAQ-providers-marking
+        locator: "'What are the transparency obligations for providers?'"
+        finding: "Providers of AI systems that interact directly with people — chatbots, AI agents, avatars — must design them so people are informed they are interacting with AI, and providers of generative AI systems must ensure outputs carry effective, reliable, robust and interoperable machine-readable marks enabling detection as AI-generated or manipulated."
+        interprets: [EU-2024-1689-art50-1, EU-2024-1689-art50-2]
+        regulates: [AiInteraction, AiGeneratedContent, AiTransparency]
+        requires: [AiInteractionNotice]
+      - id: EU-AI-ACT-50-FAQ-deployer-duties
+        locator: "'Who is a deployer and what transparency obligations apply to them?'"
+        finding: "Deployers must inform people when they use emotion recognition or biometric categorisation systems and clearly label deepfakes and AI-generated or manipulated text published on matters of public interest, unless the text has undergone human review and is subject to editorial control and editorial responsibility."
+        interprets: [EU-2024-1689-art50-3, EU-2024-1689-art50-4]
+        regulates: [AiGeneratedContent, AiTransparency]
+        requires: [EmotionRecognitionNotice, AiGeneratedContentLabel]
+      - id: EU-AI-ACT-50-FAQ-human-review
+        locator: "'What is human review and editorial responsibility?'"
+        finding: "Human review means a person can reject the substance of the text on substantive grounds, including fact-checking and checking sources; superficial, solely formal or procedural checks such as spell-checking do not qualify. Editorial responsibility means a person holds the ultimate legal responsibility for the publication."
+        interprets: [EU-2024-1689-art50-4]
+        regulates: [AiGeneratedContent]
+      - id: EU-AI-ACT-50-FAQ-dates-fines
+        locator: "'When does Article 50 apply?' and 'Who will oversee enforcement?'"
+        finding: "Article 50 applies from 2 August 2026; only the Article 50(2) marking and detection duty for systems placed on the market before that date is deferred to 2 December 2026, and pre-existing content need not be labelled retroactively. Market surveillance authorities enforce the rules, with fines up to EUR 15 million or 3% of total worldwide turnover, and proportionality is taken into account for SMEs and small mid-cap enterprises."
+        interprets: [EU-2024-1689-art50-2, EU-2024-1689-art50-4, EU-2024-1689-art99-4, EU-2024-1689-art111-4, EU-2024-1689-art113-3]
+        regulates: [AiGeneratedContent, StaggeredApplication]
+
+- id: eu-ai-act-art50-code-of-practice
+  title: "Code of Practice on Transparency of AI-generated Content"
+  publisher: "European Commission (AI Office)"
+  url: "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"
+  date: 2026-06-10
+  why_link_only: "voluntary code drawn up by independent experts in a multi-stakeholder process facilitated by the AI Office; the Commission and the AI Board assessed it adequate, but it is not a legislative act — its points are stated in our words and the code is linked, with the PDF kept in sources/.local for checking"
+  claim: "The Code of Practice on Transparency of AI-generated Content (final, 10 June 2026) gives providers and deployers practical rules for the Article 50(2), (4) and (5) marking and labelling obligations; adherence is voluntary but signatories can rely on it to demonstrate compliance."
+  supports: [EU-2024-1689-art50-2, EU-2024-1689-art50-4, EU-2024-1689-art50-5]
+  local_copy:
+    url: "https://ec.europa.eu/newsroom/dae/redirection/document/129555"
+    file: cop-transparency-en.pdf
+    retrieved_on: 2026-12-02
+    sha256: 7bd22c5a3c56eaefda27a5bf7a6118198ef2a9c9255241bd97abf7cdedf9bc28
+  guidance:
+    id: EU-AI-ACT-ART50-COP
+    short_name: "Code of Practice on AI-content transparency"
+    title_en: "Code of Practice on Transparency of AI-generated Content"
+    jurisdiction: EU
+    language: en
+    findings:
+      - id: EU-AI-ACT-50-COP-scope-signatories
+        locator: "policy page, 'Code of Practice'"
+        finding: "The code has two sections: Section 1 for providers — rules for marking and detecting AI-generated and manipulated content — and Section 2 for deployers — rules for labelling deepfakes and AI-generated or manipulated text. It was drawn up by independent experts in a multi-stakeholder process facilitated by the AI Office, and the Commission and the AI Board confirmed it is an adequate voluntary tool for demonstrating compliance with the Article 50(2), (4) and (5) obligations."
+        interprets: [EU-2024-1689-art50-2, EU-2024-1689-art50-4, EU-2024-1689-art50-5]
+        regulates: [AiGeneratedContent, AiTransparency]
+      - id: EU-AI-ACT-50-COP-compliance-effect
+        locator: "policy page, 'Signatories'"
+        finding: "Adherence is voluntary and does not replace the AI Act or the Commission's guidelines, but signatories can rely on the code's measures to demonstrate compliance across all Member States; providers and deployers complying by other means must demonstrate that those measures are adequate, assessed individually by market surveillance authorities. By the end of July 2026 about 190 organisations had signed."
+        interprets: [EU-2024-1689-art50-2, EU-2024-1689-art50-4, EU-2024-1689-art50-5]
+        regulates: [AiGeneratedContent, AiTransparency]
+- id: de-by-agm-ddg-zustaendigkeit
+  title: "Art. 1 Abs. 2 AGM — Ausführungsgesetz Medienstaatsverträge (Bayern)"
+  publisher: "Bayerisches Staatsministerium der Justiz, gesetze-bayern.de"
+  url: "https://www.gesetze-bayern.de/Content/Document/BayMiende_StVAG-1"
+  date: null
+  why_link_only: "Land statute on a JS-rendered portal; the page is the official consolidated text but is not a federal GII source and was not stored as an original"
+  quote:
+    text: "Soweit das Digitale-Dienste-Gesetz oder Staatsverträge der Länder keine anderweitige Zuständigkeit vorsehen, überwacht die Landeszentrale die Einhaltung der Bestimmungen des Digitale-Dienste-Gesetzes mit Ausnahme der Vorschriften über den Datenschutz."
+    locator: "Art. 1 Abs. 2"
+    language: de
+  claim: "In Bavaria the Bayerische Landeszentrale für neue Medien (BLM) supervises compliance with the DDG (except data-protection provisions) where the DDG and Land treaties do not provide otherwise. The provision assigns supervision, not expressly the fining competence; our reading is that BLM is also the authority behind DDG § 33(2) Nr. 1 fines."
+  supports: [DE-DDG-s33-10, DE-OWiG-s36-1]
+- id: de-be-owizustv-ddg-33
+  title: "§ 1 Nr. 1 lit. d OWi-ZustV (Berlin) i.d.F. der 6. Änderungsverordnung vom 4.11.2025"
+  publisher: "Abgeordnetenhaus von Berlin / Senat von Berlin"
+  url: "https://www.parlament-berlin.de/ados/19/IIIPlen/vorgang/verordnungen/vo19-293.pdf"
+  date: 2025-11-04
+  why_link_only: "Land Rechtsverordnung published as a Senatsvorlage PDF; official but not stored as an original"
+  quote:
+    text: "für Ordnungswidrigkeiten nach § 33 Absatz 1 und Absatz 2 Nummer 1 des Digitale-Dienste-Gesetzes vom 6. Mai 2024 (BGBl. 2024 I Nr. 149) in der jeweils geltenden Fassung"
+    locator: "§ 1 Nr. 1 lit. d OWi-ZustV"
+    language: de
+  claim: "In Berlin the Bezirksämter are the competent Verwaltungsbehörde for DDG § 33(1) and § 33(2) Nr. 1 offences (the missing/incorrect Impressum fine) under § 36(1) Nr. 1 OWiG."
+  supports: [DE-DDG-s33-10, DE-OWiG-s36-1]
+- id: de-hb-bremlmg-s63-ddg
+  title: "§ 63 Nr. 2 BremLMG i.d.F. des Gesetzes vom 16.9.2025 (Brem.GBl. Nr. 109)"
+  publisher: "Die Bürgerschaft der Freien Hansestadt Bremen"
+  url: "https://www.gesetzblatt.bremen.de/fastmedia/218/2025_10_10_GBl_Nr_0109_signed.pdf"
+  date: 2025-09-16
+  why_link_only: "amending law published in the Bremer Gesetzblatt PDF; official but not stored as an original"
+  quote:
+    text: "§ 33 Absatz 1 und Absatz 2 Nummer 1 und 2 des Digitale-Dienste-Gesetzes ist die Landesmedienanstalt"
+    locator: "§ 63 Nr. 2 BremLMG"
+    language: de
+  claim: "In Bremen the Landesmedienanstalt is the competent authority for prosecuting and fining DDG § 33(1) and § 33(2) Nr. 1–2 offences."
+  supports: [DE-DDG-s33-10, DE-OWiG-s36-1]
+- id: de-nw-tmz-gesetz-s2
+  title: "§ 2 Nr. 1 TMZ-Gesetz i.d.F. des 22. Rundfunkänderungsgesetzes (GV. NRW. 2026 S. 202)"
+  publisher: "Land Nordrhein-Westfalen, Ministerium des Innern (recht.nrw.de)"
+  url: "https://recht.nrw.de/system/files/pdf/law-and-ordinance-gazette/2026/03/26/58c26c/gv-nrw-2026-s-202.pdf"
+  date: 2026-03-24
+  why_link_only: "Land statute as published in GV. NRW.; official but not stored as an original"
+  quote:
+    text: "§ 33 Absatz 1 und 2 Nummer 1 und 2 des Digitale-Dienste-Gesetzes vom 6. Mai 2024 (BGBl. 2024 I Nr. 149) in der jeweils geltenden Fassung die LfM"
+    locator: "§ 2 Nr. 1 TMZ-Gesetz"
+    language: de
+  claim: "In North Rhine-Westphalia the Landesanstalt für Medien NRW (LfM) is the Verwaltungsbehörde under § 36(1) Nr. 1 OWiG for DDG § 33(1) and § 33(2) Nr. 1–2 offences."
+  supports: [DE-DDG-s33-10, DE-OWiG-s36-1]
+- id: de-he-hpmg-s48-6
+  title: "§ 48 Abs. 6 HPMG — Hessisches Gesetz über privaten Rundfunk und neue Medien"
+  publisher: "Hessisches Ministerium des Innern, gesetze.hessen.de"
+  url: "https://www.gesetze.hessen.de/hess_lsg/2022/11/29/hpmg/HPMG.pdf"
+  date: null
+  why_link_only: "Land statute; text seen only on a non-official mirror (anwalt24.de) so far — needs verification against the official Hessian portal before the claim is relied on"
+  claim: "§ 48 Abs. 6 HPMG reportedly makes the Medienanstalt Hessen the competent authority for DDG § 33(1) and § 33(2) Nr. 1–2 offences — verify against gesetze.hessen.de."
+  supports: [DE-DDG-s33-10]
+- id: de-sn-slm-ddg-aufsicht
+  title: "SLM — Aufsicht über DDG/Telemedien (Sächsische Landesmedienanstalt)"
+  publisher: "Sächsische Landesmedienanstalt"
+  url: "https://slm-online.de/slm-im-ueberblick/aufgaben-und-rechtsstellung/zulassung-und-aufsicht"
+  date: null
+  why_link_only: "authority self-description; the statutory basis in sächsischem Landesmedienrecht was not yet verified against an official text"
+  claim: "The Sächsische Landesmedienanstalt states it is the competent supervisory authority for DDG compliance (including Impressum duties) in Saxony."
+  supports: [DE-DDG-s33-10]

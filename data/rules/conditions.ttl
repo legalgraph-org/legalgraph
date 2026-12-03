@@ -102,6 +102,8 @@ lgv:ShowsAdvertisementsOnPlatform lgo:basedOn lg:EU-2022-2065-art26-1 .
 lgv:OperatesMarketplace lgo:basedOn lg:EU-2022-2065-art30-1 .
 lgv:UsesChatbot lgo:basedOn lg:EU-2024-1689-art50-1 .
 lgv:PublishesAiGeneratedMedia lgo:basedOn lg:EU-2024-1689-art50-4 .
+lgv:ProvidesGenerativeAiSystem lgo:basedOn lg:EU-2024-1689-art50-2 .
+lgv:UsesEmotionRecognition lgo:basedOn lg:EU-2024-1689-art50-3 .
 lgv:SmallPlatformExempt lgo:basedOn lg:EU-2022-2065-art19-1 , lg:EU-2022-2065-art29-1 .
 lgv:EstablishedInTheUnitedKingdom lgo:basedOn lg:GB-SI-2015-17-r24-2 .
 lgv:UkCompany lgo:basedOn lg:GB-SI-2015-17-r24-2 , lg:GB-SI-2015-17-r25-1 .

@@ -422,6 +422,31 @@ lg:EU-R-ai-generated-content a lgo:Obligation ;
     lgo:requiresAction lgv:DiscloseAiGeneratedContent ;
     lgo:reviewStatus lgv:Draft .
 
+lg:EU-R-emotion-recognition-notice a lgo:Obligation ;
+    rdfs:label "Tell people an emotion recognition or biometric categorisation system is operating"@en ;
+    rdfs:comment "Article 50(3) binds deployers; it does not apply to systems used to detect, prevent or investigate criminal offences where permitted by law. Personal data must still be processed under the GDPR or, for competent authorities, the Law Enforcement Directive."@en ;
+    lgo:establishedBy lg:EU-2024-1689-art50-3 ;
+    lgo:bearer lgv:DigitalServiceProvider ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:EU ;
+    lgo:appliesWhen lgv:ActiveInTheUnion , lgv:UsesEmotionRecognition ;
+    lgo:partOfDisclosure lgv:AiTransparency ;
+    lgo:requiresDisclosureOf lgv:EmotionRecognitionNotice ;
+    lgo:requiresAction lgv:DiscloseEmotionRecognition ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:EU-R-ai-output-marking a lgo:Obligation ;
+    rdfs:label "Mark AI outputs in a machine-readable format"@en ;
+    rdfs:comment "Article 50(2) binds providers of AI systems generating synthetic audio, image, video or text: outputs must be marked in a machine-readable format and detectable as artificially generated or manipulated. Providers whose systems were placed on the market before 2 August 2026 had to comply with Article 50(2) by 2 December 2026 (Article 111(4), added by Regulation (EU) 2026/1744)."@en ;
+    lgo:establishedBy lg:EU-2024-1689-art50-2 ;
+    lgo:bearer lgv:DigitalServiceProvider ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:EU ;
+    lgo:appliesWhen lgv:ActiveInTheUnion , lgv:ProvidesGenerativeAiSystem ;
+    lgo:partOfDisclosure lgv:AiTransparency ;
+    lgo:requiresAction lgv:MarkAiGeneratedContent ;
+    lgo:reviewStatus lgv:Draft .
+
 # --- Product safety, energy labels, geo-blocking, political ads (regulations) -----------
 
 lg:EU-R-product-safety-information a lgo:Obligation ;

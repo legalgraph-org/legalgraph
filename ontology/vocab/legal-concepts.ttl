@@ -317,6 +317,16 @@ lgv:AiGeneratedContent a lgo:LegalConcept ;
     skos:prefLabel "AI-generated or manipulated content"@en ;
     skos:definition "Synthetic audio, images, video or text generated or manipulated by AI, including deep fakes (Article 50(2) and (4) AI Act)."@en .
 
+lgv:DeepFake a lgo:LegalConcept ;
+    skos:inScheme lgv:ConsumerLawConcepts ;
+    skos:prefLabel "Deep fake"@en ;
+    skos:definition "AI-generated or manipulated image, audio or video content that resembles existing persons, objects, places, entities or events and would falsely appear to a person to be authentic or truthful (Article 3(60) AI Act)."@en .
+
+lgv:StaggeredApplication a lgo:LegalConcept ;
+    skos:inScheme lgv:ConsumerLawConcepts ;
+    skos:prefLabel "Staggered entry into force and application"@en ;
+    skos:definition "The dates from which an act enters into force and its provisions apply, which may be staggered across chapters and parts, including transitional rules for systems already on the market (Articles 111 and 113 AI Act)."@en .
+
 lgv:SmallPlatformExemption a lgo:LegalConcept ;
     skos:inScheme lgv:ConsumerLawConcepts ;
     skos:prefLabel "Exemption of micro and small platforms"@en ;
@@ -568,6 +578,16 @@ lgv:LiabilityForProcessing a lgo:LegalConcept ;
     skos:inScheme lgv:DataProtectionConcepts ;
     skos:prefLabel "Liability for unlawful processing"@en , "Haftung für rechtswidrige Verarbeitung"@de ;
     skos:definition "Controllers are liable for damage caused by infringing processing; processors only where they broke processor duties or acted outside or contrary to lawful instructions — and either escapes liability by proving no responsibility for the harm (Art. 82(2)–(3) GDPR)."@en .
+
+lgv:WarningLetter a lgo:LegalConcept ;
+    skos:inScheme lgv:ConsumerLawConcepts ;
+    skos:prefLabel "Warning letter"@en , "Abmahnung"@de ;
+    skos:definition "Before going to court over unfair competition, the claimant should warn the other side and offer to settle by a cease-and-desist undertaking backed by a contractual penalty (§ 13 Abs. 1 UWG, Germany). The UWG says who may claim (§ 8 Abs. 3), what the letter must state (§ 13 Abs. 2), when costs and penalties are excluded or capped (§ 13 Abs. 4, § 13a), and when a claim is abusive (§ 8c)."@en .
+
+lgv:FineAuthority a lgo:LegalConcept ;
+    skos:inScheme lgv:ConsumerLawConcepts ;
+    skos:prefLabel "Authority that imposes fines"@en , "Bußgeldbehörde"@de ;
+    skos:definition "The administrative authority competent to prosecute and fine a regulatory offence (Ordnungswidrigkeit). In Germany it is the authority a statute names; where none is named, the competent supreme Land authority, or the federal ministry where federal authorities execute the act (§ 36 Abs. 1 OWiG)."@en .
 
 lgv:LimitationPeriod a lgo:LegalConcept ;
     skos:inScheme lgv:ConsumerLawConcepts ;

@@ -596,6 +596,16 @@ lgv:PublishesAiGeneratedMedia a lgo:Condition ;
     skos:prefLabel "Publishes AI-generated media or public-interest text"@en ;
     lgo:question "Does the business publish AI-generated or manipulated images, audio or video that look real (deep fakes), or AI-generated text informing the public on matters of public interest?"@en .
 
+lgv:ProvidesGenerativeAiSystem a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Provides a generative AI system"@en ;
+    lgo:question "Does the business provide an AI system that generates synthetic audio, image, video or text content?"@en .
+
+lgv:UsesEmotionRecognition a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Uses emotion recognition or biometric categorisation"@en ;
+    lgo:question "Does the business deploy an emotion recognition system or a biometric categorisation system on people?"@en .
+
 # --- United Kingdom and United States ----------------------------------------------
 
 lgv:EstablishedInTheUnitedKingdom a lgo:Condition ;

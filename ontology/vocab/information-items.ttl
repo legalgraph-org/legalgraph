@@ -412,6 +412,11 @@ lgv:AiGeneratedContentLabel a lgo:InformationItem ;
     skos:prefLabel "That the content was generated or manipulated by AI"@en ;
     skos:definition "Disclosure that image, audio, video or public-interest text content was artificially generated or manipulated — deep fakes visibly labelled (Article 50(4) AI Act)."@en .
 
+lgv:EmotionRecognitionNotice a lgo:InformationItem ;
+    skos:inScheme lgv:InformationItems ;
+    skos:prefLabel "That an emotion recognition or biometric categorisation system is operating"@en ;
+    skos:definition "People exposed to emotion recognition or biometric categorisation must be informed that the system is operating; the obligation does not apply to systems used to detect, prevent or investigate criminal offences where permitted by law (Article 50(3) AI Act)."@en .
+
 lgv:GeneralTermsAndClauses a lgo:InformationItem ;
     skos:inScheme lgv:InformationItems ;
     skos:prefLabel "That the business uses general terms and clauses"@en ;

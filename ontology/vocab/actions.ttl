@@ -102,6 +102,14 @@ lgv:DiscloseAiGeneratedContent a lgo:Action ;
     skos:inScheme lgv:Actions ;
     skos:prefLabel "Disclose that published images, audio, video or text were generated or manipulated by AI"@en .
 
+lgv:MarkAiGeneratedContent a lgo:Action ;
+    skos:inScheme lgv:Actions ;
+    skos:prefLabel "Mark AI outputs in a machine-readable format, detectable as artificially generated or manipulated"@en .
+
+lgv:DiscloseEmotionRecognition a lgo:Action ;
+    skos:inScheme lgv:Actions ;
+    skos:prefLabel "Tell people exposed to emotion recognition or biometric categorisation that the system is operating"@en .
+
 lgv:OfferUnsubscribe a lgo:Action ;
     skos:inScheme lgv:Actions ;
     skos:prefLabel "Offer a way to unsubscribe in every commercial email, and honour it"@en .

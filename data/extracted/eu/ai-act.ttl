@@ -20,6 +20,143 @@ lg:EU-2024-1689
     lgo:sourceDocument lg:EU-2024-1689-source , lg:EU-2024-1689-source-de ;
     lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"^^xsd:anyURI .
 
+lg:EU-2024-1689-art111-4
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2024-1689 ;
+    lgo:citation "Art. 111(4) AI Act" ;
+    lgo:refersTo lg:EU-2024-1689-art50-2 ;
+    lgo:regulates lgv:StaggeredApplication ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[13]/ARTICLE[10]/PARAG[4]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI .
+
+lg:EU-2024-1689-art111-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art111-4 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[13]/ARTICLE[10]/PARAG[4]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "4. Providers of AI systems, including general-purpose AI systems, generating synthetic audio, image, video or text content, that have been placed on the market before 2 August 2026 shall take the necessary steps in order to comply with Article 50(2) by 2 December 2026."@en .
+
+lg:EU-2024-1689-art111-4-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2024-1689-art111-4-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art111-4 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[13]/ARTICLE[10]/PARAG[4]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "(4) Anbieter von KI-Systemen, einschließlich KI-Systemen mit allgemeinem Verwendungszweck, die synthetische Audio-, Bild-, Video- oder Textinhalte erzeugen, die vor dem 2. August 2026 in Verkehr gebracht wurden, treffen die erforderlichen Maßnahmen, um Artikel 50 Absatz 2 bis zum 2. Dezember 2026 nachzukommen."@de .
+
+lg:EU-2024-1689-art113-1
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2024-1689 ;
+    lgo:citation "Art. 113(1) AI Act" ;
+    lgo:regulates lgv:StaggeredApplication ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[13]/ARTICLE[12]/ALINEA[1]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI .
+
+lg:EU-2024-1689-art113-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art113-1 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[13]/ARTICLE[12]/ALINEA[1]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union."@en .
+
+lg:EU-2024-1689-art113-1-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2024-1689-art113-1-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art113-1 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[13]/ARTICLE[12]/ALINEA[1]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft."@de .
+
+lg:EU-2024-1689-art113-2
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2024-1689 ;
+    lgo:citation "Art. 113(2) AI Act" ;
+    lgo:regulates lgv:StaggeredApplication ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[13]/ARTICLE[12]/ALINEA[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI .
+
+lg:EU-2024-1689-art113-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art113-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[13]/ARTICLE[12]/ALINEA[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "It shall apply from 2 August 2026."@en .
+
+lg:EU-2024-1689-art113-2-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2024-1689-art113-2-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art113-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[13]/ARTICLE[12]/ALINEA[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "Sie gilt ab dem 2. August 2026."@de .
+
+lg:EU-2024-1689-art113-3
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2024-1689 ;
+    lgo:citation "Art. 113(3) AI Act" ;
+    lgo:regulates lgv:StaggeredApplication ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[13]/ARTICLE[12]/ALINEA[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI .
+
+lg:EU-2024-1689-art113-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art113-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[13]/ARTICLE[12]/ALINEA[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text """However:
+(a) Chapters I and II shall apply from 2 February 2025, with the exception of Article 5(1), first subparagraph, points (ba) and (bb), and Article 5(1a) and (1b) which shall apply from 2 December 2026;
+(b) Chapter III Section 4, Chapter V, Chapter VII and Chapter XII and Article 78 shall apply from 2 August 2025, with the exception of Article 101;
+(c) Chapter III, Sections 1, 2, and 3, with the exception of Article 6(5), shall apply from:
+(i) 2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III; and
+(ii) 2 August 2028 as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I;
+(d) Articles 102 to 110 shall apply from 27 July 2026."""@en .
+
+lg:EU-2024-1689-art113-3-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2024-1689-art113-3-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art113-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[13]/ARTICLE[12]/ALINEA[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text """Jedoch:
+a) Die Kapitel I und II gelten ab dem 2. Februar 2025, mit Ausnahme von Artikel 5 Absatz 1 Unterabsatz 1 Buchstaben ba und bb und Artikel 5 Absätze 1a und 1b, die ab dem 2. Dezember 2026 gelten;
+b) Kapitel III Abschnitt 4, Kapitel V, Kapitel VII und Kapitel XII sowie Artikel 78 gelten ab dem 2. August 2025, mit Ausnahme des Artikels 101;
+c) Kapitel III Abschnitte 1, 2 und 3, mit Ausnahme von Artikel 6 Absatz 5, gelten ab dem:
+i) 2. Dezember 2027 in Bezug auf KI-Systeme, die gemäß Artikel 6 Absatz 2 und Anhang III als hochriskant eingestuft sind, und
+ii) 2. August 2028 in Bezug auf KI-Systeme, die gemäß Artikel 6 Absatz 1 und Anhang I als hochriskant eingestuft sind;
+d) Die Artikel 102 bis 110 gelten ab dem 27. Juli 2026."""@de .
+
 lg:EU-2024-1689-art2-1
     a lgo:Provision ;
     eli:is_part_of lg:EU-2024-1689 ;
@@ -64,6 +201,37 @@ d) Einführer und Händler von KI-Systemen;
 e) Produkthersteller, die KI-Systeme zusammen mit ihrem Produkt unter ihrem eigenen Namen oder ihrer Handelsmarke in Verkehr bringen oder in Betrieb nehmen;
 f) Bevollmächtigte von Anbietern, die nicht in der Union niedergelassen sind;
 g) betroffene Personen, die sich in der Union befinden."""@de .
+
+lg:EU-2024-1689-art3-60
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2024-1689 ;
+    lgo:citation "Art. 3(60) AI Act" ;
+    lgo:defines lgv:DeepFake ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[1]/ARTICLE[3]/ALINEA[1]/LIST[1]/ITEM[62]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI .
+
+lg:EU-2024-1689-art3-60-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art3-60 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[1]/ARTICLE[3]/ALINEA[1]/LIST[1]/ITEM[62]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "(60) ‘deep fake’ means AI-generated or manipulated image, audio or video content that resembles existing persons, objects, places, entities or events and would falsely appear to a person to be authentic or truthful;"@en .
+
+lg:EU-2024-1689-art3-60-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2024-1689-art3-60-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art3-60 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[1]/ARTICLE[3]/ALINEA[1]/LIST[1]/ITEM[62]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "60. „Deepfake“ einen durch KI erzeugten oder manipulierten Bild-, Ton- oder Videoinhalt, der wirklichen Personen, Gegenständen, Orten, Einrichtungen oder Ereignissen ähnelt und einer Person fälschlicherweise als echt oder wahrheitsgemäß erscheinen würde;"@de .
 
 lg:EU-2024-1689-art50-1
     a lgo:Provision ;
@@ -128,6 +296,38 @@ lg:EU-2024-1689-art50-2-q1-de
     lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
     lgo:text "(2) Anbieter von KI-Systemen, einschließlich KI-Systemen mit allgemeinem Verwendungszweck, die synthetische Audio-, Bild-, Video- oder Textinhalte erzeugen, stellen sicher, dass die Ausgaben des KI-Systems in einem maschinenlesbaren Format gekennzeichnet und als künstlich erzeugt oder manipuliert erkennbar sind. Die Anbieter sorgen dafür, dass — soweit technisch möglich — ihre technischen Lösungen wirksam, interoperabel, belastbar und zuverlässig sind und berücksichtigen dabei die Besonderheiten und Beschränkungen der verschiedenen Arten von Inhalten, die Umsetzungskosten und den allgemein anerkannten Stand der Technik, wie er in den einschlägigen technischen Normen zum Ausdruck kommen kann. Diese Pflicht gilt nicht, soweit die KI-Systeme eine unterstützende Funktion für die Standardbearbeitung ausführen oder die vom Betreiber bereitgestellten Eingabedaten oder deren Semantik nicht wesentlich verändern oder wenn sie zur Aufdeckung, Verhütung, Ermittlung oder Verfolgung von Straftaten gesetzlich zugelassen sind."@de .
 
+lg:EU-2024-1689-art50-3
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2024-1689 ;
+    lgo:citation "Art. 50(3) AI Act" ;
+    lgo:regulates lgv:AiTransparency ;
+    lgo:requiresDisclosureOf lgv:EmotionRecognitionNotice ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/ARTICLE[1]/PARAG[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI .
+
+lg:EU-2024-1689-art50-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art50-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/ARTICLE[1]/PARAG[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "3. Deployers of an emotion recognition system or a biometric categorisation system shall inform the natural persons exposed thereto of the operation of the system, and shall process the personal data in accordance with Regulations (EU) 2016/679 and (EU) 2018/1725 and Directive (EU) 2016/680, as applicable. This obligation shall not apply to AI systems used for biometric categorisation and emotion recognition, which are permitted by law to detect, prevent or investigate criminal offences, subject to appropriate safeguards for the rights and freedoms of third parties, and in accordance with Union law."@en .
+
+lg:EU-2024-1689-art50-3-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2024-1689-art50-3-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art50-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/ARTICLE[1]/PARAG[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "(3) Die Betreiber eines Emotionserkennungssystems oder eines Systems zur biometrischen Kategorisierung informieren die davon betroffenen natürlichen Personen über den Betrieb des Systems und verarbeiten personenbezogene Daten gemäß den Verordnungen (EU) 2016/679 und (EU) 2018/1725 und der Richtlinie (EU) 2016/680. Diese Pflicht gilt nicht für gesetzlich zur Aufdeckung, Verhütung oder Ermittlung von Straftaten zugelassene KI-Systeme, die zur biometrischen Kategorisierung und Emotionserkennung im Einklang mit dem Unionsrecht verwendet werden, sofern geeignete Schutzvorkehrungen für die Rechte und Freiheiten Dritter bestehen."@de .
+
 lg:EU-2024-1689-art50-4
     a lgo:Provision ;
     eli:is_part_of lg:EU-2024-1689 ;
@@ -161,6 +361,149 @@ lg:EU-2024-1689-art50-4-q1-de
     lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
     lgo:text """(4) Betreiber eines KI-Systems, das Bild-, Ton- oder Videoinhalte erzeugt oder manipuliert, die ein Deepfake sind, müssen offenlegen, dass die Inhalte künstlich erzeugt oder manipuliert wurden. Diese Pflicht gilt nicht, wenn die Verwendung zur Aufdeckung, Verhütung, Ermittlung oder Verfolgung von Straftaten gesetzlich zugelassen ist. Ist der Inhalt Teil eines offensichtlich künstlerischen, kreativen, satirischen, fiktionalen oder analogen Werks oder Programms, so beschränken sich die in diesem Absatz festgelegten Transparenzpflichten darauf, das Vorhandensein solcher erzeugten oder manipulierten Inhalte in geeigneter Weise offenzulegen, die die Darstellung oder den Genuss des Werks nicht beeinträchtigt.
 Betreiber eines KI-Systems, das Text erzeugt oder manipuliert, der veröffentlicht wird, um die Öffentlichkeit über Angelegenheiten von öffentlichem Interesse zu informieren, müssen offenlegen, dass der Text künstlich erzeugt oder manipuliert wurde. Diese Pflicht gilt nicht, wenn die Verwendung zur Aufdeckung, Verhütung, Ermittlung oder Verfolgung von Straftaten gesetzlich zugelassen ist oder wenn die durch KI erzeugten Inhalte einem Verfahren der menschlichen Überprüfung oder redaktionellen Kontrolle unterzogen wurden und wenn eine natürliche oder juristische Person die redaktionelle Verantwortung für die Veröffentlichung der Inhalte trägt."""@de .
+
+lg:EU-2024-1689-art50-5
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2024-1689 ;
+    lgo:citation "Art. 50(5) AI Act" ;
+    lgo:refersTo lg:EU-2024-1689-art50-1 , lg:EU-2024-1689-art50-2 , lg:EU-2024-1689-art50-3 , lg:EU-2024-1689-art50-4 ;
+    lgo:regulates lgv:AiTransparency ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/ARTICLE[1]/PARAG[5]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI .
+
+lg:EU-2024-1689-art50-5-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art50-5 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/ARTICLE[1]/PARAG[5]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "5. The information referred to in paragraphs 1 to 4 shall be provided to the natural persons concerned in a clear and distinguishable manner at the latest at the time of the first interaction or exposure. The information shall conform to the applicable accessibility requirements."@en .
+
+lg:EU-2024-1689-art50-5-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2024-1689-art50-5-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art50-5 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/ARTICLE[1]/PARAG[5]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "(5) Die in den Absätzen 1 bis 4 genannten Informationen werden den betreffenden natürlichen Personen spätestens zum Zeitpunkt der ersten Interaktion oder Aussetzung in klarer und eindeutiger Weise bereitgestellt. Die Informationen müssen den geltenden Barrierefreiheitsanforderungen entsprechen."@de .
+
+lg:EU-2024-1689-art50-6
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2024-1689 ;
+    lgo:citation "Art. 50(6) AI Act" ;
+    lgo:regulates lgv:AiTransparency ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/ARTICLE[1]/PARAG[6]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI .
+
+lg:EU-2024-1689-art50-6-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art50-6 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/ARTICLE[1]/PARAG[6]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "6. Paragraphs 1 to 4 shall not affect the requirements and obligations set out in Chapter III, and shall be without prejudice to other transparency obligations laid down in Union or national law for deployers of AI systems."@en .
+
+lg:EU-2024-1689-art50-6-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2024-1689-art50-6-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art50-6 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/ARTICLE[1]/PARAG[6]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "(6) Die Absätze 1 bis 4 lassen die in Kapitel III festgelegten Anforderungen und Pflichten unberührt und berühren nicht andere Transparenzpflichten, die im Unionsrecht oder dem nationalen Recht für Betreiber von KI-Systemen festgelegt sind."@de .
+
+lg:EU-2024-1689-art50-7
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2024-1689 ;
+    lgo:citation "Art. 50(7) AI Act" ;
+    lgo:refersTo lg:EU-2024-1689-art50-2 , lg:EU-2024-1689-art50-4 ;
+    lgo:regulates lgv:AiTransparency ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/ARTICLE[1]/PARAG[7]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI .
+
+lg:EU-2024-1689-art50-7-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art50-7 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/ARTICLE[1]/PARAG[7]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "7. The Commission shall encourage and facilitate the drawing up of codes of practice at Union level to facilitate the effective implementation of the obligations regarding the detection, marking and labelling of artificially generated or manipulated content. The Commission, taking utmost account of the opinion of the Board, shall assess whether adherence to those codes of practice is adequate to ensure compliance with the obligations laid down in paragraphs 2 and 4 of this Article, in accordance with the procedure laid down in Article 56(6). If it deems the code of practice to be inadequate, the Commission may adopt an implementing act specifying common rules for the implementation of those obligations in accordance with the examination procedure laid down in Article 98(2)."@en .
+
+lg:EU-2024-1689-art50-7-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2024-1689-art50-7-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art50-7 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/ARTICLE[1]/PARAG[7]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "(7) Die Kommission fördert und erleichtert die Ausarbeitung von Praxisleitfäden auf Unionsebene, um die wirksame Umsetzung der Pflichten in Bezug auf die Feststellung, Markierung und Kennzeichnung künstlich erzeugter oder manipulierter Inhalte zu erleichtern. Die Kommission prüft unter weitestgehender Berücksichtigung der Stellungnahme des KI-Gremiums nach dem Verfahren des Artikels 56 Absatz 6 Unterabsatz 1, ob die Befolgung dieser Praxisleitfäden angemessen ist, um die Einhaltung der in den Absätzen 2 und 4 dieses Artikels festgelegten Pflichten zu gewährleisten. Hält sie den Praxisleitfaden für unangemessen, so kann die Kommission einen Durchführungsrechtsakt gemäß dem in Artikel 98 Absatz 2 genannten Prüfverfahren erlassen, in dem gemeinsame Vorschriften für die Umsetzung dieser Pflichten festgelegt werden."@de .
+
+lg:EU-2024-1689-art99-4
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2024-1689 ;
+    lgo:citation "Art. 99(4) AI Act" ;
+    lgo:penalises lg:EU-2024-1689-art50-1 , lg:EU-2024-1689-art50-2 , lg:EU-2024-1689-art50-3 , lg:EU-2024-1689-art50-4 , lg:EU-2024-1689-art50-5 ;
+    lgo:refersTo lg:EU-2024-1689-art50-1 , lg:EU-2024-1689-art50-2 , lg:EU-2024-1689-art50-3 , lg:EU-2024-1689-art50-4 , lg:EU-2024-1689-art50-5 , lg:EU-2024-1689-art50-6 , lg:EU-2024-1689-art50-7 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[12]/ARTICLE[1]/PARAG[4]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI .
+
+lg:EU-2024-1689-art99-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art99-4 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[12]/ARTICLE[1]/PARAG[4]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text """4. Non-compliance with any of the following provisions related to operators or notified bodies, other than those laid down in Articles 5, shall be subject to administrative fines of up to EUR 15000000 or, if the offender is an undertaking, up to 3 % of its total worldwide annual turnover for the preceding financial year, whichever is higher:
+(a) obligations of providers pursuant to Article 16;
+(b) obligations of authorised representatives pursuant to Article 22;
+(c) obligations of importers pursuant to Article 23;
+(d) obligations of distributors pursuant to Article 24;
+(da) obligations of providers and operators pursuant to Article 25(2) and (4);
+(e) obligations of deployers pursuant to Article 26;
+(f) requirements and obligations of notified bodies pursuant to Article 31, Article 33(1), (3) and (4) or Article 34;
+(g) transparency obligations for providers and deployers pursuant to Article 50."""@en .
+
+lg:EU-2024-1689-art99-4-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2024-1689-art99-4-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art99-4 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[12]/ARTICLE[1]/PARAG[4]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text """(4) Für Verstöße gegen folgende für Akteure oder notifizierte Stellen geltende Bestimmungen, mit Ausnahme der in Artikel 5 genannten, werden Geldbußen von bis zu 15000000 EUR oder — im Falle von Unternehmen — von bis zu 3 % des gesamten weltweiten Jahresumsatzes des vorangegangenen Geschäftsjahres verhängt, je nachdem, welcher Betrag höher ist:
+a) Pflichten der Anbieter gemäß Artikel 16;
+b) Pflichten der Bevollmächtigten gemäß Artikel 22;
+c) Pflichten der Einführer gemäß Artikel 23;
+d) Pflichten der Händler gemäß Artikel 24;
+da) Pflichten der Anbieter und Akteure gemäß Artikel 25 Absätze 2 und 4;
+e) Pflichten der Betreiber gemäß Artikel 26;
+f) für notifizierte Stellen geltende Anforderungen und Pflichten gemäß Artikel 31, Artikel 33 Absätze 1, 3 und 4 bzw. Artikel 34;
+g) Transparenzpflichten für Anbieter und Betreiber gemäß Artikel 50."""@de .
 
 lg:EU-2024-1689-source
     a lgo:SourceDocument ;

@@ -218,3 +218,13 @@ lg:DE-MStV-amendment-check
     lgo:lastKnownAmendmentInForce "2025-12-01"^^xsd:date ;
     lgo:sourceIsCurrent true ;
     rdfs:comment "Vollzitat: last amended by Art. 1 (GVBl. S. 350) and Art. 2 (GVBl. S. 396) of the treaties of 14 March 2025; text in force since 01.12.2025."@en .
+
+lg:DE-KIMIG
+    lgo:amendmentCheck lg:DE-KIMIG-amendment-check .
+
+lg:DE-KIMIG-amendment-check
+    a lgo:AmendmentCheck ;
+    lgo:checkedOn "2026-12-02"^^xsd:date ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ki-mig/"^^xsd:anyURI ;
+    lgo:sourceIsCurrent true ;
+    rdfs:comment "Act of 22 July 2026 (BGBl. 2026 I Nr. 223), in force 29 July 2026; the committed XML shows no standangabe entry, so there is no recorded amendment yet."@en .

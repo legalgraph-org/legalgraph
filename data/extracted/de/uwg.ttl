@@ -83,6 +83,155 @@ lg:DE-UWG-s11-1-q1
     lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/"^^xsd:anyURI ;
     lgo:text "(1) Die Ansprüche aus den §§ 8, 9 Absatz 1 und § 13 Absatz 3 verjähren in sechs Monaten und der Anspruch aus § 9 Absatz 2 Satz 1 verjährt in einem Jahr."@de .
 
+lg:DE-UWG-s13-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UWG ;
+    lgo:citation "§ 13 Abs. 1 UWG" ;
+    lgo:regulates lgv:WarningLetter ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[26]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__13.html"^^xsd:anyURI .
+
+lg:DE-UWG-s13-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UWG-s13-1 ;
+    lgo:retrievedOn "2026-11-07"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[26]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__13.html"^^xsd:anyURI ;
+    lgo:text "(1) Die zur Geltendmachung eines Unterlassungsanspruchs Berechtigten sollen den Schuldner vor der Einleitung eines gerichtlichen Verfahrens abmahnen und ihm Gelegenheit geben, den Streit durch Abgabe einer mit einer angemessenen Vertragsstrafe bewehrten Unterlassungsverpflichtung beizulegen."@de .
+
+lg:DE-UWG-s13-2
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UWG ;
+    lgo:citation "§ 13 Abs. 2 UWG" ;
+    lgo:regulates lgv:WarningLetter ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[26]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__13.html"^^xsd:anyURI .
+
+lg:DE-UWG-s13-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UWG-s13-2 ;
+    lgo:retrievedOn "2026-11-07"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[26]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__13.html"^^xsd:anyURI ;
+    lgo:text """(2) In der Abmahnung muss klar und verständlich angegeben werden:
+1. Name oder Firma des Abmahnenden sowie im Fall einer Vertretung zusätzlich Name oder Firma des Vertreters,
+2. die Voraussetzungen der Anspruchsberechtigung nach § 8 Absatz 3,
+3. ob und in welcher Höhe ein Aufwendungsersatzanspruch geltend gemacht wird und wie sich dieser berechnet,
+4. die Rechtsverletzung unter Angabe der tatsächlichen Umstände,
+5. in den Fällen des Absatzes 4, dass der Anspruch auf Aufwendungsersatz ausgeschlossen ist."""@de .
+
+lg:DE-UWG-s13-3
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UWG ;
+    lgo:citation "§ 13 Abs. 3 UWG" ;
+    lgo:regulates lgv:WarningLetter ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[26]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__13.html"^^xsd:anyURI .
+
+lg:DE-UWG-s13-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UWG-s13-3 ;
+    lgo:retrievedOn "2026-11-07"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[26]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__13.html"^^xsd:anyURI ;
+    lgo:text "(3) Soweit die Abmahnung berechtigt ist und den Anforderungen des Absatzes 2 entspricht, kann der Abmahnende vom Abgemahnten Ersatz der erforderlichen Aufwendungen verlangen."@de .
+
+lg:DE-UWG-s13-4
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UWG ;
+    lgo:citation "§ 13 Abs. 4 UWG" ;
+    lgo:refersTo lg:DE-UWG-s13-3 , lg:DE-UWG-s8-3 ;
+    lgo:regulates lgv:WarningLetter ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[26]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__13.html"^^xsd:anyURI .
+
+lg:DE-UWG-s13-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UWG-s13-4 ;
+    lgo:retrievedOn "2026-11-07"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[26]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__13.html"^^xsd:anyURI ;
+    lgo:text """(4) Der Anspruch auf Ersatz der erforderlichen Aufwendungen nach Absatz 3 ist für Anspruchsberechtigte nach § 8 Absatz 3 Nummer 1 ausgeschlossen bei
+1. im elektronischen Geschäftsverkehr oder in digitalen Diensten nach § 1 Absatz 4 Nummer 1 des Digitale-Dienste-Gesetzes begangenen Verstößen gegen gesetzliche Informations- und Kennzeichnungspflichten oder
+2. sonstigen Verstößen gegen die Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) und das Bundesdatenschutzgesetz durch Unternehmen sowie gewerblich tätige Vereine, sofern sie in der Regel weniger als 250 Mitarbeiter beschäftigen."""@de .
+
+lg:DE-UWG-s13-5
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UWG ;
+    lgo:citation "§ 13 Abs. 5 UWG" ;
+    lgo:regulates lgv:WarningLetter ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[26]/textdaten[1]/text[1]/Content[1]/P[5]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__13.html"^^xsd:anyURI .
+
+lg:DE-UWG-s13-5-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UWG-s13-5 ;
+    lgo:retrievedOn "2026-11-07"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[26]/textdaten[1]/text[1]/Content[1]/P[5]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__13.html"^^xsd:anyURI ;
+    lgo:text "(5) Soweit die Abmahnung unberechtigt ist oder nicht den Anforderungen des Absatzes 2 entspricht oder soweit entgegen Absatz 4 ein Anspruch auf Aufwendungsersatz geltend gemacht wird, hat der Abgemahnte gegen den Abmahnenden einen Anspruch auf Ersatz der für seine Rechtsverteidigung erforderlichen Aufwendungen. Der Anspruch nach Satz 1 ist beschränkt auf die Höhe des Aufwendungsersatzanspruchs, die der Abmahnende geltend macht. Bei einer unberechtigten Abmahnung ist der Anspruch nach Satz 1 ausgeschlossen, wenn die fehlende Berechtigung der Abmahnung für den Abmahnenden zum Zeitpunkt der Abmahnung nicht erkennbar war. Weitergehende Ersatzansprüche bleiben unberührt."@de .
+
+lg:DE-UWG-s13a-2
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UWG ;
+    lgo:citation "§ 13a Abs. 2 UWG" ;
+    lgo:refersTo lg:DE-UWG-s13-4 , lg:DE-UWG-s8-3 ;
+    lgo:regulates lgv:WarningLetter ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[27]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__13a.html"^^xsd:anyURI .
+
+lg:DE-UWG-s13a-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UWG-s13a-2 ;
+    lgo:retrievedOn "2026-11-07"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[27]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__13a.html"^^xsd:anyURI ;
+    lgo:text "(2) Die Vereinbarung einer Vertragsstrafe nach Absatz 1 ist für Anspruchsberechtigte nach § 8 Absatz 3 Nummer 1 bei einer erstmaligen Abmahnung bei Verstößen nach § 13 Absatz 4 ausgeschlossen, wenn der Abgemahnte in der Regel weniger als 100 Mitarbeiter beschäftigt."@de .
+
+lg:DE-UWG-s13a-3
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UWG ;
+    lgo:citation "§ 13a Abs. 3 UWG" ;
+    lgo:regulates lgv:WarningLetter ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[27]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__13a.html"^^xsd:anyURI .
+
+lg:DE-UWG-s13a-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UWG-s13a-3 ;
+    lgo:retrievedOn "2026-11-07"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[27]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__13a.html"^^xsd:anyURI ;
+    lgo:text "(3) Vertragsstrafen dürfen eine Höhe von 1 000 Euro nicht überschreiten, wenn die Zuwiderhandlung angesichts ihrer Art, ihres Ausmaßes und ihrer Folgen die Interessen von Verbrauchern, Mitbewerbern und sonstigen Marktteilnehmern in nur unerheblichem Maße beeinträchtigt und wenn der Abgemahnte in der Regel weniger als 100 Mitarbeiter beschäftigt."@de .
+
 lg:DE-UWG-s3-1
     a lgo:Provision ;
     eli:is_part_of lg:DE-UWG ;
@@ -212,6 +361,27 @@ lg:DE-UWG-s5b-1-q1
 5. das Bestehen des Rechts auf Rücktritt oder Widerruf und
 6. bei Waren oder Dienstleistungen, die über einen Online-Marktplatz angeboten werden, die Information, ob es sich bei dem Anbieter der Waren oder Dienstleistungen nach dessen eigener Erklärung gegenüber dem Betreiber des Online-Marktplatzes um einen Unternehmer handelt."""@de .
 
+lg:DE-UWG-s5b-4
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UWG ;
+    lgo:citation "§ 5b Abs. 4 UWG" ;
+    lgo:refersTo lg:DE-UWG-s5a-1 ;
+    lgo:regulates lgv:UnfairCommercialPractices ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[11]/textdaten[1]/text[1]/Content[1]/P[5]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__5b.html"^^xsd:anyURI .
+
+lg:DE-UWG-s5b-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UWG-s5b-4 ;
+    lgo:retrievedOn "2026-11-07"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[11]/textdaten[1]/text[1]/Content[1]/P[5]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__5b.html"^^xsd:anyURI ;
+    lgo:text "(4) Als wesentlich im Sinne des § 5a Absatz 1 gelten auch solche Informationen, die dem Verbraucher auf Grund unionsrechtlicher Verordnungen oder nach Rechtsvorschriften zur Umsetzung unionsrechtlicher Richtlinien für kommerzielle Kommunikation einschließlich Werbung und Marketing nicht vorenthalten werden dürfen."@de .
+
 lg:DE-UWG-s7-2
     a lgo:Provision ;
     eli:is_part_of lg:DE-UWG ;
@@ -327,6 +497,98 @@ lg:DE-UWG-s7-3-q1
 2. der Unternehmer die Adresse zur Direktwerbung für eigene ähnliche Waren oder Dienstleistungen verwendet,
 3. der Kunde der Verwendung nicht widersprochen hat und
 4. der Kunde bei Erhebung der Adresse und bei jeder Verwendung klar und deutlich darauf hingewiesen wird, dass er der Verwendung jederzeit widersprechen kann, ohne dass hierfür andere als die Übermittlungskosten nach den Basistarifen entstehen."""@de .
+
+lg:DE-UWG-s8-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UWG ;
+    lgo:citation "§ 8 Abs. 1 UWG" ;
+    lgo:regulates lgv:WarningLetter ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[17]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__8.html"^^xsd:anyURI .
+
+lg:DE-UWG-s8-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UWG-s8-1 ;
+    lgo:retrievedOn "2026-11-07"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[17]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__8.html"^^xsd:anyURI ;
+    lgo:text "(1) Wer eine nach § 3 oder § 7 unzulässige geschäftliche Handlung vornimmt, kann auf Beseitigung und bei Wiederholungsgefahr auf Unterlassung in Anspruch genommen werden. Der Anspruch auf Unterlassung besteht bereits dann, wenn eine derartige Zuwiderhandlung gegen § 3 oder § 7 droht."@de .
+
+lg:DE-UWG-s8-3
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UWG ;
+    lgo:citation "§ 8 Abs. 3 UWG" ;
+    lgo:regulates lgv:WarningLetter ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[17]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__8.html"^^xsd:anyURI .
+
+lg:DE-UWG-s8-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UWG-s8-3 ;
+    lgo:retrievedOn "2026-11-07"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[17]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__8.html"^^xsd:anyURI ;
+    lgo:text """(3) Die Ansprüche aus Absatz 1 stehen zu:
+1. jedem Mitbewerber, der Waren oder Dienstleistungen in nicht unerheblichem Maße und nicht nur gelegentlich vertreibt oder nachfragt,
+2. denjenigen rechtsfähigen Verbänden zur Förderung gewerblicher oder selbstständiger beruflicher Interessen, die in der Liste der qualifizierten Wirtschaftsverbände nach § 8b eingetragen sind, soweit ihnen eine erhebliche Zahl von Unternehmern angehört, die Waren oder Dienstleistungen gleicher oder verwandter Art auf demselben Markt vertreiben, und die Zuwiderhandlung die Interessen ihrer Mitglieder berührt,
+3. den qualifizierten Verbraucherverbänden, die in der Liste nach § 4 des Unterlassungsklagengesetzes eingetragen sind, und den qualifizierten Einrichtungen aus anderen Mitgliedstaaten der Europäischen Union, die in dem Verzeichnis der Europäischen Kommission nach Artikel 5 Absatz 1 Satz 4 der Richtlinie (EU) 2020/1828 des Europäischen Parlaments und des Rates vom 25. November 2020 über Verbandsklagen zum Schutz der Kollektivinteressen der Verbraucher und zur Aufhebung der Richtlinie 2009/22/EG (ABl. L 409 vom 4.12.2020, S. 1) eingetragen sind,
+4. den Industrie- und Handelskammern, den nach der Handwerksordnung errichteten Organisationen und anderen berufsständischen Körperschaften des öffentlichen Rechts im Rahmen der Erfüllung ihrer Aufgaben sowie den Gewerkschaften im Rahmen der Erfüllung ihrer Aufgaben bei der Vertretung selbstständiger beruflicher Interessen."""@de .
+
+lg:DE-UWG-s8c-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UWG ;
+    lgo:citation "§ 8c Abs. 1 UWG" ;
+    lgo:regulates lgv:WarningLetter ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[20]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__8c.html"^^xsd:anyURI .
+
+lg:DE-UWG-s8c-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UWG-s8c-1 ;
+    lgo:retrievedOn "2026-11-07"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[20]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__8c.html"^^xsd:anyURI ;
+    lgo:text "(1) Die Geltendmachung der Ansprüche aus § 8 Absatz 1 ist unzulässig, wenn sie unter Berücksichtigung der gesamten Umstände missbräuchlich ist."@de .
+
+lg:DE-UWG-s8c-2
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UWG ;
+    lgo:citation "§ 8c Abs. 2 UWG" ;
+    lgo:refersTo lg:DE-UWG-s8c-1 ;
+    lgo:regulates lgv:WarningLetter ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[20]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__8c.html"^^xsd:anyURI .
+
+lg:DE-UWG-s8c-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UWG-s8c-2 ;
+    lgo:retrievedOn "2026-11-07"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UWG-source ;
+    lgo:sourceElement "/dokumente/norm[20]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/uwg_2004/__8c.html"^^xsd:anyURI ;
+    lgo:text """(2) Eine missbräuchliche Geltendmachung ist im Zweifel anzunehmen, wenn
+1. die Geltendmachung der Ansprüche vorwiegend dazu dient, gegen den Zuwiderhandelnden einen Anspruch auf Ersatz von Aufwendungen oder von Kosten der Rechtsverfolgung oder die Zahlung einer Vertragsstrafe entstehen zu lassen,
+2. ein Mitbewerber eine erhebliche Anzahl von Verstößen gegen die gleiche Rechtsvorschrift durch Abmahnungen geltend macht, wenn die Anzahl der geltend gemachten Verstöße außer Verhältnis zum Umfang der eigenen Geschäftstätigkeit steht oder wenn anzunehmen ist, dass der Mitbewerber das wirtschaftliche Risiko seines außergerichtlichen oder gerichtlichen Vorgehens nicht selbst trägt,
+3. ein Mitbewerber den Gegenstandswert für eine Abmahnung unangemessen hoch ansetzt,
+4. offensichtlich überhöhte Vertragsstrafen vereinbart oder gefordert werden,
+5. eine vorgeschlagene Unterlassungsverpflichtung offensichtlich über die abgemahnte Rechtsverletzung hinausgeht,
+6. mehrere Zuwiderhandlungen, die zusammen hätten abgemahnt werden können, einzeln abgemahnt werden oder
+7. wegen einer Zuwiderhandlung, für die mehrere Zuwiderhandelnde verantwortlich sind, die Ansprüche gegen die Zuwiderhandelnden ohne sachlichen Grund nicht zusammen geltend gemacht werden."""@de .
 
 lg:DE-UWG-source
     a lgo:SourceDocument ;

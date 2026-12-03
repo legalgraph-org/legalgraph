@@ -1,0 +1,46 @@
+# Digital Omnibus on AI (Regulation (EU) 2026/1744), Official Journal text from the Publications
+# Office (Formex 4). The act amends Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230;
+# only the points that amend the AI Act's Article 50(7) and Article 111, and the entry-into-force
+# article, are annotated. The Article 99 and Article 113(3) amendments are covered by the `amends`
+# lists of eu/ai-act instead: the English and German Official Journal texts punctuate those items
+# differently, so they cannot be annotated as parallel provisions. English is annotated; German is
+# a parallel language version.
+id: eu/ai-omnibus
+title: Regulation (EU) 2026/1744 of 8 July 2026 amending Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230 as regards the simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI)
+jurisdiction: EU
+language: en
+publisher: Publications Office of the European Union (Cellar, EUR-Lex)
+kind: official-xml
+licence: reuse-with-attribution
+licence_basis: "Commission Decision 2011/833/EU and the EUR-Lex legal notice: reuse is authorised provided the source is acknowledged"
+originals:
+  - file: L_202601744EN.000101.fmx.xml
+    page: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1744
+    url: https://publications.europa.eu/resource/celex/32026R1744
+    fetch: zip-member
+    member: L_202601744EN.000101.fmx.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: eng
+    media_type: application/xml
+    notes:
+      - "Official Journal text, OJ L, 24.7.2026. In force on 27 July 2026 (Article 4)."
+    retrieved_on: 2026-12-02
+    sha256: 301232bf667c2a9dd61cfc28cab6be3facc665bb8adbf183aebd366334cfab1f
+  - file: L_202601744DE.000101.fmx.xml
+    role: parallel
+    language: de
+    page: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R1744
+    url: https://publications.europa.eu/resource/celex/32026R1744
+    fetch: zip-member
+    member: L_202601744DE.000101.fmx.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: deu
+    media_type: application/xml
+    notes:
+      - "Amtsblatt-Text, ABl. L vom 24.7.2026."
+    retrieved_on: 2026-12-02
+    sha256: d4dedf4a7fa3cfe1c3d283c552cccf706f50c722ed0eadb0e506620aedacdede
+
+annotated: L_202601744EN.000101.fmx.annotated.xml

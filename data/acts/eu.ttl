@@ -45,7 +45,35 @@ lg:EU-2024-1689
     lgo:shortName "AI Act" ;
     eli:id_local "32024R1689" ;
     rdfs:seeAlso <http://data.europa.eu/eli/reg/2024/1689/oj> ;
-    rdfs:comment "Article 50 (transparency for chatbots and AI-generated content) applies from 2 August 2026; for marking AI outputs of systems already on the market, a grace period runs to 2 December 2026."@en .
+    rdfs:comment "Article 50 (transparency for chatbots and AI-generated content) applies from 2 August 2026; for marking AI outputs of systems already on the market, a grace period runs to 2 December 2026 (Article 111(4), added by the Digital Omnibus on AI). Article 113(3), as amended, staggers application: Chapters I–II from 2 February 2025 (Article 5(1a),(1b) from 2 December 2026), Chapter III Section 4, V, VII, XII and Article 78 from 2 August 2025, Chapter III Sections 1–3 from 2 December 2027 (Annex III) or 2 August 2028 (Annex I), and Articles 102–110 from 27 July 2026."@en .
+
+lg:EU-2024-1689-art3-60
+    rdfs:comment "Defines 'deep fake' for Article 50(4): AI-generated or manipulated image, audio or video content that resembles existing persons, objects, places or other entities or events and would falsely appear to a person to be authentic or truthful. The Digital Omnibus on AI did not amend it."@en .
+
+lg:EU-2024-1689-art50-5
+    rdfs:comment "The notices required by Article 50(1)–(4) must be given to the persons concerned clearly and distinguishably at the latest at the time of first interaction or exposure, and must meet accessibility requirements. Applies to every Article 50 transparency rule."@en .
+
+lg:EU-2024-1689-art50-6
+    rdfs:comment "Savings clause: Article 50(1)–(4) does not affect Chapter III requirements and does not displace other Union or national transparency obligations for deployers — so a Member State may add further AI-labelling duties."@en .
+
+lg:EU-2024-1689-art99-4
+    rdfs:comment "Administrative fines of up to EUR 15 million or, for undertakings, up to 3% of total worldwide annual turnover of the preceding financial year, whichever is higher. Point (g) covers the Article 50 transparency obligations of providers and deployers. Amended by Regulation (EU) 2026/1744 (new point (da) and paragraph 6a on small and medium-sized enterprises)."@en .
+
+lg:EU-2024-1689-art111-4
+    rdfs:comment "Inserted by Regulation (EU) 2026/1744: providers of AI systems generating synthetic audio, image, video or text content that were placed on the market before 2 August 2026 must take the necessary steps to comply with Article 50(2) by 2 December 2026. Covers only the machine-readable marking duty; the other Article 50 duties (the provider's chatbot notice under 50(1) and the deployer duties under 50(3) and (4)) get no extension."@en .
+
+lg:EU-2024-1689-art50-7 lgo:amendedBy lg:EU-2026-1744 .
+lg:EU-2024-1689-art99-4 lgo:amendedBy lg:EU-2026-1744 .
+lg:EU-2024-1689-art111-4 lgo:amendedBy lg:EU-2026-1744 .
+lg:EU-2024-1689-art113-3 lgo:amendedBy lg:EU-2026-1744 .
+
+# --- Regulation (EU) 2026/1744 (Digital Omnibus on AI; additions to data/extracted/eu/ai-omnibus.ttl) --
+
+lg:EU-2026-1744
+    lgo:shortName "Digital Omnibus on AI" ;
+    eli:id_local "32026R1744" ;
+    rdfs:seeAlso <http://data.europa.eu/eli/reg/2026/1744/oj> ;
+    rdfs:comment "Published in the Official Journal on 24 July 2026 and in force on 27 July 2026 (Article 4). For the AI Act it replaces Article 50(7) — codes of practice now cover detection, marking and labelling — inserts Article 111(4), giving providers of generative AI systems placed on the market before 2 August 2026 until 2 December 2026 to comply with Article 50(2), and amends Article 113(3)'s application dates and Article 99's fines."@en .
 
 # --- Regulation (EU) 2025/40 (packaging; additions to data/extracted/eu/ppwr.ttl) ------------
 

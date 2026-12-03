@@ -1464,6 +1464,20 @@ lg:DE-DDG-s3-2-q1-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-DDG-s3-2-q1 .
 
+lg:DE-DDG-s33-10-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "090a39703c7b6583a3e3b95ebac63dcf1abbad6dee8dd9ec904c8bd08c8f0b5a" ;
+    lgo:text """(10) The administrative authority within the meaning of section 36(1) no. 1 of the Act on Regulatory Offences is, in the cases
+1. of subsection (2) no. 3(a) and no. 4(a), subsections (4), (5) nos. 1 to 5, 7 to 22, 24, 25 and 27 to 33, subsections (5a) and (5b) no. 1, the Coordinating Body for Digital Services,
+2. of subsection (2) no. 2a, 3(b) and no. 4(b) and subsections (2a), (3) and (5b) nos. 2 and 3, the Federal Network Agency,
+3. of subsection (5) no. 6, the Federal Agency for the Protection of Children and Young Persons in the Media, insofar as it is competent under section 12(2), first sentence, for enforcing Article 14(3) of Regulation (EU) 2022/2065,
+4. of subsection (5) nos. 23 and 26, the Federal Commissioner for Data Protection and Freedom of Information."""@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DDG-s33-10-q1 .
+
 lg:DE-DDG-s33-2-1-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -2615,6 +2629,168 @@ lg:DE-JMStV-s7-2-q1-en
     lgo:translatedOn "2026-11-02"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-JMStV-s7-2-q1 .
+
+lg:DE-KIMIG-s11-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "1203a9185a821eb11bad1037d1fd9daf5d892fa73550abea50dc505520207d9b" ;
+    lgo:text "(1) The market surveillance authorities under § 2(1) to (8) have the powers under Article 14(4) and (5) and Article 16 of Regulation (EU) 2019/1020 and under Regulation (EU) 2024/1689. The powers of the market surveillance authorities under other provisions remain unaffected."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-KIMIG-s11-1-q1 .
+
+lg:DE-KIMIG-s15-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "6389464b15b51fd5102ae3ab6bccb8b5ccf705667d0a5b2579a2dba0540b1f35" ;
+    lgo:text """(1) Any person who contravenes Regulation (EU) 2024/1689 in the version of 13 June 2024 commits a regulatory offence where they intentionally or negligently
+1. contrary to Article 21(1), fail to transmit, or transmit incorrectly, incompletely or not in good time, any information or documentation mentioned there,
+2. contrary to Article 21(2), fail to grant access,
+3. contrary to Article 27(1), fail to carry out, or carry out incorrectly, incompletely or not in good time, any fundamental-rights impact assessment mentioned there,
+4. contrary to Article 27(2) sentence 3, fail to update, or update incorrectly, incompletely or not without undue delay after forming the opinion mentioned there, any information,
+5. contrary to Article 27(3) sentence 1, fail to transmit, or transmit incorrectly, incompletely or not in good time, any notification mentioned there,
+6. contrary to Article 45(1)(a) to (c) or (d), fail to inform, or inform incorrectly or incompletely, the notifying authority at its request,
+7. contrary to Article 45(1)(e), fail to inform, or inform incorrectly, incompletely or not in good time, the notifying authority,
+8. contrary to Article 45(2), fail to inform, or inform incorrectly, incompletely or not in good time, any body mentioned there, or
+9. contrary to Article 45(3), fail to transmit, or transmit incorrectly, incompletely or not in good time, any information mentioned there."""@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-KIMIG-s15-1-q1 .
+
+lg:DE-KIMIG-s17-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d66d050d2b3d5ed54eef3414a7c2ac69d349fd63be94d3f64d4bb71b092d3b76" ;
+    lgo:text "(1) For the cases under § 15(1) and (2) and Article 99(3) to (5) of Regulation (EU) 2024/1689, the competent administrative authorities within the meaning of § 36(1) no. 1 of the Act on Regulatory Offences are the market surveillance authorities under § 2(1) to (8), the notifying authorities under § 3(1) and (2) sentence 1 and the bodies under § 3(4) sentences 1 and 2, each for their respective area of responsibility."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-KIMIG-s17-1-q1 .
+
+lg:DE-KIMIG-s2-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "9c6c56e297976c476bacf8b6af77ed0faf28f9201b208ada853606987abe233c" ;
+    lgo:text "(1) The Bundesnetzagentur is the market surveillance authority responsible for ensuring compliance with Regulation (EU) 2024/1689, unless this Act provides otherwise."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-KIMIG-s2-1-q1 .
+
+lg:DE-KIMIG-s2-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7f769625cbd431dc7472864bf99fcbc3ab3426f98f2b83432e44e809349d200a" ;
+    lgo:text """(3) The Federal Financial Supervisory Authority (Bundesanstalt für Finanzdienstleistungsaufsicht) is the competent market surveillance authority for AI systems standing in direct connection with regulated financial activity that are placed on the market, put into service or used by the following undertakings supervised by the Federal Financial Supervisory Authority:
+1. institutions within the meaning of § 1(1b) of the Banking Act in the version of the notice of 9 September 1998 (BGBl. I p. 2776), as last amended by Article 9 of the Act of 12 May 2026 (BGBl. 2026 I no. 139),
+2. issuers of asset-referenced tokens within the meaning of Article 3(1) no. 6 of Implementing Regulation (EU) 2023/1114,
+3. crypto-asset service providers within the meaning of Article 3(1) no. 15 of Regulation (EU) 2023/1114,
+4. investment holding companies within the meaning of § 2(27) of the Securities Institutions Act of 12 May 2021 (BGBl. I p. 990), as last amended by Article 9 of the Act of 9 April 2026 (BGBl. 2026 I no. 97),
+5. financial holding companies within the meaning of § 1(35) of the Banking Act in conjunction with Article 4(1) no. 20 of Regulation (EU) No 575/2013,
+6. mixed financial holding companies within the meaning of § 1(35) of the Banking Act in conjunction with Article 4(1) no. 21 of Regulation (EU) No 575/2013,
+7. credit service institutions within the meaning of § 2(2) of the Secondary Credit Market Act of 22 December 2023 (BGBl. 2023 I no. 411, p. 2), as amended by Article 20 of the Act of 25 March 2026 (BGBl. 2026 I no. 81),
+8. payment institutions within the meaning of § 1(1) sentence 1 no. 1 of the Payment Services Supervision Act of 17 July 2017 (BGBl. I p. 2446; 2019 I p. 1113), as last amended by Article 17 of the Act of 25 March 2026 (BGBl. 2026 I no. 81),
+9. electronic money institutions within the meaning of § 1(2) sentence 1 no. 1 of the Payment Services Supervision Act,
+10. securities institutions within the meaning of § 2(1) of the Securities Institutions Act,
+11. data provision services within the meaning of § 1(3a) of the Banking Act,
+12. crowdfunding service providers within the meaning of Article 2(1)(e) of Regulation (EU) 2020/1503,
+13. central counterparties within the meaning of § 1(31) of the Banking Act,
+14. central securities depositories within the meaning of § 1(6) of the Banking Act,
+15. management companies within the meaning of § 1(14) of the Capital Investment Code of 4 July 2013 (BGBl. I p. 1981), as last amended by Article 3 of the Act of 9 April 2026 (BGBl. 2026 I no. 97),
+16. insurance undertakings within the meaning of § 7 nos. 33 and 34 of the Insurance Supervision Act of 1 April 2015 (BGBl. I p. 434), as last amended by Article 25 of the Act of 25 March 2026 (BGBl. 2026 I no. 81),
+17. pension funds within the meaning of § 236(1) sentence 1 of the Insurance Supervision Act,
+18. separate accounting associations of public-law pension institutions that offer old-age provision benefits under voluntary insurance pursuant to § 2(1) of the Insurance Supervision Act,
+19. insurance holding companies within the meaning of § 7 no. 31 of the Insurance Supervision Act as well as undertakings within the meaning of § 293(4) of the Insurance Supervision Act,
+20. mixed insurance holding companies within the meaning of § 7 no. 11 of the Insurance Supervision Act,
+21. mixed financial holding companies within the meaning of § 7 no. 10 of the Insurance Supervision Act,
+22. insurance special purpose vehicles within the meaning of § 168(1) sentence 1 of the Insurance Supervision Act,
+23. compensation schemes pursuant to § 223(1) sentence 1 of the Insurance Supervision Act as well as legal entities under private law to which the tasks and powers of one or both compensation schemes pursuant to § 224 of the Insurance Supervision Act have been transferred,
+24. the Pensions-Sicherungs-Verein insurance association on a mutual basis within the meaning of § 14(1) of the Company Pensions Act of 19 December 1974 (BGBl. I p. 3610), as last amended by Article 1 of the Act of 16 January 2026 (BGBl. 2026 I no. 14), or
+25. branches of institutions for occupational retirement provision within the meaning of Article 6 no. 1 of Directive (EU) 2016/2341 that have their seat in a third state.
+In cases where the European Central Bank is the competent supervisory authority pursuant to Article 4(1)(a) to (i) of Regulation (EU) No 1024/2013 for a credit institution established in the Federal Republic of Germany or pursuant to Article 4(2) of Regulation (EU) No 1024/2013 for a branch established in the Federal Republic of Germany, the Federal Financial Supervisory Authority is the competent market surveillance authority under Regulation (EU) 2024/1689 for AI systems standing in direct connection with regulated financial activity. Under the conditions of sentence 1, the Federal Financial Supervisory Authority is also the competent market surveillance authority for AI systems standing in direct connection with regulated financial activity where supervision under Article 43(7) or Article 44(4) of Regulation (EU) 2023/1114 in relation to the issuer of a significant asset-referenced token has been transferred to the European Banking Authority and the issuer continues to have its registered office in Germany. In addition, the Federal Financial Supervisory Authority is the competent market surveillance authority for high-risk AI systems of the Versorgungsanstalt des Bundes und der Länder standing in direct connection with regulated financial activity."""@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-KIMIG-s2-3-q1 .
+
+lg:DE-KIMIG-s2-6-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "fb38f510e949bf025dd3103af9042f74fd9c1533603ed56c66e6059563b4e96b" ;
+    lgo:text "(6) In cases where public bodies of the Länder within the meaning of § 2(2) and (3) of the Federal Data Protection Act of 30 June 2017 (BGBl. I p. 2097), as last amended by Article 3 of the Act of 12 May 2026 (BGBl. 2026 I no. 139), place AI systems on the market, put them into service or use them, market surveillance is the responsibility of the authorities competent under Land law. For the coordination of cooperation by the coordination and competence centre under § 5 sentence 2 no. 2 and for the central complaint office under § 8, the Länder may designate single points of contact."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-KIMIG-s2-6-q1 .
+
+lg:DE-KIMIG-s2-8-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "51f16a9b2d5366873c36dd1dfa7fad9cd09d795b4d73ab6803abb46c3d9e805f" ;
+    lgo:text "(8) In cases where media service providers within the meaning of Article 2 no. 2 of Regulation (EU) 2024/1083 place AI systems on the market, put them into service or use them in the organisation, offering, dissemination and making available of media services for journalistic purposes or for advertising purposes, market surveillance is the responsibility of the authorities competent under Land law. For the Deutsche Welle, supervision of compliance with Regulation (EU) 2024/1689 in the area named in sentence 1 is governed, in derogation from sentence 1, by the Deutsche Welle Act and the Deutsche Welle's provisions on supervisory law. For the coordination of cooperation by the coordination and competence centre under § 5 sentence 2 no. 2 and for the central complaint office under § 8, the Länder may designate single points of contact."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-KIMIG-s2-8-q1 .
+
+lg:DE-KIMIG-s5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "1f1b2835d9532bc102c2b0d837889c426a478fe70ea02f06e73e82a4640e4b65" ;
+    lgo:text """A central coordination and competence centre for Regulation (EU) 2024/1689 is established at the Bundesnetzagentur. The centre has the task
+1. of supporting, at their request and with expertise, the market surveillance authorities, notifying authorities and the German Accreditation Body competent under this Act in complex decisions within the scope of Regulation (EU) 2024/1689, or the competent market surveillance authorities under Regulation (EU) 2023/1230 in complex decisions on market surveillance of AI systems integrated into a product under Regulation (EU) 2023/1230,
+2. of coordinating the cooperation of the authorities competent under this Act among themselves and with other authorities affected within their respective areas of responsibility, and of working towards uniform answers to horizontal legal questions,
+3. of facilitating the drawing up of codes of conduct within the meaning of Article 95(2) of Regulation (EU) 2024/1689,
+4. of ensuring the appropriate, transparent and regular involvement of civil society, trade unions, business and science and research as well as the Länder, and
+5. of providing, as needed, prepared training and awareness offers as well as general information and examination recommendations with the aim of promoting uniform application of Regulation (EU) 2024/1689 in the Federal Republic of Germany.
+For the performance of its tasks under sentence 2 nos. 1 to 3, the centre may involve federal authorities affected in the individual case within their remit and draw on external expertise. For the performance of its task under sentence 2 no. 2, the centre may set up suitable committees, in particular ones consisting of representatives of the competent authorities, in particular a Federation-Länder Artificial Intelligence Committee, which serves the structured coordination and cooperation between the market surveillance authorities under § 2(1) to (6) and (8) and the market surveillance authority to be designated under Article 52(2) of Regulation (EU) 2024/2847."""@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-KIMIG-s5-q1 .
+
+lg:DE-KIMIG-s6-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "656911f56ae233087d16e2cb4ed41dced38e81401929ab5864644337e2f87708" ;
+    lgo:text "(1) The central contact point within the meaning of Article 70(2) sentence 3 of Regulation (EU) 2024/1689 is the Bundesnetzagentur."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-KIMIG-s6-1-q1 .
+
+lg:DE-KIMIG-s8-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7a70dc4d481f5698bdeb0e33a33c1782fa6dc0f0c3205ebf4918063268a89c48" ;
+    lgo:text "(1) Complaints about a breach of Regulation (EU) 2024/1689 may be submitted to the Bundesnetzagentur as the central complaint office, without prejudice to the requirements of Article 85 of Regulation (EU) 2024/1689."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-KIMIG-s8-1-q1 .
+
+lg:DE-KIMIG-s9-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "3a2f3b998dcd7642c4bb47fc83b835e01e68df1aa3cec52a6b4f03920b6137b5" ;
+    lgo:text "(1) The market surveillance authorities and the notifying authorities cooperate and collaborate in a spirit of trust in the performance of their tasks within their respective areas of responsibility. They share with one another observations and findings that may be relevant to the performance of their respective tasks."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-KIMIG-s9-1-q1 .
+
+lg:DE-KIMIG-title-2b9cf82e7e65-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2b9cf82e7e65cac0f7dfb34f9e609d178d315c0163cea3448620955a0ba1fd98" ;
+    lgo:text "Act on Market Surveillance and the Promotion of Innovation in Artificial Intelligence"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-KIMIG .
 
 lg:DE-LGBN-2017-0524-rn17-q1-en
     a lgo:Translation ;
@@ -4254,6 +4430,63 @@ lg:DE-OLGSH-2024-1218-title-27d5205534d8-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-OLGSH-2024-1218 .
 
+lg:DE-OWiG-s36-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8da46fb95f374a43c88e3cebe014c00e03d3f8ce731858cb7894291e09b9f89a" ;
+    lgo:text """(1) Competent as to subject matter is
+1. the administrative authority designated by law,
+2. in the absence of such a designation,
+a) the supreme Land authority competent for the subject or
+b) the Federal Ministry competent for the subject, insofar as the law is executed by federal authorities."""@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OWiG-s36-1-q1 .
+
+lg:DE-OWiG-s36-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c137eb5b1e9484c296ef36e6d9efd7a8be5a2e91fe0a52ca1706924980f60dac" ;
+    lgo:text "(2) The Land government may transfer the competence under subsection (1) no. 2(a) by ordinance to another authority or other body. The Land government may delegate this power to the supreme Land authority."@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OWiG-s36-2-q1 .
+
+lg:DE-OWiG-source-legalStatus-4a71d2a0fad2-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4a71d2a0fad2268c013ec92be200a4761a5195941c687abab58026cceece0a54" ;
+    lgo:text "Last amended by Art. 7 of the Act of 22.10.2026 (BGBl. I No. 321)"@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translatedProperty lgo:legalStatus ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OWiG-source .
+
+lg:DE-OWiG-source-legalStatus-62ed3be84ff0-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "62ed3be84ff00f7d2a8658bf1626c0dc02a59892a0f7ead758b54c9bf82f54a5" ;
+    lgo:text "Republished by notice of 19.2.1987 (BGBl. I p. 602);"@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translatedProperty lgo:legalStatus ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OWiG-source .
+
+lg:DE-OWiG-source-legalStatus-d5fda2c4a9ee-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d5fda2c4a9ee03b4545092e301b102791d1726f7319e53d59383366a3b291f04" ;
+    lgo:text "Indirect amendment by Art. 15 no. 7 of the Act of 22.10.2026 (BGBl. I No. 321) is taken into account"@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translatedProperty lgo:legalStatus ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OWiG-source .
+
 lg:DE-PAO-s1-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -4753,6 +4986,83 @@ lg:DE-UWG-s11-1-q1-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-UWG-s11-1-q1 .
 
+lg:DE-UWG-s13-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "9921bf9f1866608e19fd9114c53f579f9f51d2e3156c10614ea4785482ac5f11" ;
+    lgo:text "(1) Those entitled to assert a claim for injunctive relief should send the debtor a warning letter before initiating court proceedings and give the debtor the opportunity to settle the dispute by giving a cease-and-desist undertaking backed by an appropriate contractual penalty."@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UWG-s13-1-q1 .
+
+lg:DE-UWG-s13-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7abb0bf0a185f19b9b5dac464aad23d5bfc5506058df0029a3f80a66b86f0adf" ;
+    lgo:text """(2) The warning letter must state clearly and comprehensibly:
+1. the name or business name of the sender and, where the sender is represented, also the name or business name of the representative,
+2. the conditions of entitlement to the claim under section 8(3),
+3. whether and in what amount reimbursement of expenses is claimed and how it is calculated,
+4. the infringement, stating the actual circumstances,
+5. in the cases of subsection (4), that the claim to reimbursement of expenses is excluded."""@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UWG-s13-2-q1 .
+
+lg:DE-UWG-s13-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "cb8af8510de1f0cd2f28e3e7894c7a3812cba0a60cc0c2680f91ae3fe8ce2802" ;
+    lgo:text "(3) Insofar as the warning letter is justified and meets the requirements of subsection (2), the sender may demand reimbursement of the necessary expenses from the recipient."@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UWG-s13-3-q1 .
+
+lg:DE-UWG-s13-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "3f54e7919b39982b802548b2c65fc76f687da5e75e39d0911ef793e7f663092c" ;
+    lgo:text """(4) The claim to reimbursement of the necessary expenses under subsection (3) is excluded for those entitled under section 8(3) no. 1 in the case of
+1. infringements of statutory information and labelling duties committed in electronic commerce or in digital services under section 1(4) no. 1 of the Digital Services Act (Digitale-Dienste-Gesetz), or
+2. other infringements of Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation) (OJ L 119, 4.5.2016, p. 1; L 314, 22.11.2016, p. 72; L 127, 23.5.2018, p. 2) and the Federal Data Protection Act by undertakings and by associations engaged in commercial activity, provided they usually employ fewer than 250 employees."""@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UWG-s13-4-q1 .
+
+lg:DE-UWG-s13-5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "05f5ca25b7a79c4453a31e0507df2e906418e17f0cbc65c1fe46402b7cb23922" ;
+    lgo:text "(5) Insofar as the warning letter is unjustified or does not meet the requirements of subsection (2), or insofar as reimbursement of expenses is claimed contrary to subsection (4), the recipient has a claim against the sender to reimbursement of the expenses necessary for their legal defence. The claim under the first sentence is limited to the amount of reimbursement of expenses claimed by the sender. In the case of an unjustified warning letter, the claim under the first sentence is excluded if the lack of entitlement was not recognisable to the sender at the time of the warning letter. Further claims for compensation remain unaffected."@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UWG-s13-5-q1 .
+
+lg:DE-UWG-s13a-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f1295d641675fdc0e98e010ca506c705e2ee860b7927ca5f05a7740cb812eb68" ;
+    lgo:text "(2) For those entitled under section 8(3) no. 1, agreeing a contractual penalty under subsection (1) is excluded in a first warning letter concerning infringements under section 13(4) if the recipient usually employs fewer than 100 employees."@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UWG-s13a-2-q1 .
+
+lg:DE-UWG-s13a-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f794ae25fad45a46dc0493f89df7c01b0ddab489753d793202b8eaf716d4d78d" ;
+    lgo:text "(3) Contractual penalties may not exceed 1,000 euros if, given its nature, extent and consequences, the infringement affects the interests of consumers, competitors and other market participants only to an insignificant degree and if the recipient usually employs fewer than 100 employees."@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UWG-s13a-3-q1 .
+
 lg:DE-UWG-s3-1-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -4821,6 +5131,16 @@ lg:DE-UWG-s5b-1-q1-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-UWG-s5b-1-q1 .
 
+lg:DE-UWG-s5b-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c240d178b9d5fe5f29f0b9342493116c468f74316fdd6e52c97c47a0e7b2a921" ;
+    lgo:text "(4) Information that a consumer may not be denied under EU regulations or under national provisions transposing EU directives for commercial communications, including advertising and marketing, is also deemed essential within the meaning of § 5a(1)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UWG-s5b-4-q1 .
+
 lg:DE-UWG-s7-2-1-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -4883,6 +5203,57 @@ lg:DE-UWG-s7-3-q1-en
     lgo:translatedOn "2026-11-02"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-UWG-s7-3-q1 .
+
+lg:DE-UWG-s8-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e4d0d893d46960239fea22d02647f5fbe93324a31e2b38633bad9afed5b532a4" ;
+    lgo:text "(1) Anyone who engages in a commercial practice that is unlawful under section 3 or section 7 may be required to eliminate it and, where there is a risk of recurrence, to cease and desist. The claim for injunctive relief exists as soon as such an infringement of section 3 or section 7 is imminent."@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UWG-s8-1-q1 .
+
+lg:DE-UWG-s8-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "863a72748f03fb2eb730faf0de3ad35b35b8c6fee745a9b5f344cbedf41783e4" ;
+    lgo:text """(3) The claims under subsection (1) are available to:
+1. any competitor who sells or buys goods or services to a not insignificant extent and not only occasionally,
+2. associations with legal capacity for the promotion of commercial or independent professional interests that are entered in the list of qualified trade associations under section 8b, insofar as a considerable number of businesses selling goods or services of the same or a related kind on the same market belong to them and the infringement affects the interests of their members,
+3. qualified consumer associations entered in the list under section 4 of the Injunctions Act, and qualified entities from other Member States of the European Union entered in the European Commission's list under Article 5(1), fourth sentence, of Directive (EU) 2020/1828 of the European Parliament and of the Council of 25 November 2020 on representative actions for the protection of the collective interests of consumers and repealing Directive 2009/22/EC (OJ L 409, 4.12.2020, p. 1),
+4. chambers of industry and commerce, the organisations established under the Crafts Code and other professional bodies under public law within the performance of their tasks, and trade unions within the performance of their tasks in representing independent professional interests."""@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UWG-s8-3-q1 .
+
+lg:DE-UWG-s8c-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e5bbc6fcc352e4930fc684c4aadf71f8e2b71ab2e96fdd827323bbe7a8a7ab3b" ;
+    lgo:text "(1) Asserting the claims under section 8(1) is inadmissible if, taking all circumstances into account, it is abusive."@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UWG-s8c-1-q1 .
+
+lg:DE-UWG-s8c-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4a24aadfbb5751d464e103f9f57dd7c5b10c5997d6978024e19d025b1a20a57c" ;
+    lgo:text """(2) In case of doubt, abusive assertion is to be assumed if
+1. asserting the claims serves mainly to create a claim against the infringer to reimbursement of expenses or of costs of legal action, or to payment of a contractual penalty,
+2. a competitor asserts a considerable number of infringements of the same legal provision by warning letters, where the number of infringements asserted is disproportionate to the scale of its own business activity or where it is to be assumed that the competitor does not bear the economic risk of its out-of-court or court action itself,
+3. a competitor sets an inappropriately high value in dispute for a warning letter,
+4. obviously excessive contractual penalties are agreed or demanded,
+5. a proposed cease-and-desist undertaking obviously goes beyond the infringement complained of,
+6. several infringements that could have been raised together in one warning letter are raised individually, or
+7. for an infringement for which several infringers are responsible, the claims against them are not asserted together without objective reason."""@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-02"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UWG-s8c-2-q1 .
 
 lg:DE-UWG-source-legalStatus-0a5eb3944ee7-en
     a lgo:Translation ;

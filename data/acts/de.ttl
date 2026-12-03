@@ -55,8 +55,95 @@ lg:DE-UWG
 lg:DE-UWG-s3a
     rdfs:comment "Breach of a statutory rule that regulates market conduct is unfair competition. Courts treat the Impressum duty and the consumer dispute resolution notice as such rules, which is why competitors can enforce them with a warning letter (Abmahnung)."@en .
 
+lg:DE-UWG-s8-3
+    rdfs:comment "Who may bring an unfair-competition claim, and so send an Abmahnung: competitors who sell or buy similar goods or services to a not insignificant extent, listed trade associations, listed consumer associations, and the chambers (IHK, Handwerk and other professional chambers) and trade unions within their tasks. A consumer cannot."@en .
+
+lg:DE-UWG-s13-4
+    rdfs:comment "A competitor (§ 8 Abs. 3 Nr. 1) cannot claim the costs of a warning letter for breaches of statutory information and labelling duties in electronic commerce or digital services (our reading: this includes a missing or incomplete Impressum), nor for other GDPR and BDSG breaches by businesses with fewer than 250 employees. Associations and chambers under § 8 Abs. 3 Nr. 2 to 4 still can."@en .
+
+lg:DE-UWG-s13a-2
+    rdfs:comment "In a competitor's first warning letter over a breach covered by § 13 Abs. 4 (our reading: including a faulty Impressum), no contractual penalty may be agreed if the recipient usually employs fewer than 100 people. The cease-and-desist undertaking itself can still be demanded."@en .
+
+lg:DE-OWiG
+    eli:title "Act on Regulatory Offences"@en .
+
+lg:DE-OWiG-s36-1
+    rdfs:comment "Which authority prosecutes a regulatory offence: the one a statute names; failing that, the competent supreme Land authority, or the competent federal ministry where federal authorities execute the act. § 36 Abs. 2 lets the Land government transfer the Land competence by ordinance."@en .
+
+lg:DE-DDG-s33-10
+    rdfs:comment "Names the federal authorities that fine certain DDG offences (the Koordinierungsstelle für digitale Dienste, the Bundesnetzagentur, the Bundeszentrale für Kinder- und Jugendmedienschutz, the Federal Data Protection Commissioner). It does not list § 33 Abs. 2 Nr. 1, the fine of up to €50,000 for a missing or incomplete Impressum. Our reading: § 36 Abs. 1 Nr. 2 Buchst. a OWiG then makes the competent Land authority responsible, so the fining authority differs by Land. Land designations recorded so far: Bayern — Bayerische Landeszentrale für neue Medien (Art. 1 Abs. 2 AGM assigns DDG supervision; that it covers the fine is our reading); Berlin — Bezirksämter (OWi-ZustV § 1 Nr. 1 lit. d); Bremen — Landesmedienanstalt (§ 63 Nr. 2 BremLMG); Nordrhein-Westfalen — LfM (§ 2 Nr. 1 TMZ-Gesetz); Hessen — Medienanstalt Hessen (§ 48 Abs. 6 HPMG, seen on a non-official mirror only); Sachsen — SLM (self-described, statute not verified). The other nine Länder are unverified; Berlin's district offices show the authority need not be the Land media authority."@en .
+
 lg:DE-UWG-s5b-1
     rdfs:comment "In an invitation to purchase, the trader's identity and address are material information; leaving them out is misleading by omission under § 5a UWG."@en .
+
+lg:DE-UWG-s5b-4
+    rdfs:comment "Information a consumer may not be denied under EU regulations or under national rules transposing EU directives for commercial communication, including advertising and marketing, counts as essential under § 5a Abs. 1 UWG — so omitting it is a misleading omission. Our reading: this is the bridge under which an EU transparency duty (for example Art. 50 AI Act labelling) can become material information in German unfair-competition law. A search in December 2026 found no German decision on whether Art. 50 breaches are actionable under § 3a or § 5b Abs. 4 UWG."@en .
+
+# --- KI-MIG (additions to data/extracted/de/ki-mig.ttl) ------------------------
+
+lg:DE-KIMIG
+    eli:title "AI Market Surveillance and Innovation Promotion Act"@en ;
+    eli:first_date_entry_in_force "2026-07-29"^^xsd:date ;
+    eli:transposes lg:EU-2024-1689 ;
+    rdfs:comment "Germany's market-surveillance and innovation-promotion act for AI: Article 1 of the Act of 22 July 2026 (BGBl. 2026 I Nr. 223), in force 29 July 2026. It designates the Bundesnetzagentur as market-surveillance authority for Regulation (EU) 2024/1689 — with BaFin for AI systems tied to supervised financial activity and Land-designated authorities for Land public bodies and for media service providers — establishes the KI-Marktüberwachungskammer, a coordination and competence centre, a central contact point and a central complaint office at the Bundesnetzagentur, innovation measures and AI regulatory sandboxes, regulatory-offence provisions giving effect to Article 99(3) to (5) of the AI Act, and a non-public register for certain high-risk systems."@en .
+
+lg:DE-KIMIG-s2-1
+    rdfs:comment "The Bundesnetzagentur is the market-surveillance authority for the EU AI Act unless the KI-MIG provides otherwise: § 2(3) gives BaFin AI systems linked to supervised financial activity, § 2(4) other financial-supervision authorities their cases, and § 2(6) and (8) leave market surveillance to authorities designated by Land law."@en .
+
+lg:DE-KIMIG-s2-3
+    rdfs:comment "BaFin is the market-surveillance authority for AI systems standing in direct connection with regulated financial activity that supervised undertakings (credit institutions, insurers, payment and e-money institutions, securities institutions, crowdfunding and crypto-asset service providers, and others listed) place on the market, put into service or use."@en .
+
+lg:DE-KIMIG-s2-6
+    rdfs:comment "Land hook: where public bodies of the Länder (§ 2(2) and (3) BDSG) use AI systems, market surveillance goes to the authorities designated by Land law; the Länder may also name single contact points for the coordination centre and the complaint office. This is the provision under which Land designations for AI oversight must be found."@en .
+
+lg:DE-KIMIG-s2-8
+    rdfs:comment "Land hook for media: where media service providers use AI systems for journalistic or advertising purposes (Art. 2 no. 2 Regulation (EU) 2024/1083), market surveillance likewise goes to Land-designated authorities; for the Deutsche Welle the DW-Gesetz governs instead."@en .
+
+lg:DE-KIMIG-s5
+    rdfs:comment "The coordination and competence centre at the Bundesnetzagentur supports complex decisions, coordinates cooperation between authorities, facilitates codes of conduct under Art. 95(2) AI Act and may set up a Federation-Länder AI committee."@en .
+
+lg:DE-KIMIG-s6-1
+    rdfs:comment "The central contact point for the AI Act (Art. 70(2) sentence 3) is the Bundesnetzagentur."@en .
+
+lg:DE-KIMIG-s8-1
+    rdfs:comment "The Bundesnetzagentur is the central complaint office for breaches of the AI Act; it forwards complaints to the competent authority."@en .
+
+lg:DE-KIMIG-s9-1
+    rdfs:comment "Market-surveillance and notifying authorities cooperate and share observations and findings relevant to their tasks."@en .
+
+lg:DE-KIMIG-s11-1
+    rdfs:comment "The market-surveillance authorities have the powers of Article 14(4) and (5) and Article 16 of Regulation (EU) 2019/1020 and of the AI Act, including the power to restrict fundamental rights where the AI Act provides for it."@en .
+
+lg:DE-KIMIG-s15-1
+    rdfs:comment "German regulatory-offence provision giving effect to Article 99(3) to (5) of the AI Act: intentional or negligent breaches of listed AI Act duties (documentation, fundamental-rights impact assessments, notifications to the notifying authority) are OWi; the OWiG applies correspondingly (§ 16)."@en .
+
+lg:DE-KIMIG-s17-1
+    rdfs:comment "Names the competent Verwaltungsbehörde under § 36(1) no. 1 OWiG for KI-MIG offences: the market-surveillance and notifying authorities of §§ 2 and 3, each for its area — so AI Act fines are imposed by the designated market-surveillance authority (Bundesnetzagentur, BaFin or a Land-designated body), not by the Koordinierungsstelle für digitale Dienste."@en .
+
+# --- UWG reform act of 2020 (curated; not a standalone source) ---------------
+
+lg:DE-UWG-Reform-2020 a lgo:LegalAct ;
+    eli:title "Act to Strengthen Fair Competition"@en , "Gesetz zur Stärkung des fairen Wettbewerbs"@de ;
+    lgo:shortName "UWG reform act 2020" ;
+    lgo:actType lgv:Statute ;
+    lgo:jurisdiction lg:DE ;
+    eli:date_document "2020-11-26"^^xsd:date ;
+    eli:first_date_entry_in_force "2020-12-02"^^xsd:date ;
+    lgo:sourceUrl "https://www.bundesgerichtshof.de/SharedDocs/Downloads/DE/Bibliothek/Gesetzesmaterialien/19_wp/Staerkung_fairen_Wettbewerbs/bgbl.pdf?__blob=publicationFile&v=1"^^xsd:anyURI ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "Amending act of 26 November 2020 (BGBl. I 2020 Nr. 56, S. 2568), in force 2 December 2020 (Art. 9(1)); under Art. 9(2) the new § 8 Abs. 3 standing list and further changes entered into force 1 December 2021. It inserted § 8b (list of qualified business associations kept by the Bundesamt für Justiz) and § 8c (prohibition of abusive warning letters with cost-shifting), replaced §§ 13 and 14 (warning-letter content duties, exclusion of cost claims for e-commerce and GDPR breaches by businesses with fewer than 250 employees, new court-jurisdiction rule), created § 13a (contractual-penalty rules and caps), added the transitional § 15a and replaced § 20 (fines)."@en .
+
+lg:DE-UWG-s8-3 lgo:amendedBy lg:DE-UWG-Reform-2020 .
+lg:DE-UWG-s8c-1 lgo:amendedBy lg:DE-UWG-Reform-2020 .
+lg:DE-UWG-s8c-2 lgo:amendedBy lg:DE-UWG-Reform-2020 .
+lg:DE-UWG-s11-1 lgo:amendedBy lg:DE-UWG-Reform-2020 .
+lg:DE-UWG-s13-1 lgo:amendedBy lg:DE-UWG-Reform-2020 .
+lg:DE-UWG-s13-2 lgo:amendedBy lg:DE-UWG-Reform-2020 .
+lg:DE-UWG-s13-3 lgo:amendedBy lg:DE-UWG-Reform-2020 .
+lg:DE-UWG-s13-4 lgo:amendedBy lg:DE-UWG-Reform-2020, lg:DE-DDG .
+lg:DE-UWG-s13-5 lgo:amendedBy lg:DE-UWG-Reform-2020 .
+lg:DE-UWG-s13a-2 lgo:amendedBy lg:DE-UWG-Reform-2020 .
+lg:DE-UWG-s13a-3 lgo:amendedBy lg:DE-UWG-Reform-2020 .
 
 lg:DE-GewO
     eli:title "Trade Regulation Act"@en ;

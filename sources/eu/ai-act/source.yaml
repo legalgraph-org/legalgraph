@@ -1,6 +1,8 @@
 # AI Act (Regulation (EU) 2024/1689), consolidated version of 27 July 2026 (after the Digital Omnibus on AI),
 # from the Publications Office (Formex 4), with the authentic Official Journal text: `legalgraph sources verify`
-# proves each quoted provision reads exactly as published in 2024 (Article 50 was not amended).
+# proves each quoted provision reads exactly as published in 2024 or occurs word for word in an amending act
+# that lists its place (`amends`: here the Digital Omnibus on AI's points on Articles 50(7), 99(4), 111(4) and
+# 113(3)).
 id: eu/ai-act
 title: AI Act (Regulation (EU) 2024/1689), consolidated version of 27 July 2026
 jurisdiction: EU
@@ -64,4 +66,32 @@ originals:
     media_type: application/xml
     retrieved_on: 2026-11-02
     sha256: 51dd4f41baa857e5be7a3cf13939b4c48eedba32c08cbaeac7f2a8bd91a1d05f
+  - file: L_202601744EN.000101.fmx.xml
+    role: amendment
+    language: en
+    title: "Regulation (EU) 2026/1744 (Digital Omnibus on AI), OJ L, 24.7.2026"
+    url: https://publications.europa.eu/resource/celex/32026R1744
+    fetch: zip-member
+    member: L_202601744EN.000101.fmx.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: eng
+    media_type: application/xml
+    amends: ["Art. 50(7)", "Art. 99(4)", "Art. 111(4)", "Art. 113(3)"]
+    retrieved_on: 2026-12-02
+    sha256: 301232bf667c2a9dd61cfc28cab6be3facc665bb8adbf183aebd366334cfab1f
+  - file: L_202601744DE.000101.fmx.xml
+    role: amendment
+    language: de
+    title: "Verordnung (EU) 2026/1744 (Digitales Omnibus über KI), ABl. L vom 24.7.2026"
+    url: https://publications.europa.eu/resource/celex/32026R1744
+    fetch: zip-member
+    member: L_202601744DE.000101.fmx.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: deu
+    media_type: application/xml
+    amends: ["Art. 50(7)", "Art. 99(4)", "Art. 111(4)", "Art. 113(3)"]
+    retrieved_on: 2026-12-02
+    sha256: d4dedf4a7fa3cfe1c3d283c552cccf706f50c722ed0eadb0e506620aedacdede
 annotated: CL2024R1689EN0010010.0001.annotated.xml
