@@ -5043,6 +5043,20 @@ lg:DE-UWG-s13-5-q1-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-UWG-s13-5-q1 .
 
+lg:DE-UWG-s13a-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2e54c6f87dd289143bd8c2602d1069c190c1c6cdb1fd9193d518b9fcef1b57d5" ;
+    lgo:text """(1) In setting an appropriate contractual penalty under section 13(1), the following circumstances are to be taken into account:
+1. the nature, extent and consequences of the infringement,
+2. the culpability of the infringement and, where the infringement is culpable, the seriousness of the fault,
+3. the size, market strength and competitiveness of the recipient of the warning letter, and
+4. the economic interest of the recipient of the warning letter in past and future infringements."""@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-05"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UWG-s13a-1-q1 .
+
 lg:DE-UWG-s13a-2-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -5062,6 +5076,26 @@ lg:DE-UWG-s13a-3-q1-en
     lgo:translatedOn "2026-12-02"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-UWG-s13a-3-q1 .
+
+lg:DE-UWG-s13a-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b1cadc049181a2b2932fb619ca56d06f8d5252c05e1d6cba9687e0d3c55a144a" ;
+    lgo:text "(4) If, at the sender's request, the recipient of the warning letter promises an unreasonably high contractual penalty, the recipient owes only a contractual penalty of a reasonable amount."@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-05"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UWG-s13a-4-q1 .
+
+lg:DE-UWG-s13a-5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b0bdb38e1c8445ca9c4bee4fc8b4099fd160b60956952cdf89e9428ea28aea6c" ;
+    lgo:text "(5) If only a contractual penalty has been agreed whose amount has not yet been quantified, the recipient of the warning letter may, in the event of disagreement about the amount, call on a conciliation board under section 15 even without the sender's consent. The same applies if, under subsection (4), the recipient owes only a contractual penalty of a reasonable amount. While proceedings before the conciliation board are pending, an action brought only after the conciliation board was called on is inadmissible."@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-05"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UWG-s13a-5-q1 .
 
 lg:DE-UWG-s3-1-q1-en
     a lgo:Translation ;

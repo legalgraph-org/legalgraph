@@ -505,6 +505,70 @@ e) Pflichten der Betreiber gemäß Artikel 26;
 f) für notifizierte Stellen geltende Anforderungen und Pflichten gemäß Artikel 31, Artikel 33 Absätze 1, 3 und 4 bzw. Artikel 34;
 g) Transparenzpflichten für Anbieter und Betreiber gemäß Artikel 50."""@de .
 
+lg:EU-2024-1689-art99-6
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2024-1689 ;
+    lgo:citation "Art. 99(6) AI Act" ;
+    lgo:penalises lg:EU-2024-1689-art50-1 , lg:EU-2024-1689-art50-2 , lg:EU-2024-1689-art50-3 , lg:EU-2024-1689-art50-4 , lg:EU-2024-1689-art50-5 ;
+    lgo:refersTo lg:EU-2024-1689-art99-4 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[12]/ARTICLE[1]/PARAG[6]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI .
+
+lg:EU-2024-1689-art99-6-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art99-6 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[12]/ARTICLE[1]/PARAG[6]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "6. In the case of SMEs, including start-ups, each fine referred to in this Article shall be up to the percentages or amount referred to in paragraphs 3, 4 and 5, whichever thereof is lower."@en .
+
+lg:EU-2024-1689-art99-6-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2024-1689-art99-6-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art99-6 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[12]/ARTICLE[1]/PARAG[6]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "(6) Im Falle von KMU, einschließlich Start-up-Unternehmen, gilt für jede in diesem Artikel genannte Geldbuße der jeweils niedrigere Betrag aus den in den Absätzen 3, 4 und 5 genannten Prozentsätzen oder Summen."@de .
+
+lg:EU-2024-1689-art99-6a
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2024-1689 ;
+    lgo:citation "Art. 99(6a) AI Act" ;
+    lgo:penalises lg:EU-2024-1689-art50-1 , lg:EU-2024-1689-art50-2 , lg:EU-2024-1689-art50-3 , lg:EU-2024-1689-art50-4 , lg:EU-2024-1689-art50-5 ;
+    lgo:refersTo lg:EU-2024-1689-art99-4 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[12]/ARTICLE[1]/PARAG[7]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI .
+
+lg:EU-2024-1689-art99-6a-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art99-6a ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[12]/ARTICLE[1]/PARAG[7]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "6a. In the case of SMCs, each fine referred to in paragraphs 4 and 5 shall be up to the percentages or amount referred therein, whichever is lower."@en .
+
+lg:EU-2024-1689-art99-6a-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2024-1689-art99-6a-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2024-1689-art99-6a ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2024-1689-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[12]/ARTICLE[1]/PARAG[7]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02024R1689-20260727"^^xsd:anyURI ;
+    lgo:text "(6a) Im Falle von kleinen Midcap-Unternehmen gilt für jede in den Absätzen 4 und 5 genannte Geldbuße der jeweils niedrigere Betrag aus den darin genannten Prozentsätzen oder Summen."@de .
+
 lg:EU-2024-1689-source
     a lgo:SourceDocument ;
     dcterms:language "en"^^xsd:language ;
