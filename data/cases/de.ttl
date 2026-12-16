@@ -124,12 +124,20 @@ lg:DE-BGH-2006-0720 lgo:caseNumber "I ZR 228/03" ;
 lg:DE-BGH-2021-0909 lgo:caseNumber "I ZR 90/20" ;
     lgo:ecli "ECLI:DE:BGH:2021:090921UIZR90.20.0" ;
     lgo:illustrates lg:DE-R-advertising-disclosure ;
+    rdfs:seeAlso lg:DE-BGH-2021-0909b , lg:DE-BGH-2021-0909c ;
     rdfs:comment "Influencer I: an influencer's posts on social media are commercial acts for her own business; a post about a third company's product without consideration is also one for that company when, judged by its overall impression, it contains a 'werblicher Überschuss' — a promotional surplus that makes promoting third-party competition more than a merely incidental role (Leitsatz d). The assessment weighs all circumstances — product photos, editorial context, links to third-party sites; 'Tap Tags' alone do not establish the surplus, but a link to the manufacturer's page regularly does (Leitsatz e). The § 5a(6) UWG label must be obvious at first glance to the average consumer, and a hint in the post text does not label a 'Tap Tag' on an adjacent image (Leitsatz f). The influencer's revision was dismissed, so the injunction below stands."@en .
 
 lg:DE-BGH-2021-0909b lgo:caseNumber "I ZR 125/20" ;
     lgo:ecli "ECLI:DE:BGH:2021:090921UIZR125.20.0" ;
     lgo:illustrates lg:DE-R-advertising-disclosure ;
+    rdfs:seeAlso lg:DE-BGH-2021-0909 , lg:DE-BGH-2021-0909c ;
     rdfs:comment "Influencer II: § 6(1) no. 1 TMG on commercial communication in telemedia and § 58(1) sentence 1 RStV / § 22(1) sentence 1 MStV on advertising in telemedia are sector-specific market-conduct rules whose media-law assessments may not be undermined by the general unfair-competition provision § 5a(6) UWG (Leitsatz a; predecessors of today's § 6 DDG and § 18 MStV). Their 'Gegenleistung' element applies only to advertising for third-party companies, not to an influencer's own promotion (Eigenwerbung) (Leitsatz b). The plaintiff's revision was dismissed."@en .
+
+lg:DE-BGH-2021-0909c lgo:caseNumber "I ZR 126/20" ;
+    lgo:ecli "ECLI:DE:BGH:2021:090921UIZR126.20.0" ;
+    lgo:illustrates lg:DE-R-advertising-disclosure ;
+    rdfs:seeAlso lg:DE-BGH-2021-0909 , lg:DE-BGH-2021-0909b ;
+    rdfs:comment "Influencer III (decided the same day as I ZR 90/20 and I ZR 125/20; the judgment has no published Leitsatz, so the reasons' operative passages are quoted): Instagram posts made for third-party companies without any consideration are not 'Werbung' under § 22(1) sentence 1 MStV / § 58(1) sentence 1 RStV at all — hence outside the media-law labelling duty entirely (Rn. 93–97, 102). For the influencer's own promotion (Eigenwerbung) the provisions do not require consideration either, but the posts were 'als solche klar erkennbar' from the circumstances anyway, so no breach (Rn. 104, 107–108). The § 3(3) UWG claim via no. 11 of the Annex fails for want of financing by the promoted companies (Rn. 110–111). The plaintiff's revision was dismissed."@en .
 
 lg:DE-OLGKARL-2026-0303 lgo:caseNumber "14 UKl 2/24" ;
     lgo:ecli "ECLI:DE:OLGKARL:2026:0303.14UKL2.24.00" ;
@@ -278,3 +286,56 @@ lg:DE-OLGSH-2024-1218-outcome-1 a lgo:Outcome ;
     lgo:sanctionedUnder lg:EU-2016-679-art82-1 ;
     lgo:reviewStatus lgv:SourceChecked ;
     rdfs:comment "The buyer's Article 82(1)/(2) GDPR damages claim for the amount actually transferred to the third-party account — not the gross invoice — established in the reasons and raisable as a § 242 BGB defence; it is not a payment order in the tenor (the seller's price claim was dismissed). No fault needed: presumed, Art. 82(3) only (Rn. 96); causation per CJEU C-340/21 (Rn. 98–100)."@en .
+
+lg:DE-BGH-2004-0401 lgo:caseNumber "I ZR 317/01" ;
+    lgo:shortName "Schöner Wetten" ;
+    rdfs:comment "Urteil of 1 April 2004 (BGH I. Zivilsenat; Vorinstanzen Kammergericht 5 U 191/00, LG Berlin): the foundational Störerhaftung ruling for hyperlinks. A person who contributes to a third party's infringement can be an interferer even without competitive intent or fault — but only for breach of reasonable examination duties, whose scope depends on the function and tasks of the interferer, the primary wrongdoer's own responsibility, the context, the purpose of the link, the link-setter's knowledge and its means of detecting unlawfulness (Rn. 14, 17). Keeping a link after an abmahnung or suit can create liability if a now-reasonable examination would have shown that the link supports unlawful conduct (Rn. 17). For links that merely ease access to generally available sources — like the press publisher's link in a redactional article — examination duties are less strict because of Meinungs- und Pressefreiheit and the practical importance of hyperlinks (Rn. 18); the defendant's press-law context meant no duty to adopt the linked content or prevent its use for unlawful purposes was breached (Rn. 19). The revision was dismissed. No ECLI is assigned (predates systematic ECLI numbering). (The spec item cited \"I ZR 74/02\"; no such decision exists — the BGH hyperlink-liability rulings are I ZR 317/01 and I ZR 74/14.)"@en .
+
+lg:DE-BGH-2015-0618 lgo:caseNumber "I ZR 74/14" ;
+    lgo:ecli "ECLI:DE:BGH:2016:180615IZR74.14.0" ;
+    lgo:shortName "Haftung für Hyperlink" ;
+    rdfs:comment "Urteil of 18 June 2015 (BGH I. Zivilsenat; Vorinstanzen OLG Köln 6 U 140/13, LG Köln 33 O 181/12): the leading modern ruling on liability for linked content. Setting a link that constitutes a geschäftliche Handlung does not by itself create liability for the linked page's content (Leitsatz a). Whoever adopts the foreign information the link points to (\"zu Eigen macht\") is liable for it as for own information; otherwise the link-setter can be liable as interferer (absolute rights) or through breach of a wettbewerbsrechtliche Verkehrspflicht (other competitive interests) only where reasonable examination duties were breached (Leitsatz b, Rn. 13-14). Where the infringing content is not clearly recognisable, the link-setter is liable only once it has gained knowledge of the unlawfulness itself or through third parties (Leitsatz c, Rn. 25); and once a notice of infringement points to violations on the linked site, the link-setter must examine whether the link supports unlawful conduct — whether or not the violation is clear (Leitsatz d, Rn. 27). No proactive monitoring duty (Rn. 25). Here the doctor removed the link immediately after the warning letter: no liability, revision dismissed."@en .
+
+# Second search, December 2026, for the decisions named in the December 2026 round. Official
+# free texts were found for LG Arnsberg 8 O 63/15 and LG Dortmund 5 O 107/14 (both NRWE; below).
+# The others stay out of the graph: no official free text was retrievable, and the graph states
+# no holding from secondary descriptions.
+#   LG Hamburg 312 O 85/98 (1998): predates landesrecht-hamburg.de (decisions from 2010 on).
+#   LG Aschaffenburg 2 HK O 54/11, LG München I 33 O 4149/14, OLG München 29 U 1682/12: not in
+#     Bayern.Recht's Gerichtsentscheidungen.
+#   OLG Celle 13 U 15/14: not among NI-VORIS's May 2014 OLG Celle publications.
+#   LG Stuttgart 11 O 51/14; OLG Stuttgart 2 U 95/14 (indexed on landesrecht-bw.de as
+#     NJRE001206112, ECLI:DE:OLGSTUT:2014:1120.2U95.14.0A); OLG Hamburg 5 W 118/12: juris
+#     portals that need a JavaScript session and disallow generic agents in robots.txt.
+
+lg:DE-OLGD-2013-0813 lgo:caseNumber "I-20 U 75/13" ;
+    lgo:ecli "ECLI:DE:OLGD:2013:0813.I20U75.13.00" ;
+    lgo:hasOutcome lg:DE-OLGD-2013-0813-outcome-1 ;
+    rdfs:comment "Urteil of 13 August 2013 (OLG Düsseldorf, 20. Zivilsenat; Vorinstanz LG Mönchengladbach 2 O 40/13, einstweilige Verfügung): a business Facebook profile is a geschäftsmäßiger Telemedium whose § 5 TMG provider identification — predecessor of § 5 Abs. 1 DDG — must be leicht erkennbar and unmittelbar erreichbar (Rn. 17). Social-media accounts used for marketing, not purely private use, need their own Anbieterkennung (the senate's earlier ruling I-20 U 17/07 of 18.12.2007 is cited). The defendant's Facebook page linked via \"Info\" to \"Kontakt\" on its own website, where \"Impressum\" then had to be clicked a third time — unzureichend, because \"Info\" does not tell the average user that provider information lies behind it, while \"Kontakt\" and \"Impressum\" are the labels case law accepts (BGH I ZR 228/03, NJW 2006, 3633). Facts (Rn. 2): the linked website itself carried an express disclaimer excluding liability for other webpages — the court did not treat that as answering the identification duty. Whether a third click is already a \"lange Suche\" was left open (Rn. 19). The Berufung succeeded and the injunction was granted (Tenor). (The spec item cited \"I-20 U 17/13\"; no such decision exists — the 2013 Facebook/Impressum ruling is I-20 U 75/13; I-20 U 17/07 of 18.12.2007 is the earlier ruling it cites.)"@en .
+
+lg:DE-OLGD-2013-0813-outcome-1 a lgo:Outcome ;
+    lgo:outcomeType lgv:Injunction ;
+    lgo:against "A Schlüsseldienstunternehmen operating a business Facebook profile (Antragsgegner; provider identification behind an \"Info\" link not leicht erkennbar/unmittelbar erreichbar)" ;
+    lgo:statedIn lg:DE-OLGD-2013-0813-tenor-2 ;
+    lgo:forBreachOf lg:DE-DDG-s5-1 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "The Oberlandesgericht changed the LG Mönchengladbach order: the defendant is enjoined from maintaining business profiles on social-media platforms like Facebook unless the § 5 TMG / § 5 DDG provider particulars are leicht erkennbar and unmittelbar erreichbar — not merely behind an \"Info\" link to a \"Kontakt\" button on the operator's website (Tenor I). Coercive fine up to €250,000 or coercive detention up to six months threatened (Tenor I)."@en .
+
+lg:DE-LGAR-2015-0903 lgo:caseNumber "8 O 63/15" ;
+    lgo:ecli "ECLI:DE:LGAR:2015:0903.8O63.15.00" ;
+    lgo:hasOutcome lg:DE-LGAR-2015-0903-outcome-1 ;
+    lgo:illustrates lg:DE-R-impressum-register , lg:DE-R-unfair-terms ;
+    rdfs:comment "Urteil of 3 September 2015 (LG Arnsberg, 1. Kammer für Handelssachen; on Widerspruch the 29.05.2015 einstweilige Verfügung is upheld on all three counts): an online shop selling sun umbrellas and accessories. (1) An Impressum giving neither the register court nor the register number breaches § 5 Abs. 1 Nr. 4 TMG (successor § 5 Abs. 1 DDG): § 5 TMG is a Marktverhaltensregelung under § 4 Nr. 11 UWG, and the breach clears the § 3 Abs. 1 UWG de-minimis threshold because the consumer-protection purpose of the enacted rule and consistent higher-court case law show it is not irrelevant (Rn. 20–25). (2) The clause disclaiming every warranty for the Aktualität, Korrektheit, Vollständigkeit or Qualität of the information provided can be read as excluding guarantees (§ 444 BGB) and agreed qualities (§ 475 Abs. 1 i.V.m. § 434 BGB) — both forbidden — and otherwise breaches the § 307 Abs. 1 Satz 2 BGB transparency requirement, doubts in AGB interpretation being construed against the user under § 305c BGB (Rn. 27–35). (3) A product picture showing a Schirmständer the pictured price does not include is misleading under § 5 Abs. 1 Nr. 1 UWG; the following product text does not cure the first impression (Rn. 37–39)."@en .
+
+lg:DE-LGAR-2015-0903-outcome-1 a lgo:Outcome ;
+    lgo:outcomeType lgv:Injunction ;
+    lgo:against "An online shop selling sun umbrellas and accessories (Verfügungsbeklagte)" ;
+    lgo:statedIn lg:DE-LGAR-2015-0903-tenor-1 ;
+    lgo:forBreachOf lg:DE-DDG-s5-1 , lg:DE-BGB-s307-1 , lg:DE-UWG-s5-1 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "The Kammer's einstweilige Verfügung of 29.05.2015 is upheld (Tenor): the defendant is enjoined from (1) operating Telemedien for its sun-umbrella offer without stating the register court and the register number, (2) using the clause disclaiming every warranty for the Aktualität, Korrektheit, Vollständigkeit or Qualität of the information provided, and (3) advertising with product images showing accessories not included in the pictured price."@en .
+
+lg:DE-LGDO-2014-0514 lgo:caseNumber "5 O 107/14" ;
+    lgo:ecli "ECLI:DE:LGDO:2014:0514.5O107.14.00" ;
+    lgo:illustrates lg:DE-R-impressum ;
+    rdfs:comment "Urteil of 14 May 2014 (LG Dortmund, 5. Zivilkammer; the 06.02.2014 einstweilige Verfügung is lifted and the application rejected): a lawyer in Hamm appeared on the XING portal — anonymised as 'A' in the judgment — under his name and the designation Rechtsanwalt/Fachanwalt für Verkehrsrecht without an Impressum. § 5 TMG can be a Marktverhaltensregelung under § 4 Nr. 11 UWG because it serves consumer protection and the transparency of business Telemedien (Rn. 21), but no claim lies: whether the profile was even werbend and whether the defendant was a Mitbewerber can be left open, because in any event there is no spürbare Beeinträchtigung under § 3 Abs. 1 UWG — the profile, headed 'ich suche', sought a position (Vortrags- und Lehrtätigkeit, new fields in personnel management and legal advice) rather than advertising for clients, and the geographic distance between the applicant's practice near Stuttgart and the defendant's in Hamm, plus the applicant's status as a solo practitioner, means no concrete competitive relationship and no noticeable 'Werbewirkung'; the de-minimis threshold is not exceeded (Rn. 23–29). The docket 5 O 107/14 is verified as the XING/Impressum case: the Beschluss of 06.02.2014 granted the injunction and this Urteil decides the Widerspruch (both nrwe.justiz.nrw.de, same docket). No outcome node: the decision grants nothing — it denies the injunction."@en .

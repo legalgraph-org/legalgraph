@@ -1,0 +1,42 @@
+# Judgment of the Court of Justice of the EU, Case C-160/15 (GS Media): official XML (Formex 4) of
+# the European Court Reports from the Publications Office. The language of the case, Dutch, is the
+# authentic version; the other language versions are translations made by the Court. The English
+# text is annotated (its operative part: the ruling, which binds national courts on how EU law is
+# to be read); German is kept as a parallel version.
+id: eu/cjeu-gsmedia
+title: Judgment in Case C-160/15, GS Media
+jurisdiction: EU
+language: en
+publisher: Court of Justice of the European Union, via the Publications Office (Cellar, EUR-Lex)
+kind: official-xml
+licence: reuse-with-attribution
+licence_basis: "Commission Decision 2011/833/EU and the EUR-Lex legal notice: reuse is authorised provided the source is acknowledged"
+originals:
+  - file: ECR_62015CJ0160_EN_01.xml
+    page: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62015CJ0160
+    url: https://publications.europa.eu/resource/celex/62015CJ0160
+    fetch: zip-member
+    member: ECR_62015CJ0160_EN_01.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: eng
+    media_type: application/xml
+    authentic: false
+    notes:
+      - "Language of the case: Dutch. This English text is the Court's translation; the authentic version is the Dutch one."
+    retrieved_on: 2026-12-15
+    sha256: 488848fe163674d8aca557ab1f454543567764a893ccb696d9e1e8672798b8d6
+  - file: ECR_62015CJ0160_DE_01.xml
+    role: parallel
+    language: de
+    page: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62015CJ0160
+    url: https://publications.europa.eu/resource/celex/62015CJ0160
+    fetch: zip-member
+    member: ECR_62015CJ0160_DE_01.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: deu
+    media_type: application/xml
+    retrieved_on: 2026-12-15
+    sha256: 9a1d6bf96708a7836bd59b074f97ddd5b9fd4b8a7afaf3bd85890f451f1b92f6
+annotated: ECR_62015CJ0160_EN_01.annotated.xml

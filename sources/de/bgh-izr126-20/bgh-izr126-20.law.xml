@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  BGH, Urteil vom 9. September 2021 – I ZR 126/20 ("Influencer III"), the passages the graph
+  quotes, written in schemas/law.xsd from the court's PDF. The words are the court's; only the
+  structure is ours. `legalgraph sources verify` checks each paragraph against the PDF's text.
+  Unlike the sibling decisions I ZR 90/20 and I ZR 125/20, this judgment carries no published
+  Leitsatz section, so the reasons' operative passages are quoted instead. Holdings: Instagram
+  posts made for third-party companies without consideration are not "Werbung" under § 22 Abs. 1
+  Satz 1 MStV (and § 58 Abs. 1 Satz 1 RStV) at all, so no labelling duty arises for them; for
+  Eigenwerbung the media-law provisions do not require consideration either, but the posts were
+  "als solche klar erkennbar" in any event; and the schleichwerbung claim under § 3 Abs. 3 UWG
+  with no. 11 of the Annex fails for want of financing by the promoted company.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-BGH-2021-0909c" lga:jurisdiction="DE" lga:act-type="Judgment"
+     lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2020/I_ZR_126-20.pdf?__blob=publicationFile&amp;v=1">
+  <meta>
+    <title>Bundesgerichtshof, Urteil vom 9. September 2021 – I ZR 126/20</title>
+    <date>2021-09-09</date>
+  </meta>
+
+  <section num="Tenor" title="Tenor" source="bgh-izr126-20.pdf">
+    <paragraph lga:provision="DE-BGH-2021-0909c-tenor-1" lga:citation="BGH I ZR 126/20, Tenor"
+      lga:regulates="CommercialCommunication" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2020/I_ZR_126-20.pdf?__blob=publicationFile&amp;v=1">Die Revision gegen das Urteil des 29. Zivilsenats des Oberlandesgerichts München vom 25. Juni 2020 wird auf Kosten des Klägers zurückgewiesen.</paragraph>
+  </section>
+
+  <section num="Gründe" title="Gründe" source="bgh-izr126-20.pdf">
+    <paragraph lga:provision="DE-BGH-2021-0909c-rn-92" lga:citation="BGH I ZR 126/20, Rn. 92"
+      lga:interprets="DE-MStV-s22-1" lga:regulates="CommercialCommunication" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2020/I_ZR_126-20.pdf?__blob=publicationFile&amp;v=1">(1) Nach § 58 Abs. 1 Satz 1 RStV muss Werbung als solche klar erkennbar und vom übrigen Inhalt der Angebote eindeutig getrennt sein. Dieser Regelung entspricht § 22 Abs. 1 Satz 1 des Medienstaatsvertrags vom 14. bis 28. April 2020 (Bay. GVBl. S. 450), der mit Wirkung vom 7. November 2020 an die Stelle des Rundfunkstaatsvertrags getreten ist. Beide Vorschriften sind auf Werbung in Telemedien anwendbar, da sie im VI. Abschnitt des Rundfunkstaatsvertrags bzw. im 2. Unterabschnitt des Medienstaatsvertrags enthalten sind, die jeweils den Titel "Telemedien" tragen.</paragraph>
+    <paragraph lga:provision="DE-BGH-2021-0909c-rn-96" lga:citation="BGH I ZR 126/20, Rn. 96"
+      lga:regulates="CommercialCommunication" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2020/I_ZR_126-20.pdf?__blob=publicationFile&amp;v=1">Dementsprechend wird der Begriff der Werbung nun auch in § 2 Abs. 2 Nr. 7 MStV als jede Äußerung definiert, die der unmittelbaren oder mittelbaren Förderung des Absatzes von Waren und Dienstleistungen, einschließlich unbeweglicher Sachen, Rechte und Verpflichtungen, oder des Erscheinungsbilds natürlicher oder juristischer Personen, die einer wirtschaftlichen Tätigkeit nachgehen, dient und gegen Entgelt oder eine ähnliche Gegenleistung oder als Eigenwerbung im Rundfunk oder in einem Telemedium aufgenommen ist.</paragraph>
+    <paragraph lga:provision="DE-BGH-2021-0909c-rn-99" lga:citation="BGH I ZR 126/20, Rn. 99"
+      lga:interprets="DE-MStV-s22-1" lga:regulates="CommercialCommunication" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2020/I_ZR_126-20.pdf?__blob=publicationFile&amp;v=1">dd) Auch die Vorschriften des § 58 Abs. 1 Satz 1 RStV bzw. des § 22 Abs. 1 Satz 1 MStV gehen § 5a Abs. 6 UWG als Spezialvorschriften vor, so dass die Annahme eines Verstoßes gegen § 5a Abs. 6 UWG im Streitfall ausscheidet.</paragraph>
+    <paragraph lga:provision="DE-BGH-2021-0909c-rn-102" lga:citation="BGH I ZR 126/20, Rn. 102"
+      lga:interprets="DE-MStV-s22-1" lga:regulates="CommercialCommunication" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2020/I_ZR_126-20.pdf?__blob=publicationFile&amp;v=1">a) In Bezug auf die geschäftlichen Handlungen zur Förderung der fremden Unternehmen fehlt es aus den genannten Gründen an einer kommerziellen Kommunikation im Sinne von § 2 Abs. 1 Nr. 5 TMG (dazu oben Rn. 82 bis 84) und an einer Werbung im Sinne von § 2 Abs. 2 Nr. 7 RStV und § 2 Abs. 2 Nr. 7 (dazu oben Rn. 93 bis 97).</paragraph>
+    <paragraph lga:provision="DE-BGH-2021-0909c-rn-103" lga:citation="BGH I ZR 126/20, Rn. 103"
+      lga:regulates="CommercialCommunication" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2020/I_ZR_126-20.pdf?__blob=publicationFile&amp;v=1">b) In Bezug auf die Veröffentlichung der Instagram-Beiträge im Rahmen einer geschäftlichen Handlung zur Förderung des eigenen Unternehmens der Beklagten liegt ebenfalls kein Verstoß gegen § 6 Abs. 1 Nr. 1 TMG oder § 58 Abs. 1 Satz 1 RStV und § 22 Abs. 1 Satz 1 MStV vor.</paragraph>
+    <paragraph lga:provision="DE-BGH-2021-0909c-rn-104" lga:citation="BGH I ZR 126/20, Rn. 104"
+      lga:interprets="DE-MStV-s22-1" lga:regulates="CommercialCommunication" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2020/I_ZR_126-20.pdf?__blob=publicationFile&amp;v=1">aa) Ein Verstoß gegen § 6 Abs. 1 Nr. 1 TMG oder § 58 Abs. 1 Satz 1 RStV und § 22 Abs. 1 Satz 1 MStV ist allerdings nicht deshalb ausgeschlossen, weil es im Streitfall an einer Gegenleistung fehlt. Die vorgenannten Vorschriften setzen im Fall der Eigenwerbung das Gewähren einer Gegenleistung nicht voraus.</paragraph>
+    <paragraph lga:provision="DE-BGH-2021-0909c-rn-107" lga:citation="BGH I ZR 126/20, Rn. 107"
+      lga:interprets="DE-MStV-s22-1" lga:regulates="CommercialCommunication" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2020/I_ZR_126-20.pdf?__blob=publicationFile&amp;v=1">bb) Die Annahme eines Verstoßes scheidet allerdings deshalb aus, weil die kommerzielle Kommunikation gemäß § 6 Abs. 1 Nr. 1 TMG sowie die Werbung gemäß § 58 Abs. 1 Satz 1 RStV und § 22 Abs. 1 Satz 1 MStV als solche klar erkennbar ist.</paragraph>
+    <paragraph lga:provision="DE-BGH-2021-0909c-rn-110" lga:citation="BGH I ZR 126/20, Rn. 110"
+      lga:regulates="CommercialCommunication" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2020/I_ZR_126-20.pdf?__blob=publicationFile&amp;v=1">a) Nr. 11 der Anlage zu § 3 Abs. 3 UWG setzt einen vom Unternehmer finanzierten Einsatz redaktioneller Inhalte zu Zwecken der Verkaufsförderung voraus, ohne dass sich dieser Zusammenhang aus dem Inhalt oder aus der Art der optischen oder akustischen Darstellung eindeutig ergibt.</paragraph>
+    <paragraph lga:provision="DE-BGH-2021-0909c-rn-111" lga:citation="BGH I ZR 126/20, Rn. 111"
+      lga:regulates="CommercialCommunication" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2020/I_ZR_126-20.pdf?__blob=publicationFile&amp;v=1">b) Diese Voraussetzungen sind im Streitfall bereits deshalb nicht erfüllt, weil es an einer Finanzierung der beanstandeten Instagram-Beiträge der Beklagten durch Dritte fehlt.</paragraph>
+  </section>
+</law>

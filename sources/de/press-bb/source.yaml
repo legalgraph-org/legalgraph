@@ -1,0 +1,26 @@
+# Brandenburgisches Landespressegesetz (BbgPG): the Land's press law. Only the provisions the
+# graph models are transcribed: § 7 (Druckwerk definitions and the exemption for harmless printed
+# matter) and § 8 (the press-law Impressum). bravors.brandenburg.de serves the consolidated act as
+# one HTML page; `fetch: html-fragment` keeps the element holding the act text as BeautifulSoup
+# serialises it. The portal's numbered items are <ol>/<li> lists whose numerals are not part of
+# the text, so the exempted item of § 7 Abs. 3 is transcribed as a paragraph of its own in
+# BbgPG.law.xml (the citation carries the number).
+# BbgPG.law.xml is written by the maintainers in schemas/law.xsd; `legalgraph sources verify`
+# checks every paragraph of it occurs word for word in the fragment.
+id: de/press-bb
+title: Brandenburgisches Landespressegesetz (BbgPG)
+jurisdiction: DE-BB
+language: de
+publisher: Landtag Brandenburg, bravors.brandenburg.de
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: laws, ordinances and official decrees are official works without copyright"
+originals:
+  - file: BbgPG.fragment.html
+    url: https://bravors.brandenburg.de/gesetze/bbgpg
+    fetch: html-fragment
+    selector: div.reiterbox_innen_text
+    media_type: text/html
+    retrieved_on: 2026-12-15
+    sha256: 277c44c2691658382cca633b33ff8ccac39908a9c7866f51fdb8bcb6ef7398b8
+annotated: BbgPG.law.xml

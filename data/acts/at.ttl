@@ -76,7 +76,16 @@ lg:AT-KSCHG
 
 lg:AT-MEDIENG
     lgo:shortName "MedienG" ;
-    rdfs:comment "The Austrian media act. § 25 is the media-owner disclosure (Offenlegung): it applies to websites as periodical electronic media, in full for most and reduced to name and residence or seat for sites limited to the owner's personal life or self-presentation (Abs. 5). It sits beside the e-Commerce imprint of § 5 ECG and may be published together with it (Abs. 1)."@en .
+    rdfs:comment "The Austrian media act. § 24 is the Impressum: Abs. 1–2 for Medienwerke (print media works — media owner and manufacturer named, places of publication and manufacture given; periodical works add owner/editorial-office addresses and the publisher's name and address), Abs. 3–4 for recurring electronic media (modelled by AT-R-newsletter-impressum) and Abs. 5 the optional publisher addition. § 25 is the media-owner disclosure (Offenlegung): it applies to websites as periodical electronic media, in full for most and reduced to name and residence or seat for sites limited to the owner's personal life or self-presentation (Abs. 5). It sits beside the e-Commerce imprint of § 5 ECG and may be published together with it (Abs. 1)."@en .
+
+lg:AT-MEDIENG-s24-1
+    rdfs:comment "The print-media imprint: every Medienwerk names the media owner and the manufacturer and gives the Verlags- and Herstellungsort. The modelled items approximate this — ProviderName for the owner's name, ManufacturerIdentity for the manufacturer's name, GeographicAddress for the two places; the duty falls on the Medieninhaber (§ 24 Abs. 4)."@en .
+
+lg:AT-MEDIENG-s24-2
+    rdfs:comment "The periodical-work addition: addresses of the media owner and the editorial office of the Medienunternehmen, plus name and address of the Herausgeber; a table of contents must locate the imprint. No verantwortlicher Redakteur is required for print — that office exists only in the German Land press laws."@en .
+
+lg:AT-MEDIENG-s24-5
+    rdfs:comment "Optional addition: a note on the Verleger under ABGB §§ 1172f may be appended to the imprint — not a duty."@en .
 
 lg:AT-ASTG
     lgo:shortName "AStG" ;

@@ -30,3 +30,8 @@ lgv:Advertiser a lgo:ActorRole ;
 
 lgv:Controller a lgo:ActorRole .
 lgv:Processor a lgo:ActorRole .
+
+lgv:PrintWorkPublisher a lgo:ActorRole ;
+    skos:inScheme lgv:ActorRoles ;
+    skos:prefLabel "Printer or publisher of a printed work"@en , "Drucker oder Verleger eines Druckwerks"@de ;
+    skos:definition "Whoever prints (Drucker/Druckerei) or publishes (Verleger/Herausgeber) a work within the scope of a Land press law or the Austrian MedienG; where the work is self-published, the author or editor stands in for the publisher."@en .

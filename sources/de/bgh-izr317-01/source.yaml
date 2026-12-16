@@ -1,0 +1,26 @@
+# BGH, Urteil vom 01.04.2004 – I ZR 317/01 ("Schöner Wetten"): when posting a hyperlink makes the
+# poster an interferer (Störer) for the linked content — liability requires a breach of reasonable
+# examination duties (context, purpose of the link, knowledge, means to detect the unlawfulness);
+# links that merely ease access to generally available sources carry no strict demands; liability
+# can still arise if the link is kept after an infringement notice or action. The press company
+# had set the link only to complement an editorial article and had not adopted the linked site's
+# content, so no duty was breached; the competitor's injunction claim failed. (The spec item
+# calls this "I ZR 74/02"; the correct docket is I ZR 317/01.)
+# The BGH publishes the decision as a PDF only; the file is kept whole and the passages the graph
+# quotes are transcribed in schemas/law.xsd, checked word for word.
+id: de/bgh-izr317-01
+title: BGH, Urteil vom 01.04.2004 – I ZR 317/01 (Schöner Wetten)
+jurisdiction: DE
+language: de
+publisher: Bundesgerichtshof, bundesgerichtshof.de
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: court decisions are official works without copyright"
+originals:
+  - file: bgh-izr317-01.pdf
+    url: https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2001/I_ZR_317-01.pdf?__blob=publicationFile&v=1
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-12-15
+    sha256: 85967aaea4e1d38125994810b6d340b32b2dfc56dd28dce1884e508ef61bc86e
+annotated: bgh-izr317-01.law.xml

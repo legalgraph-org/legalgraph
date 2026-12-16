@@ -1,0 +1,37 @@
+# Gesetz über die Presse (Pressegesetz) of the Free Hanseatic City of Bremen: the Land's press
+# law. Only the provisions the graph models are transcribed: § 7 (Medienwerk definitions and the
+# exemption for harmless printed matter) and § 8 (the press-law Impressum, which still speaks of
+# Druckwerke). The consolidated text is published on the official transparency portal
+# (transparenz.bremen.de, Amtliche Dokumentation); `fetch: html-fragment` keeps each section's
+# element as BeautifulSoup serialises it. The section ids index the document's position and may
+# change on a new consolidation — the hash check flags it.
+# PresseG-BR.law.xml is written by the maintainers in schemas/law.xsd; `legalgraph sources
+# verify` checks every paragraph of it occurs word for word in the fragments.
+id: de/press-hb
+title: Gesetz über die Presse (Pressegesetz) — Bremen
+jurisdiction: DE-HB
+language: de
+publisher: Die Freie Hansestadt Bremen, transparenz.bremen.de
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: laws, ordinances and official decrees are official works without copyright"
+originals:
+  - file: PresseG-BR-7.fragment.html
+    url: "https://www.transparenz.bremen.de/metainformationen/gesetz-ueber-die-presse-pressegesetz-vom-16-maerz-1965-321072?asl=bremen203_tpgesetz.c.55340.de&template=20_gp_ifg_meta_detail_d"
+    fetch: html-fragment
+    selector: "div#jgwsAiZDoc-jlr-NNLHB0000A947NN00000000013"
+    media_type: text/html
+    retrieved_on: 2026-12-15
+    sha256: f3f8bb21d8aa764fc359d14d948ca55f4f6c31d99cc842c7daaa98276d1072f4
+    notes:
+      - "Consolidated version (in force since 20.03.2026). The jlr- id indexes this document version; a new consolidation may renumber it."
+  - file: PresseG-BR-8.fragment.html
+    url: "https://www.transparenz.bremen.de/metainformationen/gesetz-ueber-die-presse-pressegesetz-vom-16-maerz-1965-321072?asl=bremen203_tpgesetz.c.55340.de&template=20_gp_ifg_meta_detail_d"
+    fetch: html-fragment
+    selector: "div#jgwsAiZDoc-jlr-NNLHB0000A947NN00000000015"
+    media_type: text/html
+    retrieved_on: 2026-12-15
+    sha256: 76956788e1aaf1197eb7f632f3286d06b3d4762cad6848797e2a0cc63429f0c1
+    notes:
+      - "Same consolidated page; this fragment holds § 8 (Impressum), which still uses the terms Druckwerk and periodische Druckwerke although § 7 defines Medienwerke."
+annotated: PresseG-BR.law.xml

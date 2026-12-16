@@ -39,6 +39,18 @@ lg:DE-BFSG-amendment-check
     lgo:sourceIsCurrent true ;
     rdfs:comment "standangabe of the committed gesetze-im-internet XML."@en .
 
+lg:DE-BFSGV
+    lgo:amendmentCheck lg:DE-BFSGV-amendment-check .
+
+lg:DE-BFSGV-amendment-check
+    a lgo:AmendmentCheck ;
+    lgo:checkedOn "2026-12-15"^^xsd:date ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsgv/"^^xsd:anyURI ;
+    lgo:lastKnownAmendment "Art. 1 V v. 10.7.2026 BGBl. 2026 I Nr. 205" ;
+    lgo:lastKnownAmendmentDate "2026-07-10"^^xsd:date ;
+    lgo:sourceIsCurrent true ;
+    rdfs:comment "Live standangabe checked against the portal on 2026-12-15; the committed XML was fetched the same day."@en .
+
 lg:DE-BGB
     lgo:amendmentCheck lg:DE-BGB-amendment-check .
 

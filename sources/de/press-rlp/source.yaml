@@ -1,0 +1,44 @@
+# Landesmediengesetz für Rheinland-Pfalz (LMG): the Land's media law, which carries the press-law
+# Impressum in § 9. Only the provisions the graph models are transcribed: the harmless-matter
+# exemption from the Druckwerk rules (§ 1 Abs. 4 Nr. 2, transcribed as published in 2018 — it is
+# now § 1 Abs. 3 since 30.10.2025, see below), the "Medien" and "Druckwerk" definitions (§ 3 Abs. 1
+# and Abs. 2 Nrn. 1–2) and the Impressum (§ 9).
+#
+# The official consolidated text is not published online — landesrecht.rlp.de is a juris platform
+# whose robots.txt disallows all automated access ("User-agent: * / Disallow: /"). Instead the
+# original is the Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz issue carrying the act:
+# Nr. 18 vom 27. Dezember 2018 (GVBl. S. 431), where the Landesmediengesetz of 19 December 2018 was
+# promulgated ("Landesmediengesetz (LMG), vom 19. Dezember 2018"). `fetch: file` stores the gazette
+# issue itself; the act spans printed pages 431–437 of the 72-page issue.
+#
+# Versioning checked against the official amendment laws in the same gazette archive
+# (gvbl.rlp.de/online-archiv): the LMK was renamed "Medienanstalt Rheinland-Pfalz" (10.09.2020,
+# GVBl. Nr. 33 S. 599), § 46 Abs. 2 was amended twice (27.06.2023, GVBl. Nr. 11 S. 159; 21.12.2020,
+# GVBl. Nr. 48 S. 718), electronic-form wording was adjusted (30.12.2024, GVBl. Nr. 30 S. 473), and
+# the Zweites Landesgesetz zur Änderung des Landesmediengesetzes of 14.10.2025 (GVBl. Nr. 20
+# S. 586, in force 30.10.2025) restructured § 1 (old Abs. 4 became Abs. 3; its Nr. 3 gained "und
+# Abstimmungen"), deleted § 2 and § 7, reworded § 3 Abs. 2 Nrn. 4–6 and deleted Nrn. 7–8, replaced
+# § 6 and reworded § 10 Abs. 1 Nr. 5 (BGB reference §§ 1896–1908 i → §§ 1814–1881). None of these
+# touched § 3 Abs. 2 Nrn. 1–2 or § 9, so those transcriptions are current; the § 1 Abs. 4
+# transcription is the 2018 text and must be read as § 1 Abs. 3 since 30.10.2025.
+#
+# LMG.law.xml is written by the maintainers in schemas/law.xsd; `legalgraph sources verify` checks
+# every paragraph of it occurs word for word in the gazette PDF.
+id: de/press-rlp
+title: Landesmediengesetz für Rheinland-Pfalz (LMG)
+jurisdiction: DE-RP
+language: de
+publisher: Landtag Rheinland-Pfalz, gvbl.rlp.de
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: laws, ordinances and official decrees are official works without copyright; the Gesetz- und Verordnungsblatt is the Land's official promulgation organ"
+originals:
+  - file: GVBl-RLP-Nr18-2018.pdf
+    url: https://gvbl.rlp.de/fileadmin/gvbl/2018/GVBl.Nr._18_vom_27.12.2018.pdf
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-12-16
+    sha256: b0c9cca362bdf0c3122d1f95da681d6aa2e14c0c790a966bf4e2ba6a6b17c3fd
+    notes:
+      - "Official gazette issue (Nr. 18 vom 27.12.2018, GVBl. S. 431 ff.) containing the Landesmediengesetz promulgation. The act's printed pages are 431–447."
+annotated: LMG.law.xml

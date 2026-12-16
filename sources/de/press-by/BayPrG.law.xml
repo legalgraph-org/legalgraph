@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Bayerisches Pressegesetz (BayPrG), Art. 6, 7 and 8, written in schemas/law.xsd from the
+  gesetze-bayern.de fragments. The words are the portal's; only the structure is ours.
+  Sentence numbers are superscripts on the portal and are left out here.
+  `legalgraph sources verify` checks every paragraph below occurs word for word in the fragment.
+  Only the provisions the graph models are transcribed: the Druckwerk definitions (Art. 6), the
+  Impressum for Druckwerke with its harmless-printed-matter exemption (Art. 7) and the Impressum
+  for Zeitungen and Zeitschriften (Art. 8).
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-BayPrG" lga:jurisdiction="DE-BY" lga:act-type="Statute"
+     lga:url="https://www.gesetze-bayern.de/Content/Document/BayPrG">
+  <meta>
+    <title>Bayerisches Pressegesetz (BayPrG)</title>
+    <short>BayPrG</short>
+    <date>1964-01-14</date>
+  </meta>
+
+  <section num="Art. 6" title="Druckwerke; Zeitungen und Zeitschriften" source="BayPrG-6.fragment.html">
+    <paragraph num="(1)"
+               lga:provision="DE-BayPrG-art6-1" lga:citation="Art. 6 Abs. 1 BayPrG"
+               lga:defines="PrintWork">Druckwerke im Sinn dieses Gesetzes sind alle mittels der Buchdruckerpresse oder eines sonstigen Vervielfältigungsverfahrens hergestellten und zur Verbreitung in der Öffentlichkeit bestimmten Schriften, bildlichen Darstellungen mit und ohne Schrift und Musikalien mit Text oder Erläuterungen.</paragraph>
+
+    <paragraph num="(2)"
+               lga:provision="DE-BayPrG-art6-2" lga:citation="Art. 6 Abs. 2 BayPrG"
+               lga:defines="PeriodicalPrintWork">Periodische Druckwerke sind Druckwerke, die in Zwischenräumen von höchstens sechs Monaten erscheinen.</paragraph>
+
+    <paragraph num="(3)"
+               lga:provision="DE-BayPrG-art6-3" lga:citation="Art. 6 Abs. 3 BayPrG"
+               lga:defines="PeriodicalPrintWork">Zeitungen und Zeitschriften im Sinn dieses Gesetzes sind periodische Druckwerke, deren Auflage 500 Stück übersteigt. Periodische Druckwerke, deren Auflage 500 Stück nicht übersteigt, gelten als Zeitungen und Zeitschriften nur dann, wenn ihr Bezug nicht an einen bestimmten Personenkreis gebunden ist.</paragraph>
+  </section>
+
+  <section num="Art. 7" title="Impressum bei Druckwerken" source="BayPrG-7.fragment.html">
+    <paragraph num="(1)"
+               lga:provision="DE-BayPrG-art7-1" lga:citation="Art. 7 Abs. 1 BayPrG"
+               lga:regulates="ProviderIdentification"
+               lga:requires="ProviderName GeographicAddress PublisherName PublisherAddress">Auf jedem in Bayern erscheinenden Druckwerk muss der Drucker und Verleger, beim Selbstverlag der Verfasser oder Herausgeber genannt sein. Anzugeben sind Name oder Firma und Anschrift.</paragraph>
+
+    <paragraph num="(2)"
+               lga:provision="DE-BayPrG-art7-2" lga:citation="Art. 7 Abs. 2 BayPrG"
+               lga:regulates="ProviderIdentification">Ausgenommen sind Druckwerke, die ausschließlich Zwecken des Gewerbes oder Verkehrs oder des häuslichen oder geselligen Lebens dienen, wie Formblätter, Preislisten, Gebrauchsanweisungen, Fahrkarten, Familienanzeigen und dergleichen.</paragraph>
+
+    <paragraph num="(3)"
+               lga:provision="DE-BayPrG-art7-3" lga:citation="Art. 7 Abs. 3 BayPrG"
+               lga:regulates="ProviderIdentification">Ausgenommen sind weiter Stimmzettel für Wahlen, sofern sie lediglich Zweck, Zeit und Ort der Wahl und die Namen der Parteien und Wahlbewerber enthalten.</paragraph>
+  </section>
+
+  <section num="Art. 8" title="Impressum bei Zeitungen und Zeitschriften" source="BayPrG-8.fragment.html">
+    <paragraph num="(1)"
+               lga:provision="DE-BayPrG-art8-1" lga:citation="Art. 8 Abs. 1 BayPrG"
+               lga:regulates="EditorialResponsibility"
+               lga:requires="ResponsibleEditor">Zeitungen und Zeitschriften müssen auf jeder Nummer außerdem den Namen und die Anschrift des oder der verantwortlichen Redakteure enthalten. Das gilt nicht für Amtsblätter öffentlicher Behörden.</paragraph>
+
+    <paragraph num="(2)"
+               lga:provision="DE-BayPrG-art8-2" lga:citation="Art. 8 Abs. 2 BayPrG"
+               lga:regulates="EditorialResponsibility"
+               lga:requires="ResponsibleEditor">Sind mehrere verantwortliche Redakteure bestellt, so muss ersichtlich sein, für welches Sachgebiet ein jeder verantwortlich ist. Auch für den Anzeigenteil muss eine verantwortliche Person benannt werden.</paragraph>
+
+    <paragraph num="(3)"
+               lga:provision="DE-BayPrG-art8-3" lga:citation="Art. 8 Abs. 3 BayPrG"
+               lga:regulates="MediaOwnerDisclosure"
+               lga:requires="OwnershipStructure">Die Inhaber- und Beteiligungsverhältnisse eines Verlags, der eine Zeitung oder eine Zeitschrift herausgibt, sind wie folgt bekannt zu geben:
+      <list>
+        <item num="1.">bei Herausgabe einer Zeitung oder einer wöchentlich erscheinenden Zeitschrift in dem Impressum der ersten Ausgabe jedes Kalenderhalbjahres,</item>
+        <item num="2.">bei Herausgabe einer anderen Zeitschrift in dem Impressum der ersten Ausgabe jedes Kalenderjahres.</item>
+      </list>
+      Außerdem sind Änderungen der Inhaber- und Beteiligungsverhältnisse unverzüglich im Impressum zu veröffentlichen. Die Bekanntgabe der Inhaber- und Beteiligungsverhältnisse hat mindestens Vornamen, Namen, Beruf und Wohnort zu enthalten
+      <list>
+        <item num="1.">des Einzelkaufmanns,</item>
+        <item num="2.">aller persönlich haftenden Gesellschafter,</item>
+        <item num="3.">von Aktionären, die mehr als 25 % des Kapitals halten,</item>
+        <item num="4.">von Gesellschaftern einer Gesellschaft mit beschränkter Haftung mit einer Stammeinlage von mehr als 5 % des Stammkapitals,</item>
+        <item num="5.">der Mitglieder
+          <list>
+            <item num="a)">des Aufsichtsrats einer Aktiengesellschaft unter Nennung des vorsitzenden Mitglieds und</item>
+            <item num="b)">des Vorstands einer Genossenschaft.</item>
+          </list>
+        </item>
+      </list>
+      Außerdem sind alle stillen Beteiligungen aufzuführen unter genauer Bezeichnung der stillen Gesellschafter sowie alle Treuhandverhältnisse unter genauer Bezeichnung von Treuhänder und Treugeber. Ist an einer Verlagsgesellschaft eine andere Gesellschaft zu mehr als einem Viertel beteiligt, so sind über diese Gesellschaft die gleichen Angaben zu machen wie sie in den Sätzen 3 und 4 für den Verlag selbst vorgeschrieben sind. Werden Beteiligungen von politischen Parteien oder Wählergruppen gehalten, ist darauf unter bruchteilsmäßiger Angabe der Höhe der Beteiligung hinzuweisen. Die Bezeichnung des Berufs muss bei Bestehen eines Dienstverhältnisses den Dienstgeber erkennen lassen; bei Personen, die Inhaber oder Mitinhaber anderer wirtschaftlicher Unternehmen sind, müssen diese Unternehmen mit den Angaben über den Beruf genannt werden.</paragraph>
+
+    <paragraph num="(4)"
+               lga:provision="DE-BayPrG-art8-4" lga:citation="Art. 8 Abs. 4 BayPrG"
+               lga:regulates="EditorialResponsibility"
+               lga:requires="ResponsibleEditor PublisherName PublisherAddress">Zeitungen und Anschlusszeitungen, die regelmäßig wesentliche Teile fertig übernehmen, haben im Impressum auch den für den übernommenen Teil verantwortlichen Redakteur und den Verleger des anderen Druckwerks zu benennen.</paragraph>
+  </section>
+</law>

@@ -21,6 +21,45 @@ lg:DE-DDG
     eli:first_date_entry_in_force "2024-05-14"^^xsd:date ;
     rdfs:comment "Replaced the Telemediengesetz (TMG) on 14 May 2024; the Impressum duty moved from § 5 TMG to § 5 DDG with the same content."@en .
 
+lg:DE-DDG-s7-1
+    rdfs:comment "Applies Articles 4 to 8 of the Digital Services Regulation (mere conduit, caching, hosting exemptions, voluntary own-initiative investigations, no general monitoring) to every service provider in Germany, including public bodies and services offered free of charge — this is where the old TMG §§ 7–10 safe harbours now enter German law. The exemptions cover only third-party user content; the provider's own content stays fully attributable (our reading of 'rechtswidrige Handlung eines Nutzers' and 'information provided by a recipient')."@en .
+
+lg:DE-DDG-s7-2
+    rdfs:comment "Providers of internet access over a wireless local network (public Wi-Fi) may not be obliged by an authority, before access is granted, to collect and store users' personal data, to require a password, or to shut the service down permanently; they may identify users or take similar measures voluntarily."@en .
+
+lg:DE-DDG-s7-3
+    rdfs:comment "A service provider that is not liable under Article 4 DSA (mere conduit) cannot be taken to court for damages, removal or an injunction over a user's infringement, nor for the costs of pursuing them — unless it intentionally cooperated with the user to commit the infringement. The text names Article 4 DSA only: like its predecessor § 8 Abs. 1 Satz 2 TMG (added in 2017 for Wi-Fi operators), it shields access providers, not caching or hosting providers."@en .
+
+lg:DE-DDG-s7-4
+    rdfs:comment "Abs. 2 and 3 also apply when the service is offered free of charge or by a public body."@en .
+
+lg:DE-DDG-s8-1
+    rdfs:comment "Blocking claim: where a mere-conduit-type service was used to infringe another's intellectual property right and the right holder has no other remedy, the right holder may demand that the provider block the use of the information to prevent repetition — the successor of § 7 Abs. 4 TMG."@en .
+
+lg:DE-DDG-s8-2
+    rdfs:comment "The block must be reasonable and proportionate."@en .
+
+lg:DE-DDG-s8-3
+    rdfs:comment "No recovery of pre-trial or court costs for the blocking claim, unless the provider intentionally cooperated with the user to infringe the IP right."@en .
+
+lg:DE-DDG-s8-4
+    rdfs:comment "Abs. 1–3 also apply to free services and services of public bodies; removal or blocking duties under general law based on court or authority orders are unaffected by the limited responsibility of DDG § 7 and DSA Articles 4–6."@en .
+
+lg:DE-DDG-s9-1
+    rdfs:comment "The competent Land authority keeps a list of audiovisual media service providers and video-sharing platform providers whose Member State of establishment is Germany (or deemed so), recording the seat criteria of § 2 Abs. 2–7 — Germany's implementation of the AVMSD jurisdiction allocation."@en .
+
+lg:DE-DDG-s9-2
+    rdfs:comment "The Land authority forwards the lists and their updates to the federal ministry for culture and media."@en .
+
+lg:DE-DDG-s9-3
+    rdfs:comment "The federal ministry forwards the lists to the European Commission."@en .
+
+lg:DE-DDG-s10-1
+    rdfs:comment "Audiovisual media service and video-sharing platform providers must give the competent Land authority, on request, information on the § 2 Abs. 2–7 seat criteria, insofar as needed for the § 9 list duties."@en .
+
+lg:DE-DDG-s10-2
+    rdfs:comment "The providers may refuse to answer questions whose answer would expose themselves or close relatives (ZPO § 383(1) no. 1–3) to prosecution for an offence or regulatory offence; they must be advised of the right to refuse, and a refusal must be made plausible on request — a sworn assurance suffices."@en .
+
 # --- VSBG (additions to data/extracted/de/vsbg.ttl) --------------------------
 
 lg:DE-VSBG
@@ -38,6 +77,25 @@ lg:DE-MStV
 
 lg:DE-MStV-s18-1
     rdfs:comment "Reaches beyond § 5 DDG: it covers any online service not used only for personal or family purposes, paid or not."@en .
+
+# --- MStV advertising (additions to data/extracted/de/mstv.ttl) -------------------
+
+lg:DE-MStV-s8-1
+    rdfs:comment "§ 8 is the Rundfunk (broadcast) advertising chapter — it does not apply to telemedia or websites directly; its prohibitions (dignity, discrimination, misleading advertising, harm to health/safety/environment) state the general advertising principles."@en .
+lg:DE-MStV-s8-3
+    rdfs:comment "The broadcast recognisability rule BGH I ZR 126/20 (Rn. 98) holds inapplicable to telemedia: 'Werbung muss als solche leicht erkennbar und vom redaktionellen Inhalt unterscheidbar sein', no subliminal techniques. For websites the counterpart is § 22 Abs. 1 MStV."@en .
+lg:DE-MStV-s8-7
+    rdfs:comment "Broadcast surreptitious-advertising and product-placement rules; the requirement to label product placement is the broadcast counterpart of the influencer cases' concern with hidden advertising."@en .
+lg:DE-MStV-s8-9
+    rdfs:comment "Political, ideological or religious advertising is impermissible in broadcasting; unselfish public-interest contributions (including charity appeals) are not advertising for this purpose."@en .
+lg:DE-MStV-s8-12
+    rdfs:comment "Extends §§ 8(1)–(11) to teleshopping channels."@en .
+lg:DE-MStV-s22-1
+    rdfs:comment "The core creator-advertising provision: advertising in telemedia must be clearly recognisable as such and clearly separated from the other content of the offer; no subliminal techniques; political, ideological or religious advertising must reasonably indicate the advertiser or client. BGH I ZR 125/20 and I ZR 126/20 read its 'Gegenleistung' element (via the MStV Werbung definition, § 2 Abs. 2 Nr. 7) as covering third-party advertising — unpaid third-party posts are not 'Werbung' at all — while Eigenwerbung needs no consideration but must still be apparent."@en .
+lg:DE-MStV-s22-2
+    rdfs:comment "Sponsoring in teletext follows § 10 MStV correspondingly."@en .
+lg:DE-MStV-s22-3
+    rdfs:comment "Competitions in telemedia follow § 11 MStV correspondingly."@en .
 
 # --- Other acts (additions to data/extracted/de/) ------------------------------
 
@@ -75,6 +133,9 @@ lg:DE-DDG-s33-10
 
 lg:DE-UWG-s5b-1
     rdfs:comment "In an invitation to purchase, the trader's identity and address are material information; leaving them out is misleading by omission under § 5a UWG."@en .
+
+lg:DE-UWG-s5a-4
+    rdfs:comment "The current hidden-commercial-purpose rule, in force since 28 May 2022: acting without making the commercial purpose of a business act apparent is unfair where the purpose does not follow directly from the circumstances and the concealment could induce a business decision the person would not otherwise have taken. Two sentences the BGH's 2021 Influencer trilogy did not have to apply were added by the Gesetz zur Stärkung des Verbraucherschutzes im Wettbewerbs- und Gewerberecht of 10 August 2021 (BGBl. I S. 3504), in force 28 May 2022 — not by lg:DE-UWG-Reform-2020: Satz 2 — for an act benefiting a third-party company, no commercial purpose exists absent consideration (Entgelt or Gegenleistung) — and Satz 3 — receipt or promise of consideration is presumed unless the actor credibly shows none. This tracks the BGH's reading of the media-law provisions (the 'Gegenleistung' element covers third-party advertising, not Eigenwerbung) but with a presumption running against the actor. The BGH cases of 9 September 2021 (I ZR 90/20, 125/20, 126/20) applied the former § 5a Abs. 6 UWG (the UCPD Art. 7(2) misleading-by-omission rule, which had no consideration sentences) and held the media-law provisions — § 6 TMG, § 58 RStV / § 22 MStV — to be lex specialis that may not be undermined by the general unfair-competition clause; under current law the counterparts are § 6 DDG and § 22 MStV, and financed editorial content also falls under Anhang Nr. 11 ('als Information getarnte Werbung') read with § 3(3). The lex-specialis point still matters: an act can breach media-law labelling duties (or fall outside 'Werbung' entirely, as unpaid third-party posts did in I ZR 126/20) without a separate § 5a(4) assessment."@en .
 
 lg:DE-UWG-s5b-4
     rdfs:comment "Information a consumer may not be denied under EU regulations or under national rules transposing EU directives for commercial communication, including advertising and marketing, counts as essential under § 5a Abs. 1 UWG — so omitting it is a misleading omission. Our reading: this is the bridge under which an EU transparency duty (for example Art. 50 AI Act labelling) can become material information in German unfair-competition law. A search in December 2026 found no German decision on whether Art. 50 breaches are actionable under § 3a or § 5b Abs. 4 UWG."@en .
@@ -133,10 +194,33 @@ lg:DE-UWG-Reform-2020 a lgo:LegalAct ;
     lgo:reviewStatus lgv:SourceChecked ;
     rdfs:comment "Amending act of 26 November 2020 (BGBl. I 2020 Nr. 56, S. 2568), in force 2 December 2020 (Art. 9(1)); under Art. 9(2) the new § 8 Abs. 3 standing list and further changes entered into force 1 December 2021. It inserted § 8b (list of qualified business associations kept by the Bundesamt für Justiz) and § 8c (prohibition of abusive warning letters with cost-shifting), replaced §§ 13 and 14 (warning-letter content duties, exclusion of cost claims for e-commerce and GDPR breaches by businesses with fewer than 250 employees, new court-jurisdiction rule), created § 13a (contractual-penalty rules and caps), added the transitional § 15a and replaced § 20 (fines)."@en .
 
+lg:DE-UWG-Verbraucherschutz-2021 a lgo:LegalAct ;
+    eli:title "Act to Strengthen Consumer Protection in Competition and Trade Law"@en , "Gesetz zur Stärkung des Verbraucherschutzes im Wettbewerbs- und Gewerberecht"@de ;
+    lgo:shortName "UWG consumer-protection act 2021" ;
+    lgo:actType lgv:Statute ;
+    lgo:jurisdiction lg:DE ;
+    eli:date_document "2021-08-10"^^xsd:date ;
+    eli:first_date_entry_in_force "2022-05-28"^^xsd:date ;
+    eli:transposes lg:EU-2019-2161 ;
+    lgo:sourceUrl "https://www.bmjv.de/SharedDocs/Downloads/DE/Gesetzgebung/BGBl/Bgbl_Wettbewerbs_und_Gewerberecht.pdf?__blob=publicationFile&v=3"^^xsd:anyURI ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "Amending act of 10 August 2021 (BGBl. I 2021 Nr. 53, S. 3504, issued 17 August 2021), in force 28 May 2022; transposes Directive (EU) 2019/2161 (Omnibus Directive). In the UWG it replaced §§ 1 and 2 (new definitions incl. 'Ranking', 'Unternehmer', 'unternehmerische Sorgfalt', 'Verhaltenskodex', 'wesentliche Beeinflussung des wirtschaftlichen Verhaltens'), restructured § 5 (old Abs. 1 Satz 2 became Abs. 2, old Abs. 2–4 renumbered), replaced § 5a with new §§ 5a–5c — the current § 5a Abs. 4 with the consideration rule and rebuttable presumption dates from this act — amended § 7 Abs. 2 (renumbered), replaced § 9 (Schadensersatz, incl. the new consumer-damages Abs. 2 and the press-liability Abs. 3), replaced § 11 Abs. 1 (limitation), added § 14 Abs. 4 and replaced § 19 (fines for widespread infringements)."@en .
+
+lg:DE-UWG-s5-1 lgo:amendedBy lg:DE-UWG-Verbraucherschutz-2021 .
+lg:DE-UWG-s5a-1 lgo:amendedBy lg:DE-UWG-Verbraucherschutz-2021 .
+lg:DE-UWG-s5a-4 lgo:amendedBy lg:DE-UWG-Verbraucherschutz-2021 .
+lg:DE-UWG-s5b-1 lgo:amendedBy lg:DE-UWG-Verbraucherschutz-2021 .
+lg:DE-UWG-s5b-4 lgo:amendedBy lg:DE-UWG-Verbraucherschutz-2021 .
+lg:DE-UWG-s7-2 lgo:amendedBy lg:DE-UWG-Verbraucherschutz-2021 .
+lg:DE-UWG-s7-2-1 lgo:amendedBy lg:DE-UWG-Verbraucherschutz-2021 .
+lg:DE-UWG-s7-2-2 lgo:amendedBy lg:DE-UWG-Verbraucherschutz-2021 .
+lg:DE-UWG-s7-2-3 lgo:amendedBy lg:DE-UWG-Verbraucherschutz-2021 .
+lg:DE-UWG-s7-3 lgo:amendedBy lg:DE-UWG-Verbraucherschutz-2021 .
+
 lg:DE-UWG-s8-3 lgo:amendedBy lg:DE-UWG-Reform-2020 .
 lg:DE-UWG-s8c-1 lgo:amendedBy lg:DE-UWG-Reform-2020 .
 lg:DE-UWG-s8c-2 lgo:amendedBy lg:DE-UWG-Reform-2020 .
-lg:DE-UWG-s11-1 lgo:amendedBy lg:DE-UWG-Reform-2020 .
+lg:DE-UWG-s11-1 lgo:amendedBy lg:DE-UWG-Reform-2020 , lg:DE-UWG-Verbraucherschutz-2021 .
 lg:DE-UWG-s13-1 lgo:amendedBy lg:DE-UWG-Reform-2020 .
 lg:DE-UWG-s13-2 lgo:amendedBy lg:DE-UWG-Reform-2020 .
 lg:DE-UWG-s13-3 lgo:amendedBy lg:DE-UWG-Reform-2020 .
@@ -197,6 +281,68 @@ lg:DE-PAngV
     eli:transposes lg:EU-1998-6 .
 lg:DE-BFSG eli:title "Accessibility Strengthening Act"@en ;
     rdfs:comment "Transposes the European Accessibility Act; applies to services for consumers provided after 28 June 2025, including e-commerce. Microenterprises providing services are exempt (§ 3 Abs. 3)."@en .
+
+lg:DE-BFSGV
+    eli:title "Ordinance on the accessibility requirements for products and services under the Accessibility Strengthening Act"@en ;
+    eli:first_date_entry_in_force "2025-06-28"^^xsd:date ;
+    rdfs:comment "The Rechtsverordnung BFSG § 3 Abs. 2 authorises (Verordnung vom 15. Juni 2022, BGBl. I S. 928, amended by Art. 1 V v. 10.7.2026 BGBl. 2026 I Nr. 205): the concrete accessibility requirements — for services the general requirements of § 12, the sectoral additions of §§ 13–19 (e-commerce: § 19) and the functional performance criteria of §§ 20–21. In force since 28 June 2025, the same day the BFSG's service duties began."@en .
+
+lg:DE-BFSG-s2
+    rdfs:comment "Begriffsbestimmungen: Nr. 17 Kleinstunternehmen (fewer than 10 employees AND annual turnover or annual balance-sheet total of at most €2 million), Nr. 22 Marktüberwachungsbehörde (the authority designated by Land law — the Act names no single body), Nr. 26 Dienstleistungen im elektronischen Geschäftsverkehr (digital services under § 1 Abs. 4 Nr. 1 DDG offered via websites and mobile apps, provided electronically on individual consumer request in connection with concluding a consumer contract)."@en .
+lg:DE-BFSG-s3-3
+    rdfs:comment "The small-business exemption covers only Kleinstunternehmen that provide services — it does not exempt product manufacturers or sellers of products."@en .
+lg:DE-BFSG-s14-2
+    rdfs:comment "The provider must keep the Annex 3 information available for as long as it offers the service."@en .
+lg:DE-BFSG-s14-3
+    rdfs:comment "The provider must ensure ongoing conformity with the accessibility requirements."@en .
+lg:DE-BFSG-s14-4
+    rdfs:comment "On non-conformity the provider must take corrective measures; if the service does not meet the requirements it must inform the market-surveillance authority and the authorities of the other Member States where it offers the service, with detailed particulars."@en .
+lg:DE-BFSG-s14-5
+    rdfs:comment "The provider must provide the market-surveillance authority with information and documents needed for its checks, on request."@en .
+lg:DE-BFSG-s20-1
+    rdfs:comment "Each Land must ensure its market-surveillance authorities can perform the tasks of the Act — designation is Land law, so no single federal authority is named. Which body the Länder designated is not yet sourced in the graph."@en .
+lg:DE-BFSG-s20-2
+    rdfs:comment "The Länder draw up a market-surveillance strategy for products (§ 1 Abs. 2), applying Art. 13(1)-(2) Regulation (EU) 2019/1020 correspondingly, and send it to the central liaison office."@en .
+lg:DE-BFSG-s27-1
+    rdfs:comment "The central liaison office (which coordinates the EU market-surveillance network under Regulation (EU) 2019/1020) reports the Länder's market-surveillance strategy and the authorities' responsibilities to the Commission and other Member States."@en .
+lg:DE-BFSG-s27-2
+    rdfs:comment "The central liaison office publishes a summary of the market-surveillance strategy."@en .
+lg:DE-BFSG-s27-3
+    rdfs:comment "The central liaison office performs the Art. 31(2) Regulation (EU) 2019/1020 tasks for product market surveillance."@en .
+lg:DE-BFSG-s28-1
+    rdfs:comment "On reason to suspect non-conformity, the authority checks whether the service meets the accessibility requirements."@en .
+lg:DE-BFSG-s28-2
+    rdfs:comment "The authority also checks services ex officio by appropriate sampling; for websites and mobile applications it uses the Annex 1 no. 1 criteria and selects samples per Annex 1 no. 2."@en .
+lg:DE-BFSG-s28-3
+    rdfs:comment "Where a provider relies on §§ 16 or 17 (disproportionate burden / fundamental alteration), the authority checks whether the required assessment was made, whether the Annex 4 criteria were properly applied, and whether the remaining requirements are met."@en .
+lg:DE-BFSG-s28-4
+    rdfs:comment "On a consumer's application the authority must provide, in a perceivable form, whether a given actor complies and the actor's self-assessment under §§ 16(1)/17(1), explaining in plain language where needed."@en .
+lg:DE-BFSG-s28-5
+    rdfs:comment "In the Abs. 4 procedure, hearing- and speech-impaired persons may communicate in sign language or via communication aids; the authority bears the cost."@en .
+lg:DE-BFSG-s28-6
+    rdfs:comment "BGG §§ 10–11 apply correspondingly to the Abs. 4 procedure."@en .
+lg:DE-BFSG-s29-1
+    rdfs:comment "First enforcement stage for a non-conforming service: the authority orders the provider to remedy within a reasonable deadline."@en .
+lg:DE-BFSG-s29-2
+    rdfs:comment "Second stage: renewed order, now threatening prohibition of the offer or provision of the service."@en .
+lg:DE-BFSG-s29-3
+    rdfs:comment "Third stage: the authority may order the service to cease; it lifts the order once conformity is shown."@en .
+lg:DE-BFSG-s32-1
+    rdfs:comment "A consumer may apply for enforcement proceedings against a provider; recognised disability associations (BGG § 15(3)) or UKlaG § 3(1) bodies may apply on the consumer's behalf."@en .
+lg:DE-BFSG-s32-2
+    rdfs:comment "Proceedings may also be initiated on application of a recognised association or UKlaG body where the alleged breach touches its statutory remit; no own-rights violation is needed."@en .
+lg:DE-BFSG-s32-3
+    rdfs:comment "The authority decides applications by formal decision (Bescheid)."@en .
+lg:DE-BFSG-s32-4
+    rdfs:comment "Hearing- and speech-impaired applicants may communicate in sign language or via communication aids; the authority bears the cost."@en .
+lg:DE-BFSG-s32-5
+    rdfs:comment "BGG §§ 10–11 apply correspondingly to the proceedings."@en .
+lg:DE-BFSG-s37-1
+    rdfs:comment "Administrative offences (intentional or negligent): Nr. 8 is offering or providing a service contrary to § 14(1) read with the BFSGV — i.e. a non-accessible e-commerce service or a missing Annex 3 statement; other numbers cover product, CE-marking and information breaches."@en .
+lg:DE-BFSG-s37-2
+    rdfs:comment "Fines up to €100,000 for the cases of Abs. 1 Nr. 1, 7, 8, 9 and 10 (including the § 14(1) service offence), up to €10,000 otherwise; the OWiG applies correspondingly."@en .
+lg:DE-BFSG-anlage3
+    rdfs:comment "Annex 3 (for §§ 14 and 28): the information a service provider must publish — a general description of how the service meets the requirements, the information needed to understand its operation, and the competent market-surveillance authority — in an accessible form and in general terms and conditions or another clearly perceptible manner. This is the 'accessibility statement' content."@en .
 
 lg:DE-BGB-s356a-1
     rdfs:comment "In force since 19 June 2026 (transposing Article 11a of the Consumer Rights Directive, inserted by Directive (EU) 2023/2673)."@en .
@@ -304,3 +450,208 @@ lg:DE-BApO
 lg:DE-HwO
     eli:title "Crafts Code"@en ;
     rdfs:comment "Regulates the self-employed operation of the zulassungspflichtige Handwerke listed in Anlage A (Nr. 1–53): only persons entered in the Handwerksrolle may operate one (§ 1 Abs. 1), the Handwerkskammer of the Kammerbezirk leads the register (§ 6) and every craft business belongs to it (§ 90 Abs. 2). Entry normally requires the Meisterprüfung (§ 7 Abs. 1a), with an experience route (§ 7b) and exceptions (§§ 8, 9); the Handwerkskarte is issued on entry (§ 10 Abs. 2). The protected title 'Meister/Meisterin' with the craft name is reserved to those who passed the Meisterprüfung (§ 51 Abs. 1). The Handwerkskammern are Körperschaften des öffentlichen Rechts established by Land Rechtsverordnung (§ 90 Abs. 5); their Satzung and the Meisterprüfungs-Verordnungen issued under §§ 42 and 45 set the detailed rules. Operating a listed craft without Handwerksrolle entry and misusing the Meister title are Ordnungswidrigkeiten (§ 117). Zulassungsfreie Handwerke and handwerksähnliche Gewerbe are listed in Anlage B and need no licence (§ 18)."@en .
+
+# --- Land press laws (additions to data/extracted/de/press-*.ttl) -------------------
+# The Länder's press laws (Landespressegesetze) answer "does a flyer need an imprint?": every
+# Druckwerk appearing in the Land needs the press-law Impressum — printer and publisher, plus a
+# verantwortlicher Redakteur for periodicals — while "harmless" printed matter serving only
+# trade, domestic or social life is exempt. Seven Länder are transcribed word for word below; the
+# other nine could not be obtained from an official publication that permits automated access —
+# their status and what was tried is listed in the note at the end of this section.
+
+lg:DE-LPrG-NW
+    eli:title "Press Act of North Rhine-Westphalia (Landespressegesetz NRW)"@en ;
+    rdfs:comment "Consolidated text from recht.nrw.de; § 7 (definitions and exemptions) and § 8 (Impressum) modelled — the provisions behind lg:DE-R-print-imprint and lg:DE-R-print-editorial-responsibility."@en .
+
+lg:DE-BayPrG
+    eli:title "Bavarian Press Act (Bayerisches Pressegesetz)"@en ;
+    rdfs:comment "Consolidated text from gesetze-bayern.de; Art. 6–8 modelled. Bavaria adds a circulation threshold: periodical works under 500 copies count as Zeitungen/Zeitschriften only if not tied to a fixed circle of readers."@en .
+
+lg:DE-BbgPG
+    eli:title "Brandenburg State Press Act (Brandenburgisches Landespressegesetz)"@en ;
+    rdfs:comment "Consolidated text from bravors.brandenburg.de; § 7–8 modelled. The provisions use gendered forms ('Druckerin oder des Druckers'); the portal renders the § 7 Abs. 3 items as an unnumbered list, so the harmless-matter item is transcribed as its own paragraph."@en .
+
+lg:DE-PresseG-BR
+    eli:title "Press Act of the Free Hanseatic City of Bremen (Pressegesetz)"@en ;
+    rdfs:comment "Consolidated text from transparenz.bremen.de; § 7–8 modelled. Bremen replaced 'Druckwerk' with the broader 'Medienwerk' — works intended for electronic networks count too — while § 8 still says Druckwerk."@en .
+
+lg:DE-NPresseG
+    eli:title "Lower Saxony Press Act (Niedersächsisches Pressegesetz)"@en ;
+    rdfs:comment "Consolidated text from VORIS (voris.wolterskluwer-online.de); § 7–8 modelled. The harmless-matter exemption also covers signature sheets for popular initiatives, petitions and citizens' initiatives."@en .
+
+lg:DE-SaechsPresseG
+    eli:title "Saxon Press Act (Sächsisches Pressegesetz)"@en ;
+    rdfs:comment "Consolidated text from revosax.sachsen.de; § 6 (Impressum, carrying the Druckwerk definition) and § 15 Abs. 2 (scope exemptions) modelled. § 15 Abs. 2 Satz 2 exempts harmless printed matter from §§ 6, 7 and 9–11 — the whole press-law apparatus, not only the imprint."@en .
+
+lg:DE-LMG
+    eli:title "Rhineland-Palatinate Media Act (Landesmediengesetz, LMG)"@en ;
+    rdfs:comment "Transcribed from the official promulgation in Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz Nr. 18 vom 27.12.2018 (GVBl. S. 431), the version of 19.12.2018; § 9 (Impressum) and § 3 Abs. 2 Nrn. 1–2 (Druckwerk definitions) are unchanged by later amendments and current, § 1 Abs. 4 (harmless-matter exemption) is now § 1 Abs. 3 since 30.10.2025 with Nr. 3 extended to referendums. The consolidated text on landesrecht.rlp.de is robots-disallowed, so the gazette PDF is the stored original."@en .
+
+lg:DE-LPrG-NW-s7-1
+    rdfs:comment "The Druckwerk definition: writings, spoken recordings, graphic representations with or without text and music with text or explanation, produced by letterpress or another mass-reproduction process and intended for distribution."@en .
+lg:DE-LPrG-NW-s7-2
+    rdfs:comment "Material supplied by news agencies, press correspondences, feature services and press-editorial auxiliaries counts as Druckwerke whatever its technical form."@en .
+lg:DE-LPrG-NW-s7-3
+    rdfs:comment "Scope carve-out: official publications containing only official communications, and harmless printed matter, are outside the press law."@en .
+lg:DE-LPrG-NW-s7-3-nr2
+    rdfs:comment "The harmless-printed-matter exemption: works serving only trade, transport, domestic or social life — forms, price lists, advertising matter, family notices, business, annual and administrative reports — and ballot papers for elections."@en .
+lg:DE-LPrG-NW-s7-4
+    rdfs:comment "Periodische Druckwerke appear in a continuous, if irregular, sequence at intervals of no more than six months."@en .
+lg:DE-LPrG-NW-s8-1
+    rdfs:comment "The press-law Impressum for every Druckwerk appearing in North Rhine-Westphalia: name or firm and address of printer and publisher; for self-publication the author or editor stands in for the publisher."@en .
+lg:DE-LPrG-NW-s8-2
+    rdfs:comment "Periodicals must additionally name the verantwortlicher Redakteur — the 'V.i.S.d.P.' — with name and address; several editors' areas of responsibility must be stated and an advertising-section responsible person named."@en .
+lg:DE-LPrG-NW-s8-3
+    rdfs:comment "Newspapers and connected papers taking over whole editorial pages must name the editor responsible for the taken-over part; supplements and local editions must also name the parent paper's publisher."@en .
+
+lg:DE-BayPrG-art6-1
+    rdfs:comment "The Druckwerk definition; Bavaria requires distribution 'in der Öffentlichkeit' (to the public)."@en .
+lg:DE-BayPrG-art6-2
+    rdfs:comment "Periodische Druckwerke appear at intervals of no more than six months."@en .
+lg:DE-BayPrG-art6-3
+    rdfs:comment "Zeitungen and Zeitschriften are periodical works with a circulation over 500 copies; below that they count only if their distribution is not tied to a fixed circle of persons."@en .
+lg:DE-BayPrG-art7-1
+    rdfs:comment "Impressum for every Druckwerk appearing in Bavaria: printer and publisher named — self-publication substitutes author or editor — with name or firm and address."@en .
+lg:DE-BayPrG-art7-2
+    rdfs:comment "Harmless exemption: works serving only trade or transport, domestic or social life — forms, price lists, instructions for use, tickets, family notices and the like."@en .
+lg:DE-BayPrG-art7-3
+    rdfs:comment "Ballot papers are exempt where they carry only the election's purpose, time and place and the names of parties and candidates."@en .
+lg:DE-BayPrG-art8-1
+    rdfs:comment "Zeitungen and Zeitschriften must name the verantwortliche(n) Redakteur(e) on every issue with name and address; official gazettes of public authorities are excepted."@en .
+lg:DE-BayPrG-art8-2
+    rdfs:comment "Several responsible editors must have their subject areas stated; an advertising-section responsible person must be named."@en .
+lg:DE-BayPrG-art8-3
+    rdfs:comment "Ownership and participation disclosure for publishers of newspapers and magazines: timing by publication frequency, minimum particulars (name, profession, residence) of owners and ≥25 % shareholders, silent partnerships, trusts, party holdings."@en .
+lg:DE-BayPrG-art8-4
+    rdfs:comment "Newspapers and connected papers taking over substantial parts must name the responsible editor and publisher of the other work."@en .
+
+lg:DE-BbgPG-s7-1
+    rdfs:comment "The Druckwerk definition — Brandenburg names any mass-reproduction process, without 'Buchdruckerpresse'."@en .
+lg:DE-BbgPG-s7-2
+    rdfs:comment "Material supplied by news agencies, press correspondences, feature services and press-editorial auxiliaries counts as Druckwerke whatever its technical form."@en .
+lg:DE-BbgPG-s7-3
+    rdfs:comment "Scope carve-out: official publications containing only official communications, and harmless printed matter, are outside the press law."@en .
+lg:DE-BbgPG-s7-3-nr2
+    rdfs:comment "The harmless-printed-matter exemption (Abs. 3 Nr. 2): works serving only trade, transport, domestic or social life — forms, price lists, advertising matter, family notices, business, annual and administrative reports — and ballot papers. The portal renders the numbered items as an unnumbered list; this paragraph is that item, transcribed verbatim."@en .
+lg:DE-BbgPG-s7-4
+    rdfs:comment "Periodische Druckwerke appear in a continuous, if irregular, sequence at intervals of no more than six months."@en .
+lg:DE-BbgPG-s8-1
+    rdfs:comment "The press-law Impressum for every Druckwerk appearing in Brandenburg: name or firm and address of printer and publisher; for self-publication the author or editor stands in for the publisher. Gendered forms ('Druckerin oder des Druckers')."@en .
+lg:DE-BbgPG-s8-2
+    rdfs:comment "Periodicals must additionally name the verantwortliche Redakteurin/des verantwortlichen Redakteurs with name and address; several editors' areas must be stated and an advertising-section responsible person named."@en .
+lg:DE-BbgPG-s8-3
+    rdfs:comment "Newspapers and connected papers taking over whole editorial pages must name the responsible editor and publisher of the taken-over part; head papers must name the main paper's title."@en .
+
+lg:DE-PresseG-BR-s7-1
+    rdfs:comment "The Medienwerk definition — Bremen's successor term to Druckwerk, also covering works intended for distribution in electronic networks."@en .
+lg:DE-PresseG-BR-s7-2
+    rdfs:comment "Material supplied by news agencies, press correspondences, feature services and press-editorial auxiliaries counts as Medienwerke whatever its technical form."@en .
+lg:DE-PresseG-BR-s7-3
+    rdfs:comment "Scope carve-out: official publications containing only official communications, and harmless printed matter, are outside the press law."@en .
+lg:DE-PresseG-BR-s7-3-nr2
+    rdfs:comment "The harmless-printed-matter exemption: works serving only trade, transport, domestic or social life — forms, price lists, advertising matter, family notices, business, annual and administrative reports — and ballot papers."@en .
+lg:DE-PresseG-BR-s7-4
+    rdfs:comment "Periodische Medienwerke appear in a continuous, if irregular, sequence at intervals of no more than six months."@en .
+lg:DE-PresseG-BR-s8-1
+    rdfs:comment "The press-law Impressum for every Druckwerk appearing in Bremen: name or firm and address of printer and publisher; for self-publication the author or editor stands in. Where the work does not appear in a commercial or self-employed professional activity, a reachability address may replace a private home address."@en .
+lg:DE-PresseG-BR-s8-2
+    rdfs:comment "Periodicals must additionally name the verantwortlicher Redakteur with name and address; several editors' areas must be stated and an advertising-section responsible person named."@en .
+lg:DE-PresseG-BR-s8-3
+    rdfs:comment "Newspapers and connected papers taking over substantial parts must name the editor responsible for the taken-over part."@en .
+
+lg:DE-NPresseG-s7-1
+    rdfs:comment "The Druckwerk definition."@en .
+lg:DE-NPresseG-s7-2
+    rdfs:comment "Material supplied by news agencies, press correspondences, feature services and press-editorial auxiliaries counts as Druckwerke whatever its technical form."@en .
+lg:DE-NPresseG-s7-3
+    rdfs:comment "Scope carve-out: official publications containing only official communications, and harmless printed matter, are outside the press law."@en .
+lg:DE-NPresseG-s7-3-nr2
+    rdfs:comment "The harmless-printed-matter exemption — broader than elsewhere: works serving only trade, transport, domestic or social life, signature sheets for popular initiatives, petitions and citizens' initiatives, ballots for elections and referenda."@en .
+lg:DE-NPresseG-s7-4
+    rdfs:comment "Periodische Druckwerke appear in a continuous, if irregular, sequence at intervals of no more than six months."@en .
+lg:DE-NPresseG-s8-1
+    rdfs:comment "The press-law Impressum for every Druckwerk appearing in Lower Saxony: name or firm and address of printer and publisher; for self-publication name and address of author or editor."@en .
+lg:DE-NPresseG-s8-2
+    rdfs:comment "Periodicals must additionally name the verantwortlicher Redakteur with name and address; several editors' areas must be stated and an advertising-section responsible person named."@en .
+lg:DE-NPresseG-s8-3
+    rdfs:comment "Newspapers and connected papers taking over whole editorial pages must name the responsible editor and address for the taken-over part."@en .
+
+lg:DE-SaechsPresseG-s6-1
+    rdfs:comment "§ 6 fuses definition and duty: every Druckwerk appearing in Saxony must visibly name the printer's and publisher's name or firm and address; for self-publication the editor's or author's particulars replace the publisher's."@en .
+lg:DE-SaechsPresseG-s6-2
+    rdfs:comment "Periodical Druckwerke must appoint at least one verantwortlicher Redakteur, named and addressed on the work; several editors' spatial or subject areas must be stated and an advertising-section responsible person appointed."@en .
+lg:DE-SaechsPresseG-s6-3
+    rdfs:comment "Newspapers and connected papers taking over whole editorial pages must disclose this in the imprint with the responsible editor's and publisher's particulars for the taken-over part."@en .
+lg:DE-SaechsPresseG-s6-4
+    rdfs:comment "The publisher — or, for self-publication, the editor or author — is responsible for including the imprint."@en .
+lg:DE-SaechsPresseG-s15-2
+    rdfs:comment "§ 15 Abs. 2 Satz 1 exempts official publications containing only official communications from §§ 7 and 9."@en .
+lg:DE-SaechsPresseG-s15-2-satz2
+    rdfs:comment "The harmless-printed-matter exemption (Satz 2 of one original paragraph, transcribed as its own provision): publications serving only trade or transport, domestic or social life — forms, price lists, advertising matter, family notices, business, annual and administrative reports — and ballot papers escape §§ 6, 7 and 9–11, the whole press-law apparatus."@en .
+
+lg:DE-LMG-s1-3-nr2
+    rdfs:comment "Quoted from the 2018 gazette, where it was § 1 Abs. 4 Nr. 2; since 30.10.2025 the paragraph is § 1 Abs. 3, and the 2025 amending act (GVBl. S. 586, not stored) left the wording of Nr. 2 unchanged. The harmless-printed-matter exemption: works serving only trade, transport, domestic or social life — forms, price lists, advertising matter, family notices, business, annual and administrative reports — escape the press-law duties (Nr. 3 adds ballot papers for elections, extended to referendums by the 2025 amendment)."@en .
+lg:DE-LMG-s3-2
+    rdfs:comment "The defined terms of the act: only the Druckwerk definitions (Nrn. 1–2) are transcribed; the later numbering entries define Rundfunk programme terms and were renumbered by the 2020 and 2025 amendments."@en .
+lg:DE-LMG-s3-2-nr1
+    rdfs:comment "The Druckwerk definition — broader than most Länder's: besides writings, spoken recordings, printed music and graphic representations with explanatory text produced by a mass-reproduction process and intended for distribution, it covers texts in filmed or electronically recorded form, and material supplied by news agencies, press correspondences, feature services and press-editorial auxiliaries."@en .
+lg:DE-LMG-s3-2-nr2
+    rdfs:comment "Periodische Druckwerke appear in a continuous, if irregular, sequence at intervals of no more than six months."@en .
+lg:DE-LMG-s9-1
+    rdfs:comment "The press-law Impressum for every Druckwerk appearing in Rheinland-Pfalz: name or firm and address of the persons who printed and published the work; for self-publication the persons who authored or edit it."@en .
+lg:DE-LMG-s9-2
+    rdfs:comment "Periodicals must additionally name and address the redaktionell verantwortliche Person; several editors' areas of responsibility must be stated and an advertising-section responsible person named."@en .
+lg:DE-LMG-s9-3
+    rdfs:comment "Newspapers and connected papers taking over the predominant part must name the responsible editor and the person who originally published the taken-over part."@en .
+lg:DE-LMG-s9-4
+    rdfs:comment "Ownership disclosure for periodical publishers: who is economically involved in financing the enterprise (>5 % of capital or voting rights) is disclosed in the first issue of every calendar half-year, and for daily newspapers additionally in the first issue of the following calendar quarter when participation changes."@en .
+lg:DE-LMG-s9-5
+    rdfs:comment "Responsibility for the imprint: whoever printed or published the work answers for its inclusion; for correctness the editorially responsible persons — or, for self-publication, the authors or editors — answer."@en .
+# § 9 Abs. 6 of the LMG (Rundfunk-only: a non-natural-person broadcaster appoints a
+# programme-responsible person) is transcribed in the source for completeness but carries no
+# lga:provision — it is not modelled.
+
+# The nine remaining Länder's press laws have not been transcribed for the graph. For each, the
+# official consolidated portal was checked first — all are juris platforms whose robots.txt
+# disallows automated access ("User-agent: * / Disallow: /") — and then official alternatives
+# (gazette archives, Landtag document portals, ministry pages) were tried without bypassing any
+# restriction. Section numbers (Impressum / definitions / exemption) below come from secondary
+# sources and are unverified; nothing was stored as a source. Status per Land:
+#   Berlin      BlnPrG §§ 6–7          gesetze.berlin.de disallows; berlin.de's official GVBl archive
+#                                     covers only 2004 onward and the act dates from 1965.
+#   Baden-Württ. PresseG BW §§ 7–8     landesrecht-bw.de disallows; landtag-bw.de's GBl archive
+#                                     (1950–2026) is accessible but only as scanned PDFs whose
+#                                     OCR text layer is unreliable — a word-for-word check cannot
+#                                     pass, so no transcription was attempted.
+#   Hessen      HPresseG §§ 4, 6–7      rv.hessenrecht.hessen.de disallows; the Landtag document
+#                                     portal starweb.hessen.de serves GVBl and Drucksachen PDFs
+#                                     but its 2004 gazette issues are scans and the JS-driven
+#                                     search could not be queried reliably; the HPresseG Neufassung
+#                                     of 12.12.2003 (GVBl. I 2004 S. 2) plus the 2005, 2010 and
+#                                     2018 amendment laws would all be needed.
+#   Hamburg     HmbPresseG §§ 7–8       landesrecht-hamburg.de disallows; the Hamburg GVBl is
+#                                     published by Lütcke & Wulff (luewu.de, linked from
+#                                     hamburg.de) but its online archive covers only 2014 onward
+#                                     and the act dates from 1965.
+#   Meckl.-Vorp. LPrG M-V §§ 6–7        landesrecht-mv.de disallows; no official online GVOBl
+#                                     archive was found — the act of 6.6.1993 (GVOBl. M-V S. 541)
+#                                     and its amendments through 2018 are not published
+#                                     elsewhere officially.
+#   Schleswig-H. PresseG SH 2005 §§ 6–7 gesetze-rechtsprechung.sh.juris.de disallows; the official
+#                                     Verkündungsportal (verkuendungsportal.schleswig-holstein.de)
+#                                     archives the GVOBl only as whole-year PDFs of hundreds of
+#                                     MB (2005 alone ≈ 545 MB), too large to store, and the
+#                                     Landtag document portal (e-lissh.landtag.ltsh.de) is
+#                                     JS-driven.
+#   Saarland    SMG § 8                recht.saarland.de disallows; saarland.de sits behind a WAF
+#                                     challenge (not bypassed); the SMG of 27.2.2002 and its
+#                                     amendments through 2023 would each have to be assembled.
+#   Sachsen-Anh. LPresseG §§ 6–7, 7a    landesrecht.sachsen-anhalt.de disallows; the consolidated
+#                                     Neufassung of 2.5.2013 exists only in GVBl LSA Nr. 12
+#                                     (14.5.2013 S. 198), published only on the juris platform;
+#                                     the Landtag Drucksachen carry the amendment laws, not the
+#                                     full consolidated text.
+#   Thüringen   TPG §§ 5–7             landesrecht.thueringen.de disallows; thueringen.de is behind
+#                                     a Link11 CAPTCHA (not bypassed); the TPG of 31.7.1991 and
+#                                     its amendments through 2023 are not published elsewhere
+#                                     officially.

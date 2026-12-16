@@ -22,6 +22,48 @@ lg:DE-DDG
     lgo:sourceDocument lg:DE-DDG-source ;
     lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/"^^xsd:anyURI .
 
+lg:DE-DDG-s10-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 10 Abs. 1 DDG" ;
+    lgo:refersTo lg:DE-DDG-s9-1 , lg:DE-DDG-s9-2 ;
+    lgo:regulates lgv:AvmsProviderList ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[15]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__10.html"^^xsd:anyURI .
+
+lg:DE-DDG-s10-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s10-1 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[15]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__10.html"^^xsd:anyURI ;
+    lgo:text "(1) Anbieter von audiovisuellen Mediendiensten und Videosharingplattform-Anbieter sind verpflichtet, der nach Landesrecht zuständigen Behörde auf Verlangen Auskünfte über die in § 2 Absatz 2 bis 7 genannten Kriterien zu erteilen, soweit dies für die Erfüllung der Aufgaben nach § 9 Absatz 1 Satz 2 und Absatz 2 erforderlich ist."@de .
+
+lg:DE-DDG-s10-2
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 10 Abs. 2 DDG" ;
+    lgo:refersTo lg:DE-DDG-s10-1 ;
+    lgo:regulates lgv:AvmsProviderList ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[15]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__10.html"^^xsd:anyURI .
+
+lg:DE-DDG-s10-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s10-2 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[15]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__10.html"^^xsd:anyURI ;
+    lgo:text "(2) Anbieter von audiovisuellen Mediendiensten und Videosharingplattform-Anbieter können die Auskunft auf solche Fragen verweigern, deren Beantwortung sie selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr der Verfolgung wegen einer Straftat oder einer Ordnungswidrigkeit aussetzen würde. Sie sind über ihr Recht zur Auskunftsverweigerung zu belehren. Die Tatsache, auf die der Anbieter von audiovisuellen Mediendiensten oder der Videosharingplattform-Anbieter die Verweigerung der Auskunft nach Satz 1 stützt, ist auf Verlangen glaubhaft zu machen. Es genügt die eidliche Versicherung des Anbieters von audiovisuellen Mediendiensten oder des Videosharingplattform-Anbieters."@de .
+
 lg:DE-DDG-s3-1
     a lgo:Provision ;
     eli:is_part_of lg:DE-DDG ;
@@ -322,6 +364,239 @@ lg:DE-DDG-s6-2-q1
     lgo:sourceElement "/dokumente/norm[9]/textdaten[1]/text[1]/Content[1]/P[2]" ;
     lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__6.html"^^xsd:anyURI ;
     lgo:text "(2) Werden kommerzielle Kommunikationen per elektronischer Post versandt, darf in der Kopf- und in der Betreffzeile weder der Absender noch der kommerzielle Charakter der Nachricht verschleiert oder verheimlicht werden. Ein Verschleiern oder Verheimlichen liegt dann vor, wenn die Kopf- oder die Betreffzeile absichtlich so gestaltet ist, dass der Empfänger vor Einsichtnahme in den Inhalt der Kommunikation keine oder irreführende Informationen über die tatsächliche Identität des Absenders oder den kommerziellen Charakter der Nachricht erhält."@de .
+
+lg:DE-DDG-s7-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 7 Abs. 1 DDG" ;
+    lgo:refersTo lg:EU-2022-2065-art4-1 , lg:EU-2022-2065-art4-2 , lg:EU-2022-2065-art4-3 , lg:EU-2022-2065-art5-1 , lg:EU-2022-2065-art5-2 , lg:EU-2022-2065-art6-1 , lg:EU-2022-2065-art6-2 , lg:EU-2022-2065-art6-3 , lg:EU-2022-2065-art6-4 , lg:EU-2022-2065-art7 , lg:EU-2022-2065-art8 ;
+    lgo:regulates lgv:IntermediaryServiceLiabilityExemption , lgv:NoGeneralMonitoringObligation ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[11]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__7.html"^^xsd:anyURI .
+
+lg:DE-DDG-s7-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s7-1 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[11]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__7.html"^^xsd:anyURI ;
+    lgo:text "(1) Die Artikel 4 bis 8 der Verordnung (EU) 2022/2065 gelten für alle Diensteanbieter einschließlich der öffentlichen Stellen unabhängig davon, ob für die Nutzung ein Entgelt erhoben wird."@de .
+
+lg:DE-DDG-s7-2
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 7 Abs. 2 DDG" ;
+    lgo:regulates lgv:WirelessLocalNetworkAccess ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[11]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__7.html"^^xsd:anyURI .
+
+lg:DE-DDG-s7-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s7-2 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[11]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__7.html"^^xsd:anyURI ;
+    lgo:text """(2) Diensteanbieter, die Nutzern einen Internetzugang über ein drahtloses lokales Netzwerk zur Verfügung stellen, dürfen von einer Behörde nicht verpflichtet werden,
+1. vor Gewährung des Zugangs
+a) die persönlichen Daten von Nutzern zu erheben und zu speichern (Registrierung) oder
+b) die Eingabe eines Passworts zu verlangen oder
+2. das Anbieten des Dienstes dauerhaft einzustellen.
+Diensteanbieter können jedoch auf freiwilliger Basis die Nutzer identifizieren, eine Passworteingabe verlangen oder andere freiwillige Maßnahmen ergreifen."""@de .
+
+lg:DE-DDG-s7-3
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 7 Abs. 3 DDG" ;
+    lgo:refersTo lg:EU-2022-2065-art4-1 ;
+    lgo:regulates lgv:IntermediaryServiceLiabilityExemption ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[11]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__7.html"^^xsd:anyURI .
+
+lg:DE-DDG-s7-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s7-3 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[11]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__7.html"^^xsd:anyURI ;
+    lgo:text "(3) Haften Diensteanbieter nach Artikel 4 der Verordnung (EU) 2022/2065 nicht, so können sie auch nicht wegen einer rechtswidrigen Handlung eines Nutzers auf Schadensersatz oder Beseitigung oder Unterlassung einer Rechtsverletzung in Anspruch genommen werden; dasselbe gilt hinsichtlich aller Kosten für die Geltendmachung und Durchsetzung dieser Ansprüche. Satz 1 ist nicht anzuwenden, wenn der Diensteanbieter absichtlich mit einem Nutzer seines Dienstes zusammenarbeitet, um rechtswidrige Handlungen zu begehen."@de .
+
+lg:DE-DDG-s7-4
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 7 Abs. 4 DDG" ;
+    lgo:refersTo lg:DE-DDG-s7-2 , lg:DE-DDG-s7-3 ;
+    lgo:regulates lgv:IntermediaryServiceLiabilityExemption , lgv:WirelessLocalNetworkAccess ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[11]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__7.html"^^xsd:anyURI .
+
+lg:DE-DDG-s7-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s7-4 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[11]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__7.html"^^xsd:anyURI ;
+    lgo:text "(4) Die Absätze 2 und 3 sind auf Diensteanbieter auch dann anzuwenden, wenn der Dienst unentgeltlich oder durch eine öffentliche Stelle erbracht wird."@de .
+
+lg:DE-DDG-s8-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 8 Abs. 1 DDG" ;
+    lgo:regulates lgv:IpBlockingClaim ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[12]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__8.html"^^xsd:anyURI .
+
+lg:DE-DDG-s8-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s8-1 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[12]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__8.html"^^xsd:anyURI ;
+    lgo:text "(1) Wurde ein digitaler Dienst, der darin besteht, von einem Nutzer bereitgestellte Informationen in einem Kommunikationsnetz zu übermitteln oder den Zugang zu einem Kommunikationsnetz zu vermitteln, von einem Nutzer in Anspruch genommen, um das Recht am geistigen Eigentum eines anderen zu verletzen, und besteht für den Inhaber des Rechts keine andere Möglichkeit, der Verletzung seines Rechts abzuhelfen, so kann der Inhaber des Rechts von dem betroffenen Diensteanbieter die Sperrung der Nutzung von Informationen verlangen, um die Wiederholung der Rechtsverletzung zu verhindern."@de .
+
+lg:DE-DDG-s8-2
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 8 Abs. 2 DDG" ;
+    lgo:refersTo lg:DE-DDG-s8-1 ;
+    lgo:regulates lgv:IpBlockingClaim ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[12]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__8.html"^^xsd:anyURI .
+
+lg:DE-DDG-s8-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s8-2 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[12]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__8.html"^^xsd:anyURI ;
+    lgo:text "(2) Die Sperrung muss zumutbar und verhältnismäßig sein."@de .
+
+lg:DE-DDG-s8-3
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 8 Abs. 3 DDG" ;
+    lgo:refersTo lg:DE-DDG-s8-1 ;
+    lgo:regulates lgv:IpBlockingClaim ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[12]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__8.html"^^xsd:anyURI .
+
+lg:DE-DDG-s8-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s8-3 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[12]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__8.html"^^xsd:anyURI ;
+    lgo:text "(3) Ein Anspruch gegen den Diensteanbieter auf Erstattung der vor- und außergerichtlichen Kosten für die Geltendmachung und Durchsetzung des Anspruchs nach Absatz 1 besteht nicht, es sei denn, der Diensteanbieter arbeitet absichtlich mit einem Nutzer seines Dienstes zusammen, um das geistige Eigentum eines anderen zu verletzen."@de .
+
+lg:DE-DDG-s8-4
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 8 Abs. 4 DDG" ;
+    lgo:refersTo lg:DE-DDG-s7-1 , lg:DE-DDG-s8-1 , lg:DE-DDG-s8-2 , lg:DE-DDG-s8-3 , lg:EU-2022-2065-art4-1 , lg:EU-2022-2065-art5-1 , lg:EU-2022-2065-art6-1 ;
+    lgo:regulates lgv:IpBlockingClaim ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[12]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__8.html"^^xsd:anyURI .
+
+lg:DE-DDG-s8-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s8-4 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[12]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__8.html"^^xsd:anyURI ;
+    lgo:text "(4) Die Absätze 1 bis 3 gelten auch dann, wenn der Dienst unentgeltlich oder durch öffentliche Stellen erbracht wird. Verpflichtungen zur Entfernung von Informationen oder zur Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen aufgrund von gerichtlichen oder behördlichen Anordnungen bleiben auch im Fall einer beschränkten Verantwortlichkeit des Diensteanbieters nach den Artikeln 4 bis 6 der Verordnung (EU) 2022/2065 und des § 7 unberührt."@de .
+
+lg:DE-DDG-s9-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 9 Abs. 1 DDG" ;
+    lgo:regulates lgv:AvmsProviderList ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[14]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__9.html"^^xsd:anyURI .
+
+lg:DE-DDG-s9-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s9-1 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[14]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__9.html"^^xsd:anyURI ;
+    lgo:text "(1) Die nach Landesrecht zuständige Behörde erstellt jeweils eine Liste der Anbieter von audiovisuellen Mediendiensten und der Videosharingplattform-Anbieter, deren Sitzland Deutschland ist oder für die Deutschland als Sitzland gilt. In der Liste sind zu jedem audiovisuellen Mediendiensteanbieter und Videosharingplattform-Anbieter die maßgeblichen Kriterien nach § 2 Absatz 2 bis 7 anzugeben."@de .
+
+lg:DE-DDG-s9-2
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 9 Abs. 2 DDG" ;
+    lgo:refersTo lg:DE-DDG-s9-1 ;
+    lgo:regulates lgv:AvmsProviderList ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[14]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__9.html"^^xsd:anyURI .
+
+lg:DE-DDG-s9-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s9-2 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[14]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__9.html"^^xsd:anyURI ;
+    lgo:text "(2) Die nach Landesrecht zuständige Behörde übermittelt die Listen der Anbieter von audiovisuellen Mediendiensten und der Videosharingplattform-Anbieter sowie alle Aktualisierungen dieser Listen der für Kultur und Medien zuständigen obersten Bundesbehörde."@de .
+
+lg:DE-DDG-s9-3
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DDG ;
+    lgo:citation "§ 9 Abs. 3 DDG" ;
+    lgo:refersTo lg:DE-DDG-s9-2 ;
+    lgo:regulates lgv:AvmsProviderList ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[14]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__9.html"^^xsd:anyURI .
+
+lg:DE-DDG-s9-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-DDG-s9-3 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-DDG-source ;
+    lgo:sourceElement "/dokumente/norm[14]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ddg/__9.html"^^xsd:anyURI ;
+    lgo:text "(3) Die für Kultur und Medien zuständige oberste Bundesbehörde leitet die ihr übermittelten Listen der Anbieter von audiovisuellen Mediendiensten und Videosharingplattform-Anbietern sowie alle Aktualisierungen dieser Listen an die Europäische Kommission weiter."@de .
 
 lg:DE-DDG-source
     a lgo:SourceDocument ;

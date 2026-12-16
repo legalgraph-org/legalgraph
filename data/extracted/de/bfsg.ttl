@@ -22,6 +22,32 @@ lg:DE-BFSG
     lgo:sourceDocument lg:DE-BFSG-source ;
     lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/"^^xsd:anyURI .
 
+lg:DE-BFSG-anlage3
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "Anlage 3 BFSG" ;
+    lgo:regulates lgv:AccessibilityInformation ;
+    lgo:requiresDisclosureOf lgv:AccessibilityStatement ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[55]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/anlage_3.html"^^xsd:anyURI .
+
+lg:DE-BFSG-anlage3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-anlage3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[55]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/anlage_3.html"^^xsd:anyURI ;
+    lgo:text """1. Der Dienstleistungserbringer gibt zu seiner Dienstleistung im Sinne des § 1 Absatz 3 in seinen Allgemeinen Geschäftsbedingungen oder auf andere deutlich wahrnehmbare Weise an, wie sie die Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung erfüllt. Die entsprechenden Informationen umfassen eine Beschreibung der geltenden Anforderungen und decken, soweit für die Bewertung von Belang, die Gestaltung und die Durchführung der Dienstleistung ab. Neben den Anforderungen an die Verbraucherinformation nach Artikel 246 des Einführungsgesetzes zum Bürgerlichen Gesetzbuch enthalten die Informationen, soweit anwendbar, jedenfalls folgende Elemente:
+a) eine allgemeine Beschreibung der Dienstleistung in einem barrierefreien Format;
+b) Beschreibungen und Erläuterungen, die zum Verständnis der Durchführung der Dienstleistung erforderlich sind;
+c) eine Beschreibung, wie die Dienstleistung die einschlägigen in der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung aufgeführten Barrierefreiheitsanforderungen erfüllt;
+d) die Angabe der zuständigen Marktüberwachungsbehörde.
+2. Um den Anforderungen gemäß Nummer 1 dieser Anlage zu entsprechen, kann der Dienstleistungserbringer die harmonisierten Normen und technischen Spezifikationen, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht wurden, vollständig oder in Teilen anwenden."""@de .
+
 lg:DE-BFSG-s1-3
     a lgo:Provision ;
     eli:is_part_of lg:DE-BFSG ;
@@ -76,6 +102,447 @@ lg:DE-BFSG-s14-1-q1
 1. die Dienstleistung die Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung erfüllt und
 2. er die Informationen nach Anlage 3 Nummer 1 erstellt hat und diese Informationen für die Allgemeinheit in barrierefreier Form zugänglich gemacht hat; für die Zugänglichmachung sind die Vorgaben der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung maßgebend."""@de .
 
+lg:DE-BFSG-s14-2
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 14 Abs. 2 BFSG" ;
+    lgo:regulates lgv:AccessibilityInformation ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[21]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__14.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s14-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s14-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[21]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__14.html"^^xsd:anyURI ;
+    lgo:text "(2) Der Dienstleistungserbringer bewahrt die Informationen nach Absatz 1 Nummer 2 so lange auf, wie er die Dienstleistung anbietet oder erbringt."@de .
+
+lg:DE-BFSG-s14-3
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 14 Abs. 3 BFSG" ;
+    lgo:regulates lgv:Accessibility ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[21]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__14.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s14-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s14-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[21]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__14.html"^^xsd:anyURI ;
+    lgo:text "(3) Der Dienstleistungserbringer gewährleistet, dass die Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung stets erfüllt werden, wenn er eine Dienstleistung anbietet oder erbringt. Er trägt Veränderungen bei der Art und Weise der Erbringung der Dienstleistung, Veränderungen bei den geltenden Barrierefreiheitsanforderungen und Änderungen der harmonisierten Normen oder technischer Spezifikationen, auf die bei der Erklärung der Übereinstimmung der Dienstleistung mit den Barrierefreiheitsanforderungen verwiesen wird, gebührend Rechnung."@de .
+
+lg:DE-BFSG-s14-4
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 14 Abs. 4 BFSG" ;
+    lgo:regulates lgv:Accessibility ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[21]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__14.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s14-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s14-4 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[21]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__14.html"^^xsd:anyURI ;
+    lgo:text "(4) Bei Nichtkonformität ergreift der Dienstleistungserbringer die erforderlichen Korrekturmaßnahmen, um die Konformität der Dienstleistung mit den Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung herzustellen. Wenn die Dienstleistung den Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung nicht genügt, informiert der Dienstleistungserbringer darüber unverzüglich die Marktüberwachungsbehörde und die Marktüberwachungsbehörden der Mitgliedstaaten der Europäischen Union, in denen er die Dienstleistung anbietet oder erbringt. Dabei macht er ausführliche Angaben, insbesondere über die Art der Nichtkonformität und die ergriffenen Korrekturmaßnahmen."@de .
+
+lg:DE-BFSG-s14-5
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 14 Abs. 5 BFSG" ;
+    lgo:regulates lgv:Accessibility ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[21]/textdaten[1]/text[1]/Content[1]/P[5]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__14.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s14-5-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s14-5 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[21]/textdaten[1]/text[1]/Content[1]/P[5]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__14.html"^^xsd:anyURI ;
+    lgo:text "(5) Der Dienstleistungserbringer hat der Marktüberwachungsbehörde auf deren begründetes Verlangen alle Auskünfte zu erteilen, die erforderlich sind, um die Konformität der Dienstleistung nach Absatz 1 nachzuweisen. Er kooperiert mit der Marktüberwachungsbehörde auf deren begründetes Verlangen bei allen Maßnahmen, die zur Herstellung der Konformität ergriffen werden."@de .
+
+lg:DE-BFSG-s2
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 2 BFSG" ;
+    lgo:defines lgv:MarketSurveillanceAuthority , lgv:Microenterprise , lgv:ServiceInElectronicCommerce ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[5]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__2.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[5]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__2.html"^^xsd:anyURI ;
+    lgo:text """Im Sinne dieses Gesetzes ist oder sind
+1. „Menschen mit Behinderungen“ Menschen, die langfristige körperliche, seelische, geistige oder Sinnesbeeinträchtigungen haben, welche sie in Wechselwirkung mit einstellungs- und umweltbedingten Barrieren an der gleichberechtigten Teilhabe an der Gesellschaft hindern können; als langfristig gilt ein Zeitraum, der mit hoher Wahrscheinlichkeit länger als sechs Monate andauert;
+2. „Produkt“ ein Stoff, eine Zubereitung oder eine Ware, der oder die durch einen Fertigungsprozess hergestellt worden ist, mit Ausnahme von Lebensmitteln, Futtermitteln, lebenden Pflanzen und Tieren, Erzeugnissen menschlichen Ursprungs und Erzeugnissen von Pflanzen und Tieren, die unmittelbar mit ihrer künftigen Reproduktion zusammenhängen;
+3. „Dienstleistung“ eine Dienstleistung im Sinne des Artikels 4 Nummer 1 der Richtlinie 2006/123/EG des Europäischen Parlaments und des Rates vom 12. Dezember 2006 über Dienstleistungen im Binnenmarkt (ABl. L 376 vom 27.12.2006, S. 36);
+4. „Dienstleistungserbringer“ jede natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die auf dem Unionsmarkt eine Dienstleistung für Verbraucher erbringt oder anbietet, eine solche Dienstleistung zu erbringen;
+5. „audiovisuelle Mediendienste“ Dienste im Sinne des Artikels 1 Absatz 1 Buchstabe a der Richtlinie 2010/13/EU des Europäischen Parlaments und des Rates vom 10. März 2010 zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (ABl. L 95 vom 15.4.2010, S. 1; L 263 vom 6.10.2010, S. 15), die durch die Richtlinie (EU) 2018/1808 des Europäischen Parlaments und des Rates vom 14. November 2018 (ABl. L 303 vom 28.11.2018, S. 69) geändert worden ist;
+6. „Verbraucherendgeräte mit interaktivem Leistungsumfang, die für den Zugang zu audiovisuellen Mediendiensten verwendet werden“ Geräte für Verbraucher mit interaktivem Leistungsumfang, deren Hauptzweck es ist, Zugang zu audiovisuellen Mediendiensten zu bieten;
+7. „Telekommunikationsdienste\" ein Telekommunikationsdienst im Sinne des Artikels 2 Nummer 4 der Richtlinie (EU) 2018/1972 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 über den europäischen Kodex für die elektronische Kommunikation (ABl. L 321 vom 17.12.2018, S. 36; L 334 vom 27.12.2019, S. 164);
+8. „Text in Echtzeit“ eine Form der textbasierten Kommunikation in Punkt-zu-Punkt-Verbindungen oder bei Mehrpunktverbindungen, wobei der eingegebene Text so versendet wird, dass die Kommunikation vom Nutzer Zeichen für Zeichen als kontinuierlich wahrgenommen wird;
+9. „Bereitstellung auf dem Markt“ jede entgeltliche oder unentgeltliche Abgabe eines Produkts zum Vertrieb, zum Gebrauch oder zum Verbrauch auf dem Unionsmarkt im Rahmen einer Geschäftstätigkeit;
+10. „Inverkehrbringen“ die erstmalige Bereitstellung eines Produkts auf dem Unionsmarkt;
+11. „Hersteller“ jede natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die ein Produkt herstellt oder entwickeln oder herstellen lässt und dieses Produkt unter ihrem eigenen Namen oder ihrer eigenen Marke vermarktet;
+12. „Bevollmächtigter“ jede in der Europäischen Union ansässige natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die von einem Hersteller schriftlich beauftragt wurde, in seinem Namen bestimmte Aufgaben wahrzunehmen;
+13. „Einführer“ jede in der Europäischen Union ansässige natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die ein Produkt aus einem Drittstaat auf dem Unionsmarkt in den Verkehr bringt;
+14. „Händler“ jede natürliche oder juristische Person oder rechtsfähige Personengesellschaft in der Lieferkette, die ein Produkt auf dem Markt bereitstellt, mit Ausnahme des Herstellers oder des Einführers;
+15. „Wirtschaftsakteur“ ein Hersteller, Bevollmächtigter, Einführer, Händler oder Dienstleistungserbringer;
+16. „Verbraucher“ jede natürliche Person, die ein unter dieses Gesetz fallendes Produkt oder eine unter dieses Gesetz fallende Dienstleistung zu Zwecken kauft oder empfängt, die überwiegend weder ihrer gewerblichen noch ihrer selbständigen beruflichen Tätigkeit zugerechnet werden können;
+17. „Kleinstunternehmen“ ein Unternehmen, das weniger als zehn Personen beschäftigt und das entweder einen Jahresumsatz von höchstens 2 Millionen Euro erzielt oder dessen Jahresbilanzsumme sich auf höchstens 2 Millionen Euro beläuft;
+18. „kleine und mittlere Unternehmen“ Unternehmen, die weniger als 250 Personen beschäftigen und die entweder einen Jahresumsatz von höchstens 50 Millionen Euro erzielen oder deren Jahresbilanzsumme sich auf höchstens 43 Millionen Euro beläuft, mit Ausnahme von Kleinstunternehmen;
+19. „harmonisierte Norm“ eine harmonisierte Norm im Sinne des Artikels 2 Nummer 1 Buchstabe c der Verordnung (EU) Nr. 1025/2012 des Europäischen Parlaments und des Rates vom 25. Oktober 2012 zur europäischen Normung, zur Änderung der Richtlinien 89/686/EWG und 93/15/EWG des Rates sowie der Richtlinien 94/9/EG, 94/25/EG, 95/16/EG, 97/23/EG, 98/34/EG, 2004/22/EG, 2007/23/EG, 2009/23/EG und 2009/105/EG des Europäischen Parlaments und des Rates und zur Aufhebung des Beschlusses 87/95/EWG des Rates und des Beschlusses Nr. 1673/2006/EG des Europäischen Parlaments und des Rates (ABl. L 316 vom 14.11.2012, S. 12);
+20. „technische Spezifikation“ eine technische Spezifikation im Sinne des Artikels 2 Nummer 4 der Verordnung (EU) Nr. 1025/2012, die ein Mittel zur Erfüllung der für ein Produkt oder eine Dienstleistung geltenden Barrierefreiheitsanforderungen darstellt;
+21. „CE-Kennzeichnung“ die Kennzeichnung, durch die der Hersteller erklärt, dass das Produkt den geltenden Anforderungen genügt, die in den Harmonisierungsrechtsvorschriften der Europäischen Union, die ihre Anbringung vorschreiben, festgelegt sind;
+22. „Marktüberwachungsbehörde“ jede Behörde, die nach Landesrecht für die Durchführung der Marktüberwachung zuständig ist;
+23. „Rücknahme“ jede Maßnahme, mit der verhindert werden soll, dass ein Produkt, das sich in der Lieferkette befindet, auf dem Markt bereitgestellt wird, oder bewirkt werden soll, dass ein auf dem Markt bereitgestelltes Produkt dem Markt wieder entzogen wird;
+24. „Bankdienstleistungen für Verbraucher“ die Bereitstellung der folgenden Bank- und Finanzdienstleistungen für Verbraucher:
+a) Kreditverträge im Sinne der Richtlinie 2008/48/EG des Europäischen Parlaments und des Rates vom 23. April 2008 über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG des Rates (ABl. L 133 vom 22.5.2008, S. 66), mit der Maßgabe, dass die Höchstgrenze gemäß Artikel 2 Absatz 2 Buchstabe c der Richtlinie 2008/48/EG keine Anwendung findet, oder Kreditverträge im Sinne der Richtlinie 2014/17/EU des Europäischen Parlaments und des Rates vom 4. Februar 2014 über Wohnimmobilienkreditverträge für Verbraucher und zur Änderung der Richtlinien 2008/48/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 (ABl. L 60 vom 28.2.2014, S. 34);
+b) Dienste gemäß Anhang I Abschnitt A Nummer 1, 2, 4 und 5 und Abschnitt B Nummer 1, 2, 4 und 5 der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU (ABl. L 173 vom 12.6.2014, S. 349; L 74 vom 18.3.2015, S. 38; L 188 vom 13.7.2016, S. 28; L 273 vom 8.10.2016, S. 35; L 64 vom 10.3.2017, S. 116; L 278 vom 27.10.2017, S. 56), die zuletzt durch die Verordnung (EU) 2019/2115 (ABl. L 30 vom 11.12.2019, S. 1) geändert worden ist;
+c) Zahlungsdienste gemäß § 1 Absatz 1 Satz 2 des Zahlungsdiensteaufsichtsgesetzes vom 17. Juli 2017 (BGBl. I S. 2446), das zuletzt durch Artikel 9 Absatz 8 des Gesetzes vom 9. Dezember 2020 (BGBl. I S. 2773) geändert worden ist;
+d) mit einem Zahlungskonto verbundene Dienste gemäß § 2 Absatz 2 des Zahlungskontengesetzes vom 11. April 2016 (BGBl. I S. 720), das zuletzt durch Artikel 9 Absatz 7 des Gesetzes vom 9. Dezember 2020 (BGBl. I S. 2773) geändert worden ist und
+e) E-Geld gemäß § 1 Absatz 2 Satz 3 des Zahlungsdiensteaufsichtsgesetzes;
+25. „Zahlungsterminal“ ein Gerät, dessen Hauptzweck es ist, Zahlungen mithilfe von Zahlungsinstrumenten im Sinne des § 1 Absatz 20 des Zahlungsdiensteaufsichtsgesetzes an einer physischen Verkaufsstelle vorzunehmen, nicht jedoch in einer virtuellen Umgebung;
+26. „Dienstleistungen im elektronischen Geschäftsverkehr“ digitale Dienste nach § 1 Absatz 4 Nummer 1 des Digitale-Dienste-Gesetzes, die über Webseiten und über Anwendungen auf Mobilgeräten angeboten werden und elektronisch und auf individuelle Anfrage eines Verbrauchers im Hinblick auf den Abschluss eines Verbrauchervertrags erbracht werden;
+27. „Personenbeförderungsdienste im Luftverkehr“ gewerbliche Passagierflugdienste gemäß Artikel 2 Buchstabe l der Verordnung (EG) Nr. 1107/2006 des Europäischen Parlaments und des Rates vom 5. Juli 2006 über die Rechte von behinderten Flugreisenden und Flugreisenden mit eingeschränkter Mobilität (ABl. L 204 vom 26.7.2006, S. 1; ABl. R 026 vom 26.01.2013, S. 34), wenn von einem Flughafen, der im Hoheitsgebiet eines Mitgliedstaats liegt, abgeflogen, auf einem solchen angekommen oder ein solcher im Transit benutzt wird; einschließlich Flügen ab einem in einem Drittland gelegenen Flughafen zu einem im Hoheitsgebiet eines Mitgliedstaats gelegenen Flughafen, wenn diese Dienste von einem Luftfahrtunternehmen aus der Europäischen Union betrieben werden;
+28. „Personenbeförderungsdienste im Busverkehr“ Dienstleistungen, die Gegenstand von Artikel 2 Absatz 1 und 2 der Verordnung (EU) Nr. 181/2011 des Europäischen Parlaments und des Rates vom 16. Februar 2011 über die Fahrgastrechte im Kraftomnibusverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004 (ABl. L 55 vom 28.2.2011, S. 1) sind;
+29. „Personenbeförderungsdienste im Schienenverkehr“ alle Eisenbahnfahrten und -dienstleistungen im Sinne von Artikel 2 Absatz 1 der Verordnung (EG) Nr. 1371/2007 des Europäischen Parlaments und des Rates vom 23. Oktober 2007 über die Rechte und Pflichten der Fahrgäste im Eisenbahnverkehr (ABl. L 315 vom 3.12.2007, S. 14) mit Ausnahme der in Artikel 2 Absatz 2 der genannten Verordnung genannten Dienstleistungen;
+30. „Personenbeförderungsdienste im Schiffsverkehr“ alle Dienstleistungen für Fahrgäste im Sinne von Artikel 2 Absatz 1 der Verordnung (EU) Nr. 1177/2010 des Europäischen Parlaments und des Rates vom 24. November 2010 über die Fahrgastrechte im See- und Binnenschiffsverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004 (ABl. L 334 vom 17.12.2010, S. 1) mit Ausnahme der in Artikel 2 Absatz 2 der genannten Verordnung genannten Dienstleistungen;
+31. „Stadt- und Vorortverkehrsdienste“ Verkehrsdienste mit den Verkehrsmitteln Eisenbahn, Bus, U-Bahn, Straßenbahn und Oberleitungsomnibus, deren Hauptzweck es ist, die Verkehrsbedürfnisse eines Stadtgebietes oder eines, auch grenzüberschreitenden, Ballungsraumes sowie die Verkehrsbedürfnisse zwischen einem Stadtgebiet oder Ballungsraum und dem Umland abzudecken;
+32. „Regionalverkehrsdienste“ Verkehrsdienste mit den Verkehrsmitteln Eisenbahn, Bus, U-Bahn, Straßenbahn und Oberleitungsomnibus, deren Hauptzweck es ist, die Verkehrsbedürfnisse einer, auch grenzüberschreitenden, Region abzudecken;
+33. „assistive Technologien“ jedes Element, Gerät oder Produktsystem, einschließlich Software,
+a) das genutzt wird, um die funktionellen Fähigkeiten von Menschen mit Behinderungen zu erhöhen, aufrechtzuerhalten, zu ersetzen oder zu verbessern, oder
+b) das der Linderung und dem Ausgleich von Behinderungen, Beeinträchtigungen der Aktivität oder Beeinträchtigungen der Teilhabe von Menschen mit Behinderungen dient;
+34. „Betriebssystem“ die Software, die unter anderem die Schnittstelle zur peripheren Hardware steuert, Aufgaben plant, Speicherplatz zuweist und dem Verbraucher eine Standardschnittstelle anzeigt, wenn kein Anwenderprogramm läuft, einschließlich einer grafischen Nutzerschnittstelle, unabhängig davon, ob diese Software integraler Bestandteil der Hardware für Universalrechner für Verbraucher ist oder als externe Software zur Ausführung auf der Hardware für Universalrechner für Verbraucher bestimmt ist; ausgeschlossen sind Lader eines Betriebssystems, ein BIOS oder eine andere Firmware, die beim Hochfahren oder beim Installieren des Betriebssystems erforderlich ist;
+35. „Hardwaresystem für Universalrechner für Verbraucher“ die Kombination von Hardware,
+a) die einen vollständigen Computer bildet und durch ihren Mehrzweckcharakter und ihre Fähigkeit gekennzeichnet ist, mit der geeigneten Software die vom Verbraucher geforderten üblichen Computeraufgaben durchzuführen, und
+b) dazu bestimmt ist, von Verbrauchern bedient zu werden; einschließlich Personal Computer, insbesondere Desktops, Notebooks, Smartphones und Tablets;
+36. „interaktiver Leistungsumfang“ die Funktionalität zur Unterstützung der Interaktion zwischen Mensch und Gerät, um die Verarbeitung und Übertragung von Daten, Sprache oder Video oder einer beliebigen Kombination daraus zu ermöglichen;
+37. „E-Book und hierfür bestimmte Software“
+a) einen Dienst, der in der Bereitstellung digitaler Dateien besteht, die eine elektronische Fassung eines Buches übermitteln und Zugriff, Blättern, Lektüre und Nutzung ermöglichen, und
+b) die Software, die speziell auf Zugriff, Navigieren, Lektüre und Nutzung der betreffenden digitalen Dateien ausgelegt ist, einschließlich Dienstleistungen und mobiler Anwendungen, die auf Mobilgeräten angeboten werden und ausgenommen Software für E-Book-Lesegeräte nach Nummer 38;
+38. „E-Book-Lesegerät“ ein spezielles Gerät, einschließlich Hardware und Software, das für Zugriff, Navigieren, Lektüre und Nutzung von E-Book-Dateien verwendet wird;
+39. „elektronische Tickets“ Systeme, in denen eine Fahrberechtigung in Form eines Fahrscheins für eine einfache Fahrt oder mehrere Fahrten, eines Abonnements oder eines Fahrguthabens nicht auf Papier gedruckt wird, sondern elektronisch auf einem physischen Fahrausweis oder einem anderen Gerät gespeichert wird;
+40. „elektronische Ticketdienste“ Systeme, in denen Fahrberechtigungen mithilfe eines Geräts mit interaktivem Leistungsumfang unter anderem online erworben und dem Käufer elektronisch übermittelt werden, damit sie in Papierform ausgedruckt oder mithilfe eines Geräts mit interaktivem Leistungsumfang während der Fahrt angezeigt werden können;
+41. „Ingebrauchnahme“ die erstmalige Eröffnung der Nutzungsmöglichkeit eines Selbstbedienungsterminals."""@de .
+
+lg:DE-BFSG-s20-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 20 Abs. 1 BFSG" ;
+    lgo:regulates lgv:MarketSurveillanceAuthority ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[30]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__20.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s20-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s20-1 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[30]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__20.html"^^xsd:anyURI ;
+    lgo:text "(1) Die Länder stellen sicher, dass ihre Marktüberwachungsbehörden ihre Aufgaben ordnungsgemäß wahrnehmen können. Dafür statten sie sie mit den notwendigen Ressourcen aus. Sie stellen eine effiziente Zusammenarbeit und einen wirksamen Informationsaustausch ihrer Marktüberwachungsbehörden untereinander sowie zwischen ihren Marktüberwachungsbehörden und denjenigen der anderen Mitgliedstaaten der Europäischen Union sicher."@de .
+
+lg:DE-BFSG-s20-2
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 20 Abs. 2 BFSG" ;
+    lgo:regulates lgv:MarketSurveillanceAuthority ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[30]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__20.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s20-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s20-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[30]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__20.html"^^xsd:anyURI ;
+    lgo:text "(2) Die Länder erstellen eine Marktüberwachungsstrategie für Produkte im Sinne des § 1 Absatz 2. Bei deren Ausarbeitung ist Artikel 13 Absatz 1 und 2 der Verordnung (EU) 2019/1020 des Europäischen Parlaments und des Rates vom 20. Juni 2019 über Marktüberwachung und die Konformität von Produkten sowie zur Änderung der Richtlinie 2004/42/EG und der Verordnungen (EG) Nr. 765/2008 und (EU) Nr. 305/2011 (ABl. L 169 vom 25.6.2019, S. 1) auf Produkte im Sinne des § 1 Absatz 2 entsprechend anzuwenden. Die Länder übermitteln der zentralen Verbindungsstelle gemäß Artikel 10 Absatz 3 der Verordnung (EU) 2019/1020 ihre Marktüberwachungsstrategie nach Satz 1."@de .
+
+lg:DE-BFSG-s27-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 27 Abs. 1 BFSG" ;
+    lgo:regulates lgv:MarketSurveillanceAuthority ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[37]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__27.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s27-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s27-1 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[37]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__27.html"^^xsd:anyURI ;
+    lgo:text """(1) Die zentrale Verbindungsstelle teilt der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union mit:
+1. die nach § 20 Absatz 2 von den Ländern übermittelte Marktüberwachungsstrategie und
+2. die Marktüberwachungsbehörden und deren jeweilige Zuständigkeiten.
+Hierfür greift sie auf das in Artikel 34 der Verordnung (EU) 2019/1020 genannte Informations- und Kommunikationssystem zurück. Die Länder teilen der zentralen Verbindungsstelle die nach Satz 1 Nummer 2 erforderlichen Informationen mit."""@de .
+
+lg:DE-BFSG-s27-2
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 27 Abs. 2 BFSG" ;
+    lgo:regulates lgv:MarketSurveillanceAuthority ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[37]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__27.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s27-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s27-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[37]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__27.html"^^xsd:anyURI ;
+    lgo:text "(2) Die zentrale Verbindungsstelle stellt der Öffentlichkeit eine Zusammenfassung der Marktüberwachungsstrategie zur Verfügung."@de .
+
+lg:DE-BFSG-s27-3
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 27 Abs. 3 BFSG" ;
+    lgo:regulates lgv:MarketSurveillanceAuthority ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[37]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__27.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s27-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s27-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[37]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__27.html"^^xsd:anyURI ;
+    lgo:text "(3) Die zentrale Verbindungsstelle nimmt in Abstimmung mit den betroffenen Bundesministerien die Aufgaben nach Artikel 31 Absatz 2 Buchstabe a, f, g und m der Verordnung (EU) 2019/1020 im Hinblick auf die Marktüberwachung von Barrierefreiheitsanforderungen für Produkte nach der Richtlinie (EU) 2019/882 wahr."@de .
+
+lg:DE-BFSG-s28-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 28 Abs. 1 BFSG" ;
+    lgo:regulates lgv:Accessibility ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[39]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__28.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s28-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s28-1 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[39]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__28.html"^^xsd:anyURI ;
+    lgo:text "(1) Hat die Marktüberwachungsbehörde Grund zu der Annahme, dass das Angebot oder die Erbringung einer Dienstleistung die Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung nicht erfüllt, so prüft sie, ob die Dienstleistung die Anforderungen erfüllt."@de .
+
+lg:DE-BFSG-s28-2
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 28 Abs. 2 BFSG" ;
+    lgo:regulates lgv:Accessibility ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[39]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__28.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s28-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s28-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[39]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__28.html"^^xsd:anyURI ;
+    lgo:text "(2) Die Marktüberwachungsbehörde überprüft eine Dienstleistung auch ohne konkreten Anlass anhand angemessener Stichproben auf geeignete Art und Weise und in angemessenem Umfang darauf, ob und inwiefern die Dienstleistung den Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung an die Barrierefreiheit genügt. Bei Webseiten oder mobilen Anwendungen zieht sie die Vorgaben der Anlage 1 Nummer 1 heran und wählt die Stichproben der zu prüfenden Dienstleistungen gemäß den Vorgaben der Anlage 1 Nummer 2 aus."@de .
+
+lg:DE-BFSG-s28-3
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 28 Abs. 3 BFSG" ;
+    lgo:regulates lgv:Accessibility ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[39]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__28.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s28-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s28-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[39]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__28.html"^^xsd:anyURI ;
+    lgo:text """(3) Die Marktüberwachungsbehörde überprüft für den Fall, dass sich der Dienstleistungserbringer auf § 16 oder § 17 berufen hat,
+1. ob der Dienstleistungserbringer die nach der jeweiligen Vorschrift erforderliche Beurteilung durchgeführt hat,
+2. die Beurteilung einschließlich der ordnungsgemäßen Anwendung der in Anlage 4 genannten Kriterien und
+3. ob die übrigen Barrierefreiheitsanforderungen eingehalten werden."""@de .
+
+lg:DE-BFSG-s28-4
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 28 Abs. 4 BFSG" ;
+    lgo:regulates lgv:Accessibility ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[39]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__28.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s28-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s28-4 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[39]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__28.html"^^xsd:anyURI ;
+    lgo:text """(4) Die Marktüberwachungsbehörde stellt einem Verbraucher auf Antrag Folgendes in einer für ihn wahrnehmbaren Form zur Verfügung:
+1. die ihr vorliegenden Informationen darüber, ob ein bestimmter Wirtschaftsakteur die Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung einhält und
+2. die Beurteilung, die der Wirtschaftsakteur nach § 16 Absatz 1 Satz 2 oder § 17 Absatz 1 Satz 2 vorgenommen hat.
+Falls erforderlich, soll die Marktüberwachungsbehörde die ihr vorliegenden Informationen in einfacher und verständlicher Weise erläutern. Ist eine Erläuterung nach Satz 2 für den Verbraucher nicht ausreichend, soll die Marktüberwachungsbehörde die Informationen in Leichter Sprache erläutern. Die Verpflichtung nach Satz 1 gilt nicht, wenn die Informationen gemäß Artikel 17 der Verordnung (EU) Nr. 2019/1020 aus Gründen der Vertraulichkeit nicht erteilt werden können."""@de .
+
+lg:DE-BFSG-s28-5
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 28 Abs. 5 BFSG" ;
+    lgo:regulates lgv:Accessibility ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[39]/textdaten[1]/text[1]/Content[1]/P[5]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__28.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s28-5-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s28-5 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[39]/textdaten[1]/text[1]/Content[1]/P[5]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__28.html"^^xsd:anyURI ;
+    lgo:text "(5) Menschen mit Hörbehinderungen und Menschen mit Sprachbehinderungen haben das Recht, im Verfahren nach Absatz 4 in Deutscher Gebärdensprache, mit lautsprachbegleitenden Gebärden oder über andere geeignete Kommunikationshilfen mit der Marktüberwachungsbehörde zu kommunizieren. Die Kosten für Kommunikationshilfen sind von der Marktüberwachungsbehörde zu tragen. § 5 der Kommunikationshilfenverordnung gilt entsprechend."@de .
+
+lg:DE-BFSG-s28-6
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 28 Abs. 6 BFSG" ;
+    lgo:regulates lgv:Accessibility ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[39]/textdaten[1]/text[1]/Content[1]/P[6]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__28.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s28-6-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s28-6 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[39]/textdaten[1]/text[1]/Content[1]/P[6]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__28.html"^^xsd:anyURI ;
+    lgo:text "(6) Die §§ 10 und 11 des Behindertengleichstellungsgesetzes gelten für das Verfahren nach Absatz 4 entsprechend."@de .
+
+lg:DE-BFSG-s29-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 29 Abs. 1 BFSG" ;
+    lgo:regulates lgv:Accessibility ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[40]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__29.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s29-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s29-1 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[40]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__29.html"^^xsd:anyURI ;
+    lgo:text "(1) Gelangt die Marktüberwachungsbehörde zu dem Ergebnis, dass die Dienstleistung die Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung nicht erfüllt, so fordert sie den Dienstleistungserbringer unverzüglich auf, innerhalb einer von ihr festgesetzten angemessenen Frist geeignete Maßnahmen zu ergreifen, um die Konformität herzustellen. § 22 Absatz 2 Satz 2 gilt entsprechend."@de .
+
+lg:DE-BFSG-s29-2
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 29 Abs. 2 BFSG" ;
+    lgo:regulates lgv:Accessibility ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[40]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__29.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s29-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s29-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[40]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__29.html"^^xsd:anyURI ;
+    lgo:text "(2) Ergreift der Dienstleistungserbringer innerhalb der nach Absatz 1 gesetzten Frist keine geeigneten Korrekturmaßnahmen, fordert die Marktüberwachungsbehörde den Dienstleistungserbringer unter Androhung der Untersagung des Angebots oder der Erbringung der Dienstleistung erneut auf, innerhalb einer von ihr gesetzten angemessenen Frist geeignete Korrekturmaßnahmen zu ergreifen, um die Übereinstimmung der Dienstleistung mit den Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung herzustellen. § 22 Absatz 2 Satz 2 und Absatz 4 Satz 4 und 5 gilt entsprechend."@de .
+
+lg:DE-BFSG-s29-3
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 29 Abs. 3 BFSG" ;
+    lgo:regulates lgv:Accessibility ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[40]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__29.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s29-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s29-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[40]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__29.html"^^xsd:anyURI ;
+    lgo:text "(3) Ergreift der Dienstleistungserbringer innerhalb der nach Absatz 2 gesetzten Frist keine geeigneten Korrekturmaßnahmen, so trifft die Marktüberwachungsbehörde die erforderlichen Maßnahmen, um die Nichterfüllung der Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung abzustellen. Sie kann insbesondere innerhalb einer von ihr gesetzten Frist anordnen, das Angebot oder die Erbringung der Dienstleistung einzustellen. Weist der Dienstleistungserbringer der Marktüberwachungsbehörde nach, dass die Konformität der Dienstleistung mit den Barrierefreiheitsanforderungen der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung hergestellt ist, hebt die Marktüberwachungsbehörde die Anordnung auf."@de .
+
 lg:DE-BFSG-s3-1
     a lgo:Provision ;
     eli:is_part_of lg:DE-BFSG ;
@@ -117,6 +584,159 @@ lg:DE-BFSG-s3-3-q1
     lgo:sourceElement "/dokumente/norm[7]/textdaten[1]/text[1]/Content[1]/P[3]" ;
     lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__3.html"^^xsd:anyURI ;
     lgo:text "(3) Absatz 1 gilt nicht für Kleinstunternehmen, die Dienstleistungen anbieten oder erbringen. Das Bundesministerium für Arbeit und Soziales erstellt im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie Leitlinien für Kleinstunternehmen, um ihnen die Anwendung dieses Gesetzes zu erleichtern. Das Bundesministerium für Arbeit und Soziales ist berechtigt, sich im Rahmen der Erstellung der Leitlinien nach Satz 2 Dritter zu bedienen."@de .
+
+lg:DE-BFSG-s32-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 32 Abs. 1 BFSG" ;
+    lgo:regulates lgv:Accessibility ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[44]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__32.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s32-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s32-1 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[44]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__32.html"^^xsd:anyURI ;
+    lgo:text "(1) Auf Antrag eines Verbrauchers hat die Marktüberwachungsbehörde ein Verfahren zur Durchführung von Maßnahmen nach Abschnitt 6 oder Abschnitt 7 dieses Gesetzes gegen einen Wirtschaftsakteur einzuleiten, wenn der Verbraucher geltend macht, dass der Wirtschaftsakteur gegen eine Bestimmung dieses Gesetzes oder eine Bestimmung der nach § 3 Absatz 2 zu erlassenden Rechtsverordnung verstößt und der Verbraucher daher das betreffende Produkt oder die betreffende Dienstleistung nicht oder nur in eingeschränkter Weise nutzen kann. Der Verbraucher hat das Recht, einen nach § 15 Absatz 3 des Behindertengleichstellungsgesetzes anerkannten Verband oder eine Stelle nach § 3 Absatz 1 Satz 1 Nummer 1 des Unterlassungsklagengesetzes zu beauftragen, in seinem Namen oder an seiner Stelle die Einleitung des Verfahrens nach Satz 1 zu beantragen. Nach dem Eingang eines Antrags nach Satz 1 ist dem betreffenden Wirtschaftsakteur Gelegenheit zur Stellungnahme zu geben."@de .
+
+lg:DE-BFSG-s32-2
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 32 Abs. 2 BFSG" ;
+    lgo:regulates lgv:Accessibility ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[44]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__32.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s32-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s32-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[44]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__32.html"^^xsd:anyURI ;
+    lgo:text """(2) Das Verfahren nach Absatz 1 Satz 1 gegen einen Wirtschaftsakteur ist auch einzuleiten, wenn
+1. ein nach § 15 Absatz 3 des Behindertengleichstellungsgesetzes anerkannter Verband oder eine Stelle nach § 3 Absatz 1 Satz 1 Nummer 1 des Unterlassungsklagengesetzes dies beantragt und
+2. der geltend gemachte Verstoß des Wirtschaftsakteurs gegen eine Bestimmung dieses Gesetzes oder gegen eine Bestimmung der aufgrund des § 3 Absatz 2 erlassenen Rechtsverordnung den satzungsgemäßen Aufgabenbereich des Antragstellers berührt.
+Der Antragsteller hat in seinem Antrag nach Satz 1 Nummer 1 darzulegen, dass sein satzungsgemäßer Aufgabenbereich nach Satz 1 Nummer 2 berührt ist. Zur Geltendmachung des Rechts bedarf es keiner eigenen Rechtsverletzung des Antragstellers."""@de .
+
+lg:DE-BFSG-s32-3
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 32 Abs. 3 BFSG" ;
+    lgo:regulates lgv:Accessibility ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[44]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__32.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s32-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s32-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[44]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__32.html"^^xsd:anyURI ;
+    lgo:text "(3) Die Marktüberwachungsbehörde entscheidet über einen Antrag nach Absatz 1 oder Absatz 2 durch Bescheid."@de .
+
+lg:DE-BFSG-s32-4
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 32 Abs. 4 BFSG" ;
+    lgo:regulates lgv:Accessibility ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[44]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__32.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s32-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s32-4 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[44]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__32.html"^^xsd:anyURI ;
+    lgo:text "(4) Menschen mit Hörbehinderungen und Menschen mit Sprachbehinderungen haben das Recht, im Verwaltungsverfahren nach Absatz 1 und Absatz 2 in Deutscher Gebärdensprache, mit lautsprachbegleitenden Gebärden oder über andere geeignete Kommunikationshilfen zu kommunizieren. Die Kosten für Kommunikationshilfen sind von der Marktüberwachungsbehörde zu tragen. § 5 der Kommunikationshilfenverordnung gilt entsprechend."@de .
+
+lg:DE-BFSG-s32-5
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 32 Abs. 5 BFSG" ;
+    lgo:regulates lgv:Accessibility ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[44]/textdaten[1]/text[1]/Content[1]/P[5]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__32.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s32-5-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s32-5 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[44]/textdaten[1]/text[1]/Content[1]/P[5]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__32.html"^^xsd:anyURI ;
+    lgo:text "(5) Die §§ 10 und 11 des Behindertengleichstellungsgesetzes gelten für das Verwaltungsverfahren nach dieser Vorschrift entsprechend."@de .
+
+lg:DE-BFSG-s37-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 37 Abs. 1 BFSG" ;
+    lgo:regulates lgv:Accessibility ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[51]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__37.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s37-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s37-1 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[51]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__37.html"^^xsd:anyURI ;
+    lgo:text """(1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
+1. entgegen § 6 Absatz 1 Nummer 1 oder § 9 Absatz 1, jeweils in Verbindung mit einer Rechtsverordnung nach § 3 Absatz 2, ein Produkt in den Verkehr bringt,
+2. entgegen § 6 Absatz 4 Satz 3, auch in Verbindung mit § 11 Absatz 4, entgegen § 11 Absatz 2 Satz 2 oder § 14 Absatz 4 Satz 2, jeweils in Verbindung mit einer Rechtsverordnung nach § 3 Absatz 2, eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig gibt,
+3. entgegen § 7 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, jeweils in Verbindung mit einer Rechtsverordnung nach § 3 Absatz 2, nicht dafür sorgt, dass ein Produkt eine dort genannte Nummer oder ein dort genanntes Kennzeichen trägt,
+4. entgegen § 7 Absatz 2 Satz 1, auch in Verbindung mit Satz 2, oder § 10 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, eine Angabe nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig macht,
+5. entgegen § 7 Absatz 3 oder § 10 Absatz 2, jeweils in Verbindung mit einer Rechtsverordnung nach § 3 Absatz 2, nicht sicherstellt, dass einem Produkt eine Gebrauchsanleitung und dort genannte Sicherheitsinformationen beigefügt sind,
+6. entgegen § 7 Absatz 5 Satz 1, § 13 Absatz 1 oder § 14 Absatz 5 Satz 1 eine Auskunft nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erteilt oder eine Unterlage nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig aushändigt,
+7. entgegen § 11 Absatz 1 Nummer 1 oder Absatz 2 Satz 1 in Verbindung mit einer Rechtsverordnung nach § 3 Absatz 2 ein Produkt auf dem Markt bereitstellt,
+8. entgegen § 14 Absatz 1 in Verbindung mit einer Rechtsverordnung nach § 3 Absatz 2 eine Dienstleistung anbietet oder erbringt,
+9. entgegen § 19 Absatz 1 in Verbindung mit einer Rechtsverordnung nach § 3 Absatz 2 ein Produkt mit einer CE-Kennzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig versieht oder
+10. entgegen § 19 Absatz 3 in Verbindung mit Artikel 30 Absatz 5 Satz 1 der Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates (ABl. L 218 vom 13.8.2008, S. 30) eine Kennzeichnung, ein Zeichen oder eine Aufschrift auf einem Produkt anbringt."""@de .
+
+lg:DE-BFSG-s37-2
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFSG ;
+    lgo:citation "§ 37 Abs. 2 BFSG" ;
+    lgo:regulates lgv:Accessibility ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[51]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__37.html"^^xsd:anyURI .
+
+lg:DE-BFSG-s37-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-BFSG-s37-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:DE-BFSG-source ;
+    lgo:sourceElement "/dokumente/norm[51]/textdaten[1]/text[1]/Content[1]/P[2]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/bfsg/__37.html"^^xsd:anyURI ;
+    lgo:text "(2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 1, 7, 8, 9 und 10 mit einer Geldbuße bis zu hunderttausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu zehntausend Euro geahndet werden."@de .
 
 lg:DE-BFSG-source
     a lgo:SourceDocument ;

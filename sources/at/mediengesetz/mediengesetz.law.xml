@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Mediengesetz (MedienG), § 25 Abs. 1, 2, 4 and 5, written in schemas/law.xsd from the RIS
-  consolidated fragment. The words are the Federal Chancellery's (ris.bka.gv.at, Fassung vom
-  11.11.2026); only the structure is ours. `legalgraph sources verify` checks every paragraph word for
-  word against the downloaded fragment. Abs. 3 (owners holding other media companies) is left out.
+  Mediengesetz (MedienG): § 24 (Impressum — Abs. 1 and 2 for Medienwerke, i.e. print media works,
+  Abs. 3 and 4 for recurring electronic media, Abs. 5 the optional publisher addition), § 25
+  Abs. 1, 2, 4 and 5 (media-owner disclosure) and § 27 Abs. 1 (penalty), written in
+  schemas/law.xsd from the RIS consolidated fragments. The words are the Federal Chancellery's
+  (ris.bka.gv.at, Fassung vom 11.11.2026); only the structure is ours. `legalgraph sources verify`
+  checks every paragraph word for word against the downloaded fragment. § 25 Abs. 3 (owners
+  holding other media companies) is left out.
 -->
 <law xmlns="https://legalgraph.org/ns/law#"
      xmlns:lga="https://legalgraph.org/ns/annotation#"
@@ -28,8 +31,11 @@
   </section>
 
   <section num="§ 24" title="Impressum" source="medieng-24.fragment.html">
+    <paragraph num="(1)" lga:provision="AT-MEDIENG-s24-1" lga:citation="§ 24 Abs. 1 MedienG" lga:url="https://www.ris.bka.gv.at/eli/bgbl/1981/314/P24" lga:regulates="ProviderIdentification" lga:requires="ProviderName GeographicAddress ManufacturerIdentity">Auf jedem Medienwerk sind der Name oder die Firma des Medieninhabers und des Herstellers sowie der Verlags- und der Herstellungsort anzugeben.</paragraph>
+    <paragraph num="(2)" lga:provision="AT-MEDIENG-s24-2" lga:citation="§ 24 Abs. 2 MedienG" lga:url="https://www.ris.bka.gv.at/eli/bgbl/1981/314/P24" lga:regulates="ProviderIdentification" lga:requires="GeographicAddress PublisherName PublisherAddress">Auf jedem periodischen Medienwerk sind zusätzlich die Anschrift des Medieninhabers und der Redaktion des Medienunternehmens sowie Name und Anschrift des Herausgebers anzugeben. Enthält ein periodisches Medienwerk ein Inhaltsverzeichnis, so ist darin auch anzugeben, an welcher Stelle sich das Impressum befindet.</paragraph>
     <paragraph num="(3)" lga:provision="AT-MEDIENG-s24-3" lga:citation="§ 24 Abs. 3 MedienG" lga:url="https://www.ris.bka.gv.at/eli/bgbl/1981/314/P24" lga:regulates="ProviderIdentification" lga:requires="ProviderName GeographicAddress PublisherName PublisherAddress">In jedem wiederkehrenden elektronischen Medium sind der Name oder die Firma sowie die Anschrift des Medieninhabers und des Herausgebers anzugeben.</paragraph>
     <paragraph num="(4)" lga:provision="AT-MEDIENG-s24-4" lga:citation="§ 24 Abs. 4 MedienG" lga:url="https://www.ris.bka.gv.at/eli/bgbl/1981/314/P24" lga:regulates="ProviderIdentification">Die Pflicht zur Veröffentlichung trifft den Medieninhaber. Handelt es sich bei dem Medieninhaber um einen Diensteanbieter im Sinne des § 3 Z 2 ECG, BGBl. I Nr. 152/2001 , so können die Angaben zum Impressum gemeinsam mit den Angaben zu § 5 ECG zur Verfügung gestellt werden.</paragraph>
+    <paragraph num="(5)" lga:provision="AT-MEDIENG-s24-5" lga:citation="§ 24 Abs. 5 MedienG" lga:url="https://www.ris.bka.gv.at/eli/bgbl/1981/314/P24" lga:regulates="ProviderIdentification">Dem Impressum kann die Angabe über den Verleger nach den §§ 1172f ABGB angefügt werden.</paragraph>
   </section>
 
   <section num="§ 25" title="Offenlegung" source="medieng-25.fragment.html">
@@ -40,7 +46,7 @@
   </section>
 
   <section num="§ 27" title="Verwaltungsübertretung" source="medieng-27.fragment.html">
-    <paragraph num="(1)" lga:provision="AT-MEDIENG-s27-1" lga:citation="§ 27 Abs. 1 MedienG" lga:url="https://www.ris.bka.gv.at/eli/bgbl/1981/314/P27" lga:penalises="AT-MEDIENG-s24-3 AT-MEDIENG-s24-4 AT-MEDIENG-s25-1 AT-MEDIENG-s25-2">Eine Verwaltungsübertretung begeht und ist hiefür von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 20 000 Euro zu bestrafen, wer
+    <paragraph num="(1)" lga:provision="AT-MEDIENG-s27-1" lga:citation="§ 27 Abs. 1 MedienG" lga:url="https://www.ris.bka.gv.at/eli/bgbl/1981/314/P27" lga:penalises="AT-MEDIENG-s24-1 AT-MEDIENG-s24-2 AT-MEDIENG-s24-3 AT-MEDIENG-s24-4 AT-MEDIENG-s25-1 AT-MEDIENG-s25-2">Eine Verwaltungsübertretung begeht und ist hiefür von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 20 000 Euro zu bestrafen, wer
       <list>
         <item num="1.">der ihm obliegenden Pflicht zur Veröffentlichung eines Impressums oder der im § 25 Abs. 2 und 3 bezeichneten Angaben nicht oder nicht rechtzeitig nachkommt oder bei Veröffentlichung unrichtige oder unvollständige Angaben macht oder seine Auskunftspflicht verletzt;</item>
         <item num="2.">als Medieninhaber oder verantwortlicher Beauftragter bewirkt, dass Ankündigungen, Empfehlungen, sonstige Beiträge und Berichte entgegen den Vorschriften des § 26 Abs. 1 veröffentlicht werden.</item>

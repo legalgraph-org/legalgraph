@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Landesmediengesetz für Rheinland-Pfalz (LMG), § 1 Abs. 4, § 3 Abs. 1–2 and § 9, written in
+  schemas/law.xsd from the Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz Nr. 18 vom
+  27. Dezember 2018 (GVBl. S. 431), where the act was published ("Landesmediengesetz (LMG), vom
+  19. Dezember 2018"). Only the provisions the graph models are transcribed: the harmless-matter
+  exemption from the Druckwerk rules (§ 1 Abs. 4, item 2), the "Medien" and "Druckwerk" definitions
+  (§ 3), and the press-law Impressum (§ 9).
+
+  Versioning: this text is the 2018 consolidated state. § 9 was not amended afterwards, so its
+  transcription is current. § 1 was restructured by the Zweites Landesgesetz zur Änderung des
+  Landesmediengesetzes vom 14. Oktober 2025 (GVBl. Nr. 20 S. 586, in force 30.10.2025): the old
+  Absätze 1–3 were replaced or deleted and the former Abs. 4 — transcribed below — became § 1
+  Abs. 3, with Nr. 3 extended to "Stimmzetel für Wahlen und Abstimmungen". § 3 Abs. 2 Nrn. 1 and 2
+  (the Druckwerk definitions transcribed below) were not amended by the 2020, 2023, 2024 or 2025
+  amendment laws; only the later numbering entries (Rundfunk programme terms) changed.
+
+  `legalgraph sources verify` checks every paragraph below occurs word for word in the gazette
+  PDF; the PDF's two-column layout is tolerated by the normalised word comparison.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-LMG" lga:jurisdiction="DE-RP" lga:act-type="Statute"
+     lga:url="https://gvbl.rlp.de/fileadmin/gvbl/2018/GVBl.Nr._18_vom_27.12.2018.pdf">
+  <meta>
+    <title>Landesmediengesetz für Rheinland-Pfalz (LMG)</title>
+    <short>LMG RLP</short>
+    <date>2018-12-19</date>
+  </meta>
+
+  <section num="§ 1" title="Geltungsbereich" source="GVBl-RLP-Nr18-2018.pdf">
+    <paragraph num="(4)">Den Bestimmungen dieses Gesetzes über Druckwerke unterliegen nicht
+      <list>
+        <item num="1.">amtliche Druckwerke, soweit sie ausschließlich amtliche Mitteilungen enthalten,</item>
+        <item num="2."
+              lga:provision="DE-LMG-s1-3-nr2" lga:citation="§ 1 Abs. 3 Nr. 2 LMG"
+              lga:regulates="ProviderIdentification">Druckwerke, die nur Zwecken des Gewerbes und Verkehrs oder des häuslichen und geselligen Lebens dienen, insbesondere Formulare, Preislisten, Werbedrucksachen, Familienanzeigen, Geschäfts-, Jahres- und Verwaltungsberichte und dergleichen, sowie</item>
+        <item num="3.">Stimmzettel für Wahlen.</item>
+      </list>
+    </paragraph>
+  </section>
+
+  <section num="§ 3" title="Begriffsbestimmungen" source="GVBl-RLP-Nr18-2018.pdf">
+    <paragraph num="(1)">Im Sinne dieses Gesetzes sind Medien Presse, Rundfunk und Telemedien.</paragraph>
+
+    <paragraph num="(2)"
+               lga:provision="DE-LMG-s3-2" lga:citation="§ 3 Abs. 2 LMG">Im Sinne dieses Gesetzes sind
+      <list>
+        <item num="1."
+              lga:provision="DE-LMG-s3-2-nr1" lga:citation="§ 3 Abs. 2 Nr. 1 LMG"
+              lga:defines="PrintWork">Druckwerke
+          <list>
+            <item num="a)">alle mittels eines zur Massenherstellung geeigneten Vervielfältigungsverfahrens hergestellten und zur Verbreitung bestimmten Texte, auch Texte in verfilmter oder elektronisch aufgezeichneter Form, besprochene Tonträger, Notendrucke und andere grafische Musikaufzeichnungen, Landkarten, Ortspläne und Atlanten sowie bildliche Darstellungen, wenn sie mit einem er­läuternden Text verbunden sind,</item>
+            <item num="b)">vervielfältigte Mitteilungen, mit denen Nachrichten­agenturen, Pressekorrespondenzen, Materndienste und ähnliche Unternehmungen die Presse mit Beiträ­gen in Wort, Bild oder ähnlicher Weise versorgen,</item>
+            <item num="c)">von presseredaktionellen Hilfsunternehmen gelieferte Mitteilungen ohne Rücksicht auf die technische Form, in der sie geliefert sind,</item>
+          </list>
+        </item>
+        <item num="2."
+              lga:provision="DE-LMG-s3-2-nr2" lga:citation="§ 3 Abs. 2 Nr. 2 LMG"
+              lga:defines="PeriodicalPrintWork">periodische Druckwerke Zeitungen, Zeitschriften und andere in ständiger, wenn auch unregelmäßiger Folge und im Abstand von nicht mehr als sechs Monaten erscheinende Druckwerke,</item>
+      </list>
+    </paragraph>
+  </section>
+
+  <section num="§ 9" title="Impressum, Programmverantwortlichkeit, Auskunftspflicht" source="GVBl-RLP-Nr18-2018.pdf">
+    <paragraph num="(1)"
+               lga:provision="DE-LMG-s9-1" lga:citation="§ 9 Abs. 1 LMG"
+               lga:regulates="ProviderIdentification"
+               lga:requires="ProviderName GeographicAddress PublisherName PublisherAddress">Auf jedem in Rheinland-Pfalz erscheinenden Druckwerk müssen Name oder Firma und Anschrift derjenigen Personen genannt sein, die das Werk gedruckt und verlegt haben, beim Selbstverlag derjenigen Personen, die das Werk verfasst haben oder herausgeben.</paragraph>
+
+    <paragraph num="(2)"
+               lga:provision="DE-LMG-s9-2" lga:citation="§ 9 Abs. 2 LMG"
+               lga:regulates="EditorialResponsibility"
+               lga:requires="ResponsibleEditor">Auf den periodischen Druckwerken sind ferner Name und Anschrift der redaktionell verantwortlichen Person anzugeben. Sind mehrere Personen für die Redaktion verantwortlich, so muss das Impressum Name und Anschrift aller redaktionell verantwortlichen Personen angeben; hierbei ist kenntlich zu machen, wer für welchen Teil oder sachlichen Bereich des Druckwerks verantwortlich ist. Für den Anzeigenteil ist eine verantwortliche Person zu benennen; für diese gelten die Vorschriften über die redaktionell verantwortliche Person entsprechend.</paragraph>
+
+    <paragraph num="(3)"
+               lga:provision="DE-LMG-s9-3" lga:citation="§ 9 Abs. 3 LMG"
+               lga:regulates="EditorialResponsibility"
+               lga:requires="ResponsibleEditor PublisherName PublisherAddress">Zeitungen und Anschlusszeitungen, die den überwiegenden Teil fertig übernehmen, haben im Impressum auch die für den übernommenen Teil redaktionell verantwortliche Person und diejenige Person, die den übernommenen Teil ursprünglich verlegt, zu benennen.</paragraph>
+
+    <paragraph num="(4)"
+               lga:provision="DE-LMG-s9-4" lga:citation="§ 9 Abs. 4 LMG"
+               lga:regulates="MediaOwnerDisclosure"
+               lga:requires="OwnershipStructure">Wer ein periodisches Druckwerk verlegt, muss in der ersten Nummer eines jeden Kalenderhalbjahres im Druckwerk offenlegen, wer an der Finanzierung des Unternehmens wirtschaftlich beteiligt ist; bei Tageszeitungen ist bei Veränderungen der wirtschaftlichen Beteiligung dies zusätzlich in der nachfolgenden ersten Nummer jedes Kalendervierteljahres offenzulegen. Wirtschaftlich beteiligt im Sinne des Satzes 1 ist, wer mit mehr als 5 v. H. am Kapital beteiligt ist oder über mehr als 5 v. H. der Stimmrechte verfügt. Für die nach Satz 1 offenzulegenden Angaben ist die Wiedergabe der aus dem Handelsregister und aus den zum Handelsregister eingereichten Schriftstücken zu entnehmenden Beteiligungsverhältnisse ausreichend.</paragraph>
+
+    <paragraph num="(5)"
+               lga:provision="DE-LMG-s9-5" lga:citation="§ 9 Abs. 5 LMG"
+               lga:regulates="ProviderIdentification">Für die Aufnahme des Impressums sind diejenigen Personen verantwortlich, die das Werk gedruckt oder verlegt haben. Für die Richtigkeit des Impressums sind die redaktionell verantwortlichen Personen, beim Selbstverlag die Personen, die das Werk verfasst haben oder herausgeben, verantwortlich.</paragraph>
+
+    <paragraph num="(6)">Ein Rundfunkveranstalter, der keine natürliche Person ist, muss mindestens eine für den Inhalt des Programms verantwortliche Person bestellen, die zur alleinigen Entscheidung berechtigt ist; werden mehrere Verantwortliche bestellt, nehmen sie ihre Aufgaben gemeinsam wahr. Jeder Rundfunkveranstalter hat auf Verlangen Name und Anschrift der für den Inhalt des Programms verantwortlichen Personen sowie der für den Inhalt einer Sendung redaktionell verantwortlichen Personen mitzuteilen.</paragraph>
+  </section>
+</law>

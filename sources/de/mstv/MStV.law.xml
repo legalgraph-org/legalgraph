@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Medienstaatsvertrag (MStV), § 18, written in schemas/law.xsd from MStV-18.fragment.html.
-  The words are the portal's; only the structure is ours. Sentence numbers (Satz 1, 2, …) are
-  superscripts on the portal and are left out here. `legalgraph sources verify` checks every paragraph
-  below occurs word for word in the fragment.
+  Medienstaatsvertrag (MStV), §§ 8, 18 and 22, written in schemas/law.xsd from the portal's
+  fragments. The words are the portal's; only the structure is ours. Sentence numbers (Satz 1, 2, …)
+  are superscripts on the portal and are left out here. `legalgraph sources verify` checks every
+  paragraph below occurs word for word in the fragment.
+  § 8 sits in the Rundfunk (broadcast) part of the Vertrag; § 22 is the Telemedien counterpart.
 -->
 <law xmlns="https://legalgraph.org/ns/law#"
      xmlns:lga="https://legalgraph.org/ns/annotation#"
@@ -14,6 +15,89 @@
     <title>Medienstaatsvertrag</title>
     <short>MStV</short>
   </meta>
+
+  <section num="§ 8" title="Werbegrundsätze, Kennzeichnungspflichten" source="MStV-8.fragment.html">
+
+    <paragraph num="(1)"
+               lga:provision="DE-MStV-s8-1" lga:citation="§ 8 Abs. 1 MStV"
+               lga:url="https://www.gesetze-bayern.de/Content/Document/MStV-8"
+               lga:regulates="CommercialCommunication">Werbung darf nicht
+      <list>
+        <item num="1.">die Menschenwürde verletzen,</item>
+        <item num="2.">Diskriminierungen aufgrund von Geschlecht, Rasse oder ethnischer Herkunft, Staatsangehörigkeit, Religion oder Glauben, Behinderung, Alter oder sexueller Orientierung beinhalten oder fördern,</item>
+        <item num="3.">irreführen oder den Interessen der Verbraucher schaden oder</item>
+        <item num="4.">Verhaltensweisen fördern, die die Gesundheit oder Sicherheit sowie in hohem Maße den Schutz der Umwelt gefährden.</item>
+      </list>
+    </paragraph>
+
+    <paragraph num="(2)"
+               lga:provision="DE-MStV-s8-2" lga:citation="§ 8 Abs. 2 MStV"
+               lga:url="https://www.gesetze-bayern.de/Content/Document/MStV-8"
+               lga:regulates="CommercialCommunication">Rundfunkwerbung ist Teil des Programms. Rundfunkwerbung oder Werbetreibende dürfen das übrige Programm inhaltlich und redaktionell nicht beeinflussen. Die Sätze 1 und 2 gelten für Teleshopping-Spots, Teleshopping-Fenster und deren Anbieter entsprechend.</paragraph>
+
+    <paragraph num="(3)"
+               lga:provision="DE-MStV-s8-3" lga:citation="§ 8 Abs. 3 MStV"
+               lga:url="https://www.gesetze-bayern.de/Content/Document/MStV-8"
+               lga:regulates="CommercialCommunication" lga:requires="AdvertisementMarking">Werbung muss als solche leicht erkennbar und vom redaktionellen Inhalt unterscheidbar sein. In der Werbung dürfen keine Techniken der unterschwelligen Beeinflussung eingesetzt werden. Auch bei Einsatz neuer Werbetechniken müssen Rundfunkwerbung und Teleshopping dem Medium angemessen durch optische oder akustische Mittel oder räumlich eindeutig von anderen Sendungsteilen abgesetzt sein.</paragraph>
+
+    <paragraph num="(4)"
+               lga:provision="DE-MStV-s8-4" lga:citation="§ 8 Abs. 4 MStV"
+               lga:url="https://www.gesetze-bayern.de/Content/Document/MStV-8"
+               lga:regulates="CommercialCommunication" lga:requires="AdvertisementMarking">Eine Teilbelegung des ausgestrahlten Bildes mit Rundfunkwerbung ist zulässig, wenn die Rundfunkwerbung vom übrigen Programm eindeutig optisch getrennt und als solche gekennzeichnet ist. Diese Rundfunkwerbung wird auf die Dauer der Spotwerbung nach den §§ 38 und 70 angerechnet. § 9 Abs. 1 gilt entsprechend.</paragraph>
+
+    <paragraph num="(5)"
+               lga:provision="DE-MStV-s8-5" lga:citation="§ 8 Abs. 5 MStV"
+               lga:url="https://www.gesetze-bayern.de/Content/Document/MStV-8"
+               lga:regulates="CommercialCommunication" lga:requires="AdvertisementMarking">Dauerwerbesendungen sind zulässig, wenn der Werbecharakter erkennbar im Vordergrund steht und die Werbung einen wesentlichen Bestandteil der Sendung darstellt. Sie müssen zu Beginn als Dauerwerbesendung angekündigt und während ihres gesamten Verlaufs als solche gekennzeichnet werden.</paragraph>
+
+    <paragraph num="(6)"
+               lga:provision="DE-MStV-s8-6" lga:citation="§ 8 Abs. 6 MStV"
+               lga:url="https://www.gesetze-bayern.de/Content/Document/MStV-8"
+               lga:regulates="CommercialCommunication" lga:requires="AdvertisementMarking">Die Einfügung virtueller Werbung in Sendungen ist zulässig, wenn
+      <list>
+        <item num="1.">am Anfang und am Ende der betreffenden Sendung darauf hingewiesen wird und</item>
+        <item num="2.">durch sie eine am Ort der Übertragung ohnehin bestehende Werbung ersetzt wird.</item>
+      </list>
+      Andere Rechte bleiben unberührt.
+    </paragraph>
+
+    <paragraph num="(7)"
+               lga:provision="DE-MStV-s8-7" lga:citation="§ 8 Abs. 7 MStV"
+               lga:url="https://www.gesetze-bayern.de/Content/Document/MStV-8"
+               lga:regulates="CommercialCommunication" lga:requires="AdvertisementMarking">Schleichwerbung und Themenplatzierung sowie entsprechende Praktiken sind unzulässig. Produktplatzierung ist gestattet, außer in Nachrichtensendungen und Sendungen zur politischen Information, Verbrauchersendungen, Regionalfensterprogrammen nach § 59 Abs. 4, Fensterprogrammen nach § 65, Sendungen religiösen Inhalts und Kindersendungen. Sendungen, die Produktplatzierung enthalten, müssen folgende Voraussetzungen erfüllen:
+      <list>
+        <item num="1.">die redaktionelle Verantwortung und Unabhängigkeit hinsichtlich Inhalt und Platzierung im Sendeplan müssen unbeeinträchtigt bleiben,</item>
+        <item num="2.">die Produktplatzierung darf nicht unmittelbar zu Kauf, Miete oder Pacht von Waren oder Dienstleistungen anregen, insbesondere nicht durch spezielle verkaufsfördernde Hinweise auf diese Waren oder Dienstleistungen, und</item>
+        <item num="3.">das Produkt darf nicht zu stark herausgestellt werden; dies gilt auch für kostenlos zur Verfügung gestellte geringwertige Güter.</item>
+      </list>
+      Auf eine Produktplatzierung ist eindeutig hinzuweisen. Sie ist zu Beginn und zum Ende einer Sendung sowie bei deren Fortsetzung nach einer Werbeunterbrechung oder im Hörfunk durch einen gleichwertigen Hinweis angemessen zu kennzeichnen. Die Kennzeichnungspflicht entfällt für Sendungen, die nicht vom Veranstalter selbst oder von einem mit dem Veranstalter verbundenen Unternehmen produziert oder in Auftrag gegeben worden sind, wenn nicht mit zumutbarem Aufwand ermittelbar ist, ob Produktplatzierung enthalten ist; hierauf ist hinzuweisen. Die in der ARD zusammengeschlossenen Landesrundfunkanstalten, das ZDF und die Landesmedienanstalten legen eine einheitliche Kennzeichnung fest.
+    </paragraph>
+
+    <paragraph num="(8)"
+               lga:provision="DE-MStV-s8-8" lga:citation="§ 8 Abs. 8 MStV"
+               lga:url="https://www.gesetze-bayern.de/Content/Document/MStV-8"
+               lga:regulates="CommercialCommunication">In der Fernsehwerbung und beim Teleshopping im Fernsehen dürfen keine Personen auftreten, die regelmäßig Nachrichtensendungen oder Sendungen zum politischen Zeitgeschehen vorstellen.</paragraph>
+
+    <paragraph num="(9)"
+               lga:provision="DE-MStV-s8-9" lga:citation="§ 8 Abs. 9 MStV"
+               lga:url="https://www.gesetze-bayern.de/Content/Document/MStV-8"
+               lga:regulates="CommercialCommunication">Werbung politischer, weltanschaulicher oder religiöser Art ist unzulässig. Unentgeltliche Beiträge im Dienst der Öffentlichkeit einschließlich von Spendenaufrufen zu Wohlfahrtszwecken gelten nicht als Werbung im Sinne von Satz 1. § 68 bleibt unberührt.</paragraph>
+
+    <paragraph num="(10)"
+               lga:provision="DE-MStV-s8-10" lga:citation="§ 8 Abs. 10 MStV"
+               lga:url="https://www.gesetze-bayern.de/Content/Document/MStV-8"
+               lga:regulates="CommercialCommunication">Werbung für alkoholische Getränke darf den übermäßigen Genuss solcher Getränke nicht fördern.</paragraph>
+
+    <paragraph num="(11)"
+               lga:provision="DE-MStV-s8-11" lga:citation="§ 8 Abs. 11 MStV"
+               lga:url="https://www.gesetze-bayern.de/Content/Document/MStV-8"
+               lga:regulates="CommercialCommunication">Die nichtbundesweite Verbreitung von Rundfunkwerbung oder anderen Inhalten in einem bundesweit ausgerichteten oder zur bundesweiten Verbreitung beauftragten oder zugelassenen Programm ist nur zulässig, wenn und soweit das Recht des Landes, in dem die nichtbundesweite Verbreitung erfolgt, dies gestattet. Die nichtbundesweit verbreitete Rundfunkwerbung oder andere Inhalte privater Veranstalter bedürfen einer gesonderten landesrechtlichen Zulassung; diese kann von gesetzlich zu bestimmenden inhaltlichen Voraussetzungen abhängig gemacht werden.</paragraph>
+
+    <paragraph num="(12)"
+               lga:provision="DE-MStV-s8-12" lga:citation="§ 8 Abs. 12 MStV"
+               lga:url="https://www.gesetze-bayern.de/Content/Document/MStV-8"
+               lga:regulates="CommercialCommunication">Die Absätze 1 bis 11 gelten auch für Teleshoppingkanäle.</paragraph>
+  </section>
 
   <section num="§ 18" title="Informationspflichten und Auskunftsrechte" source="MStV-18.fragment.html">
 
@@ -44,5 +128,23 @@
     <paragraph num="(3)">Anbieter von Telemedien in sozialen Netzwerken sind verpflichtet, bei mittels eines Computerprogramms automatisiert erstellten Inhalten oder Mitteilungen den Umstand der Automatisierung kenntlich zu machen, sofern das hierfür verwandte Nutzerkonto seinem äußeren Erscheinungsbild nach für die Nutzung durch natürliche Personen bereitgestellt wurde. Dem Inhalt oder der Mitteilung ist der Hinweis gut lesbar bei- oder voranzustellen, dass dieser oder diese unter Einsatz eines das Nutzerkonto steuernden Computerprogrammes automatisiert erstellt und versandt wurde. Ein Erstellen im Sinne dieser Vorschrift liegt nicht nur vor, wenn Inhalte und Mitteilungen unmittelbar vor dem Versenden automatisiert generiert werden, sondern auch, wenn bei dem Versand automatisiert auf einen vorgefertigten Inhalt oder eine vorprogrammierte Mitteilung zurückgegriffen wird.</paragraph>
 
     <paragraph num="(4)">Für Anbieter von Telemedien nach Absatz 2 Satz 1 gilt § 5 entsprechend.</paragraph>
+  </section>
+
+  <section num="§ 22" title="Werbung, Sponsoring, Gewinnspiele" source="MStV-22.fragment.html">
+
+    <paragraph num="(1)"
+               lga:provision="DE-MStV-s22-1" lga:citation="§ 22 Abs. 1 MStV"
+               lga:url="https://www.gesetze-bayern.de/Content/Document/MStV-22"
+               lga:regulates="CommercialCommunication" lga:requires="AdvertisementMarking Advertiser">Werbung muss als solche klar erkennbar und vom übrigen Inhalt der Angebote eindeutig getrennt sein. In der Werbung dürfen keine unterschwelligen Techniken eingesetzt werden. Bei Werbung politischer, weltanschaulicher oder religiöser Art muss auf den Werbetreibenden oder Auftraggeber in angemessener Weise deutlich hingewiesen werden; § 10 Abs. 1 Satz 2 gilt entsprechend.</paragraph>
+
+    <paragraph num="(2)"
+               lga:provision="DE-MStV-s22-2" lga:citation="§ 22 Abs. 2 MStV"
+               lga:url="https://www.gesetze-bayern.de/Content/Document/MStV-22"
+               lga:regulates="CommercialCommunication">Für Sponsoring bei Fernsehtext gilt § 10 entsprechend.</paragraph>
+
+    <paragraph num="(3)"
+               lga:provision="DE-MStV-s22-3" lga:citation="§ 22 Abs. 3 MStV"
+               lga:url="https://www.gesetze-bayern.de/Content/Document/MStV-22"
+               lga:regulates="CommercialCommunication">Für Gewinnspiele in Telemedien nach § 19 Abs. 1 gilt § 11 entsprechend.</paragraph>
   </section>
 </law>

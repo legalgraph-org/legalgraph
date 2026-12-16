@@ -63,6 +63,28 @@ lg:FR-CNIL-SAN-2021-024-outcome-2 a lgo:Outcome ;
     lgo:reviewStatus lgv:SourceChecked ;
     rdfs:comment "Offer a way to refuse as simple as accepting within three months, or pay €100,000 for each day of delay."@en .
 
+lg:FR-CNIL-SAN-2022-023 lgo:caseNumber "SAN-2022-023" ;
+    lgo:hasOutcome lg:FR-CNIL-SAN-2022-023-outcome-1 , lg:FR-CNIL-SAN-2022-023-outcome-2 ;
+    lgo:illustrates lg:EU-R-cookie-consent ;
+    rdfs:comment "A search engine set a cookie used, among other things, against advertising fraud as soon as a visitor arrived, and another advertising cookie after further browsing, both without consent; until a 'Tout refuser' button was added on 29 March 2022, refusing was not as simple as accepting. The CNIL held itself competent without the GDPR one-stop shop, because cookie rules implement the ePrivacy Directive (paras. 27-28). The published decision shows the company as [X] and the site as [...]."@en .
+
+lg:FR-CNIL-SAN-2022-023-outcome-1 a lgo:Outcome ;
+    lgo:outcomeType lgv:Fine ;
+    lgo:against "[X]" ;
+    lgo:amount 60000000.0 ;
+    lgo:currency "EUR" ;
+    lgo:statedIn lg:FR-CNIL-SAN-2022-023-d1 ;
+    lgo:forBreachOf lg:FR-LIL-art82-2 ;
+    lgo:reviewStatus lgv:SourceChecked .
+
+lg:FR-CNIL-SAN-2022-023-outcome-2 a lgo:Outcome ;
+    lgo:outcomeType lgv:ComplianceOrder ;
+    lgo:against "[X]" ;
+    lgo:statedIn lg:FR-CNIL-SAN-2022-023-d2 ;
+    lgo:forBreachOf lg:FR-LIL-art82-2 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "Obtain consent on arrival before any reading or writing on French users' devices for advertising-fraud purposes within three months, or pay €60,000 for each day of delay."@en .
+
 lg:FR-CNIL-SAN-2025-004 lgo:caseNumber "SAN-2025-004" ;
     lgo:hasOutcome lg:FR-CNIL-SAN-2025-004-outcome-1 , lg:FR-CNIL-SAN-2025-004-outcome-2 ;
     lgo:illustrates lg:EU-R-cookie-consent ;

@@ -1,0 +1,38 @@
+# Sächsisches Pressegesetz (SächsPresseG): the Free State's press law. Only the provisions the
+# graph models are transcribed: § 6 (the Impressum, which carries the Druckwerk definition and
+# the responsible-editor duty for periodical works) and § 15 Abs. 2 (the exemption for harmless
+# printed matter). revosax.sachsen.de serves the consolidated act as one HTML page; `fetch:
+# html-fragment` keeps each section's element as BeautifulSoup serialises it. The sentence-number
+# superscripts are left out of the word check.
+# SaechsPresseG.law.xml is written by the maintainers in schemas/law.xsd; `legalgraph sources
+# verify` checks every paragraph of it occurs word for word in the fragments.
+id: de/press-sn
+title: Sächsisches Pressegesetz (SächsPresseG)
+jurisdiction: DE-SN
+language: de
+publisher: Sächsische Staatskanzlei, revosax.sachsen.de
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: laws, ordinances and official decrees are official works without copyright"
+originals:
+  - file: SaechsPresseG-6.fragment.html
+    url: https://www.revosax.sachsen.de/vorschrift/4197
+    fetch: html-fragment
+    selector: "section#p6"
+    text_ignore: ["sup.satzzahl"]
+    media_type: text/html
+    retrieved_on: 2026-12-15
+    sha256: 8c309e1d2567073bfb4044a31001b3599d30091402524ab339928d07381e22ca
+    notes:
+      - "Consolidated version. The section ids (p6, p15) index the document's position; a renumbering is caught by the hash check."
+  - file: SaechsPresseG-15.fragment.html
+    url: https://www.revosax.sachsen.de/vorschrift/4197
+    fetch: html-fragment
+    selector: "section#p15"
+    text_ignore: ["sup.satzzahl"]
+    media_type: text/html
+    retrieved_on: 2026-12-15
+    sha256: 16ed54ee166e4aae6992d71305370aeeba1f563630637acf990bcdfdd30d6004
+    notes:
+      - "Same consolidated page; this fragment holds § 15 (Anwendungsbereich). Only Abs. 2 is transcribed — Satz 1 exempts official publications, Satz 2 the harmless printed matter."
+annotated: SaechsPresseG.law.xml

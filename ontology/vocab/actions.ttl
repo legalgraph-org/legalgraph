@@ -134,6 +134,11 @@ lgv:AssessAndMitigateIllegalContent a lgo:Action ;
     skos:inScheme lgv:Actions ;
     skos:prefLabel "Assess the risk of illegal content and use proportionate measures to prevent and swiftly remove it"@en .
 
+lgv:RemoveOrDisableIllegalContentExpeditiously a lgo:Action ;
+    skos:inScheme lgv:Actions ;
+    skos:prefLabel "Act expeditiously to remove or disable access to illegal content once aware"@en ;
+    skos:definition "On obtaining actual knowledge of illegal activity or illegal content — or, for claims for damages, awareness of facts or circumstances from which it is apparent — a hosting provider must act without undue delay to remove the content or disable access to it (Article 6(1)(b) DSA, applied in Germany through DDG § 7)."@en .
+
 lgv:ProtectChildrenOnline a lgo:Action ;
     skos:inScheme lgv:Actions ;
     skos:prefLabel "Protect children from harmful content, with age verification or estimation for the most harmful content"@en .

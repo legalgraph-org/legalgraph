@@ -1,0 +1,46 @@
+# Bayerisches Pressegesetz (BayPrG): the Free State's press law. Only the provisions the graph
+# models are transcribed: Art. 6 (Druckwerk definitions), Art. 7 (Impressum for Druckwerke,
+# including the harmless-printed-matter exemption) and Art. 8 (Impressum for Zeitungen and
+# Zeitschriften, including the responsible editor and the ownership disclosure). gesetze-bayern.de
+# serves each article as HTML; the pages change on every request, so `fetch: html-fragment` keeps
+# only the element holding the article text as BeautifulSoup serialises it.
+# BayPrG.law.xml is written by the maintainers in schemas/law.xsd; `legalgraph sources verify`
+# checks every paragraph of it occurs word for word in the fragments (ignoring the sentence-number
+# superscripts).
+id: de/press-by
+title: Bayerisches Pressegesetz (BayPrG)
+jurisdiction: DE-BY
+language: de
+publisher: Bayerische Staatskanzlei, gesetze-bayern.de (BAYERN.RECHT)
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: laws, ordinances and official decrees are official works without copyright"
+originals:
+  - file: BayPrG-6.fragment.html
+    url: https://www.gesetze-bayern.de/Content/Document/BayPrG-6
+    page: https://www.gesetze-bayern.de/Content/Document/BayPrG-6
+    fetch: html-fragment
+    selector: div.cont
+    text_ignore: ["sup.satznr"]
+    media_type: text/html
+    retrieved_on: 2026-12-15
+    sha256: e50038bdd10844e56ce5c11170c57e51455f18c4a130154fb31cf8d6042beb55
+  - file: BayPrG-7.fragment.html
+    url: https://www.gesetze-bayern.de/Content/Document/BayPrG-7
+    page: https://www.gesetze-bayern.de/Content/Document/BayPrG-7
+    fetch: html-fragment
+    selector: div.cont
+    text_ignore: ["sup.satznr"]
+    media_type: text/html
+    retrieved_on: 2026-12-15
+    sha256: b156dfc790e1d1b2a638d73003d2ce3ed8c6694fbac888f4d939653b54a2f128
+  - file: BayPrG-8.fragment.html
+    url: https://www.gesetze-bayern.de/Content/Document/BayPrG-8
+    page: https://www.gesetze-bayern.de/Content/Document/BayPrG-8
+    fetch: html-fragment
+    selector: div.cont
+    text_ignore: ["sup.satznr"]
+    media_type: text/html
+    retrieved_on: 2026-12-15
+    sha256: 5f284ad9babb8ac3b8cc3dabae4c9bff21f94c82758c101a464c8e4bcbc47820
+annotated: BayPrG.law.xml

@@ -12,7 +12,10 @@ DE-AktG: {kind: gesetze, arg: aktg}
 DE-BApO: {kind: gesetze, arg: bapo}
 DE-BDSG: {kind: gesetze, arg: bdsg_2018}
 DE-BFSG: {kind: gesetze, arg: bfsg}
+DE-BFSGV: {kind: gesetze, arg: bfsgv}
 DE-BGB: {kind: gesetze, arg: bgb}
+DE-BayPrG: {exempt: "gesetze-bayern.de is JavaScript-rendered"}
+DE-BbgPG: {exempt: "bravors.brandenburg.de has no machine-readable amendment feed; source is a sha256-pinned html fragment"}
 DE-BNotO: {kind: gesetze, arg: bnoto}
 DE-BRAO: {kind: gesetze, arg: brao}
 DE-BTÄO: {kind: gesetze, arg: bt_o}
@@ -29,16 +32,22 @@ DE-HGB: {kind: gesetze, arg: hgb}
 DE-HwO: {kind: gesetze, arg: hwo}
 DE-JMStV: {exempt: "gesetze-bayern.de is JavaScript-rendered"}
 DE-KIMIG: {kind: gesetze, arg: ki-mig}
+DE-LMG: {exempt: "gvbl.rlp.de has no machine-readable amendment feed; source is the official GVBl. PDF pinned by sha256"}
+DE-LPrG-NW: {exempt: "recht.nrw.de has no machine-readable amendment feed; source is a sha256-pinned html fragment"}
 DE-MStV: {exempt: "gesetze-bayern.de is JavaScript-rendered"}
+DE-NPresseG: {exempt: "VORIS (voris.wolterskluwer-online.de) has no machine-readable amendment feed; source is a sha256-pinned html fragment"}
 DE-OWiG: {kind: gesetze, arg: owig_1968}
 DE-PAO: {kind: gesetze, arg: patanwo}
 DE-PAngV: {kind: gesetze, arg: pangv_2022}
+DE-PresseG-BR: {exempt: "transparenz.bremen.de has no machine-readable amendment feed; source is a sha256-pinned html fragment"}
 DE-PsychThG: {kind: gesetze, arg: psychthg_2020}
+DE-SaechsPresseG: {exempt: "revosax.sachsen.de has no machine-readable amendment feed; source is a sha256-pinned html fragment"}
 DE-StBerG: {kind: gesetze, arg: stberg}
 DE-TDDDG: {kind: gesetze, arg: ttdsg}
 DE-UStG: {kind: gesetze, arg: ustg_1980}
 DE-UWG: {kind: gesetze, arg: uwg_2004}
 DE-UWG-Reform-2020: {exempt: "amending act of 26 Nov 2020 (BGBl. I 2020 Nr. 56 S. 2568); not a standalone norm on gesetze-im-internet.de — historical, fully absorbed into the consolidated UWG"}
+DE-UWG-Verbraucherschutz-2021: {exempt: "amending act of 10 Aug 2021 (BGBl. I 2021 Nr. 53 S. 3504); not a standalone norm on gesetze-im-internet.de — historical, fully absorbed into the consolidated UWG"}
 DE-VerpackDG: {kind: gesetze, arg: verpackdg}
 DE-VSBG: {kind: gesetze, arg: vsbg}
 DE-WPO: {kind: gesetze, arg: wipro}
@@ -113,6 +122,7 @@ AT-TKG-2021: {kind: ris, arg: "20011678"}
 AT-UGB: {kind: ris, arg: "10001702"}
 
 # --- CH: fedlex SPARQL ----------------------------------------------------------
+CH-BehiG: {exempt: "comment-level node only: BehiG was checked against the Fedlex consolidated text (1 July 2020) but is not stored as a graph source, so there is no text version to compare"}
 CH-DSG: {kind: fedlex, arg: cc/2022/491}
 CH-FMG: {kind: fedlex, arg: cc/1997/2187_2187_2187}
 CH-OR: {kind: fedlex, arg: cc/27/317_321_377}

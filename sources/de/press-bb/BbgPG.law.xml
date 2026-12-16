@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brandenburgisches Landespressegesetz (BbgPG), § 7 and § 8, written in schemas/law.xsd from the
+  bravors.brandenburg.de fragment. The words are the portal's; only the structure is ours.
+  `legalgraph sources verify` checks every paragraph below occurs word for word in the fragment.
+  Only the provisions the graph models are transcribed: the Druckwerk definitions and the
+  harmless-printed-matter exemption (§ 7) and the press-law Impressum (§ 8). The portal renders
+  the exemption's numbered items as an <ol> whose numerals are not text, so Abs. 3 is transcribed
+  as one paragraph and its harmless-matter item as a paragraph of its own; the citations carry the
+  numbers.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-BbgPG" lga:jurisdiction="DE-BB" lga:act-type="Statute"
+     lga:url="https://bravors.brandenburg.de/gesetze/bbgpg">
+  <meta>
+    <title>Brandenburgisches Landespressegesetz (BbgPG)</title>
+    <short>BbgPG</short>
+    <date>1993-05-13</date>
+  </meta>
+
+  <section num="§ 7" title="Begriffsbestimmungen" source="BbgPG.fragment.html">
+    <paragraph num="(1)"
+               lga:provision="DE-BbgPG-s7-1" lga:citation="§ 7 Abs. 1 BbgPG"
+               lga:defines="PrintWork">Druckwerke im Sinne dieses Gesetzes sind alle mittels eines zur Massenherstellung geeigneten Vervielfältigungsverfahrens hergestellten und zur Verbreitung bestimmten Schriften, besprochenen Tonträger, bildlichen Darstellungen mit und ohne Schrift, Bildträger und Musikalien mit Text oder Erläuterungen.</paragraph>
+
+    <paragraph num="(2)"
+               lga:provision="DE-BbgPG-s7-2" lga:citation="§ 7 Abs. 2 BbgPG"
+               lga:defines="PrintWork">Zu den Druckwerken gehören auch die vervielfältigten Mitteilungen, mit denen Nachrichtenagenturen, Pressekorrespondenzen, Materndienste und ähnliche Unternehmungen die Presse mit Beiträgen in Wort, Bild oder ähnlicher Weise versorgen. Als Druckwerke gelten ferner die von einem presseredaktionellen Hilfsunternehmen gelieferten Mitteilungen ohne Rücksicht auf die technische Form, in der sie geliefert werden.</paragraph>
+
+    <paragraph num="(3)"
+               lga:provision="DE-BbgPG-s7-3" lga:citation="§ 7 Abs. 3 BbgPG"
+               lga:regulates="ProviderIdentification">Den Bestimmungen dieses Gesetzes über Druckwerke unterliegen nicht: amtliche Druckwerke, soweit sie ausschließlich amtliche Mitteilungen enthalten, die nur zu Zwecken des Gewerbes und Verkehrs, des häuslichen und geselligen Lebens dienenden Druckwerke wie Formulare, Preislisten, Werbedrucksachen, Familienanzeigen, Geschäfts-, Jahres- und Verwaltungsberichte und dergleichen sowie Stimmzettel für Wahlen.</paragraph>
+
+    <paragraph
+               lga:provision="DE-BbgPG-s7-3-nr2" lga:citation="§ 7 Abs. 3 Nr. 2 BbgPG"
+               lga:regulates="ProviderIdentification">die nur zu Zwecken des Gewerbes und Verkehrs, des häuslichen und geselligen Lebens dienenden Druckwerke wie Formulare, Preislisten, Werbedrucksachen, Familienanzeigen, Geschäfts-, Jahres- und Verwaltungsberichte und dergleichen sowie Stimmzettel für Wahlen.</paragraph>
+
+    <paragraph num="(4)"
+               lga:provision="DE-BbgPG-s7-4" lga:citation="§ 7 Abs. 4 BbgPG"
+               lga:defines="PeriodicalPrintWork">Periodische Druckwerke sind Zeitungen, Zeitschriften und andere in ständiger, wenn auch unregelmäßiger, Folge und dem Abstand von nicht mehr als sechs Monaten erscheinende Druckwerke.</paragraph>
+  </section>
+
+  <section num="§ 8" title="Impressum" source="BbgPG.fragment.html">
+    <paragraph num="(1)"
+               lga:provision="DE-BbgPG-s8-1" lga:citation="§ 8 Abs. 1 BbgPG"
+               lga:regulates="ProviderIdentification"
+               lga:requires="ProviderName GeographicAddress PublisherName PublisherAddress">Auf jedem im Geltungsbereich dieses Gesetzes erscheinenden Druckwerk müssen Name oder Firma und Anschrift der Druckerin oder des Druckers und des Verlegers, beim Selbstverlag der Verfasserin oder des Verfassers oder der Herausgeberin oder des Herausgebers, genannt sein.</paragraph>
+
+    <paragraph num="(2)"
+               lga:provision="DE-BbgPG-s8-2" lga:citation="§ 8 Abs. 2 BbgPG"
+               lga:regulates="EditorialResponsibility"
+               lga:requires="ResponsibleEditor">Auf den periodischen Druckwerken sind ferner Name und Anschrift der verantwortlichen Redakteurin oder des verantwortlichen Redakteurs anzugeben. Sind mehrere Redakteurinnen oder Redakteure verantwortlich, so muss das Impressum die in Satz 1 geforderten Angaben für jede oder jeden von ihnen enthalten. Hierbei ist kenntlich zu machen, für welchen Teil oder sachlichen Bereich des Druckwerks jede oder jeder einzelne verantwortlich ist. Für den Anzeigenteil ist ebenfalls eine verantwortliche Person zu benennen; für diese gelten die Vorschriften über die verantwortliche Redakteurin oder den verantwortlichen Redakteur entsprechend.</paragraph>
+
+    <paragraph num="(3)"
+               lga:provision="DE-BbgPG-s8-3" lga:citation="§ 8 Abs. 3 BbgPG"
+               lga:regulates="EditorialResponsibility"
+               lga:requires="ResponsibleEditor PublisherName PublisherAddress">Zeitungen und Anschlusszeitungen, die regelmäßig ganze Seiten des redaktionellen Teils fertig übernehmen, haben im Impressum auch die oder den für den übernommenen Teil verantwortliche Redakteurin oder verantwortlichen Redakteur und die Verlegerin oder den Verleger zu benennen. Kopfzeitungen müssen im Impressum auch den Titel der Hauptzeitung angeben.</paragraph>
+  </section>
+</law>

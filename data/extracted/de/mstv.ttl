@@ -17,7 +17,7 @@ lg:DE-MStV
     lgo:jurisdiction lg:DE ;
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:shortName "MStV" ;
-    lgo:sourceDocument lg:DE-MStV-source ;
+    lgo:sourceDocument lg:DE-MStV-source-1 , lg:DE-MStV-source-2 , lg:DE-MStV-source-3 ;
     lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV"^^xsd:anyURI .
 
 lg:DE-MStV-s18-1
@@ -27,8 +27,8 @@ lg:DE-MStV-s18-1
     lgo:regulates lgv:ProviderIdentification ;
     lgo:requiresDisclosureOf lgv:AuthorisedRepresentative , lgv:GeographicAddress , lgv:ProviderName ;
     lgo:reviewStatus lgv:SourceChecked ;
-    lgo:sourceDocument lg:DE-MStV-source ;
-    lgo:sourceElement "/law/section[1]/paragraph[1]" ;
+    lgo:sourceDocument lg:DE-MStV-source-2 ;
+    lgo:sourceElement "/law/section[2]/paragraph[1]" ;
     lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-18"^^xsd:anyURI .
 
 lg:DE-MStV-s18-1-q1
@@ -36,8 +36,8 @@ lg:DE-MStV-s18-1-q1
     lgo:officialLanguageVersion true ;
     lgo:quoteOf lg:DE-MStV-s18-1 ;
     lgo:retrievedOn "2026-10-31"^^xsd:date ;
-    lgo:sourceDocument lg:DE-MStV-source ;
-    lgo:sourceElement "/law/section[1]/paragraph[1]" ;
+    lgo:sourceDocument lg:DE-MStV-source-2 ;
+    lgo:sourceElement "/law/section[2]/paragraph[1]" ;
     lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-18"^^xsd:anyURI ;
     lgo:text """(1) Anbieter von Telemedien, die nicht ausschließlich persönlichen oder familiären Zwecken dienen, haben folgende Informationen leicht erkennbar, unmittelbar erreichbar und ständig verfügbar zu halten:
 1. Name und Anschrift sowie
@@ -50,8 +50,8 @@ lg:DE-MStV-s18-2
     lgo:regulates lgv:EditorialResponsibility ;
     lgo:requiresDisclosureOf lgv:ResponsibleEditor ;
     lgo:reviewStatus lgv:SourceChecked ;
-    lgo:sourceDocument lg:DE-MStV-source ;
-    lgo:sourceElement "/law/section[1]/paragraph[2]" ;
+    lgo:sourceDocument lg:DE-MStV-source-2 ;
+    lgo:sourceElement "/law/section[2]/paragraph[2]" ;
     lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-18"^^xsd:anyURI .
 
 lg:DE-MStV-s18-2-q1
@@ -59,8 +59,8 @@ lg:DE-MStV-s18-2-q1
     lgo:officialLanguageVersion true ;
     lgo:quoteOf lg:DE-MStV-s18-2 ;
     lgo:retrievedOn "2026-10-31"^^xsd:date ;
-    lgo:sourceDocument lg:DE-MStV-source ;
-    lgo:sourceElement "/law/section[1]/paragraph[2]" ;
+    lgo:sourceDocument lg:DE-MStV-source-2 ;
+    lgo:sourceElement "/law/section[2]/paragraph[2]" ;
     lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-18"^^xsd:anyURI ;
     lgo:text """(2) Anbieter von Telemedien mit journalistisch-redaktionell gestalteten Angeboten, in denen insbesondere vollständig oder teilweise Inhalte periodischer Druckerzeugnisse in Text oder Bild wiedergegeben werden, haben zusätzlich zu den Angaben nach den §§ 5 und 6 des Digitale-Dienste-Gesetzes einen Verantwortlichen mit Angabe des Namens und der Anschrift zu benennen. Werden mehrere Verantwortliche benannt, ist kenntlich zu machen, für welchen Teil des Dienstes der jeweils Benannte verantwortlich ist. Als Verantwortlicher darf nur benannt werden, wer
 1. seinen ständigen Aufenthalt im Inland hat,
@@ -69,7 +69,337 @@ lg:DE-MStV-s18-2-q1
 4. unbeschränkt strafrechtlich verfolgt werden kann.
 Satz 3 Nr. 3 und 4 gilt nicht für Jugendliche, die Telemedien verantworten, die für Jugendliche bestimmt sind."""@de .
 
-lg:DE-MStV-source
+lg:DE-MStV-s22-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MStV ;
+    lgo:citation "§ 22 Abs. 1 MStV" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking , lgv:Advertiser ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-MStV-source-3 ;
+    lgo:sourceElement "/law/section[3]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-22"^^xsd:anyURI .
+
+lg:DE-MStV-s22-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-MStV-s22-1 ;
+    lgo:retrievedOn "2026-12-15"^^xsd:date ;
+    lgo:sourceDocument lg:DE-MStV-source-3 ;
+    lgo:sourceElement "/law/section[3]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-22"^^xsd:anyURI ;
+    lgo:text "(1) Werbung muss als solche klar erkennbar und vom übrigen Inhalt der Angebote eindeutig getrennt sein. In der Werbung dürfen keine unterschwelligen Techniken eingesetzt werden. Bei Werbung politischer, weltanschaulicher oder religiöser Art muss auf den Werbetreibenden oder Auftraggeber in angemessener Weise deutlich hingewiesen werden; § 10 Abs. 1 Satz 2 gilt entsprechend."@de .
+
+lg:DE-MStV-s22-2
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MStV ;
+    lgo:citation "§ 22 Abs. 2 MStV" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-MStV-source-3 ;
+    lgo:sourceElement "/law/section[3]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-22"^^xsd:anyURI .
+
+lg:DE-MStV-s22-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-MStV-s22-2 ;
+    lgo:retrievedOn "2026-12-15"^^xsd:date ;
+    lgo:sourceDocument lg:DE-MStV-source-3 ;
+    lgo:sourceElement "/law/section[3]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-22"^^xsd:anyURI ;
+    lgo:text "(2) Für Sponsoring bei Fernsehtext gilt § 10 entsprechend."@de .
+
+lg:DE-MStV-s22-3
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MStV ;
+    lgo:citation "§ 22 Abs. 3 MStV" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-MStV-source-3 ;
+    lgo:sourceElement "/law/section[3]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-22"^^xsd:anyURI .
+
+lg:DE-MStV-s22-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-MStV-s22-3 ;
+    lgo:retrievedOn "2026-12-15"^^xsd:date ;
+    lgo:sourceDocument lg:DE-MStV-source-3 ;
+    lgo:sourceElement "/law/section[3]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-22"^^xsd:anyURI ;
+    lgo:text "(3) Für Gewinnspiele in Telemedien nach § 19 Abs. 1 gilt § 11 entsprechend."@de .
+
+lg:DE-MStV-s8-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MStV ;
+    lgo:citation "§ 8 Abs. 1 MStV" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI .
+
+lg:DE-MStV-s8-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-MStV-s8-1 ;
+    lgo:retrievedOn "2026-12-15"^^xsd:date ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI ;
+    lgo:text """(1) Werbung darf nicht
+1. die Menschenwürde verletzen,
+2. Diskriminierungen aufgrund von Geschlecht, Rasse oder ethnischer Herkunft, Staatsangehörigkeit, Religion oder Glauben, Behinderung, Alter oder sexueller Orientierung beinhalten oder fördern,
+3. irreführen oder den Interessen der Verbraucher schaden oder
+4. Verhaltensweisen fördern, die die Gesundheit oder Sicherheit sowie in hohem Maße den Schutz der Umwelt gefährden."""@de .
+
+lg:DE-MStV-s8-10
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MStV ;
+    lgo:citation "§ 8 Abs. 10 MStV" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[10]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI .
+
+lg:DE-MStV-s8-10-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-MStV-s8-10 ;
+    lgo:retrievedOn "2026-12-15"^^xsd:date ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[10]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI ;
+    lgo:text "(10) Werbung für alkoholische Getränke darf den übermäßigen Genuss solcher Getränke nicht fördern."@de .
+
+lg:DE-MStV-s8-11
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MStV ;
+    lgo:citation "§ 8 Abs. 11 MStV" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[11]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI .
+
+lg:DE-MStV-s8-11-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-MStV-s8-11 ;
+    lgo:retrievedOn "2026-12-15"^^xsd:date ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[11]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI ;
+    lgo:text "(11) Die nichtbundesweite Verbreitung von Rundfunkwerbung oder anderen Inhalten in einem bundesweit ausgerichteten oder zur bundesweiten Verbreitung beauftragten oder zugelassenen Programm ist nur zulässig, wenn und soweit das Recht des Landes, in dem die nichtbundesweite Verbreitung erfolgt, dies gestattet. Die nichtbundesweit verbreitete Rundfunkwerbung oder andere Inhalte privater Veranstalter bedürfen einer gesonderten landesrechtlichen Zulassung; diese kann von gesetzlich zu bestimmenden inhaltlichen Voraussetzungen abhängig gemacht werden."@de .
+
+lg:DE-MStV-s8-12
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MStV ;
+    lgo:citation "§ 8 Abs. 12 MStV" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[12]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI .
+
+lg:DE-MStV-s8-12-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-MStV-s8-12 ;
+    lgo:retrievedOn "2026-12-15"^^xsd:date ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[12]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI ;
+    lgo:text "(12) Die Absätze 1 bis 11 gelten auch für Teleshoppingkanäle."@de .
+
+lg:DE-MStV-s8-2
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MStV ;
+    lgo:citation "§ 8 Abs. 2 MStV" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI .
+
+lg:DE-MStV-s8-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-MStV-s8-2 ;
+    lgo:retrievedOn "2026-12-15"^^xsd:date ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI ;
+    lgo:text "(2) Rundfunkwerbung ist Teil des Programms. Rundfunkwerbung oder Werbetreibende dürfen das übrige Programm inhaltlich und redaktionell nicht beeinflussen. Die Sätze 1 und 2 gelten für Teleshopping-Spots, Teleshopping-Fenster und deren Anbieter entsprechend."@de .
+
+lg:DE-MStV-s8-3
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MStV ;
+    lgo:citation "§ 8 Abs. 3 MStV" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI .
+
+lg:DE-MStV-s8-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-MStV-s8-3 ;
+    lgo:retrievedOn "2026-12-15"^^xsd:date ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[3]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI ;
+    lgo:text "(3) Werbung muss als solche leicht erkennbar und vom redaktionellen Inhalt unterscheidbar sein. In der Werbung dürfen keine Techniken der unterschwelligen Beeinflussung eingesetzt werden. Auch bei Einsatz neuer Werbetechniken müssen Rundfunkwerbung und Teleshopping dem Medium angemessen durch optische oder akustische Mittel oder räumlich eindeutig von anderen Sendungsteilen abgesetzt sein."@de .
+
+lg:DE-MStV-s8-4
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MStV ;
+    lgo:citation "§ 8 Abs. 4 MStV" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[4]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI .
+
+lg:DE-MStV-s8-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-MStV-s8-4 ;
+    lgo:retrievedOn "2026-12-15"^^xsd:date ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[4]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI ;
+    lgo:text "(4) Eine Teilbelegung des ausgestrahlten Bildes mit Rundfunkwerbung ist zulässig, wenn die Rundfunkwerbung vom übrigen Programm eindeutig optisch getrennt und als solche gekennzeichnet ist. Diese Rundfunkwerbung wird auf die Dauer der Spotwerbung nach den §§ 38 und 70 angerechnet. § 9 Abs. 1 gilt entsprechend."@de .
+
+lg:DE-MStV-s8-5
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MStV ;
+    lgo:citation "§ 8 Abs. 5 MStV" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[5]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI .
+
+lg:DE-MStV-s8-5-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-MStV-s8-5 ;
+    lgo:retrievedOn "2026-12-15"^^xsd:date ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[5]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI ;
+    lgo:text "(5) Dauerwerbesendungen sind zulässig, wenn der Werbecharakter erkennbar im Vordergrund steht und die Werbung einen wesentlichen Bestandteil der Sendung darstellt. Sie müssen zu Beginn als Dauerwerbesendung angekündigt und während ihres gesamten Verlaufs als solche gekennzeichnet werden."@de .
+
+lg:DE-MStV-s8-6
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MStV ;
+    lgo:citation "§ 8 Abs. 6 MStV" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[6]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI .
+
+lg:DE-MStV-s8-6-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-MStV-s8-6 ;
+    lgo:retrievedOn "2026-12-15"^^xsd:date ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[6]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI ;
+    lgo:text """(6) Die Einfügung virtueller Werbung in Sendungen ist zulässig, wenn
+1. am Anfang und am Ende der betreffenden Sendung darauf hingewiesen wird und
+2. durch sie eine am Ort der Übertragung ohnehin bestehende Werbung ersetzt wird.
+Andere Rechte bleiben unberührt."""@de .
+
+lg:DE-MStV-s8-7
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MStV ;
+    lgo:citation "§ 8 Abs. 7 MStV" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[7]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI .
+
+lg:DE-MStV-s8-7-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-MStV-s8-7 ;
+    lgo:retrievedOn "2026-12-15"^^xsd:date ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[7]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI ;
+    lgo:text """(7) Schleichwerbung und Themenplatzierung sowie entsprechende Praktiken sind unzulässig. Produktplatzierung ist gestattet, außer in Nachrichtensendungen und Sendungen zur politischen Information, Verbrauchersendungen, Regionalfensterprogrammen nach § 59 Abs. 4, Fensterprogrammen nach § 65, Sendungen religiösen Inhalts und Kindersendungen. Sendungen, die Produktplatzierung enthalten, müssen folgende Voraussetzungen erfüllen:
+1. die redaktionelle Verantwortung und Unabhängigkeit hinsichtlich Inhalt und Platzierung im Sendeplan müssen unbeeinträchtigt bleiben,
+2. die Produktplatzierung darf nicht unmittelbar zu Kauf, Miete oder Pacht von Waren oder Dienstleistungen anregen, insbesondere nicht durch spezielle verkaufsfördernde Hinweise auf diese Waren oder Dienstleistungen, und
+3. das Produkt darf nicht zu stark herausgestellt werden; dies gilt auch für kostenlos zur Verfügung gestellte geringwertige Güter.
+Auf eine Produktplatzierung ist eindeutig hinzuweisen. Sie ist zu Beginn und zum Ende einer Sendung sowie bei deren Fortsetzung nach einer Werbeunterbrechung oder im Hörfunk durch einen gleichwertigen Hinweis angemessen zu kennzeichnen. Die Kennzeichnungspflicht entfällt für Sendungen, die nicht vom Veranstalter selbst oder von einem mit dem Veranstalter verbundenen Unternehmen produziert oder in Auftrag gegeben worden sind, wenn nicht mit zumutbarem Aufwand ermittelbar ist, ob Produktplatzierung enthalten ist; hierauf ist hinzuweisen. Die in der ARD zusammengeschlossenen Landesrundfunkanstalten, das ZDF und die Landesmedienanstalten legen eine einheitliche Kennzeichnung fest."""@de .
+
+lg:DE-MStV-s8-8
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MStV ;
+    lgo:citation "§ 8 Abs. 8 MStV" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[8]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI .
+
+lg:DE-MStV-s8-8-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-MStV-s8-8 ;
+    lgo:retrievedOn "2026-12-15"^^xsd:date ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[8]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI ;
+    lgo:text "(8) In der Fernsehwerbung und beim Teleshopping im Fernsehen dürfen keine Personen auftreten, die regelmäßig Nachrichtensendungen oder Sendungen zum politischen Zeitgeschehen vorstellen."@de .
+
+lg:DE-MStV-s8-9
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MStV ;
+    lgo:citation "§ 8 Abs. 9 MStV" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[9]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI .
+
+lg:DE-MStV-s8-9-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-MStV-s8-9 ;
+    lgo:retrievedOn "2026-12-15"^^xsd:date ;
+    lgo:sourceDocument lg:DE-MStV-source-1 ;
+    lgo:sourceElement "/law/section[1]/paragraph[9]" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI ;
+    lgo:text "(9) Werbung politischer, weltanschaulicher oder religiöser Art ist unzulässig. Unentgeltliche Beiträge im Dienst der Öffentlichkeit einschließlich von Spendenaufrufen zu Wohlfahrtszwecken gelten nicht als Werbung im Sinne von Satz 1. § 68 bleibt unberührt."@de .
+
+lg:DE-MStV-source-1
+    a lgo:SourceDocument ;
+    dcterms:language "de"^^xsd:language ;
+    lgo:annotatedFile "sources/de/mstv/MStV.law.xml" ;
+    lgo:authenticity lgv:Official ;
+    lgo:licence lgv:OfficialWork ;
+    lgo:licenceBasis "§ 5 Abs. 1 UrhG: laws, ordinances and official decrees are official works without copyright" ;
+    lgo:mediaType "text/html" ;
+    lgo:repositoryPath "sources/de/mstv/MStV-8.fragment.html" ;
+    lgo:retrievedOn "2026-12-15"^^xsd:date ;
+    lgo:sha256 "4dd78cb7c07ec0e5150458aa02138a073d27484d22c768e5d098b5bdd0b04e9a" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-8"^^xsd:anyURI .
+
+lg:DE-MStV-source-2
     a lgo:SourceDocument ;
     dcterms:language "de"^^xsd:language ;
     lgo:annotatedFile "sources/de/mstv/MStV.law.xml" ;
@@ -81,3 +411,16 @@ lg:DE-MStV-source
     lgo:retrievedOn "2026-10-31"^^xsd:date ;
     lgo:sha256 "16ca4084045fc109d7092c00d5a8494d5788c3ff6fb42741e0c9c7bf691b3d28" ;
     lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-18"^^xsd:anyURI .
+
+lg:DE-MStV-source-3
+    a lgo:SourceDocument ;
+    dcterms:language "de"^^xsd:language ;
+    lgo:annotatedFile "sources/de/mstv/MStV.law.xml" ;
+    lgo:authenticity lgv:Official ;
+    lgo:licence lgv:OfficialWork ;
+    lgo:licenceBasis "§ 5 Abs. 1 UrhG: laws, ordinances and official decrees are official works without copyright" ;
+    lgo:mediaType "text/html" ;
+    lgo:repositoryPath "sources/de/mstv/MStV-22.fragment.html" ;
+    lgo:retrievedOn "2026-12-15"^^xsd:date ;
+    lgo:sha256 "ba9d8ad87348a01d6122b0e2cbeb7f7777270d16f56ed9fe18f547193e3666c6" ;
+    lgo:sourceUrl "https://www.gesetze-bayern.de/Content/Document/MStV-22"^^xsd:anyURI .

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sächsisches Pressegesetz (SächsPresseG), § 6 and § 15 Abs. 2, written in schemas/law.xsd from
+  the revosax.sachsen.de fragments. The words are the portal's; only the structure is ours.
+  Sentence numbers are superscripts on the portal and are left out here; `legalgraph sources
+  verify` checks every paragraph below occurs word for word in the fragment. Only the provisions
+  the graph models are transcribed: the Impressum of § 6 (which carries the Druckwerk definition
+  and the responsible-editor duty for periodical works) and the harmless-printed-matter exemption
+  of § 15 Abs. 2 Satz 2. Abs. 2 is one original paragraph; it is transcribed as two paragraphs so
+  the exemption has its own provision node — the citation carries the Satz.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-SaechsPresseG" lga:jurisdiction="DE-SN" lga:act-type="Statute"
+     lga:url="https://www.revosax.sachsen.de/vorschrift/4197">
+  <meta>
+    <title>Sächsisches Pressegesetz (SächsPresseG)</title>
+    <short>SächsPresseG</short>
+    <date>1992-04-03</date>
+  </meta>
+
+  <section num="§ 6" title="Impressum" source="SaechsPresseG-6.fragment.html">
+    <paragraph num="(1)"
+               lga:provision="DE-SaechsPresseG-s6-1" lga:citation="§ 6 Abs. 1 SächsPresseG"
+               lga:defines="PrintWork" lga:regulates="ProviderIdentification"
+               lga:requires="ProviderName GeographicAddress PublisherName PublisherAddress">Auf allen mittels eines zur Massenherstellung geeigneten Vervielfältigungsverfahren hergestellten und zur Verbreitung bestimmten Schriften, besprochenen Tonträgern, bildlichen Darstellungen mit oder ohne Schrift und Musikalien mit Text oder Erläuterungen (Druckwerke), die im Geltungsbereich dieses Gesetzes erscheinen, müssen deutlich sichtbar Name oder Firma und Anschrift des Druckers und des Verlegers genannt sein. Beim Selbstverlag treten an die Stelle der Angaben über den Verleger Name oder Firma und Anschrift des Herausgebers oder des Verfassers.</paragraph>
+
+    <paragraph num="(2)"
+               lga:provision="DE-SaechsPresseG-s6-2" lga:citation="§ 6 Abs. 2 SächsPresseG"
+               lga:defines="PeriodicalPrintWork" lga:regulates="EditorialResponsibility"
+               lga:requires="ResponsibleEditor">Für Zeitungen, Zeitschriften und andere Druckwerke, die in ständiger, wenn auch unregelmäßiger Folge und im Abstand von nicht mehr als sechs Monaten erscheinen (periodische Druckwerke), ist mindestens ein verantwortlicher Redakteur zu bestellen. Sein Name und seine Anschrift sind auf dem Druckwerk anzugeben. Sind mehrere verantwortliche Redakteure bestellt, so gilt Satz 2 für jeden von ihnen. Dabei ist auch anzugeben, für welchen räumlichen oder sachlichen Bereich ein jeder verantwortlich ist. Für den Anzeigenteil ist ebenfalls ein Verantwortlicher zu bestellen; die Bestimmungen über den verantwortlichen Redakteur gelten für ihn entsprechend.</paragraph>
+
+    <paragraph num="(3)"
+               lga:provision="DE-SaechsPresseG-s6-3" lga:citation="§ 6 Abs. 3 SächsPresseG"
+               lga:regulates="EditorialResponsibility"
+               lga:requires="ResponsibleEditor PublisherName PublisherAddress">Zeitungen und Anschlußzeitungen, die regelmäßig ganze Seiten des redaktionellen Teils fertig übernehmen, haben dies im Impressum unter zusätzlicher Angabe von Name oder Firma und Anschrift des für den übernommenen Teil verantwortlichen Verlegers und Redakteurs kenntlich zu machen.</paragraph>
+
+    <paragraph num="(4)"
+               lga:provision="DE-SaechsPresseG-s6-4" lga:citation="§ 6 Abs. 4 SächsPresseG"
+               lga:regulates="ProviderIdentification">Für die Aufnahme des Impressums ist der Verleger, beim Selbstverlag der Herausgeber oder Verfasser verantwortlich.</paragraph>
+  </section>
+
+  <section num="§ 15" title="Anwendungsbereich" source="SaechsPresseG-15.fragment.html">
+    <paragraph num="(2)"
+               lga:provision="DE-SaechsPresseG-s15-2" lga:citation="§ 15 Abs. 2 Satz 1 SächsPresseG"
+               lga:regulates="ProviderIdentification">Auf amtliche Publikationen, sofern sie ausschließlich amtliche Mitteilungen enthalten, sind die §§ 7 und 9 nicht anzuwenden.</paragraph>
+
+    <paragraph
+               lga:provision="DE-SaechsPresseG-s15-2-satz2" lga:citation="§ 15 Abs. 2 Satz 2 SächsPresseG"
+               lga:regulates="ProviderIdentification">Auf Publikationen, die nur Zwecken des Gewerbes oder Verkehrs, des häuslichen oder geselligen Lebens dienen wie Formulare, Preislisten, Werbedrucksachen, Familienanzeigen, Geschäfts-, Jahres- und Verwaltungsberichte und dergleichen sowie auf Stimmzettel bei Wahlen sind die §§ 6, 7 und 9 bis 11 nicht anzuwenden.</paragraph>
+  </section>
+</law>

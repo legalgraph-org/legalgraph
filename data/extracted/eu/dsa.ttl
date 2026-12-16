@@ -263,7 +263,7 @@ lg:EU-2022-2065-art16-3
     a lgo:Provision ;
     eli:is_part_of lg:EU-2022-2065 ;
     lgo:citation "Art. 16(3) DSA" ;
-    lgo:refersTo lg:EU-2022-2065-art6-1 ;
+    lgo:refersTo lg:EU-2022-2065-art6-1 , lg:EU-2022-2065-art6-2 , lg:EU-2022-2065-art6-3 , lg:EU-2022-2065-art6-4 ;
     lgo:regulates lgv:NoticeAndActionMechanism ;
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:EU-2022-2065-source ;
@@ -460,7 +460,7 @@ lg:EU-2022-2065-art19-1
     eli:is_part_of lg:EU-2022-2065 ;
     lgo:citation "Art. 19(1) DSA" ;
     lgo:defines lgv:SmallPlatformExemption ;
-    lgo:refersTo lg:EU-2022-2065-art24-3 ;
+    lgo:refersTo lg:EU-2022-2065-art24-3 , lg:EU-2022-2065-art4-2 ;
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:EU-2022-2065-source ;
     lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[3]/DIVISION[3]/ARTICLE[1]/PARAG[1]" ;
@@ -863,6 +863,7 @@ lg:EU-2022-2065-art29-1
     eli:is_part_of lg:EU-2022-2065 ;
     lgo:citation "Art. 29(1) DSA" ;
     lgo:defines lgv:SmallPlatformExemption ;
+    lgo:refersTo lg:EU-2022-2065-art4-2 ;
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:EU-2022-2065-source ;
     lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[3]/DIVISION[4]/ARTICLE[1]/PARAG[1]" ;
@@ -1004,6 +1005,178 @@ b) die Identität des Unternehmers und
 c) die einschlägigen Rechtsbehelfe.
 Die Pflicht nach Unterabsatz 1 gilt nur für den Erwerb von rechtswidrigen Produkten oder Dienstleistungen in den vergangenen sechs Monaten ab dem Zeitpunkt, zu dem der Anbieter von der Rechtswidrigkeit Kenntnis erlangt hat."""@de .
 
+lg:EU-2022-2065-art4-1
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2022-2065 ;
+    lgo:citation "Art. 4(1) DSA" ;
+    lgo:regulates lgv:IntermediaryServiceLiabilityExemption ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[1]/PARAG[1]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI .
+
+lg:EU-2022-2065-art4-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art4-1 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[1]/PARAG[1]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI ;
+    lgo:text """1. Where an information society service is provided that consists of the transmission in a communication network of information provided by a recipient of the service, or the provision of access to a communication network, the service provider shall not be liable for the information transmitted or accessed, on condition that the provider:
+(a) does not initiate the transmission;
+(b) does not select the receiver of the transmission; and
+(c) does not select or modify the information contained in the transmission."""@en .
+
+lg:EU-2022-2065-art4-1-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2022-2065-art4-1-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art4-1 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source-de ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[1]/PARAG[1]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/deu"^^xsd:anyURI ;
+    lgo:text """(1) Bei der Durchführung eines Dienstes der Informationsgesellschaft, der darin besteht, von einem Nutzer bereitgestellte Informationen in einem Kommunikationsnetz zu übermitteln oder Zugang zu einem Kommunikationsnetz zu vermitteln, haftet der Diensteanbieter nicht für die übermittelten oder abgerufenen Informationen, sofern er
+a) die Übermittlung nicht veranlasst,
+b) den Adressaten der übermittelten Informationen nicht auswählt und
+c) die übermittelten Informationen nicht auswählt oder verändert."""@de .
+
+lg:EU-2022-2065-art4-2
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2022-2065 ;
+    lgo:citation "Art. 4(2) DSA" ;
+    lgo:refersTo lg:EU-2022-2065-art4-1 ;
+    lgo:regulates lgv:IntermediaryServiceLiabilityExemption ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[1]/PARAG[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI .
+
+lg:EU-2022-2065-art4-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art4-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[1]/PARAG[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI ;
+    lgo:text "2. The acts of transmission and of provision of access referred to in paragraph 1 shall include the automatic, intermediate and transient storage of the information transmitted in so far as this takes place for the sole purpose of carrying out the transmission in the communication network, and provided that the information is not stored for any period longer than is reasonably necessary for the transmission."@en .
+
+lg:EU-2022-2065-art4-2-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2022-2065-art4-2-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art4-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source-de ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[1]/PARAG[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/deu"^^xsd:anyURI ;
+    lgo:text "(2) Die Übermittlung von Informationen und die Vermittlung des Zugangs nach Absatz 1 umfassen auch die automatische kurzzeitige Zwischenspeicherung der übermittelten Informationen, soweit dies nur zur Durchführung der Übermittlung im Kommunikationsnetz geschieht und die Informationen nicht länger gespeichert werden, als es für die Übermittlung üblicherweise erforderlich ist."@de .
+
+lg:EU-2022-2065-art4-3
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2022-2065 ;
+    lgo:citation "Art. 4(3) DSA" ;
+    lgo:regulates lgv:IntermediaryServiceLiabilityExemption ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[1]/PARAG[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI .
+
+lg:EU-2022-2065-art4-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art4-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[1]/PARAG[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI ;
+    lgo:text "3. This Article shall not affect the possibility for a judicial or administrative authority, in accordance with a Member State’s legal system, to require the service provider to terminate or prevent an infringement."@en .
+
+lg:EU-2022-2065-art4-3-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2022-2065-art4-3-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art4-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source-de ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[1]/PARAG[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/deu"^^xsd:anyURI ;
+    lgo:text "(3) Dieser Artikel lässt die Möglichkeit unberührt, dass eine Justiz- oder Verwaltungsbehörde nach dem Rechtssystem eines Mitgliedstaats vom Diensteanbieter verlangt, eine Zuwiderhandlung abzustellen oder zu verhindern."@de .
+
+lg:EU-2022-2065-art5-1
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2022-2065 ;
+    lgo:citation "Art. 5(1) DSA" ;
+    lgo:regulates lgv:IntermediaryServiceLiabilityExemption ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[1]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI .
+
+lg:EU-2022-2065-art5-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art5-1 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[1]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI ;
+    lgo:text """1. Where an information society service is provided that consists of the transmission in a communication network of information provided by a recipient of the service, the service provider shall not be liable for the automatic, intermediate and temporary storage of that information, performed for the sole purpose of making more efficient or more secure the information's onward transmission to other recipients of the service upon their request, on condition that the provider:
+(a) does not modify the information;
+(b) complies with conditions on access to the information;
+(c) complies with rules regarding the updating of the information, specified in a manner widely recognised and used by industry;
+(d) does not interfere with the lawful use of technology, widely recognised and used by industry, to obtain data on the use of the information; and
+(e) acts expeditiously to remove or to disable access to the information it has stored upon obtaining actual knowledge of the fact that the information at the initial source of the transmission has been removed from the network, or access to it has been disabled, or that a judicial or an administrative authority has ordered such removal or disablement."""@en .
+
+lg:EU-2022-2065-art5-1-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2022-2065-art5-1-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art5-1 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source-de ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[1]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/deu"^^xsd:anyURI ;
+    lgo:text """(1) Bei der Durchführung eines Dienstes der Informationsgesellschaft, der darin besteht, von einem Nutzer bereitgestellte Informationen in einem Kommunikationsnetz zu übermitteln, haftet der Diensteanbieter nicht für die automatische, zeitlich begrenzte Zwischenspeicherung, die dem alleinigen Zweck dient, die Übermittlung der Information an andere Nutzer auf deren Anfrage effizienter oder sicherer zu gestalten, sofern seitens des Anbieters folgende Voraussetzungen erfüllt sind:
+a) er verändert die Informationen nicht,
+b) er beachtet die Bedingungen für den Zugang zu den Informationen,
+c) er beachtet die Regeln für die Aktualisierung der Informationen, die weithin in der Branche anerkannt und verwendet werden,
+d) er beeinträchtigt die zulässige Anwendung von Technologien zur Sammlung von Daten über die Nutzung der Informationen, die weithin in der Branche anerkannt und verwendet werden, nicht und
+e) er handelt zügig, um von ihm gespeicherte Informationen zu entfernen oder den Zugang zu ihnen zu sperren, sobald er tatsächliche Kenntnis davon erhält, dass die Informationen am ursprünglichen Ausgangsort der Übermittlung aus dem Netz entfernt wurden oder der Zugang zu ihnen gesperrt wurde oder eine Justiz- oder Verwaltungsbehörde die Entfernung oder Sperrung angeordnet hat."""@de .
+
+lg:EU-2022-2065-art5-2
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2022-2065 ;
+    lgo:citation "Art. 5(2) DSA" ;
+    lgo:regulates lgv:IntermediaryServiceLiabilityExemption ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI .
+
+lg:EU-2022-2065-art5-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art5-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI ;
+    lgo:text "2. This Article shall not affect the possibility for a judicial or administrative authority, in accordance with a Member State’s legal system, to require the service provider to terminate or prevent an infringement."@en .
+
+lg:EU-2022-2065-art5-2-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2022-2065-art5-2-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art5-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source-de ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/deu"^^xsd:anyURI ;
+    lgo:text "(2) Dieser Artikel lässt die Möglichkeit unberührt, dass eine Justiz- oder Verwaltungsbehörde nach dem Rechtssystem eines Mitgliedstaats vom Diensteanbieter verlangt, eine Zuwiderhandlung abzustellen oder zu verhindern."@de .
+
 lg:EU-2022-2065-art6-1
     a lgo:Provision ;
     eli:is_part_of lg:EU-2022-2065 ;
@@ -1038,6 +1211,162 @@ lg:EU-2022-2065-art6-1-q1-de
     lgo:text """(1) Bei der Durchführung eines Dienstes der Informationsgesellschaft, der in der Speicherung der von einem Nutzer bereitgestellten Informationen besteht, haftet der Diensteanbieter nicht für die im Auftrag eines Nutzers gespeicherten Informationen, sofern er
 a) keine tatsächliche Kenntnis von einer rechtswidrigen Tätigkeit oder rechtswidrigen Inhalten hat und sich in Bezug auf Schadenersatzansprüche auch keiner Tatsachen oder Umstände bewusst ist, aus denen eine rechtswidrige Tätigkeit oder rechtswidrige Inhalte offensichtlich hervorgeht, oder
 b) sobald er diese Kenntnis oder dieses Bewusstsein erlangt, zügig tätig wird, um den Zugang zu den rechtswidrigen Inhalten zu sperren oder diese zu entfernen."""@de .
+
+lg:EU-2022-2065-art6-2
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2022-2065 ;
+    lgo:citation "Art. 6(2) DSA" ;
+    lgo:regulates lgv:IntermediaryServiceLiabilityExemption ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[3]/PARAG[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI .
+
+lg:EU-2022-2065-art6-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art6-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[3]/PARAG[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI ;
+    lgo:text "2. Paragraph 1 shall not apply where the recipient of the service is acting under the authority or the control of the provider."@en .
+
+lg:EU-2022-2065-art6-2-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2022-2065-art6-2-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art6-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source-de ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[3]/PARAG[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/deu"^^xsd:anyURI ;
+    lgo:text "(2) Absatz 1 findet keine Anwendung, wenn der Nutzer dem Diensteanbieter untersteht oder von ihm beaufsichtigt wird."@de .
+
+lg:EU-2022-2065-art6-3
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2022-2065 ;
+    lgo:citation "Art. 6(3) DSA" ;
+    lgo:regulates lgv:IntermediaryServiceLiabilityExemption ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[3]/PARAG[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI .
+
+lg:EU-2022-2065-art6-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art6-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[3]/PARAG[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI ;
+    lgo:text "3. Paragraph 1 shall not apply with respect to the liability under consumer protection law of online platforms that allow consumers to conclude distance contracts with traders, where such an online platform presents the specific item of information or otherwise enables the specific transaction at issue in a way that would lead an average consumer to believe that the information, or the product or service that is the object of the transaction, is provided either by the online platform itself or by a recipient of the service who is acting under its authority or control."@en .
+
+lg:EU-2022-2065-art6-3-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2022-2065-art6-3-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art6-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source-de ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[3]/PARAG[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/deu"^^xsd:anyURI ;
+    lgo:text "(3) Absatz 1 findet keine Anwendung auf die verbraucherschutzrechtliche Haftung von Online-Plattformen, die Verbrauchern das Abschließen von Fernabsatzverträgen mit Unternehmern ermöglichen, wenn die Online-Plattform die spezifischen Einzelinformationen dazu darstellt oder die betreffende Einzeltransaktion anderweitig in einer Weise ermöglicht, bei der ein durchschnittlicher Verbraucher davon ausgehen kann, dass die Information oder das Produkt oder die Dienstleistung, die bzw. das Gegenstand der Transaktion ist, entweder von der Online-Plattform selbst oder von einem ihrer Aufsicht unterstehenden Nutzer bereitgestellt wird."@de .
+
+lg:EU-2022-2065-art6-4
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2022-2065 ;
+    lgo:citation "Art. 6(4) DSA" ;
+    lgo:regulates lgv:IntermediaryServiceLiabilityExemption ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[3]/PARAG[4]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI .
+
+lg:EU-2022-2065-art6-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art6-4 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[3]/PARAG[4]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI ;
+    lgo:text "4. This Article shall not affect the possibility for a judicial or administrative authority, in accordance with a Member State's legal system, to require the service provider to terminate or prevent an infringement."@en .
+
+lg:EU-2022-2065-art6-4-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2022-2065-art6-4-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art6-4 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source-de ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[3]/PARAG[4]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/deu"^^xsd:anyURI ;
+    lgo:text "(4) Dieser Artikel lässt die Möglichkeit unberührt, dass eine Justiz- oder Verwaltungsbehörde nach dem Rechtssystem eines Mitgliedstaats vom Diensteanbieter verlangt, eine Zuwiderhandlung abzustellen oder zu verhindern."@de .
+
+lg:EU-2022-2065-art7
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2022-2065 ;
+    lgo:citation "Art. 7 DSA" ;
+    lgo:refersTo lg:EU-2022-2065-art4-1 , lg:EU-2022-2065-art4-2 , lg:EU-2022-2065-art4-3 , lg:EU-2022-2065-art5-1 , lg:EU-2022-2065-art5-2 , lg:EU-2022-2065-art6-1 , lg:EU-2022-2065-art6-2 , lg:EU-2022-2065-art6-3 , lg:EU-2022-2065-art6-4 ;
+    lgo:regulates lgv:IntermediaryServiceLiabilityExemption ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[4]/ALINEA[1]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI .
+
+lg:EU-2022-2065-art7-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art7 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[4]/ALINEA[1]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI ;
+    lgo:text "Providers of intermediary services shall not be deemed ineligible for the exemptions from liability referred to in Articles 4, 5 and 6 solely because they, in good faith and in a diligent manner, carry out voluntary own-initiative investigations into, or take other measures aimed at detecting, identifying and removing, or disabling access to, illegal content, or take the necessary measures to comply with the requirements of Union law and national law in compliance with Union law, including the requirements set out in this Regulation."@en .
+
+lg:EU-2022-2065-art7-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2022-2065-art7-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art7 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source-de ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[4]/ALINEA[1]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/deu"^^xsd:anyURI ;
+    lgo:text "Die Anbieter von Vermittlungsdiensten kommen für die in den Artikeln 4, 5 und 6 genannten Haftungsausschlüsse auch dann in Betracht, wenn sie auf Eigeninitiative nach Treu und Glauben und sorgfältig freiwillige Untersuchungen durchführen oder andere Maßnahmen zur Erkennung, Feststellung und Entfernung rechtswidriger Inhalte oder zur Sperrung des Zugangs zu rechtswidrigen Inhalten treffen oder die erforderlichen Maßnahmen ergreifen, um den Anforderungen des Unionsrechts und des nationalen Rechts im Einklang mit dem Unionsrecht und insbesondere den Anforderungen dieser Verordnung nachzukommen."@de .
+
+lg:EU-2022-2065-art8
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2022-2065 ;
+    lgo:citation "Art. 8 DSA" ;
+    lgo:regulates lgv:NoGeneralMonitoringObligation ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[5]/ALINEA[1]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI .
+
+lg:EU-2022-2065-art8-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art8 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[5]/ALINEA[1]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng"^^xsd:anyURI ;
+    lgo:text "No general obligation to monitor the information which providers of intermediary services transmit or store, nor actively to seek facts or circumstances indicating illegal activity shall be imposed on those providers."@en .
+
+lg:EU-2022-2065-art8-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2022-2065-art8-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2022-2065-art8 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2022-2065-source-de ;
+    lgo:sourceElement "/ACT/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[5]/ALINEA[1]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/deu"^^xsd:anyURI ;
+    lgo:text "Anbietern von Vermittlungsdiensten wird keine allgemeine Verpflichtung auferlegt, die von ihnen übermittelten oder gespeicherten Informationen zu überwachen oder aktiv nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hindeuten."@de .
 
 lg:EU-2022-2065-source
     a lgo:SourceDocument ;

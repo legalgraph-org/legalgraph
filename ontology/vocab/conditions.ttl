@@ -560,6 +560,12 @@ lgv:ProvidesIntermediaryService a lgo:Condition ;
     lgo:holdsWhenAny lgv:OperatesOnlinePlatform ;
     lgo:question "Does the service host or transmit content provided by users (comments, uploads, listings, forums)?"@en .
 
+lgv:ProvidesHostingService a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Provides a hosting service"@en ;
+    lgo:holdsWhenAny lgv:ProvidesIntermediaryService , lgv:HostsFormsForOthers ;
+    lgo:question "Does the service store information or content that users provide (comments, uploads, listings, files, form submissions)?"@en .
+
 lgv:OperatesOnlinePlatform a lgo:Condition ;
     skos:inScheme lgv:Conditions ;
     skos:prefLabel "Operates an online platform"@en ;
@@ -985,3 +991,21 @@ lgv:PublishesCommercialContent a lgo:Condition ;
     skos:inScheme lgv:Conditions ;
     skos:prefLabel "Publishes commercial content or advertising"@en ;
     lgo:question "Does the website publish paid promotions, sponsored posts, affiliate links or other commercial content?"@en .
+
+lgv:PublishesPrintWork a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Publishes print works"@en , "Gibt Druckwerke heraus"@de ;
+    skos:definition "Issues works reproduced by printing or a comparable mass-reproduction process and intended for distribution — a Druckwerk under the German Land press laws, a Medienwerk under the Austrian MedienG — that appear within the jurisdiction concerned: flyers, leaflets, posters, newspapers, magazines, catalogues and similar."@en ;
+    lgo:question "Does the business print or publish flyers, leaflets, posters, newspapers, magazines, catalogues or similar works for distribution?"@en .
+
+lgv:PeriodicPrintWork a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Print work is periodical"@en , "Periodisches Druckwerk"@de ;
+    skos:definition "The printed work appears in a continuous, if irregular, sequence at intervals of no more than six months (newspapers, magazines, similar periodicals)."@en ;
+    lgo:question "Does the printed work appear at intervals of no more than six months (a newspaper, magazine or similar periodical)?"@en .
+
+lgv:HarmlessPrintWork a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Print work exempt as harmless"@en , "Harmloses Druckwerk"@de ;
+    skos:definition "A printed work that serves only trade, transport, domestic or social life — forms, price lists, instructions, tickets, advertising matter, family notices, business, annual and administrative reports — or an official publication or ballot paper; the Land press laws exclude such works from their scope, so no press-law imprint is due (a pure advertising leaflet is normally exempt; one carrying reporting or opinion may be a Druckwerk)."@en ;
+    lgo:question "Does the printed work serve only trade, domestic or social life (forms, price lists, advertising leaflets, family notices, business reports) rather than public information or opinion?"@en .

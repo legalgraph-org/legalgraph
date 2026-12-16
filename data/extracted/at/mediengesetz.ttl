@@ -43,6 +43,48 @@ a) ausgestrahlt wird (Rundfunkprogramm) oder
 b) abrufbar ist (Website) oder
 c) wenigstens vier Mal im Kalenderjahr in vergleichbarer Gestaltung verbreitet wird (wiederkehrendes elektronisches Medium);"""@de .
 
+lg:AT-MEDIENG-s24-1
+    a lgo:Provision ;
+    eli:is_part_of lg:AT-MEDIENG ;
+    lgo:citation "§ 24 Abs. 1 MedienG" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:GeographicAddress , lgv:ManufacturerIdentity , lgv:ProviderName ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-3 ;
+    lgo:sourceElement "/law/section[2]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P24"^^xsd:anyURI .
+
+lg:AT-MEDIENG-s24-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:AT-MEDIENG-s24-1 ;
+    lgo:retrievedOn "2026-11-27"^^xsd:date ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-3 ;
+    lgo:sourceElement "/law/section[2]/paragraph[1]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P24"^^xsd:anyURI ;
+    lgo:text "(1) Auf jedem Medienwerk sind der Name oder die Firma des Medieninhabers und des Herstellers sowie der Verlags- und der Herstellungsort anzugeben."@de .
+
+lg:AT-MEDIENG-s24-2
+    a lgo:Provision ;
+    eli:is_part_of lg:AT-MEDIENG ;
+    lgo:citation "§ 24 Abs. 2 MedienG" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:GeographicAddress , lgv:PublisherAddress , lgv:PublisherName ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-3 ;
+    lgo:sourceElement "/law/section[2]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P24"^^xsd:anyURI .
+
+lg:AT-MEDIENG-s24-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:AT-MEDIENG-s24-2 ;
+    lgo:retrievedOn "2026-11-27"^^xsd:date ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-3 ;
+    lgo:sourceElement "/law/section[2]/paragraph[2]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P24"^^xsd:anyURI ;
+    lgo:text "(2) Auf jedem periodischen Medienwerk sind zusätzlich die Anschrift des Medieninhabers und der Redaktion des Medienunternehmens sowie Name und Anschrift des Herausgebers anzugeben. Enthält ein periodisches Medienwerk ein Inhaltsverzeichnis, so ist darin auch anzugeben, an welcher Stelle sich das Impressum befindet."@de .
+
 lg:AT-MEDIENG-s24-3
     a lgo:Provision ;
     eli:is_part_of lg:AT-MEDIENG ;
@@ -51,7 +93,7 @@ lg:AT-MEDIENG-s24-3
     lgo:requiresDisclosureOf lgv:GeographicAddress , lgv:ProviderName , lgv:PublisherAddress , lgv:PublisherName ;
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:AT-MEDIENG-source-3 ;
-    lgo:sourceElement "/law/section[2]/paragraph[1]" ;
+    lgo:sourceElement "/law/section[2]/paragraph[3]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P24"^^xsd:anyURI .
 
 lg:AT-MEDIENG-s24-3-q1
@@ -60,7 +102,7 @@ lg:AT-MEDIENG-s24-3-q1
     lgo:quoteOf lg:AT-MEDIENG-s24-3 ;
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:AT-MEDIENG-source-3 ;
-    lgo:sourceElement "/law/section[2]/paragraph[1]" ;
+    lgo:sourceElement "/law/section[2]/paragraph[3]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P24"^^xsd:anyURI ;
     lgo:text "(3) In jedem wiederkehrenden elektronischen Medium sind der Name oder die Firma sowie die Anschrift des Medieninhabers und des Herausgebers anzugeben."@de .
 
@@ -71,7 +113,7 @@ lg:AT-MEDIENG-s24-4
     lgo:regulates lgv:ProviderIdentification ;
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:AT-MEDIENG-source-3 ;
-    lgo:sourceElement "/law/section[2]/paragraph[2]" ;
+    lgo:sourceElement "/law/section[2]/paragraph[4]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P24"^^xsd:anyURI .
 
 lg:AT-MEDIENG-s24-4-q1
@@ -80,9 +122,29 @@ lg:AT-MEDIENG-s24-4-q1
     lgo:quoteOf lg:AT-MEDIENG-s24-4 ;
     lgo:retrievedOn "2026-11-27"^^xsd:date ;
     lgo:sourceDocument lg:AT-MEDIENG-source-3 ;
-    lgo:sourceElement "/law/section[2]/paragraph[2]" ;
+    lgo:sourceElement "/law/section[2]/paragraph[4]" ;
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P24"^^xsd:anyURI ;
     lgo:text "(4) Die Pflicht zur Veröffentlichung trifft den Medieninhaber. Handelt es sich bei dem Medieninhaber um einen Diensteanbieter im Sinne des § 3 Z 2 ECG, BGBl. I Nr. 152/2001 , so können die Angaben zum Impressum gemeinsam mit den Angaben zu § 5 ECG zur Verfügung gestellt werden."@de .
+
+lg:AT-MEDIENG-s24-5
+    a lgo:Provision ;
+    eli:is_part_of lg:AT-MEDIENG ;
+    lgo:citation "§ 24 Abs. 5 MedienG" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-3 ;
+    lgo:sourceElement "/law/section[2]/paragraph[5]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P24"^^xsd:anyURI .
+
+lg:AT-MEDIENG-s24-5-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:AT-MEDIENG-s24-5 ;
+    lgo:retrievedOn "2026-11-27"^^xsd:date ;
+    lgo:sourceDocument lg:AT-MEDIENG-source-3 ;
+    lgo:sourceElement "/law/section[2]/paragraph[5]" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/1981/314/P24"^^xsd:anyURI ;
+    lgo:text "(5) Dem Impressum kann die Angabe über den Verleger nach den §§ 1172f ABGB angefügt werden."@de .
 
 lg:AT-MEDIENG-s25-1
     a lgo:Provision ;
@@ -171,7 +233,7 @@ lg:AT-MEDIENG-s27-1
     a lgo:Provision ;
     eli:is_part_of lg:AT-MEDIENG ;
     lgo:citation "§ 27 Abs. 1 MedienG" ;
-    lgo:penalises lg:AT-MEDIENG-s24-3 , lg:AT-MEDIENG-s24-4 , lg:AT-MEDIENG-s25-1 , lg:AT-MEDIENG-s25-2 ;
+    lgo:penalises lg:AT-MEDIENG-s24-1 , lg:AT-MEDIENG-s24-2 , lg:AT-MEDIENG-s24-3 , lg:AT-MEDIENG-s24-4 , lg:AT-MEDIENG-s25-1 , lg:AT-MEDIENG-s25-2 ;
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:AT-MEDIENG-source-4 ;
     lgo:sourceElement "/law/section[4]/paragraph[1]" ;
@@ -222,7 +284,7 @@ lg:AT-MEDIENG-source-3
     dcterms:language "de"^^xsd:language ;
     lgo:annotatedFile "sources/at/mediengesetz/mediengesetz.law.xml" ;
     lgo:authenticity lgv:Official ;
-    lgo:legalStatus "Same consolidated page; this fragment holds § 24 (Impressum). Only Abs. 3 (wiederkehrende elektronische Medien — the recurring e-mail newsletter) and Abs. 4 (duty falls on the Medieninhaber; ECG merger) are transcribed."@en ;
+    lgo:legalStatus "Same consolidated page; this fragment holds § 24 (Impressum). Abs. 1 and 2 (Medienwerke — print media works) and Abs. 5 (optional publisher addition) are transcribed alongside the already-modelled Abs. 3 (wiederkehrende elektronische Medien) and Abs. 4 (duty falls on the Medieninhaber; ECG merger)."@en ;
     lgo:licence lgv:OfficialWork ;
     lgo:licenceBasis "§ 7 Abs. 1 UrhG (Austria): laws, ordinances and official decrees are free works" ;
     lgo:mediaType "text/html" ;
@@ -236,7 +298,7 @@ lg:AT-MEDIENG-source-4
     dcterms:language "de"^^xsd:language ;
     lgo:annotatedFile "sources/at/mediengesetz/mediengesetz.law.xml" ;
     lgo:authenticity lgv:Official ;
-    lgo:legalStatus "Same consolidated page; this fragment holds § 27 (Verwaltungsübertretung): a fine of up to EUR 20,000 for breach of the § 24 Impressum or § 25(2)/(3) disclosure duties (Z 1) or for publishing paid-content announcements contrary to § 26(1) (Z 2; Z 3 was repealed by BGBl. I Nr. 21/2026). Only Abs. 1 is transcribed; the penalises links name the modelled provisions (§ 24(3) MedienG and § 25 MedienG), while Z 2's target § 26(1) MedienG is not transcribed."@en ;
+    lgo:legalStatus "Same consolidated page; this fragment holds § 27 (Verwaltungsübertretung): a fine of up to EUR 20,000 for breach of the § 24 Impressum or § 25(2)/(3) disclosure duties (Z 1) or for publishing paid-content announcements contrary to § 26(1) (Z 2; Z 3 was repealed by BGBl. I Nr. 21/2026). Only Abs. 1 is transcribed; the penalises links name the modelled provisions (§ 24 MedienG and § 25 MedienG), while Z 2's target § 26(1) MedienG is not transcribed."@en ;
     lgo:licence lgv:OfficialWork ;
     lgo:licenceBasis "§ 7 Abs. 1 UrhG (Austria): laws, ordinances and official decrees are free works" ;
     lgo:mediaType "text/html" ;

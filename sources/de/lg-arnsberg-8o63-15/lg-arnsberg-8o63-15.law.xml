@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  LG Arnsberg, Urteil vom 3. September 2015 – 8 O 63/15 (ECLI:DE:LGAR:2015:0903.8O63.15.00),
+  the paragraphs the graph quotes, written in schemas/law.xsd from the NRW courts' page. The
+  words are the court's; only the structure is ours. `legalgraph sources verify` checks each
+  paragraph against the page's text. The einstweilige Verfügung of 29.05.2015 is upheld on all
+  three counts: (1) an Impressum without the register court and register number breaches
+  § 5 Abs. 1 Nr. 4 TMG (successor § 5 Abs. 1 DDG), a Marktverhaltensregelung under § 4 Nr. 11 UWG
+  whose breach is not below the § 3 Abs. 1 UWG de-minimis threshold (Rn. 20-25); (2) the clause
+  disclaiming every warranty for accuracy, correctness, completeness or quality of the
+  information provided can be read as excluding guarantees and agreed qualities — forbidden by
+  §§ 444, 475 Abs. 1 BGB — and otherwise breaches the § 307 Abs. 1 Satz 2 BGB transparency
+  requirement, doubts construed against the user under § 305c BGB (Rn. 27-35); (3) a product
+  picture showing accessories the pictured price does not include is misleading under
+  § 5 Abs. 1 Nr. 1 UWG, the following product text not curing the first impression (Rn. 37-39).
+  Note: paragraphs 24/25 are numbered as printed; 24 ends mid-sentence ("der Verstoß gegen")
+  and 25 continues it — the court's own numbering. Paragraph 3 keeps the page's line-break
+  hyphenation ("Wett- bewerbsverstöße", "AGB- und").
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-LGAR-2015-0903" lga:jurisdiction="DE" lga:act-type="Judgment"
+     lga:url="https://nrwe.justiz.nrw.de/lgs/arnsberg/lg_arnsberg/j2015/8_O_63_15_Urteil_20150903.html">
+  <meta>
+    <title>Landgericht Arnsberg, Urteil vom 3. September 2015 – 8 O 63/15</title>
+    <short>LG Arnsberg 8 O 63/15</short>
+    <date>2015-09-03</date>
+  </meta>
+
+  <section num="Tenor" title="Tenor" source="8_O_63_15_Urteil_20150903.html">
+    <paragraph lga:provision="DE-LGAR-2015-0903-tenor-1" lga:citation="LG Arnsberg 8 O 63/15, Tenor"
+      lga:applies="DE-UWG-s3-1 DE-UWG-s8-1 DE-UWG-s5-1 DE-BGB-s307-1 DE-DDG-s5-1" lga:url="https://nrwe.justiz.nrw.de/lgs/arnsberg/lg_arnsberg/j2015/8_O_63_15_Urteil_20150903.html">Die einstweilige Verfügung der Kammer gemäß Beschluss vom 29.05.2015 in Gestalt des Berichtigungsbeschlusses vom 08.06.2015 bleibt aufrechterhalten.</paragraph>
+    <paragraph lga:provision="DE-LGAR-2015-0903-tenor-2" lga:citation="LG Arnsberg 8 O 63/15, Tenor"
+      lga:applies="DE-UWG-s3-1" lga:url="https://nrwe.justiz.nrw.de/lgs/arnsberg/lg_arnsberg/j2015/8_O_63_15_Urteil_20150903.html">Die Verfügungsbeklagte trägt die weiteren Kosten des Rechtsstreits.</paragraph>
+  </section>
+
+  <section num="Tatbestand" title="Tatbestand" source="8_O_63_15_Urteil_20150903.html">
+    <paragraph num="3" lga:provision="DE-LGAR-2015-0903-rn3" lga:citation="LG Arnsberg 8 O 63/15, Rn. 3"
+      lga:regulates="ProviderIdentification UnfairTerms" lga:url="https://nrwe.justiz.nrw.de/lgs/arnsberg/lg_arnsberg/j2015/8_O_63_15_Urteil_20150903.html">Mit vorprozessualem Schreiben der jetzigen Prozessbevollmächtigten der Klägerin vom 12.05.2015 mahnte die Klägerin verschiedene, aus ihrer Sicht vorliegende Wett- bewerbsverstöße ab und forderte die Beklagte erfolglos zur Abgabe einer strafbewehrten Unterlassungserklärung bis zum 19.05.2015 auf; wegen des Inhalts des Schreibens vom 12.05.2015 wird auf die Anlage ASt. 7 zur Antragsschrift Bezug genommen. In diesem Schreiben wurde gerügt, das im Internetauftritt der Beklagten vorhandene Impressum gebe weder das Registergericht noch die Registernummer an, der dort erfolgte Hinweis „Inhalt des Online-Angebotes: Der Autor übernimmt keinerlei Gewähr für die Aktualität, Korrektheit, Vollständigkeit oder Qualität der bereitgestellten Informationen“ sei AGB- und damit wettbewerbswidrig und die Darstellung der von der Beklagten vertriebenen Sonnenschirme mit Schirmständer sei irreführend, weil der Schirmständer (unstreitig) zu dem im Angebot angegebenen Preis nicht mit erworben werden könne.</paragraph>
+  </section>
+
+  <section num="Entscheidungsgründe" title="Entscheidungsgründe" source="8_O_63_15_Urteil_20150903.html">
+    <paragraph num="16" lga:provision="DE-LGAR-2015-0903-rn16" lga:citation="LG Arnsberg 8 O 63/15, Rn. 16"
+      lga:applies="DE-UWG-s3-1 DE-UWG-s8-1" lga:url="https://nrwe.justiz.nrw.de/lgs/arnsberg/lg_arnsberg/j2015/8_O_63_15_Urteil_20150903.html">Die nach Erhebung des statthaften sowie formgerechten Widerspruchs (§ 936, 925 Abs. 1 ZPO) angezeigte Überprüfung des Beschlusses der Kammer vom 29.05.2015 führt zu dem Ergebnis, dass dieser zu Recht erlassen worden ist, so dass die einstweilige Verfügung vom 29.05.2015 aufrecht zu erhalten war (§ 936, 925 Abs. 2 ZPO). Zur Begründung sei Folgendes dargelegt:</paragraph>
+    <paragraph num="20" lga:provision="DE-LGAR-2015-0903-rn20" lga:citation="LG Arnsberg 8 O 63/15, Rn. 20"
+      lga:applies="DE-UWG-s3-1 DE-UWG-s8-1 DE-UWG-s8-3 DE-DDG-s5-1" lga:regulates="ProviderIdentification" lga:url="https://nrwe.justiz.nrw.de/lgs/arnsberg/lg_arnsberg/j2015/8_O_63_15_Urteil_20150903.html">Der Klägerin steht gegen die Beklagte der geltend gemachte Unterlassungsanspruch gemäß § 8 Abs. 3 Nr. 1, Abs. 1, § 2 Abs. 1 Nrn. 1 und 3, § 3 Abs. 1, § 4 Nr. 11 UWG i. V. m. § 5 Abs. 1 Nr. 4 TMG zu.</paragraph>
+    <paragraph num="22" lga:provision="DE-LGAR-2015-0903-rn22" lga:citation="LG Arnsberg 8 O 63/15, Rn. 22"
+      lga:interprets="DE-DDG-s5-1" lga:regulates="ProviderIdentification" lga:url="https://nrwe.justiz.nrw.de/lgs/arnsberg/lg_arnsberg/j2015/8_O_63_15_Urteil_20150903.html">Nach § 4 Nr. 11 UWG handelt derjenige unlauter im Sinne des § 3 UWG, der einer gesetzlichen Vorschrift zuwider handelt, die auch dazu bestimmt ist, im Interesse der Marktteilnehmer das Marktverhalten zu regeln. Zu den Vorschriften, die im Interesse der Marktteilnehmer, insbesondere der Verbraucher, auch das Verhalten für das Unternehmen bestimmen, zählt u. a. § 5 Abs. 1 TMG. Denn diese Regelung sieht nähere Angaben zur Anbieterkennzeichnung im Interesse des Verbraucherschutzes vor. Als eine Bestimmung, die Informationspflichten zur Anbieterkennzeichnung regelt, kommt ihr als Verbraucherschutzvorschrift eine auf die Lauterkeit des Wettbewerbs bezogene Schutzfunktion zu (vgl. auch OLG Frankfurt, MMR 2001, 529, 530; OLG Hamburg, GRUR-RR 2003, 92, 93; Köhler, in: Köhler/Bornkamm, UWG, 30. Auflage, § 4 UWG Rdnr. 11.169, m. z. w. N.).</paragraph>
+    <paragraph num="24" lga:provision="DE-LGAR-2015-0903-rn24" lga:citation="LG Arnsberg 8 O 63/15, Rn. 24"
+      lga:applies="DE-UWG-s3-1 DE-UWG-s8-1 DE-UWG-s8-3 DE-DDG-s5-1" lga:regulates="ProviderIdentification" lga:url="https://nrwe.justiz.nrw.de/lgs/arnsberg/lg_arnsberg/j2015/8_O_63_15_Urteil_20150903.html">Da die Beklagte unstreitig im Rahmen ihres Internetauftritts die Voraussetzungen gemäß § 5 Abs. 1 Nr. 4 TMG nicht beachtet hat, handelt sie unlauter im Sinne der   §§ 4 Nr. 11, 3 UWG. Entgegen der von der Beklagten vertretenen Ansicht liegt insoweit auch das „Spürbarkeitsmerkmal“ im Sinne des § 3 Abs. 1, Abs. 2 Satz 1 UWG vor. Denn schon aus dem Umstand, dass der Gesetzgeber aus europarechtlichen Gründen entsprechende Gesetzte verabschiedet hat, folgt, dass der Verstoß gegen</paragraph>
+    <paragraph num="25" lga:provision="DE-LGAR-2015-0903-rn25" lga:citation="LG Arnsberg 8 O 63/15, Rn. 25"
+      lga:applies="DE-UWG-s3-1" lga:regulates="UnfairCommercialPractices" lga:url="https://nrwe.justiz.nrw.de/lgs/arnsberg/lg_arnsberg/j2015/8_O_63_15_Urteil_20150903.html">diese Vorschriften, die – wie bereits dargelegt – verbraucherschutzrechtliche Funktion haben, nach dem Willen des Gesetzgebers (historische Gesetzesauslegung) nicht irrelevant sein soll. Im Übrigen wird die Spürbarkeit in ständiger obergerichtlicher Rechtsprechung bejaht.</paragraph>
+    <paragraph num="27" lga:provision="DE-LGAR-2015-0903-rn27" lga:citation="LG Arnsberg 8 O 63/15, Rn. 27"
+      lga:applies="DE-UWG-s3-1 DE-UWG-s8-1 DE-UWG-s8-3 DE-BGB-s307-1" lga:url="https://nrwe.justiz.nrw.de/lgs/arnsberg/lg_arnsberg/j2015/8_O_63_15_Urteil_20150903.html">Der Verfügungsanspruch folgt insoweit aus § 8 Abs. 3 Nr. 1, Abs. 1, § 2 Abs. 1 Nrn. 1 und 3, § 3 Abs. 1, § 4 Nr. 11 UWG, §§ 307 Abs. 1 Satz 2, 444, 475 Abs. 1 Satz 1 BGB:</paragraph>
+    <paragraph num="29" lga:provision="DE-LGAR-2015-0903-rn29" lga:citation="LG Arnsberg 8 O 63/15, Rn. 29"
+      lga:explains="UnfairTerms" lga:url="https://nrwe.justiz.nrw.de/lgs/arnsberg/lg_arnsberg/j2015/8_O_63_15_Urteil_20150903.html">Nach der letztgenannten Norm kann ein Unternehmer sich auf eine vor Mitteilung eines Mangels im Sinne des § 434 BGB getroffene Vereinbarung, die zum Nachteil des Verbrauchers von den §§ 433 – 435, 437, 439 – 443 abweicht, nicht berufen. Gleiches folgt aus § 444 BGB, da sich ein Unternehmer danach nicht auf eine solche Vereinbarung nicht berufen kann, wenn er eine Garantie für die Beschaffenheit der Sache übernommen hat.</paragraph>
+    <paragraph num="31" lga:provision="DE-LGAR-2015-0903-rn31" lga:citation="LG Arnsberg 8 O 63/15, Rn. 31"
+      lga:explains="UnfairTerms" lga:url="https://nrwe.justiz.nrw.de/lgs/arnsberg/lg_arnsberg/j2015/8_O_63_15_Urteil_20150903.html">Nach dem Wortlaut der beanstandeten Klausel will die Beklagte aber keinerlei Gewähr u.a. für die Aktualität und Korrektheit der bereitgestellten Informationen übernehmen. Die bereitgestellten Informationen können unter Umständen auch Garantieerklärungen enthalten (das dürfte eine Frage der Auslegung sein). Dann liegt aber eine Garantie im Sinne des § 444 BGB vor, so dass die Klausel, die die Klägerin (zu Recht) beanstandet, dann einen Ausschluss einer Garantievereinbarung darstellen dürfte, der aber (s. o.) unzulässig ist.</paragraph>
+    <paragraph num="33" lga:provision="DE-LGAR-2015-0903-rn33" lga:citation="LG Arnsberg 8 O 63/15, Rn. 33"
+      lga:explains="UnfairTerms" lga:url="https://nrwe.justiz.nrw.de/lgs/arnsberg/lg_arnsberg/j2015/8_O_63_15_Urteil_20150903.html">Gleiches gilt für § 475 Abs. 1 Satz 1 BGB: Danach darf nicht von der Regelung des § 434 BGB abgewichen werden. Falls aus den von der Beklagten in ihrem Internetauftritt zur Verfügung gestellten Informationen im Falle der Annahme des Angebots der Beklagten durch einen Verbraucher eine Beschaffenheitsvereinbarung im Sinne des § 434 Abs. 1 Satz 1 BGB folgen sollte, dürfte die beanstandete Klausel dahin auszulegen sein, dass die Beklagte sich vorbehält, sich an diese Beschaffenheitsvereinbarung nicht halten zu wollen; das zeigt, dass auch ein Verstoß gegen § 475 Abs. 1 Satz 1 i.V.m. § 434 Abs. 1 Satz 1 BGB vorliegt.</paragraph>
+    <paragraph num="35" lga:provision="DE-LGAR-2015-0903-rn35" lga:citation="LG Arnsberg 8 O 63/15, Rn. 35"
+      lga:applies="DE-BGB-s307-1" lga:explains="UnfairTerms" lga:url="https://nrwe.justiz.nrw.de/lgs/arnsberg/lg_arnsberg/j2015/8_O_63_15_Urteil_20150903.html">Wenn man diese Klausel anders auslegen will, liegt jedenfalls ein Verstoß gegen   § 307 Abs. 1 Satz 2 BGB vor. Denn gerade der Umstand, dass diese Klausel – wie gerade dargelegt – als eine Garantie- und Beschaffenheitsvereinbarungen ausschließende Klausel verstanden werden kann, zeigt, dass bei einer solchen Auslegung auch ein Verstoß gegen das Transparenzgebot des § 307 Abs. 1 Satz 2 BGB vorliegt; In diesem Zusammenhang sei darauf hingewiesen, dass gemäß § 305c BGB Zweifel bei der Auslegung allgemeiner Geschäftsbedingungen zu Lasten des Verwenders – hier also zu Lasten der Beklagten – gehen.</paragraph>
+    <paragraph num="37" lga:provision="DE-LGAR-2015-0903-rn37" lga:citation="LG Arnsberg 8 O 63/15, Rn. 37"
+      lga:applies="DE-UWG-s3-1 DE-UWG-s5-1 DE-UWG-s8-1 DE-UWG-s8-3" lga:url="https://nrwe.justiz.nrw.de/lgs/arnsberg/lg_arnsberg/j2015/8_O_63_15_Urteil_20150903.html">Insoweit ergibt sich der Unterlassungsanspruch aus § 8 Abs. 3 Nr. 1, Abs. 1, § 2 Abs. 2 Nrn. 1 und 3, § 3 Abs. 1, § 5 Abs. 1 Nr. 1 UWG.</paragraph>
+    <paragraph num="38" lga:provision="DE-LGAR-2015-0903-rn38" lga:citation="LG Arnsberg 8 O 63/15, Rn. 38"
+      lga:interprets="DE-UWG-s5-1" lga:regulates="UnfairCommercialPractices" lga:url="https://nrwe.justiz.nrw.de/lgs/arnsberg/lg_arnsberg/j2015/8_O_63_15_Urteil_20150903.html">In der überwiegenden obergerichtlichen Rechtsprechung ist inzwischen anerkannt, dass die Abbildung eines Sonnenschirmes mit Zubehör irreführend im Sinne der genannten Norm ist, wenn die Abbildung Bestandteile bzw. Zubehör enthält, das zu dem angegebenen Angebotspreis nicht erworben werden kann (insbesondere Urteil des OLG Hamm vom 09.07.2015 – 4 U 59/15 -). Diese Rechtsprechung beruht im wesentlichen auf der Argumentation, dass der maßgebliche Personenkreis in Gestalt von Verbrauchern fälschlicherweise annehmen werde, dass das Angebot des solchermaßen beworbenen Sonnenschirms auch die abgebildeten Zubehörteile umfasse. Der Umstand, dass der folgende Leistungstext etwas anderes ergebe, ändere daran nichts, und zwar selbst unter dem Aspekt nicht, dass die zunächst eingetretene Irreführung durch das Lesen dieses Textes wieder beseitigt werde; denn der maßgebliche Verbraucher werde durch eine unzutreffende Angabe veranlasst, sich mit dem beworbenen Angebot überhaupt erst oder näher zu befassen; bereits daraus folge eine Irreführung im Sinne des Gesetzes. Deshalb sei die dann vorliegende Irreführung auch wettbewerblich relevant.</paragraph>
+    <paragraph num="39" lga:provision="DE-LGAR-2015-0903-rn39" lga:citation="LG Arnsberg 8 O 63/15, Rn. 39"
+      lga:applies="DE-UWG-s5-1" lga:url="https://nrwe.justiz.nrw.de/lgs/arnsberg/lg_arnsberg/j2015/8_O_63_15_Urteil_20150903.html">Dem ist nicht hinzuzufügen.</paragraph>
+  </section>
+</law>

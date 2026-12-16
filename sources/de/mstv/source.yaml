@@ -13,6 +13,14 @@ kind: authored-xml
 licence: official-work
 licence_basis: "§ 5 Abs. 1 UrhG: laws, ordinances and official decrees are official works without copyright"
 originals:
+  - file: MStV-8.fragment.html
+    url: https://www.gesetze-bayern.de/Content/Document/MStV-8
+    fetch: html-fragment
+    selector: div.cont
+    text_ignore: ["sup.satznr"]
+    media_type: text/html
+    retrieved_on: 2026-12-15
+    sha256: 4dd78cb7c07ec0e5150458aa02138a073d27484d22c768e5d098b5bdd0b04e9a
   - file: MStV-18.fragment.html
     url: https://www.gesetze-bayern.de/Content/Document/MStV-18
     fetch: html-fragment
@@ -21,4 +29,12 @@ originals:
     media_type: text/html
     retrieved_on: 2026-10-31
     sha256: 16ca4084045fc109d7092c00d5a8494d5788c3ff6fb42741e0c9c7bf691b3d28
+  - file: MStV-22.fragment.html
+    url: https://www.gesetze-bayern.de/Content/Document/MStV-22
+    fetch: html-fragment
+    selector: div.cont
+    text_ignore: ["sup.satznr"]
+    media_type: text/html
+    retrieved_on: 2026-12-15
+    sha256: ba9d8ad87348a01d6122b0e2cbeb7f7777270d16f56ed9fe18f547193e3666c6
 annotated: MStV.law.xml

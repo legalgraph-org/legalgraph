@@ -23,6 +23,36 @@ lg:EU-2022-2065
     rdfs:seeAlso <http://data.europa.eu/eli/reg/2022/2065/oj> ;
     rdfs:comment "Applies directly. It leaves the provider identification duty of the e-Commerce Directive in place; Germany's DDG, which carries § 5 (Impressum), was enacted to implement the DSA. Articles 11 to 14 apply to all intermediary services; Articles 26 and 30 to online platforms, except micro and small enterprises (Article 19)."@en .
 
+lg:EU-2022-2065-art4-1
+    rdfs:comment "Mere-conduit exemption: a provider of transmission or access to a communication network is not liable for the information transmitted or accessed if it does not initiate the transmission, does not select the receiver, and does not select or modify the information — the successor of e-Commerce Directive art. 12."@en .
+
+lg:EU-2022-2065-art4-2
+    rdfs:comment "Transmission and access include the automatic, intermediate and transient storage of the information, insofar as it takes place solely to carry out the transmission and the information is not stored longer than reasonably necessary for it."@en .
+
+lg:EU-2022-2065-art4-3
+    rdfs:comment "The exemption does not affect authorities' power, under national law, to order the provider to terminate or prevent an infringement."@en .
+
+lg:EU-2022-2065-art5-1
+    rdfs:comment "Caching exemption: no liability for the automatic, intermediate and temporary storage made solely to make the onward transmission more efficient or secure, on conditions (no modification, respect access rules and industry updating rules, no interference with lawful use of recognised technology, expeditious removal once the source is gone or an authority orders it) — successor of e-Commerce Directive art. 13."@en .
+
+lg:EU-2022-2065-art5-2
+    rdfs:comment "The caching exemption does not affect authorities' power to order the provider to terminate or prevent an infringement."@en .
+
+lg:EU-2022-2065-art6-2
+    rdfs:comment "The hosting exemption does not apply where the recipient of the service acts under the provider's authority or control (e.g. the provider's own employees posting)."@en .
+
+lg:EU-2022-2065-art6-3
+    rdfs:comment "The hosting exemption does not apply to liability under consumer protection law of online platforms that allow consumers to conclude distance contracts with traders, where the platform presents the specific item of information or otherwise enables the specific transaction in a way that would lead an average consumer to believe the information or the product or service is provided by the platform itself or by a recipient acting under its authority or control."@en .
+
+lg:EU-2022-2065-art6-4
+    rdfs:comment "The hosting exemption does not affect authorities' power to order the provider to terminate or prevent an infringement."@en .
+
+lg:EU-2022-2065-art7
+    rdfs:comment "Good-faith, diligent voluntary own-initiative investigations and measures to detect, identify, remove or disable illegal content — and measures to comply with Union or national law — do not make a provider ineligible for the Articles 4–6 exemptions."@en .
+
+lg:EU-2022-2065-art8
+    rdfs:comment "No general obligation to monitor the information providers transmit or store, and no duty actively to seek facts or circumstances indicating illegal activity — the limit that keeps the knowledge-based exemptions workable."@en .
+
 # --- Directive 2011/83/EU (Consumer Rights Directive; additions to data/extracted/eu/crd.ttl) --
 
 lg:EU-2011-83

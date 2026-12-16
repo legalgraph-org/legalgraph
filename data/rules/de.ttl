@@ -11,7 +11,7 @@
 
 lg:DE-R-impressum a lgo:Obligation ;
     rdfs:label "Impressum: name, address and fast electronic contact"@en ;
-    rdfs:comment "Every business-like website or app run from Germany. Advertising, affiliate links or promoting a business are enough; payment by the visitor is not required. Where an e-mail or newsletter is also a digital service, the Impressum may be reached by a clearly visible link (BGH I ZR 228/03: two clicks are enough on a website; applying it to e-mail is our reading); the business-letter particulars of DE-R-business-letter-email are a separate duty that may not be linked away (OLG Hamm 4 U 202/09, Rn. 25-26)."@en ;
+    rdfs:comment "Every business-like website or app run from Germany. Advertising, affiliate links or promoting a business are enough; payment by the visitor is not required. Where an e-mail or newsletter is also a digital service, the Impressum may be reached by a clearly visible link (BGH I ZR 228/03: two clicks are enough on a website; applying it to e-mail is our reading); the business-letter particulars of DE-R-business-letter-email are a separate duty that may not be linked away (OLG Hamm 4 U 202/09, Rn. 25-26). A business social-media profile is itself a digital service: Facebook and Instagram business accounts need the provider identification leicht erkennbar and unmittelbar erreichbar (OLG Düsseldorf I-20 U 75/13; OLG Hamburg 15 U 99/24 link-in-bio). Two clicks are enough under BGH I ZR 228/03; an 'Info' label leading to 'Kontakt' and then 'Impressum' is not, because 'Info' does not tell the user what lies behind it (OLG Düsseldorf Rn. 17-19, which left open whether a third click alone is too many). Decisions on XING profiles are reported but not in the graph, for want of an official text; for LinkedIn and TikTok a search in December 2026 found no decision."@en ;
     lgo:refines lg:EU-R-service-provider-information ;
     lgo:establishedBy lg:DE-DDG-s5-1 ;
     lgo:bearer lgv:DigitalServiceProvider ;
@@ -343,8 +343,8 @@ lg:DE-R-unit-price a lgo:Obligation ;
 
 lg:DE-R-accessibility a lgo:Obligation ;
     rdfs:label "Accessible online shop and accessibility information"@en ;
-    rdfs:comment "E-commerce services for consumers provided after 28 June 2025. Microenterprises providing services are exempt."@en ;
-    lgo:establishedBy lg:DE-BFSG-s3-1 , lg:DE-BFSG-s3-3 , lg:DE-BFSG-s14-1 ;
+    rdfs:comment "Services in electronic commerce for consumers provided after 28 June 2025 must meet the accessibility requirements of the BFSGV (in force since 28 June 2025, last amended 10 July 2026): BFSGV § 12 Nr. 3 requires websites, including online applications and mobile apps offered on mobile devices, to be made 'wahrnehmbar, bedienbar, verständlich und robust' (perceivable, operable, understandable, robust — the WCAG-style principles), and § 19 adds e-commerce specifics (accessibility information on products and services on sale, and accessible identification, authentication, security and payment functions). The provider must make the Annex 3 no. 1 information — a general description of how the service meets the requirements, the information needed to understand its operation, and the competent market-surveillance authority — available in an accessible form and keep it current (§§ 14(1), 14(2)–(5) BFSG; Annex 3). The market-surveillance authorities act in stages for services: request to remedy, renewed request threatening prohibition, then an order to cease (§ 29 BFSG); consumers and recognised associations may apply for proceedings (§ 32 BFSG); fines reach €100,000 for offering a non-conforming service (§ 37 BFSG). Exemption: only Kleinstunternehmen providing services — fewer than 10 employees and annual turnover or balance-sheet total of at most €2 million (§ 2 Nr. 17 BFSG) — are exempt under § 3(3); product manufacturers get no such exemption. The Act itself names no market-surveillance authority: § 2 Nr. 22 BFSG defines one as whatever authority Land law designates and § 20 obliges the Länder to provide for it. All sixteen Länder have exercised that power jointly through the Staatsvertrag zur Aufgabenerfüllung nach dem Barrierefreiheitsstärkungsgesetz (in force 26 September 2025), which established the Marktüberwachungsstelle der Länder für die Barrierefreiheit von Produkten und Dienstleistungen (MLBF) — a rechtsfähige Anstalt des öffentlichen Rechts seated in Magdeburg, Saxony-Anhalt — to perform all BFSG market-surveillance tasks for products and services (link-only guidance DE-MLBF-STV). A search in December 2026 found no court decision on the BFSG; whether competitors can enforce BFSG duties through § 3a UWG is undecided (our reading)."@en ;
+    lgo:establishedBy lg:DE-BFSG-s3-1 , lg:DE-BFSG-s3-3 , lg:DE-BFSG-s14-1 , lg:DE-BFSG-anlage3 , lg:DE-BFSGV-s12 , lg:DE-BFSGV-s19 ;
     lgo:bearer lgv:Trader ;
     lgo:deonticType lgv:Must ;
     lgo:appliesIn lg:DE ;
@@ -460,13 +460,14 @@ lg:DE-R-unfair-terms a lgo:Obligation ;
 
 lg:DE-R-advertising-disclosure a lgo:Obligation ;
     rdfs:label "Label commercial communication clearly as such"@en ;
-    rdfs:comment "Commercial communications that are part of a digital service must be clearly recognisable as such, identify the person on whose behalf they are made, and disclose sales promotions and their conditions (BGH, Influencer I and II, I ZR 90/20 and I ZR 125/20, 9 September 2021: the media-law provisions are lex specialis, and the 'Gegenleistung' element covers advertising for third parties, not self-promotion; a promotional post for a third party is a commercial act when it has a 'werblicher Überschuss')."@en ;
-    lgo:establishedBy lg:DE-DDG-s6-1 ;
+    rdfs:comment "Advertising in telemedia must be clearly recognisable as such and clearly separated from the other content of the offer (§ 22 Abs. 1 Satz 1 MStV; the media-law equivalent of § 6 Abs. 1 Nr. 1 DDG), and advertising of a political, ideological or religious kind must reasonably indicate the advertiser or client (§ 22 Abs. 1 Satz 3 MStV). § 8 MStV states the same recognisability principle for broadcasting ('Werbung muss als solche leicht erkennbar und vom redaktionellen Inhalt unterscheidbar sein') plus bans on surreptitious advertising and unlabelled product placement. For social-media posts the BGH's three Influencer decisions of 9 September 2021 (I ZR 90/20, I ZR 125/20, I ZR 126/20) hold: a post for a third party is a commercial act for that company when it has a 'werblicher Überschuss' (link to the manufacturer's page regularly suffices, 'Tap Tags' alone do not); the media-law provisions are lex specialis over § 5a UWG and their 'Gegenleistung' element covers third-party advertising, not Eigenwerbung — but Eigenwerbung still needs no consideration only because the provisions do not require it, and the commercial purpose must still be apparent at first glance (I ZR 126/20: unpaid third-party posts are not 'Werbung' under media law at all; 'bezahlte Partnerschaft' labels and clear self-evident promotion can suffice). The state media authorities' Leitfaden Werbekennzeichnung (May 2025) operationalises this for Instagram and similar offers: label each post 'Werbung' or 'Anzeige' (or 'bezahlte Werbepartnerschaft') at first glance; free products, expected coverage and affiliate links all count as consideration or commercial character; own-product pointers in non-commercial-looking accounts are Eigenwerbung to label; affiliate links may be marked with a symbol plus explanation; 'sponsored by'/'PR sample'/'ad' are insufficient."@en ;
+    lgo:establishedBy lg:DE-DDG-s6-1 , lg:DE-MStV-s22-1 , lg:DE-MStV-s8-3 ;
     lgo:bearer lgv:DigitalServiceProvider ;
     lgo:deonticType lgv:Must ;
     lgo:appliesIn lg:DE ;
     lgo:appliesWhen lgv:CompetesOnTheGermanMarket , lgv:PublishesCommercialContent ;
     lgo:requiresAction lgv:LabelCommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking , lgv:Advertiser ;
     lgo:reviewStatus lgv:Draft .
 
 lg:DE-R-commercial-email-identity a lgo:Obligation ;
@@ -492,4 +493,64 @@ lg:DE-R-business-letter-email a lgo:Obligation ;
     lgo:partOfDisclosure lgv:ProviderIdentification ;
     lgo:requiresDisclosureOf lgv:ProviderName , lgv:LegalForm , lgv:RegisterEntry , lgv:AuthorisedRepresentative ;
     lgo:requiresAction lgv:StateBusinessLetterParticulars ;
+    lgo:reviewStatus lgv:Draft .
+
+# --- Liability for third-party content (DDG § 7, DSA Arts. 4–8) ----------------------------
+
+lg:DE-R-hosting-liability a lgo:Obligation ;
+    rdfs:label "Hosting: no liability for third-party content until aware, then act promptly"@en ;
+    rdfs:comment "The 'notice and action' duty behind every disclaimer and 'no liability for user content' clause: a provider that stores information at a user's request is not liable for it while it has no actual knowledge of illegal activity or content — and, for damages claims, no awareness of facts or circumstances from which the illegality is apparent — but once it obtains such knowledge or awareness it must act expeditiously to remove the content or disable access to it (Art. 6(1) DSA). In Germany the DSA exemptions apply to every service provider, paid or free and public bodies included, through DDG § 7 Abs. 1; § 7 Abs. 3 adds, for access providers (Art. 4 DSA) only, that a provider not liable under that exemption cannot be sued for damages, removal or an injunction over a user's infringement, nor for the costs of those claims — unless it intentionally cooperated with the user. The exemption covers only third-party user content ('information provided by a recipient', 'rechtswidrige Handlung eines Nutzers'): content the provider itself creates or adopts stays fully attributable — that is the general basis of provider responsibility, not a separate rule (our reading; no provision states it). DDG § 7 Abs. 2 separately shields providers of wireless-local-network access from being forced to identify users, demand passwords or shut the service down. The spec item spoke of '§ 10 DDG' for the knowledge rule: that is the old TMG numbering — under the DDG the hosting exemption is DSA Art. 6(1) read with DDG § 7."@en ;
+    lgo:establishedBy lg:DE-DDG-s7-1 , lg:EU-2022-2065-art6-1 ;
+    lgo:bearer lgv:DigitalServiceProvider ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:DE ;
+    lgo:appliesWhen lgv:EstablishedInGermany , lgv:ProvidesHostingService ;
+    lgo:requiresAction lgv:RemoveOrDisableIllegalContentExpeditiously ;
+    lgo:reviewStatus lgv:Draft .
+
+# --- Print media (Landespressegesetze) -----------------------------------------------
+# The answer to "does a flyer need an imprint?": a printed work distributed in a Land whose press
+# law is transcribed needs the press-law Impressum whenever it is a Druckwerk — writings, images,
+# music with text produced by a mass-reproduction process — but not when it is "harmless" printed
+# matter serving only trade, domestic or social life (forms, price lists, advertising matter,
+# family notices, business reports, ballots). Periodical works additionally name a
+# verantwortlicher Redakteur — the "V.i.S.d.P." of print — and a responsible person for the
+# advertising section. This is a different duty from § 5 DDG (websites), from § 18 MStV and from
+# DE-R-editorial-responsibility: the press-law imprint attaches to a printed work appearing in
+# the Land, the DDG and MStV duties to services offered online; the responsible editor of a
+# printed periodical answers for the paper's content, while § 18(2) MStV asks for the person
+# responsible for journalistic-telemedia offers — both are disclosed as lgv:ResponsibleEditor.
+# Transcribed provisions come from seven Länder (NW, BY, BB, HB, NI, SN, RP); the other nine Länder's
+# press laws have not been read (unverified section numbers and portals in data/acts/de.ttl). Their
+# official consolidated portals forbid automated access or the gazette originals are unavailable
+# online, so their texts are not yet stored in the graph.
+# appliesIn is single-valued by the Obligation shape, so the Land scope is carried by the
+# establishing provisions: each act node has its own Land jurisdiction (lg:DE-NW, lg:DE-BY,
+# lg:DE-BB, lg:DE-HB, lg:DE-NI, lg:DE-SN, lg:DE-RP) and a press-law rule reaches a Land through the
+# provisions it is established by. Our reading, unverified for those nine: every Land has a comparable duty.
+
+lg:DE-R-print-imprint a lgo:Obligation ;
+    rdfs:label "Press-law imprint: printer and publisher of a Druckwerk"@en ;
+    rdfs:comment "Every Druckwerk appearing in the Land must name the printer and publisher — on self-publication the author or editor stands in for the publisher — with name or firm and address. The Land statutes exempt official publications and 'harmless' printed matter serving only trade, domestic or social life: a pure advertising leaflet (Werbedrucksache), price list, form, family notice, business or administrative report and ballot paper needs no press-law imprint, so, in our reading, a flyer that only advertises a business is exempt while one carrying reporting or opinion needs the imprint (the RP media authority's guidance counts flyers, leaflets, posters and event notices as Druckwerke — see the link-only entry). Bremen's law speaks of Medienwerke, a term broad enough to reach electronic distribution as well."@en ;
+    lgo:establishedBy lg:DE-LPrG-NW-s8-1 , lg:DE-BayPrG-art7-1 , lg:DE-BbgPG-s8-1 , lg:DE-PresseG-BR-s8-1 , lg:DE-NPresseG-s8-1 , lg:DE-SaechsPresseG-s6-1 , lg:DE-LMG-s9-1 ;
+    lgo:bearer lgv:PrintWorkPublisher ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:DE ;
+    lgo:appliesWhen lgv:EstablishedInGermany , lgv:PublishesPrintWork ;
+    lgo:unless lgv:HarmlessPrintWork ;
+    lgo:partOfDisclosure lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:ProviderName , lgv:GeographicAddress , lgv:PublisherName , lgv:PublisherAddress ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:DE-R-print-editorial-responsibility a lgo:Obligation ;
+    rdfs:label "Press-law imprint: verantwortlicher Redakteur of a periodical Druckwerk"@en ;
+    rdfs:comment "Periodical Druckwerke (works appearing at intervals of no more than six months) must additionally name the verantwortlicher Redakteur — the 'V.i.S.d.P.', Verantwortlicher im Sinne des Presserechts — with name and address; several editors must have their areas of responsibility stated, a responsible person must be named for the advertising section, and newspapers taking over whole editorial pages must name the editor responsible for the taken-over part (Bayern and others also require the other paper's publisher). This is the print counterpart of § 18 Abs. 2 MStV's editorial responsibility for journalistic Telemedien (DE-R-editorial-responsibility): both disclose lgv:ResponsibleEditor, but the press-law duty attaches to a printed periodical appearing in the Land, not to a website, and the Land statutes separately regulate who may serve (personal requirements — not modelled here). A periodical that is 'harmless' printed matter escapes the whole press law, this duty included."@en ;
+    lgo:establishedBy lg:DE-LPrG-NW-s8-2 , lg:DE-LPrG-NW-s8-3 , lg:DE-BayPrG-art8-1 , lg:DE-BayPrG-art8-2 , lg:DE-BayPrG-art8-4 , lg:DE-BbgPG-s8-2 , lg:DE-BbgPG-s8-3 , lg:DE-PresseG-BR-s8-2 , lg:DE-PresseG-BR-s8-3 , lg:DE-NPresseG-s8-2 , lg:DE-NPresseG-s8-3 , lg:DE-SaechsPresseG-s6-2 , lg:DE-SaechsPresseG-s6-3 , lg:DE-LMG-s9-2 ;
+    lgo:bearer lgv:PrintWorkPublisher ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:DE ;
+    lgo:appliesWhen lgv:EstablishedInGermany , lgv:PublishesPrintWork , lgv:PeriodicPrintWork ;
+    lgo:unless lgv:HarmlessPrintWork ;
+    lgo:partOfDisclosure lgv:EditorialResponsibility ;
+    lgo:requiresDisclosureOf lgv:ResponsibleEditor , lgv:PublisherName , lgv:PublisherAddress ;
     lgo:reviewStatus lgv:Draft .

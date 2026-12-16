@@ -1,0 +1,36 @@
+# Niedersächsisches Pressegesetz (NPresseG): the Land's press law. Only the provisions the graph
+# models are transcribed: § 7 (Druckwerk definitions and the exemption for harmless printed
+# matter) and § 8 (the press-law Impressum). VORIS (voris.wolterskluwer-online.de, the Land's
+# official legal-information service) serves each section as its own HTML document;
+# `fetch: html-fragment` keeps the element holding the section text as BeautifulSoup serialises
+# it.
+# NPresseG.law.xml is written by the maintainers in schemas/law.xsd; `legalgraph sources verify`
+# checks every paragraph of it occurs word for word in the fragments.
+id: de/press-ni
+title: Niedersächsisches Pressegesetz (NPresseG)
+jurisdiction: DE-NI
+language: de
+publisher: Land Niedersachsen, VORIS (voris.wolterskluwer-online.de)
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: laws, ordinances and official decrees are official works without copyright"
+originals:
+  - file: NPresseG-7.fragment.html
+    url: https://voris.wolterskluwer-online.de/browse/document/822fbb95-c416-3b67-9e62-26cb3bccff65
+    fetch: html-fragment
+    selector: section.wkde-document-body
+    media_type: text/html
+    retrieved_on: 2026-12-15
+    sha256: ef9a80f5083bb65131449566c4d18514e31644137c6b38d97b38e5f94a0ab5b8
+    notes:
+      - "Consolidated version (last amended by Article 2 of the Act of 27 March 2025). The document id is VORIS's stable identifier for this section."
+  - file: NPresseG-8.fragment.html
+    url: https://voris.wolterskluwer-online.de/browse/document/6124d191-537c-33fb-bc9d-c10c3956ec59
+    fetch: html-fragment
+    selector: section.wkde-document-body
+    media_type: text/html
+    retrieved_on: 2026-12-15
+    sha256: 6c6d635504cba94d5826c9614ac0d651e6b1569fd7c3910ce4a053306744cfdd
+    notes:
+      - "Same consolidated act; this fragment holds § 8 (Impressum)."
+annotated: NPresseG.law.xml

@@ -785,3 +785,177 @@
   why_link_only: "authority self-description; the statutory basis in sächsischem Landesmedienrecht was not yet verified against an official text"
   claim: "The Sächsische Landesmedienanstalt states it is the competent supervisory authority for DDG compliance (including Impressum duties) in Saxony."
   supports: [DE-DDG-s33-10]
+
+# --- BFSG market surveillance: the Länder's joint authority (MLBF) -------------------------------
+
+- id: de-mlbf-stv-bfsg
+  title: "Staatsvertrag zur Aufgabenerfüllung nach dem Barrierefreiheitsstärkungsgesetz (GVBl. für das Land Rheinland-Pfalz Nr. 9 vom 26. Juni 2025)"
+  publisher: "Landesregierung Rheinland-Pfalz, Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz"
+  url: "https://gvbl.rlp.de/fileadmin/gvbl/2025/GVBl.Nr._09_vom_26.06.2025.pdf"
+  date: 2025-06-26
+  why_link_only: "Länder treaty published in a Land gazette PDF; official but not stored as an original"
+  claim: "The sixteen Länder established the Marktüberwachungsstelle der Länder für die Barrierefreiheit von Produkten und Dienstleistungen (MLBF) — a rechtsfähige Anstalt des öffentlichen Rechts seated in Saxony-Anhalt — to perform all market-surveillance tasks the BFSG and its ordinances assign to the Länder' authorities, for products and services alike; the treaty entered into force on 26 September 2025, the day after the last ratification instrument was deposited (Art. 13 Abs. 1), announced by the Sächsische Staatskanzlei in SächsGVBl. 2025 Nr. 15, S. 413."
+  supports: [DE-BFSG-s2, DE-BFSG-s20-1, DE-BFSG-s20-2, DE-BFSG-s27-1, DE-BFSG-s28-1, DE-BFSG-s29-1, DE-BFSG-s32-1, DE-BFSG-s37-1, DE-R-accessibility]
+  local_copy:
+    url: "https://gvbl.rlp.de/fileadmin/gvbl/2025/GVBl.Nr._09_vom_26.06.2025.pdf"
+    file: gvbl-rlp-2025-nr9-staatsvertrag-mlbf.pdf
+    retrieved_on: 2026-12-16
+    sha256: fa08c09c4613700c6d7e16ba05363b66bc3e9abd8ba2cec06d2733ede035c95e
+  guidance:
+    id: DE-MLBF-STV
+    short_name: "StV Aufgabenerfüllung BFSG"
+    title_en: "Treaty of the Länder on task performance under the Accessibility Strengthening Act (BFSG) — the MLBF"
+    jurisdiction: DE
+    language: de
+    findings:
+      - id: DE-MLBF-errichtung
+        locator: "Art. 2 Abs. 1–2"
+        finding: "All sixteen Länder jointly established a rechtsfähige Anstalt des öffentlichen Rechts named 'Marktüberwachungsstelle der Länder für die Barrierefreiheit von Produkten und Dienstleistungen'; its seat is in the Land of Saxony-Anhalt (Sitzland), it is carried by the treaty-signing Länder and counts as a body of the indirect Land administration of the seat Land."
+        interprets: [DE-BFSG-s2]
+        regulates: [MarketSurveillanceAuthority]
+      - id: DE-MLBF-aufgaben
+        locator: "Art. 1 Abs. 1, Art. 3 Abs. 1–2"
+        finding: "The treaty's purpose is to perform through one joint Länder authority all tasks the BFSG and its ordinances assign to the Länder' market-surveillance authorities — for products and services alike; the named tasks include drawing up the market-surveillance strategy of § 20 Abs. 2 BFSG, acting as central contact for the zentrale Verbindungsstelle of § 27 BFSG, informing economic actors and the public, coordinating market-surveillance measures and transmitting the information of § 36 BFSG."
+        interprets: [DE-BFSG-s20-2, DE-BFSG-s27-1]
+        regulates: [MarketSurveillanceAuthority]
+      - id: DE-MLBF-dienstleistungen
+        locator: "Art. 3 Abs. 1 i.V.m. BFSG §§ 28–32, 37"
+        finding: "By the treaty's general clause (our reading), the MLBF also performs the service-side tasks the BFSG gives the Länder' market-surveillance authorities — conformity checks and staged orders under BFSG §§ 28–29, consumer and recognised-association applications under § 32, and fines up to €100,000 under § 37."
+        interprets: [DE-BFSG-s28-1, DE-BFSG-s29-1, DE-BFSG-s32-1, DE-BFSG-s37-1]
+        regulates: [MarketSurveillanceAuthority, Accessibility]
+      - id: DE-MLBF-aufsicht
+        locator: "Art. 9"
+        finding: "Legal and technical supervision (Rechts- und Fachaufsicht) over the MLBF rests with the supreme Land authority competent for the accessibility of products and services under the BFSG in the seat Land (Saxony-Anhalt), in consultation with the other Länder' corresponding authorities."
+        interprets: [DE-BFSG-s20-1]
+        regulates: [MarketSurveillanceAuthority]
+      - id: DE-MLBF-inkraft
+        locator: "Art. 13 Abs. 1; SächsGVBl. 2025 Nr. 15, S. 413"
+        finding: "The treaty required ratification by all Länder and entered into force the day after the last ratification instrument was deposited with the Saxony-Anhalt State Chancellery; the Sächsische Staatskanzlei announced on 8 October 2025 that this occurred on 26 September 2025."
+        regulates: [MarketSurveillanceAuthority]
+
+- id: de-mlbf-barrierefrei
+  title: "MLBF — Marktüberwachungsstelle der Länder für die Barrierefreiheit von Produkten und Dienstleistungen (Über uns)"
+  publisher: "Marktüberwachungsstelle der Länder für die Barrierefreiheit von Produkten und Dienstleistungen (MLBF AöR)"
+  url: "https://mlbf-barrierefrei.de/%C3%9Cber-Uns/"
+  date: null
+  why_link_only: "the market-surveillance body's own website describing its status and tasks; official for its own status but not stored as an original"
+  claim: "The MLBF states it is an Anstalt öffentlichen Rechts at Carl-Miller-Straße 6, 39112 Magdeburg, acting as the joint market-surveillance body of all sixteen Länder, monitoring BFSG compliance for products and services nationwide — market-surveillance strategies, formal and substantive conformity checks, corrective orders, bans and recalls, and fines up to €100,000 (§ 37 BFSG)."
+  supports: [DE-BFSG-s20-1, DE-BFSG-s28-1, DE-BFSG-s29-1, DE-BFSG-s32-1, DE-BFSG-s37-1, DE-R-accessibility]
+
+# --- German state media authorities' guidance on advertising labelling -------------------------
+
+- id: de-medienanstalten-leitfaden-werbekennzeichnung
+  title: "Leitfaden der Medienanstalten: Werbekennzeichnung bei Online-Medien"
+  publisher: "die medienanstalten – ALM GbR (Gemeinsame Geschäftsstelle der Landesmedienanstalten)"
+  url: "https://www.die-medienanstalten.de/service/merkblaetter-und-leitfaeden/leitfaden-werbekennzeichnung-bei-online-medien/"
+  date: 2025-05-01
+  why_link_only: "guidance of the joint office of the Landesmedienanstalten (a GbR), not a statute or ordinance; its points are stated in our words and the guide is linked, with the accessible printable PDF kept in sources/.local for checking"
+  claim: "Guidance, not binding on courts: how the German state media authorities apply § 22 Abs. 1 MStV and § 6 Abs. 1 Satz 1 DDG (and § 8, § 10 MStV via § 74 Satz 1 MStV for audio-visual offers) to labelling advertising on Instagram, TikTok, YouTube, blogs and similar online media — updated May 2025 with a scenario matrix and worked examples."
+  supports: [DE-MStV-s22-1, DE-MStV-s8-3, DE-DDG-s6-1, DE-UWG-s5a-4, DE-R-advertising-disclosure]
+  local_copy:
+    url: "https://www.die-medienanstalten.de/fileadmin/user_upload/die_medienanstalten/Service/Merkblaetter_Leitfaeden/Leitfaden_Werbekennzeichnung_Onlinemedien_ua.pdf"
+    file: leitfaden-werbekennzeichnung.pdf
+    retrieved_on: 2026-12-15
+    sha256: 752d3bc25d75c43612dac25648ec5ef5559fa2faf25a2d8950ddfc9f1e566bf6
+  guidance:
+    id: DE-MA-WERBEK
+    short_name: "Medienanstalten, Leitfaden Werbekennzeichnung"
+    title_en: "Guidelines of the state media authorities: advertising labelling in online media (May 2025)"
+    jurisdiction: DE
+    language: de
+    findings:
+      - id: DE-MA-wk-grundlagen
+        locator: "Medienrechtliche Grundlagen"
+        finding: "For offers whose focus is video and audio content, § 8 and § 10 MStV apply correspondingly via § 74 Satz 1 MStV; for offers focused on image/text content, § 22 Abs. 1 MStV and § 6 Abs. 1 Satz 1 DDG apply; youth-protection (JMStV), competition (MStV §§ 11) and § 5 DDG / § 18 MStV imprint duties apply additionally."
+        interprets: [DE-MStV-s22-1, DE-MStV-s8-3, DE-DDG-s6-1]
+        regulates: [CommercialCommunication]
+      - id: DE-MA-wk-vereinbarung
+        locator: "§ 1.1 Werbliche Kooperationen"
+        finding: "Mentioning or showing products, brands, services, companies, regions, events or travel because of an agreement or cooperation is always advertising; a cooperation is presumed whenever consideration is paid for the mention — money or any other advantage, including free sent products, covered travel costs or event invitations."
+        interprets: [DE-MStV-s22-1, DE-DDG-s6-1]
+        regulates: [CommercialCommunication]
+        requires: [AdvertisementMarking]
+      - id: DE-MA-wk-kostenlos
+        locator: "§ 1.2 Kein Kooperationsvertrag und trotzdem Werbung? / Kennzeichnungsmatrix B"
+        finding: "Even without an express contract, free provision of products or an invitation to travel can be a commercial incentive by a third party; if the post's motivation is thereby not wholly independent, showing the product is advertising that must be labelled — for free items the scenario matrix requires 'Werbung' or 'Anzeige' at the start of the post."
+        interprets: [DE-MStV-s22-1, DE-DDG-s6-1]
+        regulates: [CommercialCommunication]
+        requires: [AdvertisementMarking]
+      - id: DE-MA-wk-eigen
+        locator: "§ 1.3 Eigene Marken und Produkte, Merchandise"
+        finding: "Content in clearly recognisable purely commercial own channels (e.g. well-known brand accounts, online shops) needs no label; in offers not clearly commercial, pointers to one's own products, brands, companies or services — including merchandise and reposts of such content — are advertising to be labelled, as is 'Produkt by X'-style cooperation branding; pointers to one's own publications, events or products in a clear connection with the person or professional activity need none in the authorities' view."
+        interprets: [DE-MStV-s22-1, DE-DDG-s6-1]
+        regulates: [CommercialCommunication]
+        requires: [AdvertisementMarking]
+      - id: DE-MA-wk-platzierung-100
+        locator: "§ 2.2 Video und Audio / Kennzeichnungsmatrix B"
+        finding: "Product placement in a supporting role ('Nebenrolle') is labelled at the start with 'enthält Produktplatzierung', 'Unterstützt durch <Produktname>' or 'enthält bezahlte Werbung'; for freely received products this labelling is required only where the product's value (or the sum for one brand) exceeds €100."
+        interprets: [DE-MStV-s8-3]
+        regulates: [CommercialCommunication]
+        requires: [AdvertisementMarking]
+      - id: DE-MA-wk-affiliate
+        locator: "§ 2.1 Werbliche Links, Affiliate Links und Rabattcodes / Kennzeichnungsmatrix G"
+        finding: "Publishing affiliate links has a commercial character that must be made transparent — a symbol such as (*) together with an explanation in the immediate vicinity of the link suffices, e.g. stating that marked links are affiliate links and a commission may be earned, at no extra cost to the reader; links without cooperation or affiliate connection (e.g. crediting the photographer) need no label."
+        interprets: [DE-MStV-s22-1, DE-DDG-s6-1]
+        regulates: [CommercialCommunication]
+        requires: [AdvertisementMarking]
+      - id: DE-MA-wk-rabattcode
+        locator: "§ 2.1 / Kennzeichnungsmatrix F"
+        finding: "Publishing discount codes or discount campaigns is advertising: 'Werbung' or 'Anzeige' must appear audibly or legibly in immediate temporal or spatial proximity to the code; a teaser linking to an advertising post must already reveal its commercial nature."
+        interprets: [DE-MStV-s22-1, DE-DDG-s6-1]
+        regulates: [CommercialCommunication]
+        requires: [AdvertisementMarking]
+      - id: DE-MA-wk-form
+        locator: "§ 2 Was ist wie zu kennzeichnen?"
+        finding: "Every advertising post itself must be recognisable at first glance — a blanket notice that an account generally contains advertising does not suffice. Recommends 'Werbung' or 'Anzeige' as the first word of a caption, or the prefix 'bezahlte Werbepartnerschaft'; unclear coinages ('Infomercial', 'Advertorial'), abbreviations ('AZ', 'ad') and renderings like 'sponsored by' or 'PR sample' are insufficient. The label must be visible on all devices in app and browser view without scrolling or expanding, in clear large contrasting type not overlaid by controls; platform labelling tools using the same wording may be used if the other recognisability requirements are met."
+        interprets: [DE-MStV-s22-1, DE-DDG-s6-1]
+        regulates: [CommercialCommunication]
+        requires: [AdvertisementMarking]
+      - id: DE-MA-wk-overlabel
+        locator: "§ 1.2"
+        finding: "Posts labelled as advertising although no advertising exists — e.g. only 'sicherheitshalber' ('Werbung wg. Markennennung', 'unbezahlte Werbung') — should be avoided, because incorrect labelling deprives the label of its effect."
+        interprets: [DE-MStV-s22-1]
+        regulates: [CommercialCommunication]
+
+- id: rp-medienanstalt-impressum-leitfaden
+  title: "Leitfaden zur Impressumspflicht bei Druckwerken"
+  publisher: "Medienanstalt Rheinland-Pfalz"
+  url: "https://medienanstalt-rlp.de/fileadmin/dateien/medienvielfalt/Medienregulierung/Merkblaetter_intern/Leitfaden_Impressum_Druckwerke.pdf"
+  date: null
+  why_link_only: "the RP media authority's official guidance on the LMG impressum duty; the statute itself sits on landesrecht.rlp.de, a juris portal whose robots.txt disallows all automated access, so the guidance — which quotes the provisions — is linked and its points stated in our words"
+  claim: "Guidance, not binding text: the RP media authority explains that every Druckwerk appearing in Rheinland-Pfalz needs an impressum under § 9 LMG, that flyers, leaflets, posters and event notices are Druckwerke regardless of content, and which harmless printed matter is exempt."
+  supports: [DE-R-print-imprint, DE-R-print-editorial-responsibility]
+  local_copy:
+    url: "https://medienanstalt-rlp.de/fileadmin/dateien/medienvielfalt/Medienregulierung/Merkblaetter_intern/Leitfaden_Impressum_Druckwerke.pdf"
+    file: leitfaden-impressum-druckwerke.pdf
+    retrieved_on: 2026-12-15
+    sha256: 068e4821f9aaf897d6a8504f0f6a2345d773d7d93c0fc4c8ada73d37b29626d7
+  guidance:
+    id: DE-MA-RP-IMPRESSUM
+    short_name: "Medienanstalt RLP, Leitfaden Impressum"
+    title_en: "Guidelines of the RP media authority: imprint duty for print works (LMG)"
+    jurisdiction: DE
+    language: de
+    findings:
+      - id: DE-RP-what-druckwerk
+        locator: "Was ist ein Druckwerk?"
+        finding: "Druckwerke are all reproduced and distribution-intended texts: besides newspapers, magazines and books also flyers, leaflets, posters, sheet music, maps and audiovisual storage media (§ 3 Abs. 2 Nr. 1 LMG). The concrete content does not matter — a party or candidate flyer in an election campaign or an event notice is a Druckwerk."
+        regulates: [PrintWork]
+      - id: DE-RP-exempt
+        locator: "Ausgenommen von der Impressumspflicht"
+        finding: "Exempt from the impressum duty are official communications and works serving only trade or transport, domestic or social life — in particular forms, price lists, advertising matter, family notices, business, annual and administrative reports (§ 1 Abs. 3 LMG)."
+        regulates: [ProviderIdentification]
+      - id: DE-RP-always
+        locator: "Welche Informationen gehören immer ins Impressum?"
+        finding: "Every Druckwerk must state who printed and published it: name or firm plus a full address — no PO box, parcel station or virtual office (§ 9 Abs. 1 LMG). For self-published works the author or editor is named instead."
+        regulates: [ProviderIdentification]
+        requires: [ProviderName, GeographicAddress, PublisherName, PublisherAddress]
+      - id: DE-RP-periodic
+        locator: "Wann müssen weitere Angaben im Impressum gemacht werden?"
+        finding: "A Druckwerk is periodical when it appears in a continuous, if irregular, sequence at intervals of no more than six months (§ 3 Abs. 2 Nr. 2 LMG); periodicals need the further particulars of § 9 Abs. 2 and 4 — all responsible editors by area and an advertising-section responsible person, plus the ownership disclosure in the first issue of each half-year (daily or weekly papers) or each year (other periodicals); the personal requirements for responsible persons are in § 10 LMG."
+        regulates: [EditorialResponsibility, MediaOwnerDisclosure]
+        requires: [ResponsibleEditor, OwnershipStructure]
+      - id: DE-RP-form
+        locator: "Wie muss das Impressum aussehen?"
+        finding: "The impressum's placement is free, but it must stand out clearly from the rest of the text and be easily readable."
+        regulates: [ProviderIdentification]

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  BGH, Urteil vom 1. April 2004 – I ZR 317/01 ("Schöner Wetten"), the passages the graph quotes,
+  written in schemas/law.xsd from the court's PDF. The words are the court's; only the structure is
+  ours. `legalgraph sources verify` checks each paragraph against the PDF's text. The judgment
+  decides when posting a hyperlink makes the poster an interferer (Störer) for the linked content:
+  liability requires a breach of reasonable examination duties, which depend on the context, the
+  link's purpose, the linker's knowledge and the means to detect the unlawfulness; links that
+  merely ease access to generally available sources carry no strict demands, and liability can
+  still arise if the link is kept after an infringement notice or action shows it supports
+  unlawful conduct. Here the press company had set the link only to complement an editorial
+  article, had not adopted the linked site's content and had not induced contact with the
+  gambling operator, so no examination duty was breached.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-BGH-2004-0401" lga:jurisdiction="DE" lga:act-type="Judgment"
+     lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2001/I_ZR_317-01.pdf?__blob=publicationFile&amp;v=1">
+  <meta>
+    <title>Bundesgerichtshof, Urteil vom 1. April 2004 – I ZR 317/01 (Schöner Wetten)</title>
+    <short>BGH I ZR 317/01</short>
+    <date>2004-04-01</date>
+  </meta>
+
+  <section num="Tenor" title="Tenor" source="bgh-izr317-01.pdf">
+    <paragraph lga:provision="DE-BGH-2004-0401-tenor-1" lga:citation="BGH I ZR 317/01, Tenor"
+      lga:regulates="HyperlinkLiability" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2001/I_ZR_317-01.pdf?__blob=publicationFile&amp;v=1">Die Revision der Klägerin gegen das Urteil des 5. Zivilsenats des Kammergerichts vom 4. September 2001 wird auch hinsichtlich des Klageantrags zu 1 zurückgewiesen.</paragraph>
+    <paragraph lga:provision="DE-BGH-2004-0401-tenor-2" lga:citation="BGH I ZR 317/01, Tenor"
+      lga:regulates="HyperlinkLiability" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2001/I_ZR_317-01.pdf?__blob=publicationFile&amp;v=1">Die Klägerin hat die Kosten des Revisionsverfahrens zu tragen.</paragraph>
+  </section>
+
+  <section num="Leitsatz" title="Leitsatz" source="bgh-izr317-01.pdf">
+    <paragraph lga:provision="DE-BGH-2004-0401-ls-a" lga:citation="BGH I ZR 317/01, Leitsatz a)"
+      lga:regulates="HyperlinkLiability" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2001/I_ZR_317-01.pdf?__blob=publicationFile&amp;v=1">a) Zur Frage eines Wettbewerbsverstoßes durch ein Glücksspielunternehmen, das im Besitz einer Erlaubnis eines anderen EU-Mitgliedstaates ist und über das Internet Glücksspiele auch für inländische Teilnehmer bewirbt und veranstaltet.</paragraph>
+    <paragraph lga:provision="DE-BGH-2004-0401-ls-b" lga:citation="BGH I ZR 317/01, Leitsatz b)"
+      lga:regulates="HyperlinkLiability" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2001/I_ZR_317-01.pdf?__blob=publicationFile&amp;v=1">b) Zur Störerhaftung eines Presseunternehmens, das in einem solchen Fall neben einem im Rahmen seines Internetauftritts veröffentlichten redaktionellen Artikel die als Hyperlink ausgestaltete Internetadresse des Glücksspielunternehmens angibt.</paragraph>
+  </section>
+
+  <section num="Entscheidungsgründe" title="Entscheidungsgründe" source="bgh-izr317-01.pdf">
+    <paragraph lga:provision="DE-BGH-2004-0401-g1" lga:citation="BGH I ZR 317/01, II. 2. b) aa)"
+      lga:regulates="HyperlinkLiability" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2001/I_ZR_317-01.pdf?__blob=publicationFile&amp;v=1">Auch wer ohne Wettbewerbsförderungsabsicht und ohne Verschulden an dem Wettbewerbsverstoß eines Dritten beteiligt ist, kann als Störer (nach § 1004 BGB analog i.V. mit § 1 UWG) zur Unterlassung verpflichtet sein, wenn er in irgendeiner Weise an der Herbeiführung der rechtswidrigen Beeinträchtigung mitwirkt (vgl. BGHZ 148, 13, 17 - ambiente.de; BGH, Urt. v. 15.5.2003 - I ZR 292/00, GRUR 2003, 969, 970 = WRP 2003, 1350 - Ausschreibung von Vermessungsleistungen, m.w.N.). Von Dritten, die eine rechtswidrige Beeinträchtigung lediglich objektiv durch ihr Handeln unterstützen, darf jedoch durch eine Störerhaftung nichts Unzumutbares verlangt werden (vgl. BGH, Urt. v. 3.2.1976 - VI ZR 23/72, GRUR 1977, 114, 116 = WRP 1976, 240 - VUS; vgl. auch BGHZ 106, 229, 235). Die Haftung als Störer setzt daher die Verletzung von Prüfungspflichten voraus (vgl. BGHZ 148, 13, 17 f. - ambiente.de; BGH <page num="11"/> GRUR 2003, 969, 970 f. - Ausschreibung von Vermessungsleistungen, m.w.N.). Die Beurteilung, ob und inwieweit eine Prüfung zuzumuten war oder ist, richtet sich nach den jeweiligen Umständen des Einzelfalls, wobei die Funktion und die Aufgabenstellung des als Störer in Anspruch Genommenen sowie die Eigenverantwortung desjenigen, der die rechtswidrige Beeinträchtigung selbst unmittelbar vorgenommen hat oder vornimmt, zu berücksichtigen sind (vgl. BGH GRUR 2003, 969, 970 f. - Ausschreibung von Vermessungsleistungen, m.w.N.). Ob die Haftung Dritter, die nicht selbst wettbewerbswidrig handeln, für Wettbewerbsverstöße darüber hinaus einzuschränken ist, kann hier offenbleiben (vgl. BGH GRUR 2003, 969, 970 - Ausschreibung von Vermessungsleistungen, m.w.N.).</paragraph>
+    <paragraph lga:provision="DE-BGH-2004-0401-g2" lga:citation="BGH I ZR 317/01, II. 2. b) bb)"
+      lga:regulates="HyperlinkLiability" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2001/I_ZR_317-01.pdf?__blob=publicationFile&amp;v=1">Die Beklagte hat durch die als Hyperlink ausgestaltete Angabe der Internetadresse www.b.com die Werbung der a. I. AG für die von ihr veranstalteten Glücksspiele objektiv unterstützt.</paragraph>
+    <paragraph lga:provision="DE-BGH-2004-0401-g3" lga:citation="BGH I ZR 317/01, II. 2. c)"
+      lga:regulates="HyperlinkLiability" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2001/I_ZR_317-01.pdf?__blob=publicationFile&amp;v=1">Eine Störerhaftung der Beklagten ist jedenfalls deshalb nicht gegeben, weil diese weder bei dem Setzen des Hyperlinks auf die Internetadresse www.b.com noch während der Zeit, in der sie den Hyperlink auf den Internetauftritt der a. I. AG aufrechterhalten hat, zumutbare Prüfungspflichten verletzt hat.</paragraph>
+    <paragraph lga:provision="DE-BGH-2004-0401-g4" lga:citation="BGH I ZR 317/01, II. 2. c) aa)"
+      lga:regulates="HyperlinkLiability" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2001/I_ZR_317-01.pdf?__blob=publicationFile&amp;v=1">Der Umfang der Prüfungspflichten, die denjenigen treffen, der einen Hyperlink setzt oder aufrechterhält, richtet sich insbesondere nach dem Gesamtzusammenhang, in dem der Hyperlink verwendet wird, dem Zweck des Hyperlinks sowie danach, welche Kenntnis der den Link Setzende von Umständen hat, die dafür sprechen, daß die Webseite oder der Internetauftritt, auf die der Link verweist, rechtswidrigem Handeln dienen, und welche Möglichkeiten er <page num="14"/> hat, die Rechtswidrigkeit dieses Handelns in zumutbarer Weise zu erkennen. Auch dann, wenn beim Setzen des Hyperlinks keine Prüfungspflicht verletzt wird, kann eine Störerhaftung begründet sein, wenn ein Hyperlink aufrechterhalten bleibt, obwohl eine nunmehr zumutbare Prüfung, insbesondere nach einer Abmahnung oder Klageerhebung, ergeben hätte, daß mit dem Hyperlink ein rechtswidriges Verhalten unterstützt wird. Wenn Hyperlinks nur den Zugang zu ohnehin allgemein zugänglichen Quellen erleichtern, dürfen allerdings im Interesse der Meinungs- und Pressefreiheit (Art. 5 Abs. 1 GG) an die nach den Umständen erforderliche Prüfung keine zu strengen Anforderungen gestellt werden. Dabei ist auch zu berücksichtigen, daß die sinnvolle Nutzung der unübersehbaren Informationsfülle im "World Wide Web" ohne den Einsatz von Hyperlinks zur Verknüpfung der dort zugänglichen Dateien praktisch ausgeschlossen wäre.</paragraph>
+    <paragraph lga:provision="DE-BGH-2004-0401-g5" lga:citation="BGH I ZR 317/01, II. 2. c) bb)"
+      lga:regulates="HyperlinkLiability" lga:url="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2001/I_ZR_317-01.pdf?__blob=publicationFile&amp;v=1">Die Beklagte hat die sie danach treffenden Prüfungspflichten nicht verletzt. Nach den Umständen hatte sie zwar schon bei dem Setzen des Hyperlinks Anlaß, näher zu prüfen, ob sie dadurch ein rechtswidriges, im Hinblick auf die Vorschrift des § 284 StGB sogar strafbares Handeln, unterstützt; ihre Verantwortlichkeit war aber dadurch begrenzt, daß sie den Hyperlink als Presseunternehmen nur zur Ergänzung eines redaktionellen Artikels gesetzt hat. Sie hat sich weder den Inhalt des durch den Hyperlink leichter zugänglich gemachten Internetauftritts der a. I. AG in irgendeiner Weise zu eigen gemacht noch durch Hinweise außerhalb ihres redaktionellen Artikels zur Aufnahme eines Kontakts mit diesem Wettunternehmen (noch weniger zur Teilnahme an dessen Glücksspielen) angeregt. Die Beklagte hätte daher ihre Prüfungspflichten nur dann verletzt, wenn sie sich bei der erforderlichen näheren Überlegung einer sich aufdrängenden Erkenntnis entzogen hätte, daß die Veranstaltung von Online-Glücksspielen auch dann im Inland strafbar sei, wenn sie im Internet auf-<page num="15"/>grund einer in einem Mitgliedstaat der Europäischen Union erteilten Erlaubnis veranstaltet werde. Diese Voraussetzungen liegen im Streitfall nicht vor.</paragraph>
+  </section>
+</law>

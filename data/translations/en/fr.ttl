@@ -273,6 +273,117 @@ lg:FR-CNIL-SAN-2021-024-title-193f44358129-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:FR-CNIL-SAN-2021-024 .
 
+lg:FR-CNIL-SAN-2022-023-d1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4fb224c174e6762c5c6d6fcfa75d9dd824b7a7fab4fa75bfb87b443df9157d27" ;
+    lgo:text "impose on the company […] an administrative fine of sixty million euros (€60,000,000) in respect of the breach of Article 82 of the Informatique et Libertés law;"@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:FR-CNIL-SAN-2022-023-d1-q1 .
+
+lg:FR-CNIL-SAN-2022-023-d2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "14db13532c2897a78ea5eecd9aec6085c885c06dcb6c935b87625f924c3693f7" ;
+    lgo:text "issue against the company […] an injunction to obtain the consent of users when they arrive on the website […] before any operation of reading and writing information on the terminal of users residing in France whose purpose is combating advertising fraud;"@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:FR-CNIL-SAN-2022-023-d2-q1 .
+
+lg:FR-CNIL-SAN-2022-023-d3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "28fcb6766d5940850ab91831e8376f4aaf30b096e846cafa4cf5fa16a77b24c3" ;
+    lgo:text "attach to the injunction a penalty payment of sixty thousand euros (€60,000) per day of delay at the end of a period of three months following notification of this deliberation, proof of compliance to be sent to the restricted committee within that period;"@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:FR-CNIL-SAN-2022-023-d3-q1 .
+
+lg:FR-CNIL-SAN-2022-023-p27-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4f504b71ee7742ee672e77ad854353beea66d9d675ddf89ea24c665f1adc33cb" ;
+    lgo:text "The restricted committee recalls that the Conseil d’État, in its decision Société GOOGLE LLC and société GOOGLE IRELAND LIMITED of 28 January 2022, confirmed that the control of operations of accessing or writing information in the terminals of users in France of an electronic communications service, even where they stem from cross-border processing, falls within the competence of the CNIL and that the one-stop-shop system provided for by Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 (hereinafter \"the GDPR\") does not apply: \"no provision was made for applying the so-called 'one-stop-shop' mechanism applicable to cross-border processing, defined in Article 56 of that regulation, to the measures for implementing and monitoring Directive 2002/58/EC of 12 July 2002, which fall within the competence of the national supervisory authorities under Article 15a of that directive. It follows that, as regards the control of operations of accessing and writing information in the terminals of users in France of an electronic communications service, even where they stem from cross-border processing, the measures for monitoring the application of the provisions that transposed the objectives of Directive 2002/58/EC fall within the competence conferred on the CNIL by the law of 6 January 1978 […]\" (CE, 10th and 9th chambers combined, 28 January 2022, société GOOGLE LLC and société GOOGLE IRELAND LIMITED, No 449209, point 12). The Conseil d’État very recently reaffirmed this position in a judgment of 27 June 2022 (CE, 10th and 9th chambers combined, 27 June 2022, société AMAZON EUROPE CORE, No 451423)."@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:FR-CNIL-SAN-2022-023-p27-q1 .
+
+lg:FR-CNIL-SAN-2022-023-p28-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "6368d032f75f8f7f9b8ea773699cb2e305fa31568c4f548dcb512f103a14ca9f" ;
+    lgo:text "Accordingly, the restricted committee considers that the CNIL is competent to bring sanction proceedings concerning the processing carried out by the company that falls within the scope of the \"ePrivacy\" directive, provided that the processing falls within its territorial competence."@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:FR-CNIL-SAN-2022-023-p28-q1 .
+
+lg:FR-CNIL-SAN-2022-023-p53-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "64fcad8afb70325fa30e84613ca7f6f675ac2e9044cdc43c7970a5a8dbb0d6c0" ;
+    lgo:text "The restricted committee considers that cookies with this purpose meet none of the conditions laid down for the two aforementioned exceptions, in particular because advertising is not the service requested by the user, and require the user's consent. The restricted committee recalls that this position is not new, since the CNIL has held it since 18 March 2021 in the FAQ \"Questions and answers on the amending guidelines and the recommendation on cookies and other trackers\" published on its website. The restricted committee recalls that this soft-law instrument states precisely that cookies for combating advertising fraud are not intended to facilitate an electronic communication and are not strictly necessary for the provision of a service expressly requested by the user either."@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:FR-CNIL-SAN-2022-023-p53-q1 .
+
+lg:FR-CNIL-SAN-2022-023-p55-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "64aa45bf2db225c5cb12eaa1ca0ec3af130a247c1838fef57e76ca3743b0af20" ;
+    lgo:text "The restricted committee thus considers that, by allowing, on the day of the online inspection of 11 May 2021, this cookie to be deposited and read on the user's terminal upon arrival on the site […] without first obtaining their consent, the company […] breached the obligations of Article 82 of the Informatique et Libertés law."@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:FR-CNIL-SAN-2022-023-p55-q1 .
+
+lg:FR-CNIL-SAN-2022-023-p59-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "68b7bed1ffedbe5de38122ca135e5ed3d36ecfec0d2f83a947d2c06aa0133e35" ;
+    lgo:text "The restricted committee considers that, by allowing, on the day of the online inspection of 11 May 2021, the cookie […] to be deposited and read on the user's terminal after browsing on the site […] without first obtaining their consent, the company […] breached the obligations of Article 82 of the \"Informatique et Libertés\" law, since cookies and other trackers for advertising purposes are not among the cookies exempted from consent under that article."@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:FR-CNIL-SAN-2022-023-p59-q1 .
+
+lg:FR-CNIL-SAN-2022-023-p73-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e55c97692a69ce8668c5a5c49a78683b8d8a9992eb8381948d8b7aacbabd88e1" ;
+    lgo:text "The restricted committee further considers that making the mechanism for refusing cookies more complex than the one for accepting them in reality amounts to discouraging users from refusing cookies and encouraging them to favour the ease of the \"Accept\" button. An Internet user is generally led to consult many websites. Browsing the Internet is characterised by its speed and fluidity. Having to click on \"More options\" and to understand how the page for refusing cookies is built is likely to discourage a user who would nevertheless wish to refuse cookies. It is not disputed that in this case the company offered a choice between accepting or refusing cookies before the \"Refuse all\" button was added, but the way in which that refusal could be expressed, in the context of browsing the Internet, biased the expression of choice in favour of consent so as to impair the freedom of choice."@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:FR-CNIL-SAN-2022-023-p73-q1 .
+
+lg:FR-CNIL-SAN-2022-023-p74-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5db4f752b427f7b2c81c1f113262628d710aacaad1fac42c29a0cf8f2917e1d4" ;
+    lgo:text "In view of the foregoing, the restricted committee considers that a breach of the provisions of Article 82 of the Informatique et Libertés law, interpreted in the light of the GDPR, is established, in so far as, at the time of the online inspection of 11 May 2021 and until a \"Refuse all\" button was introduced on 29 March 2022, the user did not have the possibility of refusing the reading and/or writing operations with the same degree of simplicity as they had to accept them."@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:FR-CNIL-SAN-2022-023-p74-q1 .
+
+lg:FR-CNIL-SAN-2022-023-title-64f42e4463cb-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "64f42e4463cb32c493f077404974e80ec1eca75a91f98af81119cbff94c33fae" ;
+    lgo:text "Deliberation of the CNIL's restricted committee No SAN-2022-023 of 19 December 2022"@en ;
+    lgo:translatedBy "claude-opus-5-5" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:FR-CNIL-SAN-2022-023 .
+
 lg:FR-CNIL-SAN-2025-004-title-d8f6e0922791-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;

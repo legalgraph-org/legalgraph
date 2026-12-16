@@ -1,0 +1,30 @@
+# BGH, Urteil vom 18.06.2015 – I ZR 74/14 ("Haftung für Hyperlink"): the leading modern ruling on
+# liability for linked content. Setting a link is a business act but does not by itself create
+# liability for the linked page's content; whoever adopts the foreign information ("zu Eigen macht")
+# is liable for it as for own information; otherwise liability as interferer (absolute rights) or
+# through breach of a duty of care (other competitive interests) requires a breach of reasonable
+# examination duties — context, purpose of the link, knowledge, means to detect unlawfulness. Where
+# the infringing content is not clearly recognisable, the link-setter is liable only once it has
+# gained knowledge of the unlawfulness itself or through third parties — and once an infringement
+# notice points to violations on the linked site, the link-setter must examine, whether or not the
+# violation is clear. Here the doctor removed the link at once after the warning letter: no
+# liability. (The spec item asked for "BGH I ZR 74/02"; the hyperlink-liability ruling is
+# I ZR 74/14 — the only BGH "Haftung für Hyperlink" judgment.)
+# The BGH publishes the decision as a PDF only; the file is kept whole and the passages the graph
+# quotes are transcribed in schemas/law.xsd, checked word for word.
+id: de/bgh-izr74-14
+title: BGH, Urteil vom 18.06.2015 – I ZR 74/14 (Haftung für Hyperlink)
+jurisdiction: DE
+language: de
+publisher: Bundesgerichtshof, bundesgerichtshof.de
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: court decisions are official works without copyright"
+originals:
+  - file: bgh-izr74-14.pdf
+    url: https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2014/I_ZR__74-14.pdf?__blob=publicationFile&v=1
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-12-15
+    sha256: d0d425de957d7d07b4d58132dbc59f26a6e85724ef31feaf8f49b91936037cd2
+annotated: bgh-izr74-14.law.xml

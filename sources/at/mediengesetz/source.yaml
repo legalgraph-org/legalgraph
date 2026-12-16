@@ -1,11 +1,12 @@
-# Mediengesetz (§§ 25, 27): Austria's media-owner disclosure, which applies to websites too and,
-# in a reduced form (§ 25 Abs. 5), to sites limited to the owner's personal life or self-presentation,
-# and § 27's administrative-offence penalty for breaches of the § 24 Impressum and § 25 disclosure
-# duties (fine up to EUR 20,000).
+# Mediengesetz (§§ 24, 25, 27): Austria's Impressum — § 24 Abs. 1 and 2 for Medienwerke (print
+# media works), Abs. 3 and 4 for recurring electronic media — and § 25's media-owner disclosure,
+# which applies to websites too and, in a reduced form (§ 25 Abs. 5), to sites limited to the
+# owner's personal life or self-presentation; § 27's administrative-offence penalty covers
+# breaches of the § 24 Impressum and § 25 disclosure duties (fine up to EUR 20,000).
 # RIS serves the consolidated text as HTML only; the fragments holding the sections are kept and
 # the text is transcribed in schemas/law.xsd, checked word for word against it.
 id: at/mediengesetz
-title: Mediengesetz (§§ 25, 27)
+title: Mediengesetz (§§ 24, 25, 27)
 jurisdiction: AT
 language: de
 publisher: Rechtsinformationssystem des Bundes (ris.bka.gv.at)
@@ -41,7 +42,7 @@ originals:
     text_ignore: [".sr-only", ".onlyScreenreader"]
     media_type: text/html
     notes:
-      - "Same consolidated page; this fragment holds § 24 (Impressum). Only Abs. 3 (wiederkehrende elektronische Medien — the recurring e-mail newsletter) and Abs. 4 (duty falls on the Medieninhaber; ECG merger) are transcribed."
+      - "Same consolidated page; this fragment holds § 24 (Impressum). Abs. 1 and 2 (Medienwerke — print media works) and Abs. 5 (optional publisher addition) are transcribed alongside the already-modelled Abs. 3 (wiederkehrende elektronische Medien) and Abs. 4 (duty falls on the Medieninhaber; ECG merger)."
     retrieved_on: 2026-11-27
     sha256: 3c000ce027b957978d5c01031a6536ae30bafa4d992f0528b5a8471abaf9927b
   - file: medieng-27.fragment.html
@@ -51,7 +52,7 @@ originals:
     text_ignore: [".sr-only", ".onlyScreenreader"]
     media_type: text/html
     notes:
-      - "Same consolidated page; this fragment holds § 27 (Verwaltungsübertretung): a fine of up to EUR 20,000 for breach of the § 24 Impressum or § 25(2)/(3) disclosure duties (Z 1) or for publishing paid-content announcements contrary to § 26(1) (Z 2; Z 3 was repealed by BGBl. I Nr. 21/2026). Only Abs. 1 is transcribed; the penalises links name the modelled provisions (§ 24(3) MedienG and § 25 MedienG), while Z 2's target § 26(1) MedienG is not transcribed."
+      - "Same consolidated page; this fragment holds § 27 (Verwaltungsübertretung): a fine of up to EUR 20,000 for breach of the § 24 Impressum or § 25(2)/(3) disclosure duties (Z 1) or for publishing paid-content announcements contrary to § 26(1) (Z 2; Z 3 was repealed by BGBl. I Nr. 21/2026). Only Abs. 1 is transcribed; the penalises links name the modelled provisions (§ 24 MedienG and § 25 MedienG), while Z 2's target § 26(1) MedienG is not transcribed."
     retrieved_on: 2026-11-28
     sha256: cd63e9ed1be9765a5859d5be5336dc46f7fe570ec8cae075259cd94953fa86f4
 annotated: mediengesetz.law.xml

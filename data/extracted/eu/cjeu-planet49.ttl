@@ -21,6 +21,37 @@ lg:CJEU-C-673-17
     lgo:sourceDocument lg:CJEU-C-673-17-source , lg:CJEU-C-673-17-source-de ;
     lgo:sourceUrl "https://curia.europa.eu/juris/liste.jsf?num=C-673/17"^^xsd:anyURI .
 
+lg:CJEU-C-673-17-rn81
+    a lgo:Provision ;
+    eli:is_part_of lg:CJEU-C-673-17 ;
+    lgo:citation "C-673/17 Planet49, Rn. 81" ;
+    lgo:interprets lg:EU-2002-58-art5-3 ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:CJEU-C-673-17-source ;
+    lgo:sourceElement "/JUDGMENT/CONTENTS.JUDGMENT[1]/GR.SEQ[4]/GR.SEQ[4]/NP.ECR[10]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62017CJ0673"^^xsd:anyURI .
+
+lg:CJEU-C-673-17-rn81-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion false ;
+    lgo:quoteOf lg:CJEU-C-673-17-rn81 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:CJEU-C-673-17-source ;
+    lgo:sourceElement "/JUDGMENT/CONTENTS.JUDGMENT[1]/GR.SEQ[4]/GR.SEQ[4]/NP.ECR[10]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62017CJ0673"^^xsd:anyURI ;
+    lgo:text "81 In the light of the foregoing considerations, the answer to Question 2 is that Article 5(3) of Directive 2002/58 must be interpreted as meaning that the information that the service provider must give to a website user includes the duration of the operation of cookies and whether or not third parties may have access to those cookies."@en .
+
+lg:CJEU-C-673-17-rn81-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:CJEU-C-673-17-rn81-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:CJEU-C-673-17-rn81 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:CJEU-C-673-17-source-de ;
+    lgo:sourceElement "/JUDGMENT/CONTENTS.JUDGMENT[1]/GR.SEQ[4]/GR.SEQ[4]/NP.ECR[10]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62017CJ0673"^^xsd:anyURI ;
+    lgo:text "81 Nach alledem ist auf die zweite Frage zu antworten, dass Art. 5 Abs. 3 der Richtlinie 2002/58 dahin auszulegen ist, dass Angaben zur Funktionsdauer der Cookies und dazu, ob Dritte Zugriff auf die Cookies erhalten können, zu den Informationen zählen, die der Diensteanbieter dem Nutzer einer Website zu geben hat."@de .
+
 lg:CJEU-C-673-17-ruling-1
     a lgo:Provision ;
     eli:is_part_of lg:CJEU-C-673-17 ;

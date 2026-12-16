@@ -179,6 +179,21 @@ lg:DE-BDSG-source-legalStatus-e0c7d5eaf9aa-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-BDSG-source .
 
+lg:DE-BFSG-anlage3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "090c6c87ac4bdf29d5f40df43956223bb61ab9f437d6efb267755742b6e176e6" ;
+    lgo:text """1. For its service within the meaning of § 1(3), the service provider shall state in its general terms and conditions or in another clearly perceptible manner how it meets the accessibility requirements of the ordinance to be issued under § 3(2). The corresponding information shall include a description of the applicable requirements and shall cover, insofar as relevant for the assessment, the design and provision of the service. In addition to the requirements for consumer information under Article 246 of the Introductory Act to the Civil Code, the information shall comprise the following elements insofar as applicable:
+a) a general description of the service in an accessible format;
+b) descriptions and explanations necessary to understand how the service is provided;
+c) a description of how the service meets the relevant accessibility requirements listed in the ordinance to be issued under § 3(2);
+d) the name of the competent market surveillance authority.
+2. To meet the requirements under no. 1 of this Annex, the service provider may apply harmonised standards and technical specifications whose references have been published in the Official Journal of the European Union in whole or in part."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-anlage3-q1 .
+
 lg:DE-BFSG-s1-3-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -211,6 +226,257 @@ lg:DE-BFSG-s14-1-q1-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-BFSG-s14-1-q1 .
 
+lg:DE-BFSG-s14-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "367b9eb95e31e381a1e43b64c345985b1dfa865c0c06f95ff5a9d584acaeebd7" ;
+    lgo:text "(2) The service provider shall keep the information under paragraph 1 no. 2 for as long as it offers or provides the service."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s14-2-q1 .
+
+lg:DE-BFSG-s14-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2696c16442ee022e4597ec71f353828a55d7e1d329c008210ff6c6f7c167a2ae" ;
+    lgo:text "(3) The service provider shall ensure that the accessibility requirements of the ordinance to be issued under § 3(2) are always met when it offers or provides a service. It shall duly take account of changes in the manner in which the service is provided, changes in the applicable accessibility requirements and amendments to harmonised standards or technical specifications referenced in the declaration of conformity of the service with the accessibility requirements."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s14-3-q1 .
+
+lg:DE-BFSG-s14-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c9309d7dba599cdca253f630b0e139df0351832387a49cc3bc124f53f64fca3e" ;
+    lgo:text "(4) In the event of non-conformity the service provider shall take the necessary corrective measures to establish the conformity of the service with the accessibility requirements of the ordinance to be issued under § 3(2). If the service does not meet the accessibility requirements of the ordinance to be issued under § 3(2), the service provider shall without delay inform the market surveillance authority and the market surveillance authorities of the Member States of the European Union in which it offers or provides the service thereof, giving detailed particulars, in particular concerning the nature of the non-conformity and the corrective measures taken."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s14-4-q1 .
+
+lg:DE-BFSG-s14-5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "9aff6c89f378635d7587cd00385c53e8d0581a866e30e0d94e8c59e6033001f2" ;
+    lgo:text "(5) The service provider shall, at the reasoned request of the market surveillance authority, provide all information required to demonstrate the conformity of the service under paragraph 1. At the reasoned request of the market surveillance authority it shall cooperate in all measures taken to establish conformity."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s14-5-q1 .
+
+lg:DE-BFSG-s2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "95e571883132b4f89f56bb1cf0ab0beccde27e2187ba27b45454abb538d11151" ;
+    lgo:text """For the purposes of this Act, the following terms mean or are:
+1. \"persons with disabilities\" means persons who have long-term physical, mental, intellectual or sensory impairments which, in interaction with attitudinal and environmental barriers, may hinder their equal participation in society; a period counts as long-term if it is highly likely to last more than six months;
+2. \"product\" means a substance, preparation or goods manufactured through a production process, excluding food, feed, live plants and animals, human-origin products and products of plants and animals directly related to their future reproduction;
+3. \"service\" means a service within the meaning of Article 4(1) of Directive 2006/123/EC of the European Parliament and of the Council of 12 December 2006 on services in the internal market (OJ L 376, 27.12.2006, p. 36);
+4. \"service provider\" means any natural or legal person or partnership with legal capacity providing or offering to provide a service to consumers on the Union market;
+5. \"audiovisual media services\" means services within the meaning of Article 1(1)(a) of Directive 2010/13/EU of the European Parliament and of the Council of 10 March 2010 (codified audiovisual media services directive), as amended by Directive (EU) 2018/1808 of 14 November 2018;
+6. \"consumer terminal equipment with interactive capability used for access to audiovisual media services\" means consumer equipment with interactive capability whose main purpose is to provide access to audiovisual media services;
+7. \"electronic communications services\" means an electronic communications service within the meaning of Article 2(4) of Directive (EU) 2018/1972 (European Electronic Communications Code);
+8. \"real-time text\" means a form of text-based communication in point-to-point or multipoint connections where the entered text is sent so that the communication is perceived by the user character by character as continuous;
+9. \"making available on the market\" means any supply of a product, for payment or free of charge, for distribution, use or consumption on the Union market in the course of a commercial activity;
+10. \"placing on the market\" means the first making available of a product on the Union market;
+11. \"manufacturer\" means any natural or legal person or partnership with legal capacity that manufactures or has designed, manufactured or had manufactured a product and places that product on the market under its own name or trademark;
+12. \"authorised representative\" means any natural or legal person or partnership with legal capacity established in the Union that has received a written mandate from a manufacturer to act on its behalf in relation to specified tasks;
+13. \"importer\" means any natural or legal person or partnership with legal capacity established in the Union that places a product from a third country on the Union market;
+14. \"distributor\" means any natural or legal person or partnership with legal capacity in the supply chain that makes a product available on the market, other than the manufacturer or the importer;
+15. \"economic operator\" means a manufacturer, authorised representative, importer, distributor or service provider;
+16. \"consumer\" means any natural person who buys or receives a product or service covered by this Act for purposes which predominantly cannot be attributed to their commercial or independent professional activity;
+17. \"microenterprise\" means an enterprise that employs fewer than ten persons and that either has an annual turnover not exceeding EUR 2 million or an annual balance-sheet total not exceeding EUR 2 million;
+18. \"small and medium-sized enterprises\" means enterprises that employ fewer than 250 persons and that either have an annual turnover not exceeding EUR 50 million or an annual balance-sheet total not exceeding EUR 43 million, excluding microenterprises;
+19. \"harmonised standard\" means a harmonised standard within the meaning of Article 2(1)(c) of Regulation (EU) No 1025/2012 of 25 October 2012 on European standardisation;
+20. \"technical specification\" means a technical specification within the meaning of Article 2(4) of Regulation (EU) No 1025/2012 that is a means of meeting the accessibility requirements applicable to a product or service;
+21. \"CE marking\" means the marking by which the manufacturer declares that the product complies with the applicable requirements set out in the Union harmonisation legislation giving it the right to affix that marking;
+22. \"market surveillance authority\" means any authority responsible under Land law for carrying out market surveillance;
+23. \"withdrawal\" means any measure aimed at preventing a product in the supply chain from being made available on the market, or achieving that a product already on the market be recalled;
+24. \"consumer banking services\" means the provision of the following banking and financial services to consumers:
+a) credit agreements within the meaning of Directive 2008/48/EC of 23 April 2008, provided that the maximum amount under Article 2(2)(c) of that Directive does not apply, or credit agreements within the meaning of Directive 2014/17/EU of 4 February 2014 on credit agreements for consumers relating to residential immovable property;
+b) investment services within the meaning of points 1, 2, 4 and 5 of Section A and points 1, 2, 4 and 5 of Section B of Annex I to Directive 2014/65/EU (MiFID II), as last amended by Regulation (EU) 2019/2115;
+c) payment services within the meaning of § 1(1) sentence 2 of the Payment Services Supervision Act (ZAG) of 17 July 2017, as last amended;
+d) services linked to a payment account within the meaning of § 2(2) of the Payment Accounts Act (ZKG) of 11 April 2016, as last amended; and
+e) e-money within the meaning of § 1(2) sentence 3 of the ZAG;
+25. \"payment terminal\" means a device whose main purpose is to accept payments using payment instruments within the meaning of § 1(20) ZAG at a physical point of sale, but not in a virtual environment;
+26. \"services in electronic commerce\" means digital services under § 1(4) no. 1 of the Digital Services Act (DDG), offered via websites and via applications on mobile devices, and provided electronically and at the individual request of a consumer with a view to concluding a consumer contract;
+27. \"air passenger transport services\" means commercial air passenger services within the meaning of Article 2(l) of Regulation (EC) No 1107/2006 of 5 July 2006 on the rights of persons with reduced mobility when travelling by air, where the service departs from, arrives at or transits through an airport situated in the territory of a Member State; including flights from an airport in a third country to an airport situated in the territory of a Member State where these services are operated by an air carrier from the Union;
+28. \"bus passenger transport services\" means services covered by Article 2(1) and (2) of Regulation (EU) No 181/2011 of 16 February 2011 on the rights of passengers in bus and coach transport;
+29. \"rail passenger transport services\" means all rail journeys and services within the meaning of Article 2(1) of Regulation (EC) No 1371/2007 of 23 October 2007 on rail passengers' rights and obligations, excluding the services named in Article 2(2) of that Regulation;
+30. \"waterborne passenger transport services\" means all passenger services within the meaning of Article 2(1) of Regulation (EU) No 1177/2010 of 24 November 2010 on the rights of passengers when travelling by sea and inland waterway, excluding the services named in Article 2(2) of that Regulation;
+31. \"urban and suburban transport services\" means transport services by rail, bus, metro, tram and trolleybus whose main purpose is to meet the transport needs of an urban area or of an agglomeration, including across borders, as well as the transport needs between an urban area or agglomeration and its surrounding area;
+32. \"regional transport services\" means transport services by rail, bus, metro, tram and trolleybus whose main purpose is to meet the transport needs of a region, including across borders;
+33. \"assistive technologies\" means any item, piece of equipment or product system, including software,
+a) used to increase, maintain, substitute for or improve the functional capabilities of persons with disabilities, or
+b) used to alleviate or compensate for impairments, activity limitations or participation restrictions of persons with disabilities;
+34. \"operating system\" means the software that, among other things, controls the interface to peripheral hardware, schedules tasks, allocates memory space and displays a standard interface to the consumer when no application program is running, including a graphical user interface, regardless of whether this software is an integral part of the hardware for general-purpose computer systems for consumers or is external software intended to run on that hardware; excluded are operating-system loaders, a BIOS or other firmware needed during boot-up or installation of the operating system;
+35. \"general-purpose computer hardware system for consumers\" means the combination of hardware,
+a) that forms a complete computer and is characterised by its multipurpose nature and its ability, with appropriate software, to perform the usual computing tasks required by consumers, and
+b) that is intended to be used by consumers; including personal computers, in particular desktops, notebooks, smartphones and tablets;
+36. \"interactive capability\" means the functionality for supporting interaction between human and device to enable the processing and transmission of data, voice or video or any combination thereof;
+37. \"e-book and dedicated software\" means
+a) a service consisting in the provision of digital files conveying an electronic version of a book, enabling access to, navigation, reading and use, and
+b) the software specifically designed for access to, navigation, reading and use of the relevant digital files, including services and mobile applications offered on mobile devices, excluding software for e-book readers under no. 38;
+38. \"e-book reader\" means a dedicated device, including hardware and software, used to access, navigate, read and use e-book files;
+39. \"electronic tickets\" means systems in which a travel entitlement in the form of a ticket for a single journey or several journeys, a subscription or a travel credit is not printed on paper but stored electronically on a physical travel document or on another device;
+40. \"electronic ticketing services\" means systems in which travel entitlements are purchased using an interactive-capability device, including online, and delivered electronically to the purchaser so that they can be printed on paper or displayed using an interactive-capability device during the journey;
+41. \"commissioning\" means the first occasion on which a self-service terminal is opened for use."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s2-q1 .
+
+lg:DE-BFSG-s20-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "697b987b561ddab014c26667b53273eb1211dd1d9d6691ceaceb7825c2be1060" ;
+    lgo:text "(1) The Länder shall ensure that their market surveillance authorities are able to perform their tasks properly. To that end they shall provide them with the necessary resources. They shall ensure efficient cooperation and effective exchange of information between their market surveillance authorities and between their market surveillance authorities and those of the other Member States of the European Union."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s20-1-q1 .
+
+lg:DE-BFSG-s20-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "ea1e1d8fd8a465c6a582ba2dfee246c2253fbc0a10822b4042691cf0815d2e09" ;
+    lgo:text "(2) The Länder shall draw up a market surveillance strategy for products within the meaning of § 1(2). In drawing it up, Article 13(1) and (2) of Regulation (EU) 2019/1020 of the European Parliament and of the Council of 20 June 2019 on market surveillance and compliance of products shall apply correspondingly to products within the meaning of § 1(2). The Länder shall transmit their market surveillance strategy under sentence 1 to the central liaison office pursuant to Article 10(3) of Regulation (EU) 2019/1020."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s20-2-q1 .
+
+lg:DE-BFSG-s27-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "584fd4e8886e703dd029f23ff333c22cc5a5c44d12b5e7429cc2a23e2dd44a42" ;
+    lgo:text """(1) The central liaison office shall communicate to the European Commission and the other Member States of the European Union:
+1. the market surveillance strategy transmitted by the Länder under § 20(2), and
+2. the market surveillance authorities and their respective responsibilities.
+For this purpose it shall use the information and communication system referred to in Article 34 of Regulation (EU) 2019/1020. The Länder shall communicate to the central liaison office the information required under sentence 1 no. 2."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s27-1-q1 .
+
+lg:DE-BFSG-s27-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "1676416cf9015de78f1e79d3115ffe98a3a4bb71dae7d052346e687c7b200d3d" ;
+    lgo:text "(2) The central liaison office shall make available to the public a summary of the market surveillance strategy."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s27-2-q1 .
+
+lg:DE-BFSG-s27-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2f1491bf678540f333f5466276b57674e5fa5341af18ca40f28608fddc988694" ;
+    lgo:text "(3) The central liaison office shall, in coordination with the federal ministries concerned, perform the tasks under Article 31(2)(a), (f), (g) and (m) of Regulation (EU) 2019/1020 with regard to the market surveillance of accessibility requirements for products under Directive (EU) 2019/882."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s27-3-q1 .
+
+lg:DE-BFSG-s28-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b8e1f45412d6bbf50db010ecb1432040a345a1e100a8dc70feabe1b712c89df5" ;
+    lgo:text "(1) Where the market surveillance authority has reason to suspect that the offering or provision of a service does not meet the accessibility requirements of the ordinance to be issued under § 3(2), it shall check whether the service meets the requirements."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s28-1-q1 .
+
+lg:DE-BFSG-s28-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b3182a7a12cb665b3b234b3cbc240e6a6fc58aed195c9db55f3e1f52c8f888c3" ;
+    lgo:text "(2) The market surveillance authority shall also check services without specific cause, by appropriate sampling and to an appropriate extent, as to whether and to what extent the service complies with the accessibility requirements of the ordinance to be issued under § 3(2). For websites and mobile applications it shall use the criteria of Annex 1 no. 1 and select the samples of services to be checked in accordance with Annex 1 no. 2."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s28-2-q1 .
+
+lg:DE-BFSG-s28-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "1021b1b947dfb321b8bff9522b93f1376ea6bf68919dfb78535b72c777391714" ;
+    lgo:text """(3) Where the service provider has relied on § 16 or § 17, the market surveillance authority shall check
+1. whether the service provider has carried out the assessment required under the respective provision,
+2. the assessment, including the proper application of the criteria listed in Annex 4, and
+3. whether the remaining accessibility requirements are met."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s28-3-q1 .
+
+lg:DE-BFSG-s28-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "cc50be3a1125dc6b7bccb3d46e13c5e707437b92a2ee224a4a22b74eefe489d5" ;
+    lgo:text """(4) At the request of a consumer, the market surveillance authority shall provide the following in a form perceivable by that consumer:
+1. the information available to it on whether a particular economic operator complies with the accessibility requirements of the ordinance to be issued under § 3(2), and
+2. the assessment carried out by the economic operator under § 16(1) sentence 2 or § 17(1) sentence 2.
+Where necessary, the market surveillance authority shall explain the information available to it in simple and understandable terms. Where an explanation under sentence 2 is not sufficient for the consumer, the market surveillance authority shall explain the information in easy language. The obligation under sentence 1 shall not apply where the information cannot be provided for reasons of confidentiality pursuant to Article 17 of Regulation (EU) No 2019/1020."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s28-4-q1 .
+
+lg:DE-BFSG-s28-5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "ce1971193b221e4d18b300fb59be68dbc6c2402cf796c734cbbb3a4526fcbd52" ;
+    lgo:text "(5) Persons with hearing impairments and persons with speech impairments have the right to communicate with the market surveillance authority in the procedure under paragraph 4 in German sign language, with sign-language-supported speech or via other suitable communication aids. The costs of communication aids shall be borne by the market surveillance authority. § 5 of the Communication Aids Ordinance shall apply correspondingly."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s28-5-q1 .
+
+lg:DE-BFSG-s28-6-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2045933eac674b5517b48528bea0050b9f93aa0df17a2db45caa3b14b59f3038" ;
+    lgo:text "(6) §§ 10 and 11 of the Act on Equal Opportunities for Persons with Disabilities (BGG) shall apply correspondingly to the procedure under paragraph 4."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s28-6-q1 .
+
+lg:DE-BFSG-s29-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "cb7cc3c7895e340c2cf9966155e71a21dc38fc8401c9a39a7a2f8716b7427974" ;
+    lgo:text "(1) Where the market surveillance authority concludes that the service does not meet the accessibility requirements of the ordinance to be issued under § 3(2), it shall without delay require the service provider to take appropriate measures within a reasonable period to be set by it to establish conformity. § 22(2) sentence 2 shall apply correspondingly."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s29-1-q1 .
+
+lg:DE-BFSG-s29-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "65232c5d070b55b8c5e2a2210b9420b25ec65e53af1a30a37d8cdafd4fc8e998" ;
+    lgo:text "(2) If the service provider takes no appropriate corrective measures within the period set under paragraph 1, the market surveillance authority shall, threatening prohibition of the offering or provision of the service, require the service provider again to take appropriate corrective measures within a reasonable period to be set by it to establish conformity of the service with the accessibility requirements of the ordinance to be issued under § 3(2). § 22(2) sentence 2 and § 22(4) sentences 4 and 5 shall apply correspondingly."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s29-2-q1 .
+
+lg:DE-BFSG-s29-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a3d115f06f91555311d9f21d4707d6959495f38cb255654096c60ef8d3d644fc" ;
+    lgo:text "(3) If the service provider takes no appropriate corrective measures within the period set under paragraph 2, the market surveillance authority shall take the measures necessary to eliminate the failure to meet the accessibility requirements of the ordinance to be issued under § 3(2). In particular it may order the service to cease to be offered or provided within a period to be set by it. Where the service provider demonstrates to the market surveillance authority that the conformity of the service with the accessibility requirements of the ordinance to be issued under § 3(2) has been established, the market surveillance authority shall lift the order."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s29-3-q1 .
+
 lg:DE-BFSG-s3-1-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -231,6 +497,89 @@ lg:DE-BFSG-s3-3-q1-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-BFSG-s3-3-q1 .
 
+lg:DE-BFSG-s32-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f7fcf57d93c12234c3b22a40f57aec629eabbd3fd3a12901f64b1bbc765bcbef" ;
+    lgo:text "(1) At the request of a consumer, the market surveillance authority shall initiate proceedings to carry out measures under Division 6 or Division 7 of this Act against an economic operator where the consumer asserts that the economic operator is in breach of a provision of this Act or of a provision of the ordinance to be issued under § 3(2) and that the consumer is therefore unable to use the product or service concerned, or can use it only to a limited extent. The consumer shall have the right to commission an association recognised under § 15(3) of the Act on Equal Opportunities for Persons with Disabilities or a body under § 3(1) sentence 1 no. 1 of the Injunctions Act to apply on his or her behalf for the initiation of proceedings under sentence 1. After receipt of an application under sentence 1, the economic operator concerned shall be given an opportunity to comment."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s32-1-q1 .
+
+lg:DE-BFSG-s32-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "3c9e70e742dcf6b08f2538f204e1eeaa15dcfa36d12442b16e99bed7f446889b" ;
+    lgo:text """(2) Proceedings under paragraph 1 sentence 1 against an economic operator shall also be initiated where
+1. an association recognised under § 15(3) of the Act on Equal Opportunities for Persons with Disabilities or a body under § 3(1) sentence 1 no. 1 of the Injunctions Act so applies, and
+2. the asserted breach of a provision of this Act or of a provision of the ordinance issued under § 3(2) touches the applicant's statutory remit.
+The applicant shall set out in its application under sentence 1 no. 1 that its statutory remit under sentence 1 no. 2 is touched. No own infringement by the applicant is required to exercise the right."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s32-2-q1 .
+
+lg:DE-BFSG-s32-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "672c1af098c27dbca7a4d62a53fb81c99edbbc2da70f943ee060002ad3386b16" ;
+    lgo:text "(3) The market surveillance authority shall decide on an application under paragraph 1 or 2 by formal decision."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s32-3-q1 .
+
+lg:DE-BFSG-s32-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8e0d1d067b160a329ffccec49141e8433335c77bb4908738e33c760ae4c0f468" ;
+    lgo:text "(4) Persons with hearing impairments and persons with speech impairments have the right to communicate in the administrative proceedings under paragraph 1 and paragraph 2 in German sign language, with sign-language-supported speech or via other suitable communication aids. The costs of communication aids shall be borne by the market surveillance authority. § 5 of the Communication Aids Ordinance shall apply correspondingly."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s32-4-q1 .
+
+lg:DE-BFSG-s32-5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b6cea807f76413d8563f41aebe3dc5943bd1d66b469b7cf5276c178fc4ed42bb" ;
+    lgo:text "(5) §§ 10 and 11 of the Act on Equal Opportunities for Persons with Disabilities shall apply correspondingly to the administrative proceedings under this provision."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s32-5-q1 .
+
+lg:DE-BFSG-s37-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4b41df8f5ff4fc3cfb7f8d60aec170c63c44da9e605d62724612960fae0a4c92" ;
+    lgo:text """(1) An administrative offence is committed by anyone who, intentionally or negligently
+1. places a product on the market, contrary to § 6(1) no. 1 or § 9(1), each read with an ordinance under § 3(2),
+2. fails to give information — or gives it incorrectly, incompletely or not in time — contrary to § 6(4) sentence 3, also read with § 11(4), contrary to § 11(2) sentence 2 or § 14(4) sentence 2, each read with an ordinance under § 3(2),
+3. fails to ensure, contrary to § 7(1) sentence 1, also read with sentence 2, each read with an ordinance under § 3(2), that a product bears a number or mark named there,
+4. fails to make a statement — or makes it incorrectly, incompletely, not in the prescribed manner or not in time — contrary to § 7(2) sentence 1, also read with sentence 2, or § 10(1) sentence 1, also read with sentence 2,
+5. fails to ensure, contrary to § 7(3) or § 10(2), each read with an ordinance under § 3(2), that a product is accompanied by instructions for use and the safety information named there,
+6. fails to provide information — or provides it incorrectly, incompletely, not in the prescribed manner or not in time — or fails to hand over a document — or hands it over incorrectly, incompletely, not in the prescribed manner or not in time — contrary to § 7(5) sentence 1, § 13(1) or § 14(5) sentence 1,
+7. makes a product available on the market, contrary to § 11(1) no. 1 or (2) sentence 1 read with an ordinance under § 3(2),
+8. offers or provides a service, contrary to § 14(1) read with an ordinance under § 3(2),
+9. fails to affix CE marking to a product — or affixes it incorrectly, incompletely, not in the prescribed manner or not in time — contrary to § 19(1) read with an ordinance under § 3(2), or
+10. affixes a marking, sign or inscription on a product, contrary to § 19(3) read with Article 30(5) sentence 1 of Regulation (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 (the Accession and Market Surveillance Regulation)."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s37-1-q1 .
+
+lg:DE-BFSG-s37-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0983c67c1dc8c99e7b28ce1c5cd7a63a71b878a3302697562857e5c02dc1673c" ;
+    lgo:text "(2) The administrative offence may be punished with a fine of up to one hundred thousand euros in the cases of paragraph 1 no. 1, 7, 8, 9 and 10, and with a fine of up to ten thousand euros in the remaining cases."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSG-s37-2-q1 .
+
 lg:DE-BFSG-source-legalStatus-ee017f0a4a4d-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -241,6 +590,179 @@ lg:DE-BFSG-source-legalStatus-ee017f0a4a4d-en
     lgo:translatedProperty lgo:legalStatus ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-BFSG-source .
+
+lg:DE-BFSGV-s1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e523b970612727402bb7cbc2ba6b0e1d2edc7612fbfb75e243e94fe440c37126" ;
+    lgo:text "This Ordinance applies to products within the meaning of § 1(2) of the Accessibility Strengthening Act and services within the meaning of § 1(3) of the Accessibility Strengthening Act."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSGV-s1-q1 .
+
+lg:DE-BFSGV-s12-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2da1f9417d938f16775aa26f8fc7c138927171406077b525b15f07d67973e5df" ;
+    lgo:text """For services to meet the requirements of § 3(1) sentence 2 of the Accessibility Strengthening Act, they must
+1. satisfy, in respect of products within the meaning of § 1(2) of the Accessibility Strengthening Act used to provide the service, the requirements of §§ 4 and 6 to 11 and, where applicable, the requirements of § 5,
+2. satisfy the following requirements with regard to the provision of information on how the service works and, where products are used to provide the service, on the connection of the service to those products and on the accessibility features and interoperability of those products with assistive technologies:
+a) the information is provided through more than one sensory channel;
+b) it is findable by the consumer;
+c) it is presented in an understandable manner;
+d) it is presented to consumers in a manner they can perceive;
+e) the information content is made available in text formats suitable for generating alternative assistive formats by the consumer, which can be presented in different ways and perceived through more than one sensory channel;
+f) it is presented in a font of adequate size and suitable form, taking account of the foreseeable context of use, with sufficient contrast and sufficient spacing between letters, lines and paragraphs;
+g) an alternative presentation of the content is offered where elements contain non-text content;
+h) the digital information required for the provision of the service is provided in a consistent and appropriate manner, being designed to be perceivable, operable, understandable and robust;
+3. websites, including associated online applications and services offered on mobile devices, including mobile apps, are designed in a consistent and appropriate manner to be perceivable, operable, understandable and robust, and
+4. where support services such as help desks, call centres, technical support, relay services and training services are available, they provide information on the accessibility and compatibility of the service with assistive technologies by means of accessible communication channels."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSGV-s12-q1 .
+
+lg:DE-BFSGV-s13-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "256d4a1d639665c243e9c3fb061381e4dddcd57f2a05df54405726b033e401c6" ;
+    lgo:text "So that persons with disabilities can use the services under §§ 14 to 19 to the greatest possible extent, these services must provide for functions, procedures, strategies and processes as well as changes in the way they are carried out that are geared to the needs of persons with disabilities and that ensure interoperability with assistive technologies."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSGV-s13-q1 .
+
+lg:DE-BFSGV-s19-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "891e2ab1920956fb7c412f90bc042fabf399b9b0614f3a72302dc3468d5b6823" ;
+    lgo:text """For services in electronic commerce, the following must be ensured:
+1. information on the accessibility of the products on sale and the services offered must be provided, insofar as that information is made available by the responsible economic operator;
+2. identification, authentication, security and payment functions, where they are provided as part of a service rather than in the form of a product, must be designed to be perceivable, operable, understandable and robust; and
+3. identification methods, authentication methods, electronic signatures and payment services, where they are provided, must be designed to be perceivable, operable, understandable and robust."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSGV-s19-q1 .
+
+lg:DE-BFSGV-s20-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7842d832e976f0a4d8d435238fc2d08a3bcc57dadaf6453102850c667bad9358" ;
+    lgo:text "(2) Functions relating to the design and manufacture of products and the provision of services for which no requirements are laid down in §§ 4 to 19 shall be deemed accessible where they meet the requirements on the functional performance criteria and capabilities of users within the meaning of § 21."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSGV-s20-2-q1 .
+
+lg:DE-BFSGV-s20-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "362debb012dbceda64bd3a933ad1d49a158cab9f11f7323e26b79369d5b158a1" ;
+    lgo:text """(3) Where the requirements laid down in §§ 4 to 19 contain a specific technical requirement, the functional performance criteria may be applied as an alternative to that technical requirement only where
+1. the remaining requirements in §§ 4 to 19 are met, and
+2. the application of the functional performance criteria leads to the design and manufacture of a product or the provision of a service resulting in equivalent or better accessibility."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSGV-s20-3-q1 .
+
+lg:DE-BFSGV-s21-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "df0312e9a55d44cf4825bf6395a53820e770d1b31ed4af1bb053a8b5101b3621" ;
+    lgo:text """(1) Where the product or service offers visual operation forms, the following must be ensured:
+1. at least one operation form must be available that enables use without vision;
+2. at least one operation form must be available that enables use with restricted vision; and
+3. at least one operation form must be available that does not require colour differentiation."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSGV-s21-1-q1 .
+
+lg:DE-BFSGV-s21-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "633607915f7e1fb9ed65c08e90028effed9867b3905dd4f73b6b7b9898ae9636" ;
+    lgo:text """(2) Where the product or service offers auditory operation forms, the following must be ensured:
+1. at least one operation form must be available that does not require hearing, and
+2. at least one operation form with enhanced audio functions must be available that enables use with restricted hearing."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSGV-s21-2-q1 .
+
+lg:DE-BFSGV-s21-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "9a965c8a23aaa7919979cd11a90a0fb32fdd0cbb01dd3d31b245a45cceda9ce7" ;
+    lgo:text "(3) Where voice input by the user is required for the product or service, at least one operation form must be provided that does not require voice input. Voice input includes oral sounds such as speaking, whistling or clicking."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSGV-s21-3-q1 .
+
+lg:DE-BFSGV-s21-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "ad27650e65b48c4408b44b33705ae4d71afdc9064d3c582683c113cc30bd7d9e" ;
+    lgo:text "(4) Where the product or service must be operated manually, at least one operation form must be provided that enables use by means of other operation forms which do not require fine motor control and operation, hand muscle strength or simultaneous operation of more than one control element."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSGV-s21-4-q1 .
+
+lg:DE-BFSGV-s21-5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e6030773da154b8acdc6a45f829d017293895285db03e339dfcb421ba232e4cb" ;
+    lgo:text "(5) The controls of the product must be within reach of all users. Where the product or service offers manual operation forms, at least one operation form must be provided that enables operation with restricted reach and strength."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSGV-s21-5-q1 .
+
+lg:DE-BFSGV-s21-6-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "532cdbddbeccc5b16c5a28770256a27663c2508bfbf88499430082c83795168b" ;
+    lgo:text "(6) Where the product offers visual operation forms, operation forms triggering photosensitive seizures are to be avoided."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSGV-s21-6-q1 .
+
+lg:DE-BFSGV-s21-7-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2798f9d323d84a5a8fc3d6ec9a70fed87bdbafff4f8c8f9d6ccd81a4e5f28ec6" ;
+    lgo:text "(7) The product or service must be equipped with at least one operation form that includes functions facilitating and simplifying use in the case of cognitive impairments."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSGV-s21-7-q1 .
+
+lg:DE-BFSGV-s21-8-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "cd6c878adfe110bd132ed6e441439a508b710c13f3d9ec2d884ffef3b89943c2" ;
+    lgo:text "(8) Where the product or service includes functions serving accessibility, at least one operation form must be provided with which the privacy of users is preserved when using these accessibility functions."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSGV-s21-8-q1 .
+
+lg:DE-BFSGV-source-legalStatus-97a83710cb8a-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "97a83710cb8a720e8a5075be4337508e31c1caaa83887697406fecdd0da024d2" ;
+    lgo:text "Amended by Art. 1 of the Ordinance of 10 July 2026, BGBl. I No. 205"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translatedProperty lgo:legalStatus ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BFSGV-source .
 
 lg:DE-BGB-s195-q1-en
     a lgo:Translation ;
@@ -407,6 +929,107 @@ lg:DE-BGB-source-legalStatus-9b92821f64ce-en
     lgo:translatedProperty lgo:legalStatus ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-BGB-source .
+
+lg:DE-BGH-2004-0401-g1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "13579d77ebb5fc8738f45851050a9435e1a56a0215ee60175e69d25a797320ee" ;
+    lgo:text "Anyone who, without intent to promote competition and without fault, participates in a third party's infringement of competition law can be required to cease and desist as an interferer (under § 1004 BGB analogously with § 1 UWG) if they contribute in any way to bringing about the unlawful impairment (cf. BGHZ 148, 13, 17 - ambiente.de; BGH, judgment of 15.5.2003 - I ZR 292/00, GRUR 2003, 969, 970 = WRP 2003, 1350 - Ausschreibung von Vermessungsleistungen, with further references). However, nothing unreasonable may be demanded of third parties who merely support an unlawful impairment objectively through their conduct by means of interferer liability (cf. BGH, judgment of 3.2.1976 - VI ZR 23/72, GRUR 1977, 114, 116 = WRP 1976, 240 - VUS; cf. also BGHZ 106, 229, 235). Liability as an interferer therefore presupposes a breach of examination duties (cf. BGHZ 148, 13, 17 f. - ambiente.de; BGH GRUR 2003, 969, 970 f. - Ausschreibung von Vermessungsleistungen, with further references). Whether and to what extent an examination was or is reasonable depends on the circumstances of the individual case, taking into account the function and task of the person held liable as an interferer and the responsibility of the person who directly committed or commits the unlawful impairment (cf. BGH GRUR 2003, 969, 970 f. - Ausschreibung von Vermessungsleistungen, with further references). Whether the liability of third parties who do not themselves act anti-competitively for infringements of competition law should be further restricted may remain open here (cf. BGH GRUR 2003, 969, 970 - Ausschreibung von Vermessungsleistungen, with further references)."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2004-0401-g1-q1 .
+
+lg:DE-BGH-2004-0401-g2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5b6445548edfc984979d842a310a2efec6a1f3ac3f45ed835282bd2170d5ea96" ;
+    lgo:text "By giving the internet address www.b.com in the form of a hyperlink, the defendant objectively supported the advertising of the a. I. AG for the games of chance it organises."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2004-0401-g2-q1 .
+
+lg:DE-BGH-2004-0401-g3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "633f841cbb7085d0a0f2fdf661ca9fd6d49c392f8528d0959d6ffcdf9fb58d3f" ;
+    lgo:text "In any event, there is no interferer liability of the defendant because it breached no reasonable examination duties either when setting the hyperlink to the internet address www.b.com or during the period in which it maintained the hyperlink to the a. I. AG's website."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2004-0401-g3-q1 .
+
+lg:DE-BGH-2004-0401-g4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "645084395fa70612212fcb3e7b6ae87215d98c34f1ad6e5df5ab84d31cd35f4a" ;
+    lgo:text "The extent of the examination duties incumbent on the person who sets or maintains a hyperlink depends in particular on the overall context in which the hyperlink is used, the purpose of the hyperlink, and on what knowledge the person setting the link has of circumstances indicating that the website or web presence to which the link points serves unlawful conduct, and what means they have of detecting the unlawfulness of that conduct in a reasonable manner. Even where no examination duty is breached when the hyperlink is set, interferer liability can arise if a hyperlink is maintained although an examination that has since become reasonable — in particular after a warning letter or the filing of an action — would have shown that the hyperlink supports unlawful conduct. Where hyperlinks merely facilitate access to sources that are anyway generally accessible, however, in the interest of freedom of opinion and of the press (Art. 5(1) of the Basic Law) no excessively strict requirements may be placed on the examination required by the circumstances. It must also be taken into account that the sensible use of the unmanageable mass of information on the 'World Wide Web' would be practically excluded without the use of hyperlinks to link the files accessible there."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2004-0401-g4-q1 .
+
+lg:DE-BGH-2004-0401-g5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "bca221f7c329909167b8e94ddede0efe1e79c3e26b41cae369b1f87104d0e44d" ;
+    lgo:text "The defendant did not breach the examination duties incumbent on it. The circumstances did give it reason, already when setting the hyperlink, to examine more closely whether it was thereby supporting unlawful conduct — conduct that, having regard to § 284 of the Criminal Code, was even criminal; its responsibility was, however, limited by the fact that, as a press company, it set the hyperlink only to supplement an editorial article. It neither adopted in any way the content of the a. I. AG's web presence made more easily accessible by the hyperlink nor, by indications outside its editorial article, encouraged contact with that gambling company (still less participation in its games of chance). The defendant would therefore have breached its examination duties only if, in the required closer consideration, it had eluded an obvious realisation that organising online games of chance is criminal in Germany even when they are organised on the internet on the basis of a licence issued in a Member State of the European Union. Those conditions are not present in this case."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2004-0401-g5-q1 .
+
+lg:DE-BGH-2004-0401-ls-a-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "25e8c9f61c8f86adebcf12d2aa5bd62a564d24a38e25d5d74bd1aeb8972b48d7" ;
+    lgo:text "a) On the question of an infringement of competition law by a gambling company that holds a licence from another EU Member State and advertises and organises games of chance via the internet also for domestic participants."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2004-0401-ls-a-q1 .
+
+lg:DE-BGH-2004-0401-ls-b-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c3fe83edaff4cdd33b8f738aae633b4031d0d93982d153518910b79677bed0e9" ;
+    lgo:text "b) On the interferer liability of a press company which, in such a case, gives the internet address of the gambling company — designed as a hyperlink — alongside an editorial article published within its web presence."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2004-0401-ls-b-q1 .
+
+lg:DE-BGH-2004-0401-tenor-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8adc75153d151b1e4609f8b87e566eccd7d9bcb8fcf30ee62b5e44f6798dd9b9" ;
+    lgo:text "The plaintiff's appeal on points of law against the judgment of the 5th Civil Senate of the Kammergericht of 4 September 2001 is dismissed also as regards the first claim."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2004-0401-tenor-1-q1 .
+
+lg:DE-BGH-2004-0401-tenor-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5debe3163d7b2fd9696aab0908839aff69795af35417ceb80cb6da6ad0ad8c65" ;
+    lgo:text "The plaintiff shall bear the costs of the appeal proceedings."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2004-0401-tenor-2-q1 .
+
+lg:DE-BGH-2004-0401-title-29775e930829-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "29775e93082909040bac514d06e0c46128cc24cc64d84f047b12d90532d77f1e" ;
+    lgo:text "Federal Court of Justice, judgment of 1 April 2004 – I ZR 317/01 (Schöner Wetten)"@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2004-0401 .
 
 lg:DE-BGH-2006-0720-ls-a-q1-en
     a lgo:Translation ;
@@ -580,6 +1203,127 @@ lg:DE-BGH-2011-0210-title-2033f6c2021c-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-BGH-2011-0210 .
 
+lg:DE-BGH-2015-0618-ls-a-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "641832bacb1c8cfa0e5df38f1ff52e6d65cb9022ab8a9519f0182d642c2ced74" ;
+    lgo:text "a) Liability for the content of a website reachable via a link is not established merely by the fact that setting the link constitutes a business act of the trader."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2015-0618-ls-a-q1 .
+
+lg:DE-BGH-2015-0618-ls-b-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "30da87cfca0b61479cebbc7b656c228a24c797ef1c3db19f5e0e93383b00796b" ;
+    lgo:text "b) Whoever adopts foreign information to which they refer with the help of a hyperlink is liable for it as for their own information. In addition, whoever links their web presence by means of an electronic reference with anti-competitive content on the websites of a third party can be held liable as an interferer in the case of an infringement of absolute rights and, in the case of an infringement of other interests protected by competition law, on the basis of a breach of a duty of care under competition law, if they have breached reasonable examination duties."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2015-0618-ls-b-q1 .
+
+lg:DE-BGH-2015-0618-ls-c-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "23b387b52e52217620ad987648988b341bc0cc7005872211356f16d406a23a7e" ;
+    lgo:text "c) If an infringing content of the linked website is not clearly recognisable, the person who sets the link is in principle liable for such content only once it has gained knowledge of the unlawfulness of the content itself or through third parties, provided it has not adopted the content as its own."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2015-0618-ls-c-q1 .
+
+lg:DE-BGH-2015-0618-ls-d-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "3e3e29185ffa75fa116b99ebdabf126d423bf74d2488a0cdc61e65c6b2380d3e" ;
+    lgo:text "d) The trader who sets the hyperlink is obliged to examine upon notice of infringements on the linked website, regardless of whether it is a clear infringement."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2015-0618-ls-d-q1 .
+
+lg:DE-BGH-2015-0618-rn13-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "696e580b3352291a663ceec117640be82db10a18ec26e5f203eea49ee0381bad" ;
+    lgo:text "Whoever adopts the foreign information to which they refer with the help of a hyperlink is liable for it as for their own information (cf. BGH, GRUR 2008, 534 Rn. 20 - ueber18.de). Decisive for the question whether the trader adopts content linked from its own web presence as its own is the objective view of a reasonable average user on the basis of an overall assessment of all the circumstances (cf. BGH, judgment of 12 November 2009 - I ZR 166/07, GRUR 2010, 616 Rn. 23 = WRP 2010, 922 - marions-kochbuch.de)."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2015-0618-rn13-q1 .
+
+lg:DE-BGH-2015-0618-rn24-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "6a57b2379742ac7b9d0ef21b1a69fcef260a577ef8319197129cf53c0f109353" ;
+    lgo:text "(2) The extent of the examination duties incumbent on the person who sets or maintains a hyperlink depends in particular on the overall context in which the hyperlink is used, the purpose of the hyperlink, and on what knowledge the person setting the link has of circumstances indicating that the website or web presence to which the link points serves unlawful conduct, and what means they have of detecting the unlawfulness of that conduct in a reasonable manner. Even where no examination duty is breached when the hyperlink is set, liability can arise if a hyperlink is maintained although an examination that has since become reasonable — for example after a warning letter or the filing of an action — would have shown that the hyperlink supports unlawful conduct. Where hyperlinks merely facilitate access to sources that are anyway generally accessible, however, in the interest of freedom of opinion and of the press (Art. 5(1) of the Basic Law) no excessively strict requirements may be placed on the examination required by the circumstances. It must be taken into account that the sensible use of the unmanageable mass of information on the internet would be largely restricted without the use of hyperlinks to link the files accessible there (cf. BGHZ 158, 343, 352 f. - Schöner Wetten). These liability principles for hyperlinks also apply within the framework of liability on the basis of a duty of care under competition law which, under the newer case law of the Senate, is decisive for the infringement of duties of conduct under competition law, even though the standards were developed in connection with the interferer liability meanwhile abandoned in competition law. The substitution of the dogmatic basis of liability has not changed the substance of the examination duties for setting hyperlinks."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2015-0618-rn24-q1 .
+
+lg:DE-BGH-2015-0618-rn25-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "6cd6a6f3649faaf5209b28116eee6841392469c2346637223ff114f45186b40e" ;
+    lgo:text "(3) To concretise the examination duties in connection with setting hyperlinks, the principles developed by the Senate in connection with internet marketplaces may be drawn upon as a starting point (cf. Ohly in Ohly/Sosnitza, loc. cit., § 8 Rn. 139). Although the privilege of § 7(2) sentence 1 TMG does not apply to setting a hyperlink when advertising one's own goods or services — under that provision service providers are not obliged to monitor the information transmitted or stored by them or to seek circumstances indicating unlawful activity, so that examining every offer for a possible infringement of rights before publication on the internet is in principle not reasonable for them (cf. BGH, judgment of 11 March 2004 - I ZR 304/01, BGHZ 158, 236, Rn. 49 - Internet-Versteigerung I; judgment of 17 August 2011 - I ZR 57/09, BGHZ 191, 19 Rn. 21 - Stiftparfüm; judgment of 5 February 2015 - I ZR 240/12, GRUR 2015, 485 Rn. 51 = WRP 2015, 577 - Kinderhochstühle III) — the trader active on the internet does not become a provider of telemedia merely by setting a hyperlink when advertising its business. However, hyperlinks are essential from the perspective of internet users for coping with the unmanageable flood of information on the internet. It is therefore justified to deny, as a rule, even a trader a proactive monitoring duty with regard to the content it has linked (cf. Ohly in Ohly/Sosnitza, loc. cit., § 8 Rn. 139). If an infringing content of the linked website is not clearly recognisable, the person who sets the link is in principle liable for such content only once it has gained knowledge of the unlawfulness of the content itself or through third parties."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2015-0618-rn25-q1 .
+
+lg:DE-BGH-2015-0618-rn26-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "efcf6821efefae4578a7ebd89627b6d3f1f71a80ff8457e5700683beb847ed1b" ;
+    lgo:text "(4) The appeal court rightly held that in this case there is no basis for assuming heightened duties of the defendant, for example under the aspect of a business model geared from the outset towards infringements of rights or the promotion of infringing use through its own measures (cf. BGHZ 194, 339 Rn. 22 - Alone in the Dark; BGH, judgment of 15 August 2013 - I ZR 80/12, GRUR 2013, 1030 Rn. 31 = WRP 2013, 1348 - File-Hosting-Dienst). Liability of the defendant for the link it set therefore presupposes that it gained — for example through a notice from the claimant — knowledge of unlawful content reachable via that link."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2015-0618-rn26-q1 .
+
+lg:DE-BGH-2015-0618-rn27-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a54a0f813b8a3f51bdf15c7f74d9c4bb375dbc1057dae7f6547242af23ae5457" ;
+    lgo:text "(5) In so far as the Senate in this respect requires a clear infringement in the case of internet marketplaces or file-hosting services (cf. BGHZ 194, 339 Rn. 28 - Alone in the Dark; BGH, GRUR 2015, 485 Rn. 52 - Kinderhochstühle im Internet III), this requirement results, however, from the aspect of reasonableness, because more far-reaching examination duties could call into question the business model of those providers that is in principle permitted by the legal order. No comparable interest constellation exists in the case of hyperlinks that merely add an additional information offering to commercial websites, which is neither essential for the goods or services offered there nor increases their value or benefit. Moreover, in contrast to internet marketplaces or file-hosting services, these regularly involve a limited number of hyperlinks set deliberately by the owner of the website. It is therefore appropriate to assign to the person who sets the link the risk of the legal assessment of whether a challenged statement on the web presence reachable via the link is actually unlawful or not. In this way the interests of third parties protected by competition law are appropriately protected against the dissemination of unlawful content on the internet through hyperlinks. The trader who sets the hyperlink is thus obliged to examine upon notice of infringements on the linked website, regardless of whether the infringement is clearly recognisable."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2015-0618-rn27-q1 .
+
+lg:DE-BGH-2015-0618-rn28-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "99267d2f7a678b151543951a745ac4fbafa3ae5311a7bd92d3cb191659e3a4ed" ;
+    lgo:text "(6) Under these principles, liability of the defendant for the content on the website \"        .de\" which the claimant considers unlawful does not come into consideration in this case. After the claimant's warning letter, the defendant removed the link to the start page of \"       .de\" from its website immediately. The appeal court rightly held that nothing suggests that the defendant already had knowledge of infringing, in particular misleading, statements on the subpages of the \"       .de\" web presence before the warning letter."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2015-0618-rn28-q1 .
+
+lg:DE-BGH-2015-0618-tenor-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4a0404597847a97d4141f89bfb49546c702c6b1d58e1bbda4ad05460c06d82e0" ;
+    lgo:text "The appeal on points of law against the judgment of the 6th Civil Senate of the Oberlandesgericht Köln of 19 February 2014 is dismissed at the claimant's expense."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2015-0618-tenor-1-q1 .
+
+lg:DE-BGH-2015-0618-title-c72f71b47743-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c72f71b4774392c6e6e28f04a85b1d2195ca8f16f3a072420dd9e0d1414762ec" ;
+    lgo:text "Federal Court of Justice, judgment of 18 June 2015 – I ZR 74/14 (Liability for hyperlink)"@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2015-0618 .
+
 lg:DE-BGH-2020-0528-ls-a-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -702,6 +1446,117 @@ lg:DE-BGH-2021-0909b-title-606db9daad70-en
     lgo:translatedProperty eli:title ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-BGH-2021-0909b .
+
+lg:DE-BGH-2021-0909c-rn-102-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "01ab94dae2e2b9f928e0ac3b863aa4743788f35d6a9a316f54a9b43101e9cb89" ;
+    lgo:text "a) With regard to the commercial acts promoting the third-party companies, the reasons stated above mean that there is no commercial communication within the meaning of § 2(1) no. 5 TMG (see Rn. 82 to 84 above) and no advertising within the meaning of § 2(2) no. 7 RStV and § 2(2) no. 7 (see Rn. 93 to 97 above)."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0909c-rn-102-q1 .
+
+lg:DE-BGH-2021-0909c-rn-103-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "67805873227ab0682646adfd6be9f2158b1a7806d6047fd0a6d5d11268aa7a85" ;
+    lgo:text "b) With regard to the publication of the Instagram posts as part of a commercial act promoting the defendant's own business, there is likewise no breach of § 6(1) no. 1 TMG or § 58(1) sentence 1 RStV and § 22(1) sentence 1 MStV."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0909c-rn-103-q1 .
+
+lg:DE-BGH-2021-0909c-rn-104-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "75a9358e8df39032c76731e11842b22d7e2498ef16d4cdd88ab684644891f627" ;
+    lgo:text "aa) A breach of § 6(1) no. 1 TMG or § 58(1) sentence 1 RStV and § 22(1) sentence 1 MStV is not, however, excluded merely because there was no consideration in the present case. In the case of Eigenwerbung the aforementioned provisions do not require the granting of a consideration."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0909c-rn-104-q1 .
+
+lg:DE-BGH-2021-0909c-rn-107-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e746b593847ff11f2cea05c7b3899dc1ee0b773f2994ca7886962e3060180ba3" ;
+    lgo:text "bb) The assumption of a breach is, however, excluded because the commercial communication under § 6(1) no. 1 TMG and the advertising under § 58(1) sentence 1 RStV and § 22(1) sentence 1 MStV are clearly recognisable as such."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0909c-rn-107-q1 .
+
+lg:DE-BGH-2021-0909c-rn-110-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "9d45a21b57253d4eb9090376aae86fa3d8d29d5f0cba5b675e0fcdfd89d8ee73" ;
+    lgo:text "a) No. 11 of the Annex to § 3(3) UWG requires the financed use of editorial content by the trader for the purpose of sales promotion without that connection following clearly from the content or from the nature of the visual or acoustic presentation."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0909c-rn-110-q1 .
+
+lg:DE-BGH-2021-0909c-rn-111-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e2e2588efe572015e90a60c5d5bcbf54460dd68b609178ae93689ce8e108e400" ;
+    lgo:text "b) These requirements are not met in the present case already because there is no financing of the defendant's impugned Instagram posts by third parties."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0909c-rn-111-q1 .
+
+lg:DE-BGH-2021-0909c-rn-92-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "100e3efdb1cbdae3c91a0c516bfb64a5db57a2ffe12fdc10ef9c987f3df2cd62" ;
+    lgo:text "(1) Under § 58(1) sentence 1 RStV, advertising must be clearly recognisable as such and clearly separated from the other content of the offers. § 22(1) sentence 1 of the Interstate Media Treaty of 14 to 28 April 2020 (Bay. GVBl. p. 450), which replaced the Interstate Broadcasting Treaty with effect from 7 November 2020, corresponds to that provision. Both provisions apply to advertising in telemedia, since they are contained in Division VI of the Interstate Broadcasting Treaty and in Subdivision 2 of the Interstate Media Treaty, each of which bears the title \"Telemedia\"."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0909c-rn-92-q1 .
+
+lg:DE-BGH-2021-0909c-rn-96-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "03a1df34b260aa3c4922dd8297a649e129b8367d49cc13c27fcc2db7d4711f34" ;
+    lgo:text "Accordingly, the concept of advertising is now also defined in § 2(2) no. 7 MStV as any utterance that serves the direct or indirect promotion of the sale of goods and services, including immovable property, rights and obligations, or of the image of natural or legal persons engaged in an economic activity, and is included in broadcasting or in a telemedium against payment or a similar consideration, or as Eigenwerbung (self-promotion)."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0909c-rn-96-q1 .
+
+lg:DE-BGH-2021-0909c-rn-99-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "067e9651b14bf0c20b10f031bdf735a9f7fa301535be20ab012ae7edf5af707e" ;
+    lgo:text "dd) The provisions of § 58(1) sentence 1 RStV and § 22(1) sentence 1 MStV likewise take precedence over § 5a(6) UWG as special provisions, so that the assumption of a breach of § 5a(6) UWG is excluded in the present case."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0909c-rn-99-q1 .
+
+lg:DE-BGH-2021-0909c-tenor-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d116a0099cd58bcad400a1ccb2510b3ff9d379ccffe7900468e798b36b0d7817" ;
+    lgo:text "The revision against the judgment of the 29th Civil Senate of the Higher Regional Court of Munich of 25 June 2020 is dismissed with costs borne by the plaintiff."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0909c-tenor-1-q1 .
+
+lg:DE-BGH-2021-0909c-title-ca6f86f966e7-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "ca6f86f966e77cf9ddc109c02a6a09a7a3103d10d787dbb664a66325b65a191c" ;
+    lgo:text "Federal Court of Justice, judgment of 9 September 2021 – I ZR 126/20"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0909c .
 
 lg:DE-BGH-2023-0707-leitsatz-1-q1-en
     a lgo:Translation ;
@@ -1382,6 +2237,197 @@ lg:DE-BRAO-source-legalStatus-61c04d2021b5-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf <https://legalgraph.org/id/DE-BTÄO-source> .
 
+lg:DE-BayPrG-art6-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "fd1fc71d71b92e4aca17782f5d015fceff286201896cd34af984ee41624fce5f" ;
+    lgo:text "(1) Print works (Druckwerke) within the meaning of this Act are all writings, graphic representations with or without text, and music with text or explanation produced by letterpress or another reproduction process suitable for mass production and intended for distribution to the public."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BayPrG-art6-1-q1 .
+
+lg:DE-BayPrG-art6-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "247344f7fabbb589a6e0432e1597584234aeef6581412a8593f869807c89e4f9" ;
+    lgo:text "(2) Periodical print works are print works that appear at intervals of no more than six months."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BayPrG-art6-2-q1 .
+
+lg:DE-BayPrG-art6-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "dfde7726e0bc28180c2aeb5a60d7c169246cc03e55dd9fed4018dcaa26ce9aa9" ;
+    lgo:text "(3) Newspapers and magazines within the meaning of this Act are periodical print works whose circulation exceeds 500 copies. Periodical print works whose circulation does not exceed 500 copies count as newspapers and magazines only if their distribution is not tied to a specific circle of persons."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BayPrG-art6-3-q1 .
+
+lg:DE-BayPrG-art7-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "ca160b96191ffbddf7ad184fa390c98ad161244145c79c8d03ba69e6004771fb" ;
+    lgo:text "(1) On every print work appearing in Bavaria the printer and the publisher must be named; in the case of self-publication the author or the editor. Name or firm and address must be stated."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BayPrG-art7-1-q1 .
+
+lg:DE-BayPrG-art7-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a92e75568ddfd13f997bca8201289b26b7e90b0b9aa59ec7ead8ce8877d33f37" ;
+    lgo:text "(2) Exempt are print works that serve exclusively the purposes of trade or transport, or of domestic or social life, such as forms, price lists, instructions for use, tickets, family notices and the like."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BayPrG-art7-2-q1 .
+
+lg:DE-BayPrG-art7-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "da50a85cbb17fb3093cb026ae0047faebb7d0355105360d23d8f57cf0f7cf346" ;
+    lgo:text "(3) Also exempt are ballot papers for elections, provided they contain only the purpose, time and place of the election and the names of the parties and candidates."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BayPrG-art7-3-q1 .
+
+lg:DE-BayPrG-art8-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "fa6c8a2b1e09f46b81622a1d75b9b0fe031f1f2b39f9bed3d310b7449f5f43cc" ;
+    lgo:text "(1) Newspapers and magazines must additionally contain the name and address of the responsible editor or editors on every issue. This does not apply to official gazettes of public authorities."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BayPrG-art8-1-q1 .
+
+lg:DE-BayPrG-art8-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f8ceae36bcf10716801f9c7945bc1542f60716370641a3faf8215f482c4f9b93" ;
+    lgo:text "(2) If several responsible editors are appointed, it must be apparent for which subject area each one is responsible. A responsible person must also be named for the advertising section."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BayPrG-art8-2-q1 .
+
+lg:DE-BayPrG-art8-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a72e96c97b0d22510a7e560329817471f34cf24323aaf415748004b1393e679a" ;
+    lgo:text """(3) The ownership and participation relationships of a publishing house that issues a newspaper or magazine must be announced as follows:
+1. where a newspaper or a weekly magazine is issued, in the imprint of the first issue of each calendar half-year,
+2. where any other magazine is issued, in the imprint of the first issue of each calendar year.
+Furthermore, changes in the ownership and participation relationships must be published in the imprint without delay. The announcement of the ownership and participation relationships must contain at least the first names, surnames, profession and place of residence
+1. of the sole trader,
+2. of all personally liable partners,
+3. of shareholders holding more than 25 % of the capital,
+4. of shareholders of a limited-liability company with a nominal share exceeding 5 % of the share capital,
+5. of the members
+a) of the supervisory board of a public limited company, naming the chair, and
+b) of the board of a cooperative.
+Furthermore, all silent participations must be listed with the exact designation of the silent partners, and all trust relationships with the exact designation of trustee and settlor. If another company holds more than one quarter of a publishing company, the same particulars must be given for that company as are prescribed for the publisher itself in sentences 3 and 4. Where participations are held by political parties or voters' groups, this must be indicated with the proportionate amount of the participation. Where an employment relationship exists, the designation of the profession must reveal the employer; for persons who own or co-own other commercial enterprises, those enterprises must be named together with the particulars on the profession."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BayPrG-art8-3-q1 .
+
+lg:DE-BayPrG-art8-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d5de26c966174ce5cbe1f3d8025fbf564b3b338e676bfc99fcf1eed361511c37" ;
+    lgo:text "(4) Newspapers and connected papers that regularly take over substantial parts must also name in the imprint the responsible editor for the taken-over part and the publisher of the other print work."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BayPrG-art8-4-q1 .
+
+lg:DE-BbgPG-s7-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f172a484cfce825ab998780df4d465122d7623d205d7193184d764b5fd4f9968" ;
+    lgo:text "(1) Print works within the meaning of this Act are all writings, spoken recordings, graphic representations with or without text, image carriers and music with text or explanation produced by a reproduction process suitable for mass production and intended for distribution."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BbgPG-s7-1-q1 .
+
+lg:DE-BbgPG-s7-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e6424e932c8f7753a29dd5f312135991156605fbd4b85b8b4d9f6f250fe23720" ;
+    lgo:text "(2) Print works also include the reproduced communications with which news agencies, press correspondences, feature services and similar undertakings supply the press with contributions in words, images or similar; print works are furthermore the communications delivered by a press-editorial auxiliary enterprise, regardless of the technical form in which they are delivered."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BbgPG-s7-2-q1 .
+
+lg:DE-BbgPG-s7-3-nr2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "628d783833a5c2c3e8f5a2bdfb535c5d486c4822651974fb0a492478e9c7b951" ;
+    lgo:text "print works serving only the purposes of trade or transport, domestic or social life, such as forms, price lists, advertising matter, family notices, business, annual and administrative reports and the like, as well as ballot papers for elections."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BbgPG-s7-3-nr2-q1 .
+
+lg:DE-BbgPG-s7-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c09c3a36a4047b24288c389ebc67bcdbf549e4ab5124600cacbb46b6be3f8f5b" ;
+    lgo:text "(3) The provisions of this Act on print works do not apply to: official publications, insofar as they contain exclusively official communications, and print works serving only the purposes of trade or transport, domestic or social life, such as forms, price lists, advertising matter, family notices, business, annual and administrative reports and the like, as well as ballot papers for elections."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BbgPG-s7-3-q1 .
+
+lg:DE-BbgPG-s7-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "230de7daf20f91a72052c204418d538941cac86be7cb73605945a4101b0d5fb5" ;
+    lgo:text "(4) Periodical print works are newspapers, magazines and other print works appearing in a continuous, if irregular, sequence at intervals of no more than six months."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BbgPG-s7-4-q1 .
+
+lg:DE-BbgPG-s8-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "1d3225d33882a534b96b68b4f46e4cbcf88c32bca693cb29f51a6c922a4850c1" ;
+    lgo:text "(1) On every print work appearing within the scope of this Act the name or firm and address of the printer (female or male) and of the publisher must be stated; in the case of self-publication those of the author (female or male) or of the editor (female or male)."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BbgPG-s8-1-q1 .
+
+lg:DE-BbgPG-s8-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "1b8ea605d6ff633b97bcca93a7f5e9525fd9c73d2b30dda451c18189a084c525" ;
+    lgo:text "(2) On periodical print works the name and address of the responsible editor (female or male) must furthermore be stated. If several editors are responsible, the imprint must contain the particulars required in sentence 1 for each of them. It must be made apparent for which part or subject area of the print work each individual is responsible. A responsible person must also be named for the advertising section; the provisions on the responsible editor apply to that person correspondingly."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BbgPG-s8-2-q1 .
+
+lg:DE-BbgPG-s8-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f4c35ba7ae75f16a83efebed12e2f47b2e31192230a00841df11f3f957a8d2c2" ;
+    lgo:text "(3) Newspapers and connected papers that regularly take over whole pages of the editorial part must also name in the imprint the responsible editor (female or male) for the taken-over part and the publisher (female or male). Head papers must also state the title of the main paper in the imprint."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BbgPG-s8-3-q1 .
+
 <https://legalgraph.org/id/DE-BÄO-s1-1-q1-en>
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -1443,6 +2489,26 @@ lg:DE-BRAO-source-legalStatus-61c04d2021b5-en
     lgo:translatedProperty lgo:legalStatus ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf <https://legalgraph.org/id/DE-BÄO-source> .
+
+lg:DE-DDG-s10-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "adf33c2915eb5b0e1202850feb83c1476f4449dfa7d32169a24bc9d4c8a80c87" ;
+    lgo:text "(1) Providers of audiovisual media services and video-sharing platform providers shall, at the request of the competent authority under state law, provide information on the criteria referred to in Section 2(2) to (7), insofar as this is necessary for the performance of the tasks under Section 9(1) sentence 2 and (2)."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DDG-s10-1-q1 .
+
+lg:DE-DDG-s10-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0667d960bdfb135146b57c69cf19ec4a17e2345427cf2dd3284fd53a73df86af" ;
+    lgo:text "(2) Providers of audiovisual media services and video-sharing platform providers may refuse to give information on questions whose answer would expose themselves or one of the relatives designated in Section 383(1) Nos. 1 to 3 of the Code of Civil Procedure to the risk of prosecution for a criminal offence or an administrative offence. They shall be advised of their right to refuse information. The fact on which the provider of audiovisual media services or the video-sharing platform provider bases the refusal of information under sentence 1 shall, at request, be made credible."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DDG-s10-2-q1 .
 
 lg:DE-DDG-s3-1-q1-en
     a lgo:Translation ;
@@ -1597,6 +2663,121 @@ lg:DE-DDG-s6-2-q1-en
     lgo:translatedOn "2026-11-26"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-DDG-s6-2-q1 .
+
+lg:DE-DDG-s7-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8021bfb4456941724f50850ecb4e86844d38bdca15282cc3dce3b3a4c3d729b5" ;
+    lgo:text "(1) Articles 4 to 8 of Regulation (EU) 2022/2065 shall apply to all service providers, including public authorities, regardless of whether a fee is charged for use."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DDG-s7-1-q1 .
+
+lg:DE-DDG-s7-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "51257f8ea33b354c0c0719dcfe5a34ef54446731ce89d63c4acc62c0bb306078" ;
+    lgo:text """(2) Service providers that make an internet connection available to users via a wireless local area network may not be required by an authority
+1. before granting access
+a) to collect and store users' personal data (registration) or
+b) to require the entry of a password, or
+2. to permanently discontinue offering the service.
+Service providers may, however, on a voluntary basis identify users, require a password entry or take other voluntary measures."""@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DDG-s7-2-q1 .
+
+lg:DE-DDG-s7-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "95dfa4ce9a02612b29cd5abe2c3dcc99779e150acb724d43b29cb6bffb2ee9e2" ;
+    lgo:text "(3) If service providers are not liable under Article 4 of Regulation (EU) 2022/2065, they cannot be held liable either for damages or for removal or cessation of an infringement of rights on account of a user's unlawful act; the same applies with regard to all costs for asserting and enforcing these claims. Sentence 1 shall not apply if the service provider intentionally cooperates with a user of its service to commit unlawful acts."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DDG-s7-3-q1 .
+
+lg:DE-DDG-s7-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7e59b40bd9fb20bea375e9e30717c30ab54a1ae5675511ccad75e85e3d4f93ee" ;
+    lgo:text "(4) Paragraphs 2 and 3 shall apply to service providers even if the service is provided free of charge or by a public authority."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DDG-s7-4-q1 .
+
+lg:DE-DDG-s8-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "53f292fac4bc4db07cb11e9aef5408ed3caabe3857d25ba48569d64540b321a2" ;
+    lgo:text "(1) Where a digital service consisting in transmitting information provided by a user in a communications network or in providing access to a communications network has been used by a user to infringe another person's intellectual property right, and the right holder has no other means of remedying the infringement of its right, the right holder may require the service provider concerned to block the use of information in order to prevent the repetition of the infringement of rights."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DDG-s8-1-q1 .
+
+lg:DE-DDG-s8-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7a7f60fb1ca788de2f7ca009871b7336dca50442d003f4ffc9d4607ce6b69394" ;
+    lgo:text "(2) The blocking must be reasonable and proportionate."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DDG-s8-2-q1 .
+
+lg:DE-DDG-s8-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0d97660d55babc9f691a252301db21d96c03d03174a2dc86b103554c629d6225" ;
+    lgo:text "(3) There is no claim against the service provider for reimbursement of the pre-trial and trial costs for asserting and enforcing the claim under paragraph 1, unless the service provider intentionally cooperates with a user of its service to infringe another person's intellectual property."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DDG-s8-3-q1 .
+
+lg:DE-DDG-s8-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d0504733330e37d8f5feca6d7197db2f077920303b7eb1d8e503525e22529035" ;
+    lgo:text "(4) Paragraphs 1 to 3 shall also apply if the service is provided free of charge or by public authorities. Obligations to remove information or to block the use of information under the general laws on the basis of court or authority orders remain unaffected even in the case of limited liability of the service provider under Articles 4 to 6 of Regulation (EU) 2022/2065 and Section 7."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DDG-s8-4-q1 .
+
+lg:DE-DDG-s9-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8c118f69e68e6afaf6f210559b2ed6ae2351b99b1d2f123a1dcf745e72458556" ;
+    lgo:text "(1) The competent authority under state law shall draw up a list of providers of audiovisual media services and video-sharing platform providers whose place of establishment is Germany or for which Germany is deemed to be the place of establishment. For each provider of audiovisual media services and video-sharing platform provider, the relevant criteria under Section 2(2) to (7) shall be indicated in the list."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DDG-s9-1-q1 .
+
+lg:DE-DDG-s9-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8e75d9215db5d8e5dbdd3151679d2f473cb5e88bcae3632f144e30f3ed3071f5" ;
+    lgo:text "(2) The competent authority under state law shall transmit the lists of providers of audiovisual media services and video-sharing platform providers, as well as all updates to these lists, to the supreme federal authority responsible for culture and media."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DDG-s9-2-q1 .
+
+lg:DE-DDG-s9-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "36c677a25b7d9dfa7a5dd68f70d23bc540beff4726f9f4575192392c4cea067a" ;
+    lgo:text "(3) The supreme federal authority responsible for culture and media shall forward to the European Commission the lists of providers of audiovisual media services and video-sharing platform providers transmitted to it, as well as all updates to these lists."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DDG-s9-3-q1 .
 
 lg:DE-DDG-source-legalStatus-d18f1e2aac9c-en
     a lgo:Translation ;
@@ -2792,6 +3973,177 @@ lg:DE-KIMIG-title-2b9cf82e7e65-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-KIMIG .
 
+lg:DE-LGAR-2015-0903-rn16-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "96f5121010386374fb424d4f0163ece219443cb882c374082d31277faec8bc60" ;
+    lgo:text "16 The review of the chamber's order of 29.05.2015 indicated after the raising of the admissible and formally proper objection (§§ 936, 925(1) ZPO) led to the result that it was rightly issued, so that the interim injunction of 29.05.2015 had to be upheld (§§ 936, 925(2) ZPO). The following is set out by way of reasoning:"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGAR-2015-0903-rn16-q1 .
+
+lg:DE-LGAR-2015-0903-rn20-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b43c3cc15512e45b55a6e2f2838cdb888d2e12b2321e9db9c9d95e54dbef1f8e" ;
+    lgo:text "20 The claimant has against the defendant the asserted claim for injunctive relief pursuant to § 8(3) no. 1, (1), § 2(1) nos. 1 and 3, § 3(1), § 4 no. 11 UWG in conjunction with § 5(1) no. 4 TMG."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGAR-2015-0903-rn20-q1 .
+
+lg:DE-LGAR-2015-0903-rn22-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "610838146ad4c9b4cd60b59ebfaf0e89683b113dd6e5b6a39a51bd1955da192b" ;
+    lgo:text "22 Under § 4 no. 11 UWG, anyone acts unfairly within the meaning of § 3 UWG who acts contrary to a statutory provision that is also intended to regulate market conduct in the interest of market participants. The provisions which, in the interest of market participants, in particular consumers, also determine conduct for the undertaking include, inter alia, § 5(1) TMG. For this provision provides for more detailed particulars of provider identification in the interest of consumer protection. As a provision regulating information duties on provider identification, it has, as a consumer-protection provision, a protective function relating to the fairness of competition (see also OLG Frankfurt, MMR 2001, 529, 530; OLG Hamburg, GRUR-RR 2003, 92, 93; Köhler, in: Köhler/Bornkamm, UWG, 30th ed., § 4 Rdnr. 11.169, with further references)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGAR-2015-0903-rn22-q1 .
+
+lg:DE-LGAR-2015-0903-rn24-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4473fe90132b18d0e23ea5ac7057b0f7be8bac90a12964de836bff9cc00529aa" ;
+    lgo:text "24 Since the defendant, undisputedly, did not observe the requirements of § 5(1) no. 4 TMG within the framework of its website, it acts unfairly within the meaning of §§ 4 no. 11, 3 UWG. Contrary to the defendant's view, the 'noticeability' feature within the meaning of § 3(1), (2) sentence 1 UWG is also present in this respect. For already from the fact that the legislator enacted the corresponding statutes for reasons of European law it follows that the breach of these provisions, which — as already set out — have a consumer-protection function, is not intended to be irrelevant according to the will of the legislator (historical interpretation of the statute). Moreover, noticeability is affirmed in consistent higher-court case law."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGAR-2015-0903-rn24-q1 .
+
+lg:DE-LGAR-2015-0903-rn25-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a73cf6796534f2b6d854f8bc8b42c2c9d916c5ff0849fc0c61b7bb21a07e6028" ;
+    lgo:text "25 these provisions, which — as already set out — have a consumer-protection function, is not intended to be irrelevant according to the will of the legislator (historical interpretation of the statute). Moreover, noticeability is affirmed in consistent higher-court case law."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGAR-2015-0903-rn25-q1 .
+
+lg:DE-LGAR-2015-0903-rn27-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "89d43812118b713ac5a59023bdc7cc1971d691658bc7271c53a1a0096571bb5d" ;
+    lgo:text "27 The injunctive claim follows in this respect from § 8(3) no. 1, (1), § 2(1) nos. 1 and 3, § 3(1), § 4 no. 11 UWG, §§ 307(1) sentence 2, 444, 475(1) sentence 1 BGB:"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGAR-2015-0903-rn27-q1 .
+
+lg:DE-LGAR-2015-0903-rn29-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5049f132ee0ae97cfb35ae33e859d7ffd7fd29d03dd56eb244645b513d6734ad" ;
+    lgo:text "29 Under the last-mentioned provision, an entrepreneur may not rely on an agreement made before notification of a defect within the meaning of § 434 BGB which deviates to the consumer's detriment from §§ 433–435, 437, 439–443. The same follows from § 444 BGB, since under that provision an entrepreneur may not rely on such an agreement if he has assumed a guarantee for the quality of the thing."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGAR-2015-0903-rn29-q1 .
+
+lg:DE-LGAR-2015-0903-rn3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0fd93558935d5b46e2d1d18c671bb28322712b84f0ed11c56a965b57ced576d8" ;
+    lgo:text "3 By letter of the then authorised representatives of the claimant of 12.05.2015, the claimant complained about various competitive infringements it saw and demanded in vain that the defendant submit a penalised declaration of discontinuance by 19.05.2015; for the content of the letter of 12.05.2015 reference is made to Annex ASt. 7 to the statement of claim. In that letter it was objected that the imprint on the defendant's website stated neither the register court nor the registration number, that the notice there, 'Content of the online offer: The author accepts no liability whatsoever for the actuality, correctness, completeness or quality of the information provided', was a standard-term and thus anti-competitive clause, and that the depiction of the sun umbrellas sold by the defendant with a stand was misleading because the stand (undisputedly) could not be purchased at the price stated in the offer."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGAR-2015-0903-rn3-q1 .
+
+lg:DE-LGAR-2015-0903-rn31-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e7b1bab37909f5cfa2a289fd344f1db5895e610f7cb2088a1faed8e56fa99947" ;
+    lgo:text "31 From the wording of the challenged clause, however, the defendant wants to accept no warranty whatsoever, inter alia, for the actuality and correctness of the information provided. The information provided may under certain circumstances also contain guarantee declarations (that would be a question of interpretation). Then a guarantee within the meaning of § 444 BGB exists, so that the clause, which the claimant (rightly) objects to, would then constitute an exclusion of a guarantee agreement which, however (see above), is impermissible."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGAR-2015-0903-rn31-q1 .
+
+lg:DE-LGAR-2015-0903-rn33-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "79504a446c1e8e72dd1ecf5a6df3923998468d478d8ac37659cc2098248b0a20" ;
+    lgo:text "33 The same applies to § 475(1) sentence 1 BGB: under it, deviation from the regulation of § 434 BGB is not permitted. If an agreement on quality within the meaning of § 434(1) sentence 1 BGB should follow from the information made available by the defendant on its website in the event of acceptance of the defendant's offer by a consumer, the challenged clause would have to be interpreted as reserving to the defendant the right not to adhere to this quality agreement; this shows that a breach of § 475(1) sentence 1 in conjunction with § 434(1) sentence 1 BGB also exists."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGAR-2015-0903-rn33-q1 .
+
+lg:DE-LGAR-2015-0903-rn35-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4e3beeee24fd0a6c38fc967f3b4de68ca88e9b65e434a781f17c4761f9fd9c5e" ;
+    lgo:text "35 If this clause is to be interpreted differently, there is in any event a breach of § 307(1) sentence 2 BGB. For precisely the fact that this clause — as just set out — can be understood as a clause excluding guarantees and quality agreements shows that, on such an interpretation, a breach of the transparency requirement of § 307(1) sentence 2 BGB also exists; in this context it should be noted that under § 305c BGB doubts in the interpretation of standard terms are construed against the user — here, against the defendant."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGAR-2015-0903-rn35-q1 .
+
+lg:DE-LGAR-2015-0903-rn37-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d4bad3a58765755157cbb2af36201bac51cb717f00ae0e1987fd43c4d2779d36" ;
+    lgo:text "37 In this respect the claim for injunctive relief follows from § 8(3) no. 1, (1), § 2(2) nos. 1 and 3, § 3(1), § 5(1) no. 1 UWG."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGAR-2015-0903-rn37-q1 .
+
+lg:DE-LGAR-2015-0903-rn38-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b51379f3d9bbf149e9c31102e75816d53bbf0387b0a1cf77ab2104556b2d493e" ;
+    lgo:text "38 In the predominant higher-court case law it is now recognised that the depiction of a sun umbrella with accessories is misleading within the meaning of the said provision if the depiction contains components or accessories that cannot be purchased at the stated offer price (in particular the judgment of OLG Hamm of 09.07.2015 – 4 U 59/15 -). This case law is essentially based on the argument that the relevant group of persons, namely consumers, would wrongly assume that the offer of the sun umbrella advertised in this way also includes the depicted accessory parts. The fact that the subsequent description of the service states otherwise does not change this, not even under the aspect that the initially occurred misleading impression is removed again by reading that text; for the relevant consumer is induced by an incorrect statement to engage with the advertised offer at all or more closely; from that alone an misleading impression within the meaning of the statute follows. The resulting misleading impression is therefore also commercially relevant."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGAR-2015-0903-rn38-q1 .
+
+lg:DE-LGAR-2015-0903-rn39-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "286f0e4f8434ea66ee2e9918a16cedf3e133317f15cff75a0210fa96b8cf1e50" ;
+    lgo:text "39 Nothing needs to be added to this."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGAR-2015-0903-rn39-q1 .
+
+lg:DE-LGAR-2015-0903-tenor-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "605b8387ba1941ca45b10e2d2890400a3eec16bbe11cfa0fd230a675ea17e315" ;
+    lgo:text "The interim injunction of the chamber pursuant to the order of 29.05.2015 in the form of the order of correction of 08.06.2015 remains upheld."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGAR-2015-0903-tenor-1-q1 .
+
+lg:DE-LGAR-2015-0903-tenor-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "3ed5c74326c0d8952dc64c36edb37689b0a87b419811f3da4ab5686d5a15f2e0" ;
+    lgo:text "The defendant shall bear the further costs of the proceedings."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGAR-2015-0903-tenor-2-q1 .
+
+lg:DE-LGAR-2015-0903-title-1f600c376504-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "1f600c376504e310078b65f66c16aa25fd204098a0a64717c5990c2a32f643ff" ;
+    lgo:text "Landgericht Arnsberg, judgment of 3 September 2015 – 8 O 63/15"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGAR-2015-0903 .
+
 lg:DE-LGBN-2017-0524-rn17-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -2812,6 +4164,147 @@ lg:DE-LGBN-2017-0524-title-f0b93c7af1d8-en
     lgo:translatedProperty eli:title ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-LGBN-2017-0524 .
+
+lg:DE-LGDO-2014-0514-rn17-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d90e46597b4744cf52b45f04be5b178ca12b138261d9fcaffeda9622e8e9963a" ;
+    lgo:text "17 The interim injunction had to be reviewed for legality on the defendant's objection; this led to its being lifted and the claimant's application for the issue of an interim injunction of 06.02.2014 being rejected."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGDO-2014-0514-rn17-q1 .
+
+lg:DE-LGDO-2014-0514-rn18-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "898d76a8ff42332f95a7cfe337feed1cb3ec70eddcee44eb2ea4e590cd66121e" ;
+    lgo:text "18 The claimant has no claim against the defendant under § 5(1) TMG in conjunction with § 8(1), (3) no. 1, 4 no. 11, 3 UWG for discontinuance of the disputed website, because no unfair competitive act can be seen in it that does not merely insignificantly impair competition in the interest of market participants."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGDO-2014-0514-rn18-q1 .
+
+lg:DE-LGDO-2014-0514-rn20-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b205da4c48a160cd302458100e9ac3791530b60463736dd658d00defca2c8603" ;
+    lgo:text "20 Under § 3 UWG, unfair commercial acts are impermissible if they are capable of noticeably impairing the interests of competitors, consumers or other market participants."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGDO-2014-0514-rn20-q1 .
+
+lg:DE-LGDO-2014-0514-rn21-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "ae610309e99896be47da93bd0a0cb4f0ef62c9b87aebbc446dab6bc4d29363f7" ;
+    lgo:text "21 An unfair act exists under § 4 no. 11 UWG when a statutory provision is contravened that is also intended to regulate market conduct in the interest of market participants. § 5 TMG also counts among these, because this provision serves consumer protection and the transparency of business Telemedien and determines, in particular in the interest of consumers, the conduct of undertakings and also liberal professions within the framework of internet offers. Whoever offers services commercially via the internet without making the required information about the provider available contravenes § 5(1) TMG."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGDO-2014-0514-rn21-q1 .
+
+lg:DE-LGDO-2014-0514-rn23-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8a8e3850a42e9b62fba22bd1959f5010bdcefeba9150e9d22975daa7f0b21e01" ;
+    lgo:text "23 It may, however, be left open whether the defendant, on the basis of his website of 1.2.2014, was advertising at all and in this connection was also a competitor of the claimant within the meaning of § 8(3) no. 1 UWG. In any event there is no noticeable impairment of the claimant within the meaning of § 3(1) UWG. The impairment of the claimant is to be regarded as so minor that the de-minimis threshold is not exceeded. Neither is any considerable competitive relationship recognisable nor is there a noticeable 'advertising effect'."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGDO-2014-0514-rn23-q1 .
+
+lg:DE-LGDO-2014-0514-rn25-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "10f1162572497ac8b04801611e25380c743b3245a727ae46635ac3c6eba7d93c" ;
+    lgo:text "25 The spatially decisive market is essentially determined by the reach of the business activity. It can be locally or regionally limited. With regard to the spatial delimitation of the market, it depends on whether the areas in which the parties have or seek to win clients overlap or coincide. For medium-sized law firms based in Berlin and Hamburg, such an overlap should exist according to the case law of the Federal Court of Justice (BGH GRUR 2005, 520, 521)."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGDO-2014-0514-rn25-q1 .
+
+lg:DE-LGDO-2014-0514-rn26-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5584e7f93bd97ff6ac0c6f6090e8e25128e96a57e53aaf4855c2e8d3ec09b2fe" ;
+    lgo:text "26 Here the spatial distance between the claimant's law-firm seat in the Stuttgart area and the seat of the defendant's firm in Hamm is considerably greater. Moreover, the claimant is a sole practitioner and from this point of view also has a smaller catchment area than a medium-sized firm with several lawyers. No further concrete submission on a competitive relationship between the parties can be found in the claimant's submissions. His submission that the defendant is employed as a lawyer in Munich is not comprehensible in view of the fact that the defendant is an employed lawyer in Hamm and was also sued by the claimant under this address. The assertion that both parties had moreover 'until recently' represented the same client is unsubstantiated. Without naming this specific client, the defendant cannot engage with this assertion."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGDO-2014-0514-rn26-q1 .
+
+lg:DE-LGDO-2014-0514-rn28-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d3b6c707b0e3ce13c6b6c0941cd4420c9d7ec578bc86c0773806cbe56dff46d8" ;
+    lgo:text "28 There is also no breach of § 5(1) TMG that is significant within the meaning of § 3(1) UWG."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGDO-2014-0514-rn28-q1 .
+
+lg:DE-LGDO-2014-0514-rn29-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "73faa5868a643f28785e50507e0ff301ec663557001c481bd5375f9dc3531c81" ;
+    lgo:text "29 Admittedly, the defendant stated in the disputed profile of 1.2.2014 that he is a lawyer and specialist lawyer for transport law, but did not noticeably advertise for clients to third parties. This already follows from the wording of the website. The headings 'I offer' and 'I seek', the declarations beneath them and the further content of the defendant's website clearly yield a request for a position, not a client-seeking search competing with the claimant. Thus no concrete legal advice for clients is offered; rather, 'presentation and lecturing activities; new fields of activity in the area of personnel management, business organisation, legal advice supported by and/or independent of [the] professional qualification with management function' are sought."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGDO-2014-0514-rn29-q1 .
+
+lg:DE-LGDO-2014-0514-rn3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "17910c36db7d36b1d00f0fd2ba8757add507b6d03d1a24fcce6bc4169d4d7e80" ;
+    lgo:text "3 On 01.02.2014 the defendant, a lawyer in Hamm, appeared on the internet portal 'A' under his name and the designation Rechtsanwalt/Fachanwalt für Verkehrsrecht. For the exact content of this website of the defendant, reference is made to pp. 5 f of the file."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGDO-2014-0514-rn3-q1 .
+
+lg:DE-LGDO-2014-0514-tenor-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "1390a0d944906ef8a3d2dc6e58f953056a0f2df23b1c83620af44697dac41b9f" ;
+    lgo:text "The interim injunction of 06.02.2014 is lifted and the application for the issue of an interim injunction is rejected."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGDO-2014-0514-tenor-1-q1 .
+
+lg:DE-LGDO-2014-0514-tenor-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b38886487c8853e2740396b73026a90a8e72c1442857a3505a2f3c7de687fdc2" ;
+    lgo:text "The costs of the proceedings shall be borne by the applicant."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGDO-2014-0514-tenor-2-q1 .
+
+lg:DE-LGDO-2014-0514-tenor-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a6efc8c4b7df21e2e26fed8edfdd5f9d50f1dd8bfd7dea34041f0cb26df270b0" ;
+    lgo:text "The judgment is provisionally enforceable against security in the amount of 110% of the amount to be enforced in each case."@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGDO-2014-0514-tenor-3-q1 .
+
+lg:DE-LGDO-2014-0514-title-0d23115c9c18-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0d23115c9c18e5e491ebc8934eb03436228e1c87bfbbf299cd954dcd0d2c1c43" ;
+    lgo:text "Landgericht Dortmund, judgment of 14 May 2014 – 5 O 107/14"@en ;
+    lgo:translatedBy "devin-swe-2" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LGDO-2014-0514 .
 
 lg:DE-LGM-2022-0120-p12-q1-en
     a lgo:Translation ;
@@ -3118,6 +4611,186 @@ lg:DE-LGST-2021-0512-title-1666ce386aa1-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-LGST-2021-0512 .
 
+lg:DE-LMG-s1-3-nr2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "af390f3b2e2295da6d1cc20980e24d26483dd07804a11a314d819cb346573fe8" ;
+    lgo:text "2. Print works that serve only the purposes of trade and transport or of domestic and social life, in particular forms, price lists, advertising matter, family notices, business, annual and administrative reports and the like, as well as"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LMG-s1-3-nr2-q1 .
+
+lg:DE-LMG-s3-2-nr1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "bf3ca70c1fe68670e29336fce6decf08c7b6cf8eb6b65be3862f355e8b69058a" ;
+    lgo:text """1. Print works
+a) all texts produced by a reproduction process suitable for mass production and intended for distribution, including texts in filmed or electronically recorded form, spoken recordings, printed music and other graphic musical notations, maps, plans and atlases, and pictorial representations, where they are combined with an explanatory text,
+b) reproduced communications by which news agencies, press correspondences, feature services and similar undertakings supply the press with contributions in word, image or similar form,
+c) communications delivered by press-editorial auxiliary undertakings regardless of the technical form in which they are delivered,"""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LMG-s3-2-nr1-q1 .
+
+lg:DE-LMG-s3-2-nr2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2f8c3d131896d5b06284807634b3d6e5e47598ce42d52558bd4a123af28ab850" ;
+    lgo:text "2. Periodical print works newspapers, magazines and other works appearing in a continuous, if irregular, sequence at intervals of no more than six months,"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LMG-s3-2-nr2-q1 .
+
+lg:DE-LMG-s3-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "049fad029c923d670c39a4695b795a52b3d5e93ad283bf23ffdbf0e724a02155" ;
+    lgo:text """(2) Within the meaning of this Act:
+1. Print works
+a) all texts produced by a reproduction process suitable for mass production and intended for distribution, including texts in filmed or electronically recorded form, spoken recordings, printed music and other graphic musical notations, maps, plans and atlases, and pictorial representations, where they are combined with an explanatory text,
+b) reproduced communications by which news agencies, press correspondences, feature services and similar undertakings supply the press with contributions in word, image or similar form,
+c) communications delivered by press-editorial auxiliary undertakings regardless of the technical form in which they are delivered,
+2. Periodical print works newspapers, magazines and other works appearing in a continuous, if irregular, sequence at intervals of no more than six months,"""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LMG-s3-2-q1 .
+
+lg:DE-LMG-s9-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2b54bb2dd3ab08a2dc2ca24f15d285b5a3f0c76986c1eb2f7cc6338fc3012543" ;
+    lgo:text "(1) Every print work appearing in Rhineland-Palatinate must state the name or firm and address of the persons who printed and published the work; in the case of self-publication, those of the persons who authored or edit the work."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LMG-s9-1-q1 .
+
+lg:DE-LMG-s9-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f4a2f9d5f2b352777362aecee26bec8dfd1b233e70bbaa84f157d1786f0ad095" ;
+    lgo:text "(2) On periodical print works the name and address of the person editorially responsible must furthermore be stated. If several persons are responsible for the editorial work, the imprint must state the name and address of all editorially responsible persons; it must be made apparent who is responsible for which part or subject area of the print work. A responsible person must be named for the advertising section; the provisions on the editorially responsible person apply to that person correspondingly."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LMG-s9-2-q1 .
+
+lg:DE-LMG-s9-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "264b9363b3c845424ff7e655c4aae3560a65d3dc5432951875783a842a1adf2c" ;
+    lgo:text "(3) Newspapers and connected papers that take over the predominant part finished must also name in the imprint the person editorially responsible for the taken-over part and the person who originally published the taken-over part."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LMG-s9-3-q1 .
+
+lg:DE-LMG-s9-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f9a47e6f7541abec442a0daebd62f2610f6ecae608374ce9fea4eb84b24135e8" ;
+    lgo:text "(4) Whoever publishes a periodical print work must disclose in the print work, in the first issue of every calendar half-year, who is economically involved in financing the undertaking; in the case of daily newspapers, any change in the economic participation must additionally be disclosed in the first issue of the following calendar quarter. Within the meaning of sentence 1, a person is economically involved who holds more than 5 per cent of the capital or disposes of more than 5 per cent of the voting rights. For the particulars to be disclosed under sentence 1, reproducing the participation relationships ascertainable from the commercial register and the documents filed with it is sufficient."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LMG-s9-4-q1 .
+
+lg:DE-LMG-s9-5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4ac01b5206acc6027b725d374ea9da46c5e1e737b156c7e4abe5a16a89a70cdc" ;
+    lgo:text "(5) The persons who printed or published the work are responsible for including the imprint. The editorially responsible persons — or, in the case of self-publication, the persons who authored or edit the work — are responsible for the correctness of the imprint."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LMG-s9-5-q1 .
+
+lg:DE-LPrG-NW-s7-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "bd49d5cf2da353340561923fa375f3f6158b08ae53c373beb0fb95eb62fd1201" ;
+    lgo:text "(1) Print works within the meaning of this Act are all writings, spoken recordings, graphic representations with or without text, image carriers and music with text or explanation produced by letterpress or another reproduction process suitable for mass production and intended for distribution."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LPrG-NW-s7-1-q1 .
+
+lg:DE-LPrG-NW-s7-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e6424e932c8f7753a29dd5f312135991156605fbd4b85b8b4d9f6f250fe23720" ;
+    lgo:text "(2) Print works also include the reproduced communications with which news agencies, press correspondences, feature services and similar undertakings supply the press with contributions in words, images or similar; print works are furthermore the communications delivered by a press-editorial auxiliary enterprise, regardless of the technical form in which they are delivered."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LPrG-NW-s7-2-q1 .
+
+lg:DE-LPrG-NW-s7-3-nr2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "165104b5a7c77841d71c429fab715b360320c65aac08008bd45f9ca886f0a480" ;
+    lgo:text "2. print works serving only the purposes of trade or transport, domestic or social life, such as forms, price lists, advertising matter, family notices, business, annual and administrative reports and the like, as well as ballot papers for elections."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LPrG-NW-s7-3-nr2-q1 .
+
+lg:DE-LPrG-NW-s7-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "48bcd2bd562e5ef5cc1719709a9aa786a7fcf435c4618e78d809d89b4d8a5501" ;
+    lgo:text """(3) The provisions of this Act on print works do not apply to.
+1. official publications, insofar as they contain exclusively official communications,
+2. print works serving only the purposes of trade or transport, domestic or social life, such as forms, price lists, advertising matter, family notices, business, annual and administrative reports and the like, as well as ballot papers for elections."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LPrG-NW-s7-3-q1 .
+
+lg:DE-LPrG-NW-s7-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0cfb827415012a0b2b8d8a121092f5ae43d019d037508aebdb3e846e2f97efcd" ;
+    lgo:text "(4) Periodical print works are newspapers, magazines and other print works appearing in a continuous, if irregular, sequence at intervals of no more than six months."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LPrG-NW-s7-4-q1 .
+
+lg:DE-LPrG-NW-s8-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "70545147f80f50d69a6709d72b3071632c3110caecbca7e61c8da27d79832fd8" ;
+    lgo:text "(1) On every print work appearing within the scope of this Act the name or firm and address of the printer and of the publisher must be stated; in the case of self-publication those of the author or of the editor."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LPrG-NW-s8-1-q1 .
+
+lg:DE-LPrG-NW-s8-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5b93a43f15926cc160bc4ff8d4c94a9643af9b2120dd335deea45bac9b826d7e" ;
+    lgo:text "(2) On periodical print works the name and address of the responsible editor must furthermore be stated. If several editors are responsible, the imprint must contain the particulars required in sentence 1 for each of them. It must be made apparent for which part or subject area of the print work each individual is responsible. A responsible person must be named for the advertising section; the provisions on the responsible editor apply to that person correspondingly."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LPrG-NW-s8-2-q1 .
+
+lg:DE-LPrG-NW-s8-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e09f01d1f90d1b2ea0429eca67ea73ee6c12e62bedd44a44bd0d8a9b256a6ff0" ;
+    lgo:text "(3) Newspapers and connected papers that regularly take over whole pages of the editorial part must also name in the imprint the responsible editor for the taken-over part and the publisher. Supplements or sub-editions of a main paper, in particular head papers, district or local editions, must also state the publisher of the main paper in the imprint."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-LPrG-NW-s8-3-q1 .
+
 lg:DE-MStV-s18-1-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -3144,6 +4817,330 @@ Sentence 3 nos. 3 and 4 does not apply to young persons responsible for telemedi
     lgo:translatedOn "2026-10-31"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-MStV-s18-2-q1 .
+
+lg:DE-MStV-s22-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0749304be2bc7a9a7727187dd13502bbbe1182ce41e175c74873e9baae256eb6" ;
+    lgo:text "(1) Advertising must be clearly recognisable as such and clearly separated from the other content of the offers. Subliminal techniques must not be used in advertising. In the case of advertising of a political, ideological or religious nature, reasonably clear reference must be made to the advertiser or client; § 10(1) sentence 2 shall apply correspondingly."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-MStV-s22-1-q1 .
+
+lg:DE-MStV-s22-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "aa7995f57e445aa816699b9e535aaba463785f52b78ad1b45215e14bff56e5e3" ;
+    lgo:text "(2) For sponsoring in teletext, § 10 shall apply correspondingly."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-MStV-s22-2-q1 .
+
+lg:DE-MStV-s22-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "bb8aac46e268705555daeff4580d3d3b8ce7c9b39a51c222b793848be04effa2" ;
+    lgo:text "(3) For competitions in telemedia under § 19(1), § 11 shall apply correspondingly."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-MStV-s22-3-q1 .
+
+lg:DE-MStV-s8-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "3b426137bc1e8dc2d5a714420c5ebd94373b7feb7aa364bf607795bd85fa1af3" ;
+    lgo:text """(1) Advertising must not
+1. violate human dignity,
+2. contain or promote discrimination on grounds of gender, race or ethnic origin, nationality, religion or belief, disability, age or sexual orientation,
+3. be misleading or harm the interests of consumers, or
+4. promote conduct that is harmful to health or safety or, to a high degree, to the environment."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-MStV-s8-1-q1 .
+
+lg:DE-MStV-s8-10-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "1138b80ff516621504c34ca7d51b7244b8e694e569e0af85b1f86adc96aec2a7" ;
+    lgo:text "(10) Advertising for alcoholic beverages must not promote excessive consumption of such beverages."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-MStV-s8-10-q1 .
+
+lg:DE-MStV-s8-11-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "9da532896e15205e7b9302ab155d5874fca78d5285022498e5cf41ca895c0f79" ;
+    lgo:text "(11) Non-nationwide distribution of broadcasting advertising or other content in a nationwide-oriented programme or in a programme commissioned or licensed for nationwide distribution is only permissible to the extent and as far as the law of the Land in which the non-nationwide distribution takes place permits it. Broadcasting advertising or other content of private broadcasters distributed on a non-nationwide basis requires a separate authorisation under Land law; that authorisation may be made dependent on substantive conditions to be determined by statute."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-MStV-s8-11-q1 .
+
+lg:DE-MStV-s8-12-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7cda48ad222b0844e39598e2aaa4d4e3d02375a4afd499904f7fe07317db5aa9" ;
+    lgo:text "(12) Paragraphs 1 to 11 shall also apply to teleshopping channels."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-MStV-s8-12-q1 .
+
+lg:DE-MStV-s8-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "be8da4f1c4968ec5007f916e3bfc69c7f7c92b6ed67509cddd4c69694993a3dc" ;
+    lgo:text "(2) Broadcasting advertising forms part of the programme. Broadcasting advertising or advertisers must not influence the other programme content-wise and editorially. Sentences 1 and 2 shall apply correspondingly to teleshopping spots, teleshopping windows and their providers."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-MStV-s8-2-q1 .
+
+lg:DE-MStV-s8-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "09395a07bf93c69438863c835a299805b94a7a590235767cc27bbdab1494abae" ;
+    lgo:text "(3) Advertising must be easily recognisable as such and distinguishable from editorial content. No techniques of subliminal influence may be used in advertising. Even when new advertising techniques are used, broadcasting advertising and teleshopping must be clearly set apart from other parts of the programme by optical or acoustic means or spatially, as appropriate to the medium."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-MStV-s8-3-q1 .
+
+lg:DE-MStV-s8-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8a1dd8cd88fb31f99674212a71e1a16bde027fba7e6bc5cb62f5f665ed69b359" ;
+    lgo:text "(4) Partial occupation of the transmitted image with broadcasting advertising is permissible where the broadcasting advertising is clearly optically separated from the rest of the programme and marked as such. Such broadcasting advertising is counted towards the duration of spot advertising under §§ 38 and 70. § 9(1) shall apply correspondingly."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-MStV-s8-4-q1 .
+
+lg:DE-MStV-s8-5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0be5d138ea3b060d5b5e22a03b17fda4aba0ddef0fa1cd3fdf56563ae38a09d7" ;
+    lgo:text "(5) Duration advertising programmes are permissible where the advertising character is recognisably in the foreground and advertising constitutes an essential part of the programme. They must be announced at the beginning as a duration advertising programme and identified as such throughout their entire duration."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-MStV-s8-5-q1 .
+
+lg:DE-MStV-s8-6-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e22c4c2a34281f40f0e9b416eb6cd6258887544ba06101085e352da732558101" ;
+    lgo:text """(6) The insertion of virtual advertising in programmes is permissible where
+1. at the beginning and at the end of the programme concerned, reference is made to it, and
+2. it replaces advertising that would in any event exist at the place of transmission.
+Other rights remain unaffected."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-MStV-s8-6-q1 .
+
+lg:DE-MStV-s8-7-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "3b24a2438c3c234b8f6e720f592569ea19cb2bb2389c8f11452f38185dfd5fcc" ;
+    lgo:text """(7) Surreptitious advertising and topic placement and corresponding practices are prohibited. Product placement is permitted, except in news programmes and programmes of political information, consumer programmes, regional window programmes under § 59(4), window programmes under § 65, programmes of a religious nature and children's programmes. Programmes containing product placement must meet the following requirements:
+1. editorial responsibility and independence as regards content and placement in the programme schedule must remain unaffected;
+2. the product placement must not directly encourage the purchase, rental or lease of goods or services, in particular not through special sales-promoting references to those goods or services; and
+3. the product must not be given undue prominence; this also applies to low-value goods made available free of charge.
+Product placement must be clearly indicated. It must be appropriately identified at the beginning and at the end of a programme, and when the programme resumes after an advertising break, or in radio by an equivalent notice. The duty to identify lapses for programmes not produced or commissioned by the broadcaster itself or by an undertaking connected with it, where it cannot be ascertained with reasonable effort whether product placement is contained; reference must be made to this. The regional public-service broadcasting corporations forming the ARD, ZDF and the state media authorities shall lay down a uniform marking."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-MStV-s8-7-q1 .
+
+lg:DE-MStV-s8-8-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a415401377450e663b35a6b2dce791b5bc455b98632af3554aafc5d8280936ce" ;
+    lgo:text "(8) In television advertising and in teleshopping on television, persons who regularly present news programmes or programmes on political current affairs may not appear."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-MStV-s8-8-q1 .
+
+lg:DE-MStV-s8-9-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "9297c7e6be2e02abaaf4a363c866f7a13637cbad265698c884d36d28baf8c01c" ;
+    lgo:text "(9) Advertising of a political, ideological or religious nature is prohibited. Unremunerated contributions in the public interest, including appeals for donations for charitable purposes, do not count as advertising within the meaning of sentence 1. § 68 remains unaffected."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-MStV-s8-9-q1 .
+
+lg:DE-NPresseG-s7-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "50b7252145348167389a5c70eac2374421fe318ace2140f1f4b05af35a4ec92b" ;
+    lgo:text "(1) Print works within the meaning of this Act are all writings, spoken recordings, graphic representations with or without text and music with text or explanation produced by letterpress or another reproduction process suitable for mass production and intended for distribution."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-NPresseG-s7-1-q1 .
+
+lg:DE-NPresseG-s7-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e6424e932c8f7753a29dd5f312135991156605fbd4b85b8b4d9f6f250fe23720" ;
+    lgo:text "(2) Print works also include the reproduced communications with which news agencies, press correspondences, feature services and similar undertakings supply the press with contributions in words, images or similar; print works are furthermore the communications delivered by a press-editorial auxiliary enterprise, regardless of the technical form in which they are delivered."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-NPresseG-s7-2-q1 .
+
+lg:DE-NPresseG-s7-3-nr2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "eab27fe7ebeaa243127bb8862462920f71d117fb2bff674da5ed98135278d602" ;
+    lgo:text "2. print works serving only the purposes of trade or transport, domestic or social life — forms, price lists, advertising matter, family notices, business, annual and administrative reports and the like — as well as ballot papers for elections and referenda and signature sheets for popular initiatives, petitions and citizens' initiatives."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-NPresseG-s7-3-nr2-q1 .
+
+lg:DE-NPresseG-s7-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0d0b35adc7558b346b6ecce8cd0c12686195b6565d00da92632d24dbe4c23439" ;
+    lgo:text """(3) The provisions of this Act on print works do not apply to
+1. official publications, insofar as they contain exclusively official communications,
+2. print works serving only the purposes of trade or transport, domestic or social life — forms, price lists, advertising matter, family notices, business, annual and administrative reports and the like — as well as ballot papers for elections and referenda and signature sheets for popular initiatives, petitions and citizens' initiatives."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-NPresseG-s7-3-q1 .
+
+lg:DE-NPresseG-s7-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f522f226e656f712ef6c93c970d10b58b69a90b42d0e7906fdd5a2c582260de3" ;
+    lgo:text "(4) Periodical print works are newspapers, magazines and other print works appearing in a continuous, if irregular, sequence at intervals of no more than six months."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-NPresseG-s7-4-q1 .
+
+lg:DE-NPresseG-s8-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "30377a5bc5684df33a4402a1d41022269dc2ce3d62834c36ae443b13cf3a3d43" ;
+    lgo:text "(1) On every print work appearing within the scope of this Act the name or firm and address of the printer and of the publisher must be stated; in the case of self-publication the name and address of the author or of the editor."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-NPresseG-s8-1-q1 .
+
+lg:DE-NPresseG-s8-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "fd64e851c997ee72f2780a7c4fb1955cc4a9d7509e821a84cae2017e86454ee0" ;
+    lgo:text "(2) On periodical print works the name and address of the responsible editor must furthermore be stated. If several editors are responsible, the imprint must contain the particulars required in sentence 1 for each of them. It must be made apparent for which part or subject area of the print work each individual is responsible. A responsible person must be named for the advertising section; the provisions on the responsible editor apply to that person correspondingly."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-NPresseG-s8-2-q1 .
+
+lg:DE-NPresseG-s8-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "dc68aaca3690c4be811facd01531489343ba05f287dba07f694a0acc416c3109" ;
+    lgo:text "(3) Newspapers and connected papers that regularly take over whole pages of the editorial part must also state in the imprint the name and address of the responsible editor for the taken-over part."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-NPresseG-s8-3-q1 .
+
+lg:DE-OLGD-2013-0813-rn17-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5b6c63a25a52fa140bcf6e2a7b81ffe224a1133192bf0d96498c847fa700ea08" ;
+    lgo:text "The corresponding interim injunction claim arises from § 8(1), (3) No. 1, § 4 No. 11 UWG in conjunction with § 5 TMG. The respondent acts unfairly because, on its Facebook presence, it does not make the particulars required by § 5 TMG available in a manner that is easily recognisable and directly accessible. The information duties of § 5 TMG serve consumer protection and the transparency of commercially provided telemedia and therefore constitute rules on market conduct within the meaning of § 4 No. 11 UWG (cf., among many: Köhler in Köhler/Bornkamm, UWG, 31st ed., § 4 Rdnr. 11.169 with further references). Users of \"social media\" such as Facebook accounts must also maintain their own provider identification if those accounts are used for marketing purposes and not merely for purely private use (cf. judgment of the Senate of 18.12.2007 - I-20 U 17/07 - MMR 2008, 682). Here it is undisputed that the respondent's Facebook presence is commercial and that a provider identification is contained at most via the link to its web presence included under the \"Info\" button. That is insufficient, because the designation \"Info\" does not sufficiently make clear to the average user that provider information can also be accessed via it. The purpose of the information duties on identity, address, authorised representative and commercial register entry is that the trader clearly and unambiguously informs the consumer with whom it enters into business contact. The required information must therefore, among other things, be easily recognisable. Where the required particulars are not on the start page, this includes that the provider chooses designations for further links that are comprehensible and immediately apparent to the user. Under the case law of the Federal Court of Justice, the terms \"Kontakt\" and \"Impressum\" satisfy these requirements, because — so the reasoning — the average informed internet user is by now familiar with the fact that the terms \"Kontakt\" and \"Impressum\" designate links via which the user reaches a website containing the provider-identification particulars (BGH NJW 2006, 3633 (3634 f)). The same does not apply to the designation \"Info\". Its informational content remains clearly behind that of the term \"Kontakt\". \"Kontakt\" conveys to the user that information can be obtained via the link so designated about how contact can be made with whom. The information \"how with whom\" generally contains the particulars on identity, address, possibly authorisation to represent and possibly commercial register entry. It is different with \"Info\" as an abbreviation for \"Informationen\". The range of information to be expected on a Facebook presence is large. Accordingly, the visitor to the respondent's Facebook page must, after clicking the \"Info\" button, click the \"Kontakt\" button there before being redirected to the website. That is undisputed. The only disputed point is whether, after clicking the \"Kontakt\" button, he reaches the Impressum of the website immediately or must still click the \"Impressum\" button on the website."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGD-2013-0813-rn17-q1 .
+
+lg:DE-OLGD-2013-0813-rn19-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b3f36e1705fb94599bf53cb5db07f0c966b785fe27dc9c348d55c3fdae4b71f8" ;
+    lgo:text "It should merely be noted that the Federal Court of Justice in the judgment cited also held that immediate accessibility of the information does not fail merely because the user does not reach the required information in one step but only in two steps, since reaching a website via two links regularly requires no lengthy search. Whether the necessity of a third step would lead to the assumption of a \"lengthy search\" already appears questionable, but may remain undecided here, as set out."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGD-2013-0813-rn19-q1 .
+
+lg:DE-OLGD-2013-0813-rn2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f9c77156448a1084f85d515dd33982b634b5a6c26f7f967794c92be899609ffd" ;
+    lgo:text "Both parties run locksmith companies and offer their services nationwide on the internet. The respondent maintains the website www.h.de for its company presence. Its Facebook presence is operated under the name \"Schlüsseldienst R.\". It contains no direct Impressum, only on the \"Info\" subpage a link to the said website, which itself contains an Impressum and on which liability for any other website is expressly excluded."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGD-2013-0813-rn2-q1 .
+
+lg:DE-OLGD-2013-0813-tenor-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c381cfda554e4a41544bfa0fe64bf07829c4f01fac599873f1fc524e2935f418" ;
+    lgo:text "The appeal of the applicant against the judgment of the 2nd Chamber for Commercial Matters of the Landgericht Mönchengladbach announced on 25.03.2013 is amended."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGD-2013-0813-tenor-1-q1 .
+
+lg:DE-OLGD-2013-0813-tenor-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "26310028f35f0328e76ae9be2eafdc90c5ebd98e8d94360bbeb2f4ad8f63e310" ;
+    lgo:text "The respondent is ordered to refrain, in commercial transactions for purposes of competition, from maintaining or having maintained business appearances or business profiles on the internet on so-called social media platforms or advertising portals such as Facebook and others on which web presences can be published under exclusive subpages, and in doing so not making the particulars required by § 5 of the Telemediengesetz — namely forename, surname, place, post code, street with correct house number (address capable of service of process) — available in a manner that is easily recognisable and/or directly accessible, namely merely referring via the sub-item \"Info\" to the button \"Kontakt\", via which the respondent's website is then reached."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGD-2013-0813-tenor-2-q1 .
+
+lg:DE-OLGD-2013-0813-tenor-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "20d9da7be3da15479f51dc66dcc321039e26e470611da6c526116f3013995ad0" ;
+    lgo:text "In the event of a contravention, the respondent is threatened with the imposition of a coercive fine of up to €250,000 and, should that not be recoverable, coercive detention of up to six months, or coercive detention of up to six months, in the event of repetition up to a total of two years."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGD-2013-0813-tenor-3-q1 .
+
+lg:DE-OLGD-2013-0813-tenor-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "33ab057f58fa36e33b3fcbc3acd33df6f1bb167105d98af7811d02fc06df5934" ;
+    lgo:text "The respondent shall bear the costs of the proceedings."@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGD-2013-0813-tenor-4-q1 .
+
+lg:DE-OLGD-2013-0813-title-43892c535f7a-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "43892c535f7a3b29d7ef462017509a96b4a06c2fe6889cac3618d15a2c0c2153" ;
+    lgo:text "Higher Regional Court of Düsseldorf, judgment of 13 August 2013 – I-20 U 75/13"@en ;
+    lgo:translatedBy "claude-sonnet-4-5" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-OLGD-2013-0813 .
 
 lg:DE-OLGHAM-2010-0311-rn25-q1-en
     a lgo:Translation ;
@@ -4662,6 +6659,88 @@ lg:DE-PAngV-source-legalStatus-bfc9113e340d-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-PAngV-source .
 
+lg:DE-PresseG-BR-s7-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "fb5bd9ea4d0a4f188e7a40aceeedf6ce9fa09fa3fc53581b5409a8b450b9ff4f" ;
+    lgo:text "(1) Media works (Medienwerke) within the meaning of this Act are all representations in writing, image, spoken language and music produced by letterpress or another reproduction process suitable for mass production or intended for distribution in electronic form in networks."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-PresseG-BR-s7-1-q1 .
+
+lg:DE-PresseG-BR-s7-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "3f90b15c355af57538e2e284019038cb3a5a6ef3d9ca2fbe3fbbb691dd72137a" ;
+    lgo:text "(2) Media works also include the reproduced communications with which news agencies, press correspondences, feature services and similar undertakings supply the press with contributions in words, images or similar; media works are furthermore the communications delivered by a press-editorial auxiliary enterprise, regardless of the technical form in which they are delivered."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-PresseG-BR-s7-2-q1 .
+
+lg:DE-PresseG-BR-s7-3-nr2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "36931ac7c15ab591ba8733b931bf1d1868d913e6e5c6666eaefda59877aaa44c" ;
+    lgo:text "2. media works serving only the purposes of trade or transport, domestic or social life, such as forms, price lists, advertising matter, family notices, business, annual and administrative reports and the like, as well as ballot papers for elections."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-PresseG-BR-s7-3-nr2-q1 .
+
+lg:DE-PresseG-BR-s7-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a2e21edc096fe90a3ceeeccc39abc68c2623daf6015c97465df952be8d2dc0ed" ;
+    lgo:text """(3) The provisions of this Act on media works do not apply to
+1. official media works, insofar as they contain exclusively official communications,
+2. media works serving only the purposes of trade or transport, domestic or social life, such as forms, price lists, advertising matter, family notices, business, annual and administrative reports and the like, as well as ballot papers for elections."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-PresseG-BR-s7-3-q1 .
+
+lg:DE-PresseG-BR-s7-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "1dee80bc9d8265ecba9d39b9864bee7262271ae1cedf9ac2a4ca712813a05b2b" ;
+    lgo:text "(4) Periodical media works are newspapers, magazines and other media works appearing in a continuous, if irregular, sequence at intervals of no more than six months."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-PresseG-BR-s7-4-q1 .
+
+lg:DE-PresseG-BR-s8-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "fe9a199f9e0d389e3c784dfc3a33f61a08d5b138da03a8cbbe378788ad5364e3" ;
+    lgo:text "(1) On every print work appearing within the scope of this Act the name or firm and address of the printer and of the publisher must be stated; in the case of self-publication the name and address of the author or of the editor. Insofar as the print work does not appear in the exercise of a commercial or independent professional activity, a reachability address may be given instead of a private residential address of a natural person."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-PresseG-BR-s8-1-q1 .
+
+lg:DE-PresseG-BR-s8-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5b93a43f15926cc160bc4ff8d4c94a9643af9b2120dd335deea45bac9b826d7e" ;
+    lgo:text "(2) On periodical print works the name and address of the responsible editor must furthermore be stated. If several editors are responsible, the imprint must contain the particulars required in sentence 1 for each of them. It must be made apparent for which part or subject area of the print work each individual is responsible. A responsible person must be named for the advertising section; the provisions on the responsible editor apply to that person correspondingly."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-PresseG-BR-s8-2-q1 .
+
+lg:DE-PresseG-BR-s8-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f41282be6c278017ed77be827a90983d0118f82988ff72f39920bb6a963af5d9" ;
+    lgo:text "(3) Newspapers and connected papers that regularly take over substantial parts must also name in the imprint the responsible editor for the taken-over part."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-PresseG-BR-s8-3-q1 .
+
 lg:DE-PsychThG-s1-1-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -4703,6 +6782,66 @@ lg:DE-PsychThG-source-legalStatus-fca5c8778bca-en
     lgo:translatedProperty lgo:legalStatus ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-PsychThG-source .
+
+lg:DE-SaechsPresseG-s15-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "cc817655b83e594cf18e007077ff5de19218d3b19e229f2319b4ddc747d06d90" ;
+    lgo:text "(2) Sections 7 and 9 do not apply to official publications, provided they contain exclusively official communications."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SaechsPresseG-s15-2-q1 .
+
+lg:DE-SaechsPresseG-s15-2-satz2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "dfedfc1a93b3e68f2c398db1aa8b55cc8e580b0c5b166fdbd8ed809f64c13a8b" ;
+    lgo:text "Sections 6, 7 and 9 to 11 do not apply to publications serving only the purposes of trade or transport, domestic or social life, such as forms, price lists, advertising matter, family notices, business, annual and administrative reports and the like, nor to ballot papers in elections."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SaechsPresseG-s15-2-satz2-q1 .
+
+lg:DE-SaechsPresseG-s6-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "252a2eb2620d8eda6bdcc7bf84512c2f2f51b0204d1932e53a33bff3c350af9a" ;
+    lgo:text "(1) On all writings, spoken recordings, graphic representations with or without text and music with text or explanation produced by a reproduction process suitable for mass production and intended for distribution (print works) that appear within the scope of this Act, the name or firm and address of the printer and of the publisher must be stated clearly visibly. In the case of self-publication, the particulars on the publisher are replaced by the name or firm and address of the editor or of the author."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SaechsPresseG-s6-1-q1 .
+
+lg:DE-SaechsPresseG-s6-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "473ac9dbf2d5256a3844a0a6914212311c50e91ac7c33a769e161a154f285155" ;
+    lgo:text "(2) For newspapers, magazines and other print works that appear in a continuous, if irregular, sequence at intervals of no more than six months (periodical print works), at least one responsible editor must be appointed. His or her name and address must be stated on the print work. If several responsible editors are appointed, sentence 2 applies to each of them. It must also be stated for which spatial or subject area each one is responsible. A responsible person must also be appointed for the advertising section; the provisions on the responsible editor apply to him or her correspondingly."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SaechsPresseG-s6-2-q1 .
+
+lg:DE-SaechsPresseG-s6-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c1aea89d7b216df612ab13f598d6f65db7b2928f1600e33f6ad708a209c3bdf4" ;
+    lgo:text "(3) Newspapers and connected papers that regularly take over whole pages of the editorial part must disclose this in the imprint, additionally stating the name or firm and address of the publisher and editor responsible for the taken-over part."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SaechsPresseG-s6-3-q1 .
+
+lg:DE-SaechsPresseG-s6-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "889cfaa87d5302fc72f3731c38557ea20038996b6a0203be9cf5e48e195d7f29" ;
+    lgo:text "(4) The publisher is responsible for including the imprint; in the case of self-publication the editor or the author."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SaechsPresseG-s6-4-q1 .
 
 lg:DE-StBerG-s32-2-q1-en
     a lgo:Translation ;

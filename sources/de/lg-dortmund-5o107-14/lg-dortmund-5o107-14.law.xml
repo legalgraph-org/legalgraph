@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  LG Dortmund, Urteil vom 14. Mai 2014 – 5 O 107/14 (ECLI:DE:LGDO:2014:0514.5O107.14.00), the
+  paragraphs the graph quotes, written in schemas/law.xsd from the NRW courts' page. The words
+  are the court's; only the structure is ours. `legalgraph sources verify` checks each paragraph
+  against the page's text. § 5 TMG can be a Marktverhaltensregelung under § 4 Nr. 11 UWG — it
+  serves consumer protection and transparency of business Telemedien (Rn. 21). But the XING
+  profile of a lawyer in Hamm, which sought a position ("ich suche") rather than advertising for
+  clients, caused no spürbare Beeinträchtigung under § 3 Abs. 1 UWG: the geographic distance to
+  the applicant near Stuttgart means no concrete competitive relationship and no noticeable
+  "Werbewirkung", so the de-minimis threshold is not exceeded (Rn. 23-29). This is the decision on
+  the Widerspruch against the einstweilige Verfügung of 06.02.2014 (Beschluss, same docket
+  5 O 107/14); the docket is verified — it is the XING/Impressum case. Paragraph 29 keeps the
+  page's line-break hyphenation inside the quotation ("Vortrags- und Lehrtätigkeit").
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-LGDO-2014-0514" lga:jurisdiction="DE" lga:act-type="Judgment"
+     lga:url="https://nrwe.justiz.nrw.de/lgs/dortmund/lg_dortmund/j2014/5_O_107_14_Urteil_20140514.html">
+  <meta>
+    <title>Landgericht Dortmund, Urteil vom 14. Mai 2014 – 5 O 107/14</title>
+    <short>LG Dortmund 5 O 107/14</short>
+    <date>2014-05-14</date>
+  </meta>
+
+  <section num="Tenor" title="Tenor" source="5_O_107_14_Urteil_20140514.html">
+    <paragraph lga:provision="DE-LGDO-2014-0514-tenor-1" lga:citation="LG Dortmund 5 O 107/14, Tenor"
+      lga:applies="DE-UWG-s3-1 DE-UWG-s8-1 DE-DDG-s5-1" lga:url="https://nrwe.justiz.nrw.de/lgs/dortmund/lg_dortmund/j2014/5_O_107_14_Urteil_20140514.html">Die einstweilige Verfügung vom 06.02.2014 wird aufgehoben und der Antrag auf Erlass einer einstweiligen Verfügung zurückgewiesen.</paragraph>
+    <paragraph lga:provision="DE-LGDO-2014-0514-tenor-2" lga:citation="LG Dortmund 5 O 107/14, Tenor"
+      lga:applies="DE-UWG-s3-1" lga:url="https://nrwe.justiz.nrw.de/lgs/dortmund/lg_dortmund/j2014/5_O_107_14_Urteil_20140514.html">Die Kosten des Verfahrens trägt der Verfügungskläger.</paragraph>
+    <paragraph lga:provision="DE-LGDO-2014-0514-tenor-3" lga:citation="LG Dortmund 5 O 107/14, Tenor"
+      lga:applies="DE-UWG-s3-1" lga:url="https://nrwe.justiz.nrw.de/lgs/dortmund/lg_dortmund/j2014/5_O_107_14_Urteil_20140514.html">Das Urteil ist vorläufig vollstreckbar gegen Sicherheitsleistung in Höhe von 110 % des jeweils zu vollstreckenden Betrages.</paragraph>
+  </section>
+
+  <section num="Tatbestand" title="Tatbestand" source="5_O_107_14_Urteil_20140514.html">
+    <paragraph num="3" lga:provision="DE-LGDO-2014-0514-rn3" lga:citation="LG Dortmund 5 O 107/14, Rn. 3"
+      lga:regulates="ProviderIdentification" lga:url="https://nrwe.justiz.nrw.de/lgs/dortmund/lg_dortmund/j2014/5_O_107_14_Urteil_20140514.html">Am 01.02.2014 trat der Verfügungsbeklagte, Rechtsanwalt in Hamm, unter seinem Namen und der Bezeichnung Rechtsanwalt/Fachanwalt für Verkehrsrecht in dem Internetportal „A“ auf. Hinsichtlich des genauen Inhalts dieses Internetauftritts des Verfügungsbeklagten wird auf Bl. 5f der Akte Bezug genommen.</paragraph>
+  </section>
+
+  <section num="Entscheidungsgründe" title="Entscheidungsgründe" source="5_O_107_14_Urteil_20140514.html">
+    <paragraph num="17" lga:provision="DE-LGDO-2014-0514-rn17" lga:citation="LG Dortmund 5 O 107/14, Rn. 17"
+      lga:applies="DE-UWG-s3-1 DE-UWG-s8-1" lga:url="https://nrwe.justiz.nrw.de/lgs/dortmund/lg_dortmund/j2014/5_O_107_14_Urteil_20140514.html">Die einstweilige Verfügung war auf den Widerspruch des Verfügungsbeklagten auf ihre Rechtmäßigkeit zu prüfen; dies führte zu ihrer Aufhebung und Zurückweisung des Antrags des Verfügungsklägers auf Erlass einer einstweiligen Verfügung vom 06.02.2014.</paragraph>
+    <paragraph num="18" lga:provision="DE-LGDO-2014-0514-rn18" lga:citation="LG Dortmund 5 O 107/14, Rn. 18"
+      lga:applies="DE-UWG-s3-1 DE-UWG-s8-1 DE-UWG-s8-3 DE-DDG-s5-1" lga:regulates="ProviderIdentification" lga:url="https://nrwe.justiz.nrw.de/lgs/dortmund/lg_dortmund/j2014/5_O_107_14_Urteil_20140514.html">Dem Verfügungskläger steht gegen den Verfügungsbeklagten kein Anspruch aus § 5 Abs. 1 TMG i.V.m. § 8 Abs. 1, Abs. 3 Nr. 1, 4 Nr. 11, 3 UWG auf Unterlassung des streitigen Internetauftritts zu, weil darin keine unlautere Wettbewerbshandlung zu sehen ist, die den Wettbewerb im Interesse der Marktteilnehmer nicht nur unwesentlich beeinträchtigt.</paragraph>
+    <paragraph num="20" lga:provision="DE-LGDO-2014-0514-rn20" lga:citation="LG Dortmund 5 O 107/14, Rn. 20"
+      lga:applies="DE-UWG-s3-1" lga:regulates="UnfairCommercialPractices" lga:url="https://nrwe.justiz.nrw.de/lgs/dortmund/lg_dortmund/j2014/5_O_107_14_Urteil_20140514.html">Nach § 3 UWG sind unlautere geschäftliche Handlungen unzulässig, wenn sie geeignet sind, die Interessen von Mitbewerbern, Verbrauchern oder sonstigen Marktteilnehmern spürbar zu beeinträchtigen.</paragraph>
+    <paragraph num="21" lga:provision="DE-LGDO-2014-0514-rn21" lga:citation="LG Dortmund 5 O 107/14, Rn. 21"
+      lga:interprets="DE-DDG-s5-1" lga:applies="DE-UWG-s3-1" lga:regulates="ProviderIdentification" lga:url="https://nrwe.justiz.nrw.de/lgs/dortmund/lg_dortmund/j2014/5_O_107_14_Urteil_20140514.html">Eine unlautere Handlung liegt nach § 4 Nr. 11 UWG vor, wenn einer gesetzlichen Vorschrift zuwider gehandelt wird, die auch dazu bestimmt ist, im Interesse der Marktteilnehmer das Marktverhalten zu regeln. Dazu zählt auch § 5 TMG, weil diese Vorschrift dem Verbraucherschutz und der Transparenz von geschäftsmäßig erbrachten Telediensten dient und insbesondere im Interesse der Verbraucher das Verhalten von Unternehmen und auch Freiberuflern im Rahmen von Internetangeboten bestimmt. Gegen § 5 Abs. 1 TMG verstößt, wer über das Internet geschäftsmäßig Dienstleistungen anbietet, ohne die erforderlichen Informationen über den Anbieter verfügbar zu halten.</paragraph>
+    <paragraph num="23" lga:provision="DE-LGDO-2014-0514-rn23" lga:citation="LG Dortmund 5 O 107/14, Rn. 23"
+      lga:applies="DE-UWG-s3-1 DE-UWG-s8-3" lga:regulates="UnfairCommercialPractices" lga:url="https://nrwe.justiz.nrw.de/lgs/dortmund/lg_dortmund/j2014/5_O_107_14_Urteil_20140514.html">Es kann jedoch dahinstehen, ob der Verfügungsbeklagte aufgrund seines Internetauftritts vom 1.2.2014 überhaupt werbend tätig geworden ist und in diesem Zusammenhang auch Mitbewerber des Verfügungsklägers im Sinne des § 8 Abs. 3 Nr. 1 UWG war. Es liegt jedenfalls keine spürbare Beeinträchtigung des Verfügungsklägers i.S.d. § 3 Abs. 1 UWG vor. Die Beeinträchtigung des Verfügungsklägers ist als so gering anzusehen, dass die Bagatellgrenze nicht überschritten ist. Es ist weder ein nennenswertes Konkurrenzverhältnis erkennbar noch liegt eine spürbare „Werbewirkung“ vor.</paragraph>
+    <paragraph num="25" lga:provision="DE-LGDO-2014-0514-rn25" lga:citation="LG Dortmund 5 O 107/14, Rn. 25"
+      lga:applies="DE-UWG-s3-1" lga:url="https://nrwe.justiz.nrw.de/lgs/dortmund/lg_dortmund/j2014/5_O_107_14_Urteil_20140514.html">Der räumlich maßgebliche Markt wird im Wesentlichen durch die Reichweite der Geschäftstätigkeit bestimmt. Er kann örtlich oder regional begrenzt sein. Hinsichtlich der räumlichen Marktbegrenzung kommt es darauf an, ob sich die Gebiete, in denen die Parteien Mandanten haben oder zu gewinnen versuchen, decken oder überschneiden. Bei mittelgroßen Kanzleien mit Sitz in Berlin und Hamburg soll nach der Rechtsprechung des Bundesgerichtshofs eine derartige Überschneidung vorliegen (BGH GRUR 2005, 520, 521).</paragraph>
+    <paragraph num="26" lga:provision="DE-LGDO-2014-0514-rn26" lga:citation="LG Dortmund 5 O 107/14, Rn. 26"
+      lga:applies="DE-UWG-s3-1 DE-UWG-s8-3" lga:url="https://nrwe.justiz.nrw.de/lgs/dortmund/lg_dortmund/j2014/5_O_107_14_Urteil_20140514.html">Vorliegend ist die räumliche Entfernung zwischen dem Kanzleisitz des Verfügungsklägers im Raum Stuttgart und dem Sitz der Kanzlei des Verfügungsbeklagten in Hamm wesentlich größer. Zudem ist der Verfügungskläger als Einzelanwalt tätig und hat auch aus diesem Gesichtspunkt einen kleineren Einzugsbereich als eine mittelgroße Kanzlei mit mehreren Anwälten. Weiterer konkreter Vortrag zu einem Wettbewerbsverhältnis zwischen den Parteien lässt sich dem Vorbringen des Verfügungsklägers nicht entnehmen. Sein Vortrag, der Verfügungsbeklagte sei als angestellter Rechtsanwalt in München tätig, ist angesichts des Umstandes, dass der Verfügungsbeklagte angestellter Rechtsanwalt in Hamm ist und von dem Verfügungskläger auch unter dieser Adresse in Anspruch genommen worden ist, nicht nachvollziehbar. Die Behauptung, beide Parteien hätten zudem „bis vor kurzem“ dieselbe Mandantin vertreten, ist unsubstantiiert. Ohne Benennung dieser konkreten Mandantin ist es dem Beklagten nicht möglich, sich zu dieser Behauptung einzulassen.</paragraph>
+    <paragraph num="28" lga:provision="DE-LGDO-2014-0514-rn28" lga:citation="LG Dortmund 5 O 107/14, Rn. 28"
+      lga:applies="DE-UWG-s3-1 DE-DDG-s5-1" lga:regulates="ProviderIdentification" lga:url="https://nrwe.justiz.nrw.de/lgs/dortmund/lg_dortmund/j2014/5_O_107_14_Urteil_20140514.html">Es liegt auch kein im Sinne des § 3 Abs. 1 UWG erheblicher Verstoß gegen § 5 Abs. 1 TMG vor.</paragraph>
+    <paragraph num="29" lga:provision="DE-LGDO-2014-0514-rn29" lga:citation="LG Dortmund 5 O 107/14, Rn. 29"
+      lga:interprets="DE-DDG-s5-1" lga:regulates="ProviderIdentification" lga:url="https://nrwe.justiz.nrw.de/lgs/dortmund/lg_dortmund/j2014/5_O_107_14_Urteil_20140514.html">Zwar hat der Verfügungsbeklagte in dem streitgegenständlichen Profil vom 1.2.2014 angegeben, dass er Rechtsanwalt und Fachanwalt für Verkehrsrecht ist, nicht jedoch spürbar für Dritte Mandanten geworben. Dies ergibt sich bereits aus dem Wortlaut des Internetauftritts. Die Überschriften „ich biete“ und „ich suche“, die darunter befindlichen Erklärungen sowie der weitere Inhalt des Internetauftritts des Verfügungsbeklagten ergeben deutlich ein Stellengesuch, nicht jedoch eine werbende, in Konkurrenz zum Verfügungskläger stehende Suche nach Mandanten. So wird keine konkrete Rechtsberatung von Mandanten angeboten, sondern nach „Vortrags- und Lehrtätigkeit; Neue[n] Betätigungsfelder[n] im Bereich Personalmanagement, Betriebsorganisation, Rechtsberatung gestützt auf und/oder unabhängig von [der] beruflichen Qualifikation mit Leitungsfunktion“ gesucht.</paragraph>
+  </section>
+</law>

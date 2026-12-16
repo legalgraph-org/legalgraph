@@ -334,6 +334,7 @@ lgv:SmallPlatformExemption a lgo:LegalConcept ;
 
 lgv:HostingLiabilityExemption a lgo:LegalConcept ;
     skos:inScheme lgv:ConsumerLawConcepts ;
+    skos:broader lgv:IntermediaryServiceLiabilityExemption ;
     skos:prefLabel "Liability exemption for hosting services"@en ;
     skos:definition "A provider that only stores information at a recipient's request is not liable for that information, provided it has no actual knowledge of illegal activity and, on obtaining such knowledge, acts expeditiously to remove or disable access (Article 6 DSA)."@en .
 
@@ -401,6 +402,36 @@ lgv:InformConsumersOfIllegalProducts a lgo:LegalConcept ;
     skos:inScheme lgv:ConsumerLawConcepts ;
     skos:prefLabel "Inform consumers of illegal products sold through the platform"@en ;
     skos:definition "Distance-selling platforms that learn a trader offered illegal products or services must tell affected consumers (within six months of purchase) about the illegality, the trader's identity and redress options, or publish that information on the interface (Article 32 DSA)."@en .
+
+lgv:IntermediaryServiceLiabilityExemption a lgo:LegalConcept ;
+    skos:inScheme lgv:ConsumerLawConcepts ;
+    skos:prefLabel "Conditional exemption from liability for intermediary services"@en , "Bedingte Haftungsfreistellung für Vermittlungsdienste"@de ;
+    skos:definition "Providers of mere-conduit, caching and hosting services are not liable for the information they transmit, automatically and temporarily store or host at a user's request when the conditions of Articles 4 to 6 DSA are met — in particular no actual knowledge of illegal activity or content and, on obtaining such knowledge, expeditious removal or disabling of access. In Germany DDG § 7 applies Articles 4 to 8 DSA to every service provider, including public bodies and services offered free of charge."@en .
+
+lgv:NoGeneralMonitoringObligation a lgo:LegalConcept ;
+    skos:inScheme lgv:ConsumerLawConcepts ;
+    skos:prefLabel "No general monitoring or active fact-finding obligation"@en , "Keine allgemeine Überwachungspflicht"@de ;
+    skos:definition "Providers of intermediary services cannot be obliged to monitor all the information they transmit or store, nor actively to seek facts or circumstances indicating illegal activity (Article 8 DSA); in Germany applied through DDG § 7 Abs. 1."@en .
+
+lgv:WirelessLocalNetworkAccess a lgo:LegalConcept ;
+    skos:inScheme lgv:ConsumerLawConcepts ;
+    skos:prefLabel "Internet access over a wireless local network"@en , "Internetzugang über ein drahtloses lokales Netzwerk"@de ;
+    skos:definition "A digital service that gives users internet access over a wireless local network (public Wi-Fi). A public authority may not oblige the provider, before access is granted, to collect and store users' personal data (registration), to require a password, or to shut the service down permanently; voluntary identification or other measures are allowed (DDG § 7 Abs. 2)."@en .
+
+lgv:IpBlockingClaim a lgo:LegalConcept ;
+    skos:inScheme lgv:ConsumerLawConcepts ;
+    skos:prefLabel "Blocking claim for infringement of intellectual property"@en , "Sperrungsanspruch"@de ;
+    skos:definition "Where a service transmits user-provided information or gives access to a communication network, a user used it to infringe another's intellectual property right, and the right holder has no other remedy, the right holder may demand that the provider block the use of the information to prevent repetition of the infringement; the block must be reasonable and proportionate, and costs are not recoverable unless the provider intentionally cooperated with the user (DDG § 8)."@en .
+
+lgv:AvmsProviderList a lgo:LegalConcept ;
+    skos:inScheme lgv:ConsumerLawConcepts ;
+    skos:prefLabel "List of audiovisual media and video-sharing platform providers"@en , "Liste der Anbieter von audiovisuellen Mediendiensten und Videosharingplattform-Anbietern"@de ;
+    skos:definition "The competent Land authority keeps a list of audiovisual media service providers and video-sharing platform providers whose Member State of establishment is Germany, recording the seat criteria of DDG § 2 Abs. 2–7 for each, and passes it to the federal ministry for culture and media, which forwards it to the European Commission (DDG § 9); the providers must give the authority the information it requests for this (DDG § 10)."@en .
+
+lgv:HyperlinkLiability a lgo:LegalConcept ;
+    skos:inScheme lgv:ConsumerLawConcepts ;
+    skos:prefLabel "Liability for posting hyperlinks"@en , "Haftung für Hyperlinks"@de ;
+    skos:definition "When posting a hyperlink to content made freely available on another website counts as a 'communication to the public' of a protected work under copyright: posting without the pursuit of financial gain by someone who did not know, and could not reasonably have known, that the work was published without the rightholder's consent is not such a communication, whereas links posted for profit carry a presumption of that knowledge (CJEU C-160/15 GS Media, Art. 3(1) Directive 2001/29/EC); under German law a link that merely eases access to generally available sources draws only proportionate examination duties, which grow once an infringement notice or action reveals the unlawfulness (BGH I ZR 317/01 Schöner Wetten)."@en .
 
 # --- Switzerland (DSG) -------------------------------------------------------------
 
@@ -678,3 +709,35 @@ lgv:PersonalDataBreach a lgo:LegalConcept ;
     skos:inScheme lgv:DataProtectionConcepts ;
     skos:prefLabel "Personal data breach"@en , "Verletzung des Schutzes personenbezogener Daten"@de ;
     skos:definition "A breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of or access to personal data (Article 4(12) GDPR); it must be notified to the supervisory authority and, in high-risk cases, to the people affected (Articles 33, 34 GDPR)."@en .
+
+lgv:ServiceInElectronicCommerce a lgo:LegalConcept ;
+    skos:inScheme lgv:ConsumerLawConcepts ;
+    skos:prefLabel "Service in electronic commerce"@en , "Dienstleistung im elektronischen Geschäftsverkehr"@de ;
+    skos:definition "A digital service under § 1(4) Nr. 1 DDG offered via websites and mobile applications, provided electronically and on individual request of a consumer with a view to concluding a consumer contract (BFSG § 2 Nr. 26); within the BFSG's scope when provided to consumers after 28 June 2025."@en .
+
+lgv:MarketSurveillanceAuthority a lgo:LegalConcept ;
+    skos:inScheme lgv:ConsumerLawConcepts ;
+    skos:prefLabel "Market surveillance authority"@en , "Marktüberwachungsbehörde"@de ;
+    skos:definition "The authority designated by Land law to carry out market surveillance (BFSG § 2 Nr. 22); the BFSG names no single body — § 20 obliges the Länder to ensure their own authorities can perform the tasks, and the central liaison point of Article 10(3) Regulation (EU) 2019/1020 is a separate role."@en .
+
+# --- Print media under Land press law and the Austrian MedienG ---------------------
+
+lgv:PrintWork a lgo:LegalConcept ;
+    skos:inScheme lgv:ConsumerLawConcepts ;
+    skos:prefLabel "Print work"@en , "Druckwerk"@de ;
+    skos:definition "Under the German Land press laws: writings, spoken recordings, graphic representations with or without text, and music with text or explanation, produced by letterpress or another mass-reproduction process and intended for distribution — a flyer, leaflet, poster, newspaper or book all count. Bremen's press law uses the broader term 'Medienwerk', which also covers works intended for distribution in electronic networks; the Austrian MedienG's 'Medienwerk' is its print equivalent."@en .
+
+lgv:PeriodicalPrintWork a lgo:LegalConcept ;
+    skos:inScheme lgv:ConsumerLawConcepts ;
+    skos:prefLabel "Periodical print work"@en , "Periodisches Druckwerk"@de ;
+    skos:definition "A Druckwerk (in Bremen a periodisches Medienwerk) that appears in a continuous, if irregular, sequence at intervals of no more than six months — newspapers, magazines and similar."@en .
+
+lgv:MediaWork a lgo:LegalConcept ;
+    skos:inScheme lgv:ConsumerLawConcepts ;
+    skos:prefLabel "Media work"@en , "Medienwerk"@de ;
+    skos:definition "Under the Bremen press law (PresseG BR), the successor term to 'Druckwerk': representations in writing, image, spoken language and music produced by letterpress or another mass-reproduction process or intended for distribution in electronic networks."@en .
+
+lgv:PeriodicalMediaWork a lgo:LegalConcept ;
+    skos:inScheme lgv:ConsumerLawConcepts ;
+    skos:prefLabel "Periodical media work"@en , "Periodisches Medienwerk"@de ;
+    skos:definition "A Medienwerk under the Bremen press law that appears in a continuous, if irregular, sequence at intervals of no more than six months."@en .

@@ -121,6 +121,38 @@ lg:AT-R-newsletter-impressum a lgo:Obligation ;
     lgo:requiresDisclosureOf lgv:ProviderName , lgv:GeographicAddress , lgv:PublisherName , lgv:PublisherAddress ;
     lgo:reviewStatus lgv:Draft .
 
+# --- Print media (§ 24 MedienG) ---------------------------------------------------
+# Austria's counterpart of the German Land press-law imprint: every Medienwerk (a print media
+# work) must name the media owner and the manufacturer and give the places of publication and
+# manufacture; periodical works add the addresses of owner and editorial office and the name and
+# address of the publisher (Herausgeber). Unlike the German statutes there is no 'harmless
+# printed matter' carve-out in § 24 — the scope question is decided by the Medienwerk definition
+# in § 1, and the reduced disclosure for personal-life media sits in § 25 Abs. 5, not here.
+
+lg:AT-R-print-imprint a lgo:Obligation ;
+    rdfs:label "MedienG § 24: imprint of a Medienwerk (print media work)"@en ;
+    rdfs:comment "Every Medienwerk — Austria's print-media-work term — must state the name or firm of the Medieninhaber and of the Hersteller as well as the Verlags- and Herstellungsort (place of publication and manufacture). The publication duty falls on the Medieninhaber (§ 24 Abs. 4); Abs. 5 lets a note on the Verleger under ABGB §§ 1172f be added, and for electronic media the particulars may be given together with the § 5 ECG information. The modelled items approximate the four particulars: ProviderName for the Medieninhaber's name, ManufacturerIdentity for the Hersteller's name, GeographicAddress for the two places. Unlike the German Land press laws, § 24 contains no exemption for harmless printed matter — whether a flyer is a Medienwerk is decided by the § 1 definition, and the reduced form of § 25 Abs. 5 concerns the owner disclosure, not this imprint."@en ;
+    lgo:establishedBy lg:AT-MEDIENG-s24-1 ;
+    lgo:bearer lgv:PrintWorkPublisher ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:AT ;
+    lgo:appliesWhen lgv:EstablishedInAustria , lgv:PublishesPrintWork ;
+    lgo:partOfDisclosure lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:ProviderName , lgv:GeographicAddress , lgv:ManufacturerIdentity ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:AT-R-print-imprint-periodical a lgo:Obligation ;
+    rdfs:label "MedienG § 24: periodical Medienwerk adds addresses and publisher"@en ;
+    rdfs:comment "On every periodical Medienwerk the address of the Medieninhaber and of the editorial office of the Medienunternehmen must additionally be given, together with the name and address of the Herausgeber; where the work has a table of contents it must say where the imprint can be found. Austria does not require a verantwortlicher Redakteur for print — that office is a feature of the German Land press laws."@en ;
+    lgo:establishedBy lg:AT-MEDIENG-s24-2 ;
+    lgo:bearer lgv:PrintWorkPublisher ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:AT ;
+    lgo:appliesWhen lgv:EstablishedInAustria , lgv:PublishesPrintWork , lgv:PeriodicPrintWork ;
+    lgo:partOfDisclosure lgv:ProviderIdentification ;
+    lgo:requiresDisclosureOf lgv:GeographicAddress , lgv:PublisherName , lgv:PublisherAddress ;
+    lgo:reviewStatus lgv:Draft .
+
 # --- Company details on the website (Directive 2017/1132 Art. 26) ---
 
 lg:AT-R-company-website a lgo:Obligation ;

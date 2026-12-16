@@ -763,6 +763,26 @@ c) distributed at least four times in a calendar year in comparable design (recu
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:AT-MEDIENG-s1-1-z5a-q1 .
 
+lg:AT-MEDIENG-s24-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "87ddcd007022e46d61884710060ec0b143516cd172796dcb17de6a69ccb3f6fe" ;
+    lgo:text "(1) On every media work (Medienwerk) the name or firm of the media owner and of the manufacturer as well as the place of publication and the place of manufacture must be stated."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-MEDIENG-s24-1-q1 .
+
+lg:AT-MEDIENG-s24-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "677d2044f48720a91d3fe0c1bf6800cbd380e0b450d4e3754c4d622e33d58979" ;
+    lgo:text "(2) On every periodical media work the address of the media owner and of the editorial office of the media undertaking must additionally be stated, together with the name and address of the publisher (Herausgeber). If a periodical media work contains a table of contents, it must also state where the imprint can be found."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-MEDIENG-s24-2-q1 .
+
 lg:AT-MEDIENG-s24-3-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -782,6 +802,16 @@ lg:AT-MEDIENG-s24-4-q1-en
     lgo:translatedOn "2026-11-27"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:AT-MEDIENG-s24-4-q1 .
+
+lg:AT-MEDIENG-s24-5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "46103b89c0fc46f93024af5d56d969e54830e3a54435438bf6da66ef08ba9ea0" ;
+    lgo:text "(5) A note on the publisher under §§ 1172f ABGB may be appended to the imprint."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-15"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-MEDIENG-s24-5-q1 .
 
 lg:AT-MEDIENG-s25-1-q1-en
     a lgo:Translation ;

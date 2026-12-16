@@ -1,0 +1,33 @@
+# Pressegesetz für das Land Nordrhein-Westfalen (Landespressegesetz NRW): the Land's press law.
+# Only the provisions the graph models are transcribed: § 7 (Druckwerk definitions and the
+# exemption for harmless printed matter) and § 8 (the press-law Impressum). recht.nrw.de serves
+# the consolidated law as HTML; the page changes on every request, so `fetch: html-fragment`
+# keeps only each section element as BeautifulSoup serialises it.
+# LPrG-NW.law.xml is written by the maintainers in schemas/law.xsd; `legalgraph sources verify`
+# checks every paragraph of it occurs word for word in the fragments.
+id: de/press-nw
+title: Pressegesetz für das Land Nordrhein-Westfalen (Landespressegesetz NRW)
+jurisdiction: DE-NW
+language: de
+publisher: Ministerium des Innern des Landes Nordrhein-Westfalen, recht.nrw.de
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: laws, ordinances and official decrees are official works without copyright"
+originals:
+  - file: LPrG-NW-7.fragment.html
+    url: https://recht.nrw.de/lrgv/gesetz/18052021-pressegesetz-fuer-das-land-nordrhein-westfalen-landespressegesetz-nrw
+    fetch: html-fragment
+    selector: "#ss-7-begriffsbestimmungen"
+    text_ignore: [".paragraph--action-alert", ".article-print"]
+    media_type: text/html
+    retrieved_on: 2026-12-15
+    sha256: 216bfd34a57fe58afe10cc724cc83b4a9326f268d7778a1aed4fef2666f1c9b6
+  - file: LPrG-NW-8.fragment.html
+    url: https://recht.nrw.de/lrgv/gesetz/18052021-pressegesetz-fuer-das-land-nordrhein-westfalen-landespressegesetz-nrw
+    fetch: html-fragment
+    selector: "#ss-8-impressum"
+    text_ignore: [".paragraph--action-alert", ".article-print"]
+    media_type: text/html
+    retrieved_on: 2026-12-15
+    sha256: ae870bef91967db810be0bd263a1f90e9ecd849d2b8eafdf7ce7e04b1d2f5320
+annotated: LPrG-NW.law.xml

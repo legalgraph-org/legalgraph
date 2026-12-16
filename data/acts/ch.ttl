@@ -97,6 +97,20 @@ lg:CH-MWSTG
     lgo:reviewStatus lgv:SourceChecked ;
     rdfs:comment "Swiss VAT act (SR 641.20). Art. 26 governs invoices: on request the supplier must issue an invoice identifying both parties, the nature of the supply, the supplier's name and place of business, the note that the supplier is entered in the register of taxable persons and the number under which it is entered (the VAT number), the date, the scope of the supply, the consideration and the tax rate and amount. The VAT number is an invoice duty, not a website or correspondence duty."@en .
 
+# --- BehiG (curated; checked against the Fedlex consolidated text, not stored as a source) ------
+
+lg:CH-BehiG a lgo:LegalAct ;
+    eli:title "Bundesgesetz vom 13. Dezember 2002 über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsgesetz, BehiG)"@de , "Federal Act on the Elimination of Discrimination against People with Disabilities (BehiG)"@en ;
+    lgo:shortName "BehiG" ;
+    eli:id_local "SR 151.3" ;
+    lgo:actType lgv:Statute ;
+    lgo:jurisdiction lg:CH ;
+    eli:date_document "2002-12-13"^^xsd:date ;
+    eli:first_date_entry_in_force "2004-01-01"^^xsd:date ;
+    lgo:sourceUrl "https://www.fedlex.admin.ch/eli/cc/2003/667/de"^^xsd:anyURI ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "Swiss disability-equality act (SR 151.3), checked against the Fedlex consolidated text of 1 July 2020 (not stored as a source). Scope (Art. 3): publicly accessible buildings and facilities, public-transport facilities and vehicles, housing with more than eight units, buildings with more than 50 workplaces, services of concessioned private undertakings and of public bodies, education and training, and federal employment relationships — ordinary private websites and e-commerce are not within it. Art. 6 separately forbids private providers of publicly offered services from discriminating against disabled people, and Art. 8(3) offers compensation, not an accessibility-design duty. Our reading: marketing claims that the BehiG obliges every Swiss website to be barrier-free overstate the current text."@en .
+
 # --- Guidance --------------------------------------------------------------------
 
 lg:CH-SECO-onlinehandel a lgo:Guidance ;

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Gesetz über die Presse (Pressegesetz) of the Free Hanseatic City of Bremen, § 7 and § 8,
+  written in schemas/law.xsd from the transparenz.bremen.de fragments. The words are the
+  portal's; only the structure is ours. `legalgraph sources verify` checks every paragraph below
+  occurs word for word in the fragment. Only the provisions the graph models are transcribed:
+  the Medienwerk definitions and the harmless-printed-matter exemption (§ 7) and the press-law
+  Impressum (§ 8, which still says Druckwerk).
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-PresseG-BR" lga:jurisdiction="DE-HB" lga:act-type="Statute"
+     lga:url="https://www.transparenz.bremen.de/metainformationen/gesetz-ueber-die-presse-pressegesetz-vom-16-maerz-1965-321072?asl=bremen203_tpgesetz.c.55340.de&amp;template=20_gp_ifg_meta_detail_d">
+  <meta>
+    <title>Gesetz über die Presse (Pressegesetz) — Bremen</title>
+    <short>PresseG BR</short>
+    <date>1965-03-16</date>
+  </meta>
+
+  <section num="§ 7" title="Begriffsbestimmungen" source="PresseG-BR-7.fragment.html">
+    <paragraph num="(1)"
+               lga:provision="DE-PresseG-BR-s7-1" lga:citation="§ 7 Abs. 1 PresseG BR"
+               lga:defines="MediaWork">Medienwerke im Sinne dieses Gesetzes sind alle mittels der Buchdruckerpresse, eines sonstigen zur Massenherstellung geeigneten Vervielfältigungsverfahrens hergestellten oder in Netzen in elektronischer Form zur Verbreitung bestimmten Darstellungen in Schrift, Bild, gesprochener Sprache und Musikalien.</paragraph>
+
+    <paragraph num="(2)"
+               lga:provision="DE-PresseG-BR-s7-2" lga:citation="§ 7 Abs. 2 PresseG BR"
+               lga:defines="MediaWork">Zu den Medienwerken gehören auch die vervielfältigten Mitteilungen, mit denen Nachrichtenagenturen, Pressekorrespondenzen, Materndienste, und ähnliche Unternehmen die Presse mit Beiträgen in Wort, Bild oder ähnlicher Weise versorgen. Als Medienwerke gelten ferner die von einem presseredaktionellen Hilfsunternehmen gelieferten Mitteilungen ohne Rücksicht auf die technische Form, in der sie geliefert werden.</paragraph>
+
+    <paragraph num="(3)"
+               lga:provision="DE-PresseG-BR-s7-3" lga:citation="§ 7 Abs. 3 PresseG BR"
+               lga:regulates="ProviderIdentification">Den Bestimmungen dieses Gesetzes über Medienwerke unterliegen nicht
+      <list>
+        <item num="1.">amtliche Medienwerke, soweit sie ausschließlich amtliche Mitteilungen enthalten,</item>
+        <item num="2."
+              lga:provision="DE-PresseG-BR-s7-3-nr2" lga:citation="§ 7 Abs. 3 Nr. 2 PresseG BR"
+              lga:regulates="ProviderIdentification">die nur Zwecken des Gewerbes und Verkehrs, des häuslichen und geselligen Lebens dienenden Medienwerke, wie Formulare, Preislisten, Werbedrucksachen, Familienanzeigen, Geschäfts-, Jahres- und Verwaltungsberichte und dergleichen sowie Stimmzettel für Wahlen.</item>
+      </list>
+    </paragraph>
+
+    <paragraph num="(4)"
+               lga:provision="DE-PresseG-BR-s7-4" lga:citation="§ 7 Abs. 4 PresseG BR"
+               lga:defines="PeriodicalMediaWork">Periodische Medienwerke sind Zeitungen, Zeitschriften und andere Medienwerke, die in ständiger, wenn auch unregelmäßiger Folge und im Abstand von nicht mehr als sechs Monaten erscheinen.</paragraph>
+  </section>
+
+  <section num="§ 8" title="Impressum" source="PresseG-BR-8.fragment.html">
+    <paragraph num="(1)"
+               lga:provision="DE-PresseG-BR-s8-1" lga:citation="§ 8 Abs. 1 PresseG BR"
+               lga:regulates="ProviderIdentification"
+               lga:requires="ProviderName GeographicAddress PublisherName PublisherAddress">Auf jedem im Geltungsbereich dieses Gesetzes erscheinenden Druckwerk müssen Name oder Firma und Anschrift des Druckers und des Verlegers, beim Selbstverlag Name und Anschrift des Verfassers oder des Herausgebers genannt sein. Soweit das Druckwerk nicht in Ausübung einer gewerblichen oder selbständigen beruflichen Tätigkeit erscheint, kann anstelle der privaten Wohnanschrift einer natürlichen Person eine Erreichbarkeitsanschrift angegeben werden.</paragraph>
+
+    <paragraph num="(2)"
+               lga:provision="DE-PresseG-BR-s8-2" lga:citation="§ 8 Abs. 2 PresseG BR"
+               lga:regulates="EditorialResponsibility"
+               lga:requires="ResponsibleEditor">Auf den periodischen Druckwerken sind ferner der Name und die Anschrift des verantwortlichen Redakteurs anzugeben. Sind mehrere Redakteure verantwortlich, so muß das Impressum die in Satz 1 geforderten Angaben für jeden von ihnen enthalten. Hierbei ist kenntlich zu machen, für welchen Teil oder sachlichen Bereich des Druckwerks jeder einzelne verantwortlich ist. Für den Anzeigenteil ist ein Verantwortlicher zu benennen; für diesen gelten die Vorschriften über den verantwortlichen Redakteur entsprechend.</paragraph>
+
+    <paragraph num="(3)"
+               lga:provision="DE-PresseG-BR-s8-3" lga:citation="§ 8 Abs. 3 PresseG BR"
+               lga:regulates="EditorialResponsibility"
+               lga:requires="ResponsibleEditor">Zeitungen und Anschlußzeitungen, die regelmäßig wesentliche Teile fertig übernehmen, haben im Impressum auch den für den übernommenen Teil verantwortlichen Redakteur zu benennen.</paragraph>
+  </section>
+</law>
