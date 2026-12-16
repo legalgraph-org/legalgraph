@@ -464,6 +464,92 @@ lgv:OptOutPreferenceSignal a lgo:LegalConcept ;
     skos:altLabel "Global Privacy Control"@en ;
     skos:definition "A signal sent by a browser or device, such as Global Privacy Control, that tells a business the consumer opts out of sale and sharing. A business that honours it may do without the opt-out links (Cal. Civ. Code § 1798.135(b))."@en .
 
+lgv:CcpaConsumerDefinition a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Consumer under the CCPA"@en ;
+    skos:definition "A natural person who is a California resident, as defined in section 17014 of Title 18 of the California Code of Regulations as that section read on September 1, 2017, however identified, including by any unique identifier (Cal. Civ. Code § 1798.140(i))."@en .
+
+lgv:CcpaPersonalInformationDefinition a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Personal information under the CCPA"@en ;
+    skos:definition "Information that identifies, relates to, describes, is reasonably capable of being associated with, or could reasonably be linked, directly or indirectly, with a particular consumer or household, including the enumerated categories of identifiers, commercial information, internet activity, geolocation data, inferences and sensitive personal information; it does not include publicly available information, deidentified or aggregate consumer information (Cal. Civ. Code § 1798.140(v))."@en .
+
+lgv:CcpaSellDefinition a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Sell under the CCPA"@en ;
+    skos:definition "Disclosing a consumer's personal information to a third party for monetary or other valuable consideration; not a sale when the consumer directs the disclosure, for opted-out-consumer alerting, or in a merger or similar transaction used consistently with the title (Cal. Civ. Code § 1798.140(ad))."@en .
+
+lgv:CcpaShareDefinition a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Share under the CCPA"@en ;
+    skos:definition "Disclosing a consumer's personal information to a third party for cross-context behavioural advertising, whether or not for monetary or other valuable consideration; the same consumer-directed, alerting and merger exceptions apply (Cal. Civ. Code § 1798.140(ah))."@en .
+
+lgv:CcpaSensitivePersonalInformationDefinition a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Sensitive personal information under the CCPA"@en ;
+    skos:definition "Personal information revealing identifiers and credentials, precise geolocation, racial or ethnic origin, religious or philosophical beliefs or union membership, mail and message contents, genetic data and neural data, plus information processed to identify a consumer biometrically or collected and analysed about health, sex life or sexual orientation; publicly available sensitive personal information is excluded (Cal. Civ. Code § 1798.140(ae))."@en .
+
+lgv:RightToDelete a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Right to delete personal information"@en ;
+    skos:definition "Consumers may request that a business delete personal information the business collected from them. The business must also tell its service providers and contractors to delete it and tell the third parties it sold or shared it to, unless impossible or disproportionate; eight statutory purposes allow retention (Cal. Civ. Code § 1798.105)."@en .
+
+lgv:RightToCorrect a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Right to correct inaccurate personal information"@en ;
+    skos:definition "Consumers may request that a business that maintains inaccurate personal information about them correct it, taking into account the nature of the information and the purposes of processing; the business must use commercially reasonable efforts (Cal. Civ. Code § 1798.106)."@en .
+
+lgv:RightToKnow a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Right to know"@en ;
+    skos:altLabel "Right to access"@en ;
+    skos:definition "Consumers may request disclosure of the categories, sources, business or commercial purposes and third-party recipients of the personal information collected about them and the specific pieces collected (§ 1798.110), and of the personal information sold or shared and to whom (§ 1798.115)."@en .
+
+lgv:NonDiscrimination a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Non-discrimination"@en ;
+    skos:definition "A business may not discriminate against a consumer because the consumer exercised a CCPA right — denying goods or services, charging different prices or rates, providing a different level or quality of goods or services, suggesting a different price or quality, or retaliating against an employee or contractor — except that a different price or quality reasonably related to the value of the consumer's data is allowed, as are loyalty, rewards and club-card programmes (Cal. Civ. Code § 1798.125(a))."@en .
+
+lgv:FinancialIncentives a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Financial incentives under the CCPA"@en ;
+    skos:definition "Payments or other benefits a business may offer for the collection, sale, sharing or retention of personal information, or a different price, rate, level or quality of goods or services reasonably related to the value of the consumer's data, provided the business notifies consumers and the consumer gives prior opt-in consent; the incentives must not be unjust, unreasonable, coercive or usurious (Cal. Civ. Code § 1798.125(b))."@en .
+
+lgv:PrivateRightOfAction a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Private right of action"@en ;
+    skos:definition "A consumer whose unencrypted personal information is subject to unauthorised access and exfiltration, theft or disclosure through a breach of the duty of reasonable security may sue for statutory damages, injunctive or declaratory relief and other relief, after a 30-day written notice that lets the business cure (Cal. Civ. Code § 1798.150)."@en .
+
+lgv:StatutoryDamages a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Statutory damages"@en ;
+    skos:definition "Damages of not less than USD 100 and not more than USD 750 per consumer per incident, or actual damages if greater, adjusted for inflation under § 1798.199.95(d) — USD 107 to USD 799 from 1 January 2025 (Cal. Civ. Code § 1798.150(a)(1)(A))."@en .
+
+lgv:CcpaExemption a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "CCPA exemption"@en ;
+    skos:definition "Conduct the CCPA's obligations do not restrict, including collecting, selling or sharing a consumer's personal information when every aspect of that commercial conduct takes place wholly outside California (Cal. Civ. Code § 1798.145(a)(1)(G))."@en .
+
+lgv:CcpaPenaltyAdjustment a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "CCPA penalty adjustment"@en ;
+    skos:definition "On 1 January of every odd-numbered year the CPPA adjusts the CCPA's monetary thresholds — the business revenue trigger, the statutory damages band, the administrative fines and the Attorney General's civil penalties — for the California CPI, posting them by 15 January (Cal. Civ. Code § 1798.199.95(d))."@en .
+
+lgv:PenaltyFundAllocation a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Penalty fund allocation"@en ;
+    skos:definition "Administrative fines and civil penalties and their settlements are deposited in the Consumer Privacy Fund: 95 percent to enforcement subfunds for the CPPA or the Attorney General and 5 percent to the Consumer Privacy Grant Subfund (Cal. Civ. Code §§ 1798.155(b), 1798.199.90(b))."@en .
+
+lgv:EnforcementCoordination a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "CCPA enforcement coordination"@en ;
+    skos:definition "The CPPA stays its administrative action or investigation at the Attorney General's request, and the Attorney General may not bring a civil action for a violation the agency has already decided or ordered against (Cal. Civ. Code § 1798.199.90(c), (d))."@en .
+
+lgv:PenaltyMitigation a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Penalty mitigation"@en ;
+    skos:definition "A court or the agency considers a violator's good faith cooperation in setting an administrative fine or civil penalty, and no one is required to pay both an administrative fine and a civil penalty for the same violation (Cal. Civ. Code § 1798.199.100)."@en .
+
 # --- United Kingdom ------------------------------------------------------------------
 
 lgv:UkScopeCriteria a skos:ConceptScheme ;
@@ -741,3 +827,30 @@ lgv:PeriodicalMediaWork a lgo:LegalConcept ;
     skos:inScheme lgv:ConsumerLawConcepts ;
     skos:prefLabel "Periodical media work"@en , "Periodisches Medienwerk"@de ;
     skos:definition "A Medienwerk under the Bremen press law that appears in a continuous, if irregular, sequence at intervals of no more than six months."@en .
+
+# --- Statutory record retention (HGB, AO, UStG) --------------------------------
+
+lgv:RecordRetention a lgo:LegalConcept ;
+    skos:inScheme lgv:ConsumerLawConcepts ;
+    skos:prefLabel "Statutory record retention"@en , "Gesetzliche Aufbewahrungspflicht"@de ;
+    skos:definition "Commercial and tax law requires merchants and other record-keepers to keep books, commercial letters, vouchers and invoices for fixed periods: ten years for annual financial statements and similar, eight years for accounting vouchers (Buchungsbelege) and invoices under § 14b UStG, six years for the rest (§ 257 HGB, § 147 AO); the period starts at the end of the calendar year in which the record arose, and the tax code's longer rule prevails where they differ."@en .
+
+# --- Employment and anti-discrimination law (AGG, ArbGG) ------------------------
+
+lgv:EmploymentLawConcepts a skos:ConceptScheme ;
+    skos:prefLabel "Employment and anti-discrimination law concepts"@en , "Arbeits- und antidiskriminierungsrechtliche Begriffe"@de .
+
+lgv:EqualTreatment a lgo:LegalConcept ;
+    skos:inScheme lgv:EmploymentLawConcepts ;
+    skos:prefLabel "Equal treatment / non-discrimination"@en , "Gleichbehandlung"@de ;
+    skos:definition "The AGG prohibits discrimination in employment on grounds of race, ethnic origin, gender, religion or belief, disability, age or sexual identity (§§ 1, 7 AGG); breach entitles the employee to damages and compensation (§ 15 AGG) and shifts the burden of proof to the employer on indications (§ 22 AGG)."@en .
+
+lgv:BurdenOfProof a lgo:LegalConcept ;
+    skos:inScheme lgv:EmploymentLawConcepts ;
+    skos:prefLabel "Burden of proof"@en , "Beweislast"@de ;
+    skos:definition "Under § 22 AGG, once the claimant proves indications that a disadvantage was based on a ground named in § 1 AGG, the other party bears the burden of proving that no breach of the anti-discrimination rules occurred."@en .
+
+lgv:PreclusivePeriod a lgo:LegalConcept ;
+    skos:inScheme lgv:EmploymentLawConcepts ;
+    skos:prefLabel "Preclusive period"@en , "Ausschlussfrist"@de ;
+    skos:definition "A deadline within which a claim or action must be asserted or brought, failing which the right is lost — not the ordinary limitation period. AGG § 15(4) requires the compensation claim to be asserted in writing within two months; ArbGG § 61b(1) requires the action to be filed within three months of that assertion."@en .

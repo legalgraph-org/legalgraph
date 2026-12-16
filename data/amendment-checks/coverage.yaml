@@ -7,8 +7,10 @@
 # function in legalgraph.amendments; `arg` is the portal-side identifier.
 
 # --- DE: gesetze-im-internet standangabe ---------------------------------------
+DE-AGG: {kind: gesetze, arg: agg}
 DE-AO: {kind: gesetze, arg: ao_1977}
 DE-AktG: {kind: gesetze, arg: aktg}
+DE-ArbGG: {kind: gesetze, arg: arbgg}
 DE-BApO: {kind: gesetze, arg: bapo}
 DE-BDSG: {kind: gesetze, arg: bdsg_2018}
 DE-BFSG: {kind: gesetze, arg: bfsg}

@@ -240,3 +240,27 @@ lg:DE-KIMIG-amendment-check
     lgo:sourceUrl "https://www.gesetze-im-internet.de/ki-mig/"^^xsd:anyURI ;
     lgo:sourceIsCurrent true ;
     rdfs:comment "Act of 22 July 2026 (BGBl. 2026 I Nr. 223), in force 29 July 2026; the committed XML shows no standangabe entry, so there is no recorded amendment yet."@en .
+
+lg:DE-AGG
+    lgo:amendmentCheck lg:DE-AGG-amendment-check .
+
+lg:DE-AGG-amendment-check
+    a lgo:AmendmentCheck ;
+    lgo:checkedOn "2026-12-16"^^xsd:date ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/agg/"^^xsd:anyURI ;
+    lgo:lastKnownAmendment "Art. 15 G v. 22.12.2023 I Nr. 414" ;
+    lgo:lastKnownAmendmentDate "2023-12-22"^^xsd:date ;
+    lgo:sourceIsCurrent true ;
+    rdfs:comment "standangabe of the committed gesetze-im-internet XML."@en .
+
+lg:DE-ArbGG
+    lgo:amendmentCheck lg:DE-ArbGG-amendment-check .
+
+lg:DE-ArbGG-amendment-check
+    a lgo:AmendmentCheck ;
+    lgo:checkedOn "2026-12-16"^^xsd:date ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/arbgg/"^^xsd:anyURI ;
+    lgo:lastKnownAmendment "Art. 11 G v. 22.10.2026 I Nr. 321" ;
+    lgo:lastKnownAmendmentDate "2026-10-22"^^xsd:date ;
+    lgo:sourceIsCurrent true ;
+    rdfs:comment "standangabe of the committed gesetze-im-internet XML; it also notes an indirect change through Art. 154a Nr. 3 lit. a G v. 20.11.2019 I 1626 that could not take effect."@en .

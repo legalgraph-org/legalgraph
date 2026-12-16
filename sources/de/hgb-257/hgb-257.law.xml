@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Handelsgesetzbuch § 257 (Aufbewahrung von Unterlagen; Aufbewahrungsfristen), written in
+  schemas/law.xsd from the official XML of gesetze-im-internet.de (BJNR002190897). The words
+  are the statute's; only the structure is ours. `legalgraph sources verify` checks the schema.
+  Abs. 1, 4 and 5 carry the graph annotations; Abs. 2 and 3 are transcribed for context.
+  BEG IV (BGBl. 2024 I Nr. 323) shortened Buchungsbelege from ten to eight years: the version
+  in force from 1 January 2025 reads "acht Jahre" in Abs. 4; the transition rule is HGBEG Art. 95.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-HGB" lga:jurisdiction="DE" lga:act-type="Statute"
+     lga:url="https://www.gesetze-im-internet.de/hgb/__257.html">
+  <meta>
+    <title>Handelsgesetzbuch § 257 – Aufbewahrung von Unterlagen; Aufbewahrungsfristen</title>
+  </meta>
+
+  <section num="§ 257" title="Aufbewahrung von Unterlagen; Aufbewahrungsfristen" source="BJNR002190897.xml">
+    <paragraph num="(1)" lga:provision="DE-HGB-s257-1" lga:citation="§ 257 Abs. 1 HGB" lga:regulates="RecordRetention" lga:url="https://www.gesetze-im-internet.de/hgb/__257.html">Jeder Kaufmann ist verpflichtet, die folgenden Unterlagen geordnet aufzubewahren:
+      <list>
+        <item num="1.">Handelsbücher, Inventare, Eröffnungsbilanzen, Jahresabschlüsse, Einzelabschlüsse nach § 325 Abs. 2a, Lageberichte, Konzernabschlüsse, Konzernlageberichte sowie die zu ihrem Verständnis erforderlichen Arbeitsanweisungen und sonstigen Organisationsunterlagen,</item>
+        <item num="2.">die empfangenen Handelsbriefe,</item>
+        <item num="3.">Wiedergaben der abgesandten Handelsbriefe,</item>
+        <item num="4.">Belege für Buchungen in den von ihm nach § 238 Abs. 1 zu führenden Büchern (Buchungsbelege).</item>
+      </list>
+    </paragraph>
+    <paragraph num="(2)">Handelsbriefe sind nur Schriftstücke, die ein Handelsgeschäft betreffen.</paragraph>
+    <paragraph num="(3)">Mit Ausnahme der Eröffnungsbilanzen und Abschlüsse können die in Absatz 1 aufgeführten Unterlagen auch als Wiedergabe auf einem Bildträger oder auf anderen Datenträgern aufbewahrt werden, wenn dies den Grundsätzen ordnungsmäßiger Buchführung entspricht und sichergestellt ist, daß die Wiedergabe oder die Daten
+      <list>
+        <item num="1.">mit den empfangenen Handelsbriefen und den Buchungsbelegen bildlich und mit den anderen Unterlagen inhaltlich übereinstimmen, wenn sie lesbar gemacht werden,</item>
+        <item num="2.">während der Dauer der Aufbewahrungsfrist verfügbar sind und jederzeit innerhalb angemessener Frist lesbar gemacht werden können.</item>
+      </list>
+      Sind Unterlagen auf Grund des § 239 Abs. 4 Satz 1 auf Datenträgern hergestellt worden, können statt des Datenträgers die Daten auch ausgedruckt aufbewahrt werden; die ausgedruckten Unterlagen können auch nach Satz 1 aufbewahrt werden.</paragraph>
+    <paragraph num="(4)" lga:provision="DE-HGB-s257-4" lga:citation="§ 257 Abs. 4 HGB" lga:regulates="RecordRetention" lga:url="https://www.gesetze-im-internet.de/hgb/__257.html">Die in Absatz 1 Nummer 1 aufgeführten Unterlagen sind zehn Jahre, die in Absatz 1 Nummer 4 aufgeführten Unterlagen acht Jahre und die sonstigen in Absatz 1 aufgeführten Unterlagen sechs Jahre aufzubewahren. Abweichend von Satz 1 sind bei Personen oder Gesellschaften, die
+      <list>
+        <item num="1.">Institute im Sinne des § 1 Absatz 1b des Kreditwesengesetzes sind, einschließlich Zweigstellen nach § 53 des Kreditwesengesetzes,</item>
+        <item num="2.">der Aufsicht nach § 1 Absatz 1 des Versicherungsaufsichtsgesetzes unterliegen oder</item>
+        <item num="3.">Wertpapierinstitute im Sinne des § 2 Absatz 1 des Wertpapierinstitutsgesetzes sind,</item>
+      </list>
+      die in Absatz 1 Nummer 4 aufgeführten Unterlagen zehn Jahre aufzubewahren.</paragraph>
+    <paragraph num="(5)" lga:provision="DE-HGB-s257-5" lga:citation="§ 257 Abs. 5 HGB" lga:regulates="RecordRetention" lga:url="https://www.gesetze-im-internet.de/hgb/__257.html">Die Aufbewahrungsfrist beginnt mit dem Schluß des Kalenderjahrs, in dem die letzte Eintragung in das Handelsbuch gemacht, das Inventar aufgestellt, die Eröffnungsbilanz oder der Jahresabschluß festgestellt, der Einzelabschluss nach § 325 Abs. 2a oder der Konzernabschluß aufgestellt, der Handelsbrief empfangen oder abgesandt worden oder der Buchungsbeleg entstanden ist.</paragraph>
+  </section>
+</law>

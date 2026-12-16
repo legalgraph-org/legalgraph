@@ -117,6 +117,12 @@ lgv:RegularHighRiskProcessingOfSwissResidents lgo:basedOn lg:CH-DSG-art14-1 .
 lgv:EstablishedInSwitzerland lgo:basedOn lg:CH-DSG-art14-1 .
 lgv:HonoursOptOutPreferenceSignal lgo:basedOn lg:US-CA-CCPA-1798-135-b-1 .
 lgv:UsesSensitiveDataForOtherPurposes lgo:basedOn lg:US-CA-CCPA-1798-121-a .
+lgv:VerifiableConsumerRequest lgo:basedOn lg:US-CA-CCPA-1798-105-c , lg:US-CA-CCPA-1798-106-c ,
+    lg:US-CA-CCPA-1798-110-b , lg:US-CA-CCPA-1798-115-b .
+lgv:ExercisesCcpaRights lgo:basedOn lg:US-CA-CCPA-1798-105-a , lg:US-CA-CCPA-1798-106-a ,
+    lg:US-CA-CCPA-1798-110-a , lg:US-CA-CCPA-1798-115-a , lg:US-CA-CCPA-1798-120-a ,
+    lg:US-CA-CCPA-1798-121-a , lg:US-CA-CCPA-1798-125-a .
+lgv:OffersCcpaFinancialIncentives lgo:basedOn lg:US-CA-CCPA-1798-125-b .
 lgv:EstablishedInTheUnitedKingdom lgo:basedOn lg:GB-UK-GDPR-art3-1 .
 lgv:OffersGoodsOrServicesInTheUk lgo:basedOn lg:GB-UK-GDPR-art3-2 .
 lgv:MonitorsBehaviourInTheUk lgo:basedOn lg:GB-UK-GDPR-art3-2 .

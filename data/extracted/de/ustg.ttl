@@ -21,6 +21,56 @@ lg:DE-UStG
     lgo:sourceDocument lg:DE-UStG-source ;
     lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/"^^xsd:anyURI .
 
+lg:DE-UStG-s14b-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UStG ;
+    lgo:citation "§ 14b Abs. 1 UStG" ;
+    lgo:regulates lgv:RecordRetention ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UStG-source ;
+    lgo:sourceElement "/dokumente/norm[43]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/__14b.html"^^xsd:anyURI .
+
+lg:DE-UStG-s14b-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UStG-s14b-1 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UStG-source ;
+    lgo:sourceElement "/dokumente/norm[43]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/__14b.html"^^xsd:anyURI ;
+    lgo:text """(1) Der Unternehmer hat ein Doppel der Rechnung, die er selbst oder ein Dritter in seinem Namen und für seine Rechnung ausgestellt hat, sowie alle Rechnungen, die er erhalten oder die ein Leistungsempfänger oder in dessen Namen und für dessen Rechnung ein Dritter ausgestellt hat, acht Jahre aufzubewahren. Die Rechnungen müssen für den gesamten Zeitraum die Anforderungen des § 14 Absatz 3 Satz 1 erfüllen. Die Aufbewahrungsfrist beginnt mit dem Schluss des Kalenderjahres, in dem die Rechnung ausgestellt worden ist; § 147 Abs. 3 der Abgabenordnung bleibt unberührt. Die Sätze 1 bis 3 gelten auch
+1. für Fahrzeuglieferer (§ 2a);
+2. in den Fällen, in denen der letzte Abnehmer die Steuer nach § 13a Abs. 1 Nr. 5 schuldet, für den letzten Abnehmer;
+3. in den Fällen, in denen der Leistungsempfänger die Steuer nach § 13b Absatz 5 schuldet, für den Leistungsempfänger.
+In den Fällen des § 14 Absatz 2 Satz 2 Nummer 3 hat der Leistungsempfänger die Rechnung, einen Zahlungsbeleg oder eine andere beweiskräftige Unterlage zwei Jahre gemäß den Sätzen 2 und 3 aufzubewahren, soweit er
+1. nicht Unternehmer ist oder
+2. Unternehmer ist, aber die Leistung für seinen nichtunternehmerischen Bereich verwendet."""@de .
+
+lg:DE-UStG-s27-40
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UStG ;
+    lgo:citation "§ 27 Abs. 40 UStG" ;
+    lgo:regulates lgv:RecordRetention ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UStG-source ;
+    lgo:sourceElement "/dokumente/norm[92]/textdaten[1]/text[1]/Content[1]/P[42]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/__27.html"^^xsd:anyURI .
+
+lg:DE-UStG-s27-40-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UStG-s27-40 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UStG-source ;
+    lgo:sourceElement "/dokumente/norm[92]/textdaten[1]/text[1]/Content[1]/P[42]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/__27.html"^^xsd:anyURI ;
+    lgo:text """(40) § 14b Absatz 1 Satz 1 in der ab dem 1. Januar 2025 geltenden Fassung ist auf alle Rechnungen anzuwenden, deren Aufbewahrungsfrist am 31. Dezember 2024 noch nicht abgelaufen ist. Bei Unternehmen, die
+1. Institute im Sinne des § 1 Absatz 1b des Kreditwesengesetzes sind, einschließlich Zweigstellen nach § 53 des Kreditwesengesetzes,
+2. der Aufsicht nach § 1 Absatz 1 des Versicherungsaufsichtsgesetzes unterliegen oder
+3. Wertpapierinstitute im Sinne des § 2 Absatz 1 des Wertpapierinstitutsgesetzes sind,
+ist § 14b Absatz 1 Satz 1 in der ab dem 1. Januar 2025 geltenden Fassung abweichend von Satz 1 erstmals auf Unterlagen anzuwenden, deren Aufbewahrungsfrist nach § 14b Absatz 1 Satz 1 in der bis einschließlich 31. Dezember 2024 geltenden Fassung am 1. Januar 2026 noch nicht abgelaufen ist."""@de .
+
 lg:DE-UStG-s27a-1
     a lgo:Provision ;
     eli:is_part_of lg:DE-UStG ;

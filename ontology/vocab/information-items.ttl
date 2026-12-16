@@ -350,6 +350,11 @@ lgv:SoldOrSharedCategories a lgo:InformationItem ;
     skos:inScheme lgv:InformationItems ;
     skos:prefLabel "Categories of personal information sold or shared in the last 12 months (or that none were)"@en .
 
+lgv:SpecificPiecesOfPersonalData a lgo:InformationItem ;
+    skos:inScheme lgv:InformationItems ;
+    skos:prefLabel "The specific pieces of personal information collected"@en ;
+    skos:definition "The particular pieces of personal information a business has collected about a consumer, disclosed on a verifiable request to know (Cal. Civ. Code § 1798.110(a)(5))."@en .
+
 lgv:OrderingProcessInformation a lgo:InformationItem ;
     skos:inScheme lgv:InformationItems ;
     skos:prefLabel "Steps to conclude the contract, filing, error correction and languages"@en ;

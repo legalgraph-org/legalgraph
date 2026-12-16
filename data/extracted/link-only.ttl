@@ -152,6 +152,94 @@ lg:CH-ZHHR-gut-zu-wissen-webseiten
     lgo:sourceUrl "https://www.zh.ch/de/wirtschaft-arbeit/handelsregister/gut-zu-wissen.html"^^xsd:anyURI ;
     rdfs:comment "After registration the firm name must be used as it stands in the commercial register: always stated in full and unaltered, as Art. 954a OR requires. The guidance lists the uses the duty covers — letters, e-mails, order forms, invoices and websites."@en .
 
+lg:DE-BERLIN-JB22-ruecknahme
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BLNBDI-JB2022 ;
+    lgo:citation "BlnBDI, Jahresbericht 2022, § 8.2" ;
+    lgo:interprets lg:EU-2016-679-art17-1 , lg:EU-2016-679-art5-1-e ;
+    lgo:regulates lgv:RightToErasure ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.datenschutz-berlin.de/jahresbericht-2022/"^^xsd:anyURI ;
+    rdfs:comment "Where the applicant withdraws the application there is no legal basis for further processing and the documents must be deleted without delay; the authority provides a model form for the deletion request, which the controller has one month to answer."@en .
+
+lg:DE-BERLIN-JB22-sechs-monate
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BLNBDI-JB2022 ;
+    lgo:citation "BlnBDI, Jahresbericht 2022, § 8.2" ;
+    lgo:interprets lg:DE-AGG-s15-4 , lg:DE-ArbGG-s61b-1 , lg:EU-2016-679-art17-3-e ;
+    lgo:regulates lgv:RecordRetention ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.datenschutz-berlin.de/jahresbericht-2022/"^^xsd:anyURI ;
+    rdfs:comment "After a rejection the employer or authority may keep the application and documentation of the selection process, including its evaluation, to defend against a lawsuit; the report states a period of up to six months, derived from the applicable AGG and ArbGG deadlines and possible delays in serving the action."@en .
+
+lg:DE-BERLIN-JB22-suchmaschinen
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BLNBDI-JB2022 ;
+    lgo:citation "BlnBDI, Jahresbericht 2022, § 8.2" ;
+    lgo:interprets lg:EU-2016-679-art17-1 ;
+    lgo:regulates lgv:RightToErasure ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.datenschutz-berlin.de/jahresbericht-2022/"^^xsd:anyURI ;
+    rdfs:comment "In a case the authority handled, rejected applicants' documents stayed publicly retrievable through search-engine caches after removal from the employer's own site; the report notes case law of the Kammergericht Berlin that the controller can be responsible for deleting personal data still held in search engines."@en .
+
+lg:DE-BFDI-BEWERBUNG
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:publisher "Bundesbeauftragter für den Datenschutz und die Informationsfreiheit (BfDI)" ;
+    dcterms:title "FAQ Beschäftigtendatenschutz — Datenschutz bei Bewerbungen" ;
+    eli:title "BfDI FAQ on employment data protection: applications"@en , "FAQ Beschäftigtendatenschutz — Datenschutz bei Bewerbungen"@de ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "FAQ of the federal data-protection authority; no reuse notice on the page, so its points are stated in our words and the page is linked" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "BfDI, FAQ Beschäftigtendatenschutz" ;
+    lgo:sourceUrl "https://www.bfdi.bund.de/DE/Buerger/Inhalte/Arbeit-Besch%C3%A4ftigung/Besch%C3%A4ftigtendatenschutz/FAQ_Besch%C3%A4ftigtendatenschutz.html"^^xsd:anyURI ;
+    lgo:supports lg:DE-AGG-s15-4 , lg:DE-ArbGG-s61b-1 , lg:EU-2016-679-art17-1 , lg:EU-2016-679-art17-3-e , lg:EU-2016-679-art5-1-e ;
+    rdfs:comment "Guidance, not binding text: after an unsuccessful application the documents must be returned or destroyed; the BfDI considers retention for up to six months from withdrawal or receipt of the rejection admissible for defending against AGG claims, with head-data exceptions for some authorities' repeat-application rules."@en .
+
+lg:DE-BFDI-BEWERBUNG-ki
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFDI-BEWERBUNG ;
+    lgo:citation "BfDI, FAQ Beschäftigtendatenschutz, Datenschutz bei Bewerbungen" ;
+    lgo:interprets lg:EU-2016-679-art22-1 ;
+    lgo:regulates lgv:AutomatedIndividualDecision ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.bfdi.bund.de/DE/Buerger/Inhalte/Arbeit-Besch%C3%A4ftigung/Besch%C3%A4ftigtendatenschutz/FAQ_Besch%C3%A4ftigtendatenschutz.html"^^xsd:anyURI ;
+    rdfs:comment "AI-based screening in applications must rest on a documented legal basis, be transparent to applicants, and respect the right not to be subject to an exclusively automated decision (Art. 22(1) GDPR); access to recordings must be limited and recordings deleted in good time."@en .
+
+lg:DE-BFDI-BEWERBUNG-loeschung
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFDI-BEWERBUNG ;
+    lgo:citation "BfDI, FAQ Beschäftigtendatenschutz, Rückgabe bzw. Löschung der Bewerbungsunterlagen" ;
+    lgo:interprets lg:EU-2016-679-art17-1 , lg:EU-2016-679-art5-1-e ;
+    lgo:regulates lgv:RightToErasure ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.bfdi.bund.de/DE/Buerger/Inhalte/Arbeit-Besch%C3%A4ftigung/Besch%C3%A4ftigtendatenschutz/FAQ_Besch%C3%A4ftigtendatenschutz.html"^^xsd:anyURI ;
+    rdfs:comment "After an unsuccessful application the application documents must in principle be deleted or returned to the applicant, under the data-minimisation and storage-limitation principles (Art. 5(1)(c) and (e) GDPR) and Art. 17(1)(a); a withdrawn application likewise ends the basis for processing."@en .
+
+lg:DE-BFDI-BEWERBUNG-sechs-monate
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-BFDI-BEWERBUNG ;
+    lgo:citation "BfDI, FAQ Beschäftigtendatenschutz, Rückgabe bzw. Löschung der Bewerbungsunterlagen" ;
+    lgo:interprets lg:DE-AGG-s15-4 , lg:DE-ArbGG-s61b-1 , lg:EU-2016-679-art17-3-e ;
+    lgo:regulates lgv:RecordRetention ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.bfdi.bund.de/DE/Buerger/Inhalte/Arbeit-Besch%C3%A4ftigung/Besch%C3%A4ftigtendatenschutz/FAQ_Besch%C3%A4ftigtendatenschutz.html"^^xsd:anyURI ;
+    rdfs:comment "The employer may keep the documents and a record of the selection process for a certain period to defend against a possible breach of the AGG non-discrimination prohibition; the BfDI considers retention for a maximum of six months admissible — after six months from withdrawal of the application or receipt of the rejection the documents must be returned or destroyed. Head or skeleton data may be kept longer only where repeat-application eligibility rules require it (e.g. some federal authorities' pilot or criminal-investigator training), so re-applications can be recognised."@en .
+
+lg:DE-BLNBDI-JB2022
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:publisher "Berliner Beauftragte für Datenschutz und Informationsfreiheit (BlnBDI)" ;
+    dcterms:title "Jahresbericht 2022 der Berliner Beauftragten für Datenschutz und Informationsfreiheit, § 8.2 Löschung von Bewerbungsunterlagen" ;
+    eli:title "Berlin data-protection authority annual report 2022, § 8.2"@en , "Jahresbericht 2022 der Berliner Beauftragten für Datenschutz und Informationsfreiheit, § 8.2 Löschung von Bewerbungsunterlagen"@de ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "annual report of the Berlin data-protection authority under CC BY 4.0; the § 8.2 section is a chapter of a larger report, so it is linked rather than stored as a source" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "BlnBDI, Jahresbericht 2022" ;
+    lgo:sourceUrl "https://www.datenschutz-berlin.de/jahresbericht-2022/"^^xsd:anyURI ;
+    lgo:supports lg:DE-AGG-s15-4 , lg:DE-ArbGG-s61b-1 , lg:EU-2016-679-art17-1 , lg:EU-2016-679-art17-3-e , lg:EU-2016-679-art5-1-e ;
+    rdfs:comment "Guidance, not binding text: after rejection, application documents and selection documentation may be kept for up to six months — the period the AGG and ArbGG deadlines plus service delays allow — while a withdrawn application must be deleted at once; the authority also intervened against a recruiting agency demanding unlimited retention consent."@en .
+
 lg:DE-DSK-OH-DD
     a lgo:ExternalReference , lgo:Guidance ;
     dcterms:date "2024-11-21"^^xsd:date ;
@@ -287,6 +375,50 @@ lg:DE-DSK-OH-DD-rn78
     lgo:reviewStatus lgv:Draft ;
     lgo:sourceUrl "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html"^^xsd:anyURI ;
     rdfs:comment "'Unbedingt erforderlich' means strict technical necessity for the specifically requested digital service: storage or access needed only for the provider's business model does not qualify, and a legitimate-interest balancing under Art. 6(1)(f) GDPR does not establish the exception."@en .
+
+lg:DE-LFD-NDS-BEWERBUNG
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:publisher "Landesbeauftragter für den Datenschutz Niedersachsen (LfD.NDS)" ;
+    dcterms:title "FAQ Aufbewahrungs- und Löschfristen von Bewerbungsdaten (Landesbeauftragter für den Datenschutz Niedersachsen)" ;
+    eli:title "FAQ Aufbewahrungs- und Löschfristen von Bewerbungsdaten (Landesbeauftragter für den Datenschutz Niedersachsen)"@de , "FAQ on retention and deletion periods for application data (LfD Lower Saxony)"@en ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "FAQ of a Land data-protection authority, republished without a reuse notice (filename says September 2021, the document itself is marked Stand Juli 2026); its points are stated in our words and the PDF is linked" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "LfD.NDS, FAQ Bewerbungsdaten" ;
+    lgo:sourceUrl "https://www.lfd.niedersachsen.de/download/174729/FAQ_Aufbewahrungs_und_Loeschfristen_von_Bewerbungsunterlagen_Stand_September_2021_.pdf"^^xsd:anyURI ;
+    lgo:supports lg:DE-AGG-s15-4 , lg:DE-ArbGG-s61b-1 , lg:EU-2016-679-art17-3-e , lg:EU-2016-679-art5-1-e ;
+    rdfs:comment "Guidance, not binding text: there are no statutory retention or deletion periods for application data in Niedersachsen — documents must be kept until the deadline of a possible action against the selection decision (e.g. the three-month period of § 61b ArbGG with § 15 AGG) and until any proceedings end; a withdrawn application is not deleted at once either."@en .
+
+lg:DE-LFDNDS-BEWERBUNG-frist
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-LFD-NDS-BEWERBUNG ;
+    lgo:citation "LfD.NDS, FAQ Bewerbungsdaten, Frage 2" ;
+    lgo:interprets lg:DE-AGG-s15-4 , lg:DE-ArbGG-s61b-1 , lg:EU-2016-679-art17-3-e , lg:EU-2016-679-art5-1-e ;
+    lgo:regulates lgv:RecordRetention ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.lfd.niedersachsen.de/download/174729/FAQ_Aufbewahrungs_und_Loeschfristen_von_Bewerbungsunterlagen_Stand_September_2021_.pdf"^^xsd:anyURI ;
+    rdfs:comment "Neither the GDPR nor Lower Saxony law sets fixed retention or deletion periods for application data; the documents must be kept until the deadline of a possible action against the selection decision — for example the three-month action period of § 61b ArbGG read with § 15 AGG — and until any court proceedings on the selection decision end. The FAQ also points to the BVerwG and OVG Lüneburg case law on the controller's documentation duty for selection decisions and to the pay-transparency directive (EU) 2023/970."@en .
+
+lg:DE-LFDNDS-BEWERBUNG-pool
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-LFD-NDS-BEWERBUNG ;
+    lgo:citation "LfD.NDS, FAQ Bewerbungsdaten, Frage 4" ;
+    lgo:interprets lg:EU-2016-679-art5-1-e , lg:EU-2016-679-art6-1-a , lg:EU-2016-679-art7-1 ;
+    lgo:regulates lgv:Consent ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.lfd.niedersachsen.de/download/174729/FAQ_Aufbewahrungs_und_Loeschfristen_von_Bewerbungsunterlagen_Stand_September_2021_.pdf"^^xsd:anyURI ;
+    rdfs:comment "Keeping application documents for later selection rounds (a talent pool) requires informed consent under Art. 4(11), 6(1)(a) and 7 GDPR — for health data also Art. 9(2)(a) — with a clear purpose and a time-limited retention period under Art. 5(1)(e); applicants should be asked before reuse whether the consent still stands."@en .
+
+lg:DE-LFDNDS-BEWERBUNG-ruecknahme
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-LFD-NDS-BEWERBUNG ;
+    lgo:citation "LfD.NDS, FAQ Bewerbungsdaten, Frage 3" ;
+    lgo:interprets lg:EU-2016-679-art17-3-e ;
+    lgo:regulates lgv:RecordRetention ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.lfd.niedersachsen.de/download/174729/FAQ_Aufbewahrungs_und_Loeschfristen_von_Bewerbungsunterlagen_Stand_September_2021_.pdf"^^xsd:anyURI ;
+    rdfs:comment "After an applicant withdraws the application before the selection procedure ends, the data are not to be deleted immediately either: they are kept as long as necessary for asserting, exercising or defending legal claims arising from the selection procedure."@en .
 
 lg:DE-MA-RP-IMPRESSUM
     a lgo:ExternalReference , lgo:Guidance ;
@@ -1061,6 +1193,26 @@ lg:NL-AP-COOKIEBANNERS-vr4-objection
     lgo:sourceUrl "https://autoriteitpersoonsgegevens.nl/themas/internet-slimme-apparaten/cookies/vuistregels-heldere-cookiebanners"^^xsd:anyURI ;
     rdfs:comment "Where cookies rest on legitimate interest (functional or limited analytics), no prior consent is asked, but visitors have the right to object; consent and objection are kept apart."@en .
 
+lg:ref-ce-449209-google-eprivacy-oss
+    a lgo:ExternalReference ;
+    dcterms:date "2022-01-28"^^xsd:date ;
+    dcterms:publisher "Conseil d'État (ArianeWeb)" ;
+    dcterms:title "Conseil d'État, 10e et 9e chambres réunies, 28 janvier 2022, n° 449209, Google LLC et Google Ireland Limited (SAN-2020-012)" ;
+    lgo:linkOnlyReason "CE decision published in the Lebon recueil; SAN-2022-023 para. 27 quotes its point 12 verbatim for CNIL's competence, but the full reasoning is not stored" ;
+    lgo:sourceUrl "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2022-01-28/449209"^^xsd:anyURI ;
+    lgo:supports lg:FR-CNIL-SAN-2022-023 ;
+    rdfs:comment "Holds that for processing under Directive 2002/58/EC the GDPR one-stop-shop mechanism of Art. 56 does not apply: control of access to and storage of information on users' terminals stays with the national supervisory authorities (Art. 15 bis of the directive), so the CNIL may sanction a foreign company's cross-border cookie processing."@en .
+
+lg:ref-ce-451423-amazon-eprivacy-oss
+    a lgo:ExternalReference ;
+    dcterms:date "2022-06-27"^^xsd:date ;
+    dcterms:publisher "Conseil d'État (ArianeWeb)" ;
+    dcterms:title "Conseil d'État, 10e et 9e chambres réunies, 27 juin 2022, n° 451423, Amazon Europe Core" ;
+    lgo:linkOnlyReason "CE decision cited in SAN-2022-023 para. 27 as reaffirming the no-one-stop-shop point for ePrivacy; the full reasoning is not stored" ;
+    lgo:sourceUrl "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2022-06-27/451423"^^xsd:anyURI ;
+    lgo:supports lg:FR-CNIL-SAN-2022-023 ;
+    rdfs:comment "Reaffirms that the GDPR one-stop-shop does not apply to measures implementing Directive 2002/58/EC, which remain for the national supervisory authorities; upholds a CNIL cookie sanction against a foreign-established company."@en .
+
 lg:ref-cnil-google-cookie-injunction-closure
     a lgo:ExternalReference ;
     dcterms:date "2023-07-13"^^xsd:date ;
@@ -1092,6 +1244,16 @@ lg:ref-cnil-san-2021-024-archived-publication
     lgo:sourceUrl "http://web.archive.org/web/20220106231046/https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000044840532"^^xsd:anyURI ;
     lgo:supports lg:FR-CNIL-SAN-2021-024 ;
     rdfs:comment "The first publication of SAN-2021-024 names the company shown today as [X] (fined €60m) and the website shown as [V].com, in the same operative points the graph quotes from the current text."@en .
+
+lg:ref-cnil-san-2022-023-archived-publication
+    a lgo:ExternalReference ;
+    dcterms:date "2022-12-22"^^xsd:date ;
+    dcterms:publisher "Internet Archive (Wayback Machine capture of legifrance.gouv.fr)" ;
+    dcterms:title "Délibération SAN-2022-023 du 19 décembre 2022 (Légifrance, as published in December 2022)" ;
+    lgo:linkOnlyReason "the decision as first published, before the two-year anonymisation the decision itself provides for; linked so the company, website and cookies shown today as […] can be verified, not stored, so the graph does not republish names the regulator has withdrawn" ;
+    lgo:sourceUrl "http://web.archive.org/web/20221222104937/https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046768989/"^^xsd:anyURI ;
+    lgo:supports lg:FR-CNIL-SAN-2022-023 ;
+    rdfs:comment "The first publication of SAN-2022-023 names the company shown today as […] (fined €60m), the website shown as […] and the cookies shown as […], in the same operative points the graph quotes from the current text."@en .
 
 lg:ref-de-amvo
     a lgo:ExternalReference ;
@@ -1229,6 +1391,17 @@ lg:ref-de-dihk-laenderzustaendigkeiten-34i
     lgo:supports lg:DE-Activity-Immobiliardarlehensvermittlung ;
     rdfs:comment "For § 34i GewO the Erlaubnisbehörde is the IHK in Baden-Württemberg, Bavaria, Bremen, Hamburg, Mecklenburg-Vorpommern, Lower Saxony, North Rhine-Westphalia and Schleswig-Holstein; the Ordnungsamt in Berlin; Gewerbeämter in Brandenburg, Rhineland-Palatinate, Saxony-Anhalt and Thuringia; Landkreise/kreisfreie Städte in Hesse, Saarland, Saxony and Saxony-Anhalt."@en .
 
+lg:ref-de-egaao-art97-19a
+    a lgo:ExternalReference ;
+    dcterms:publisher "Bundesministerium der Justiz, gesetze-im-internet.de" ;
+    dcterms:title "EGAO Art. 97 § 19a — Aufbewahrungsfristen (Einführungsgesetz zur Abgabenordnung)" ;
+    lgo:excerpt "gilt vorbehaltlich des Absatzes 3 erstmals für alle Unterlagen, deren Aufbewahrungsfrist nach § 147 Absatz 3 der Abgabenordnung in der bis einschließlich 31. Dezember 2024 geltenden Fassung noch nicht abgelaufen ist."@de ;
+    lgo:excerptLocator "Art. 97 § 19a Abs. 2" ;
+    lgo:linkOnlyReason "official GII single-norm page for the transition provision the AO § 147 footnote cites; the whole Einführungsgesetzbuch zur Abgabenordnung was not stored as a source — only this paragraph is cited" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/aoeg_1977/art_97__19a.html"^^xsd:anyURI ;
+    lgo:supports lg:DE-AO-s147-3 ;
+    rdfs:comment "Transition rule for the BEG IV shortening of AO § 147 Abs. 3 (Buchungsbelege ten to eight years, in force 1 January 2025): the new version first applies to records whose old retention period had not expired at 31 December 2024; for credit institutions (KredWG § 1 Abs. 1b, including branches under § 53), supervised insurers (VAG § 1 Abs. 1) and securities institutions (WpIG § 2 Abs. 1) the version in force on 31 December 2024 applies instead (Abs. 3), with no end date, so for them the tax retention period for Buchungsbelege stays ten years."@en .
+
 lg:ref-de-fao
     a lgo:ExternalReference ;
     dcterms:date "2026-10-01"^^xsd:date ;
@@ -1259,6 +1432,17 @@ lg:ref-de-he-hpmg-s48-6
     lgo:sourceUrl "https://www.gesetze.hessen.de/hess_lsg/2022/11/29/hpmg/HPMG.pdf"^^xsd:anyURI ;
     lgo:supports lg:DE-DDG-s33-10 ;
     rdfs:comment "§ 48 Abs. 6 HPMG reportedly makes the Medienanstalt Hessen the competent authority for DDG § 33(1) and § 33(2) Nr. 1–2 offences — verify against gesetze.hessen.de."@en .
+
+lg:ref-de-hgbeg-art95
+    a lgo:ExternalReference ;
+    dcterms:publisher "Bundesministerium der Justiz, gesetze-im-internet.de" ;
+    dcterms:title "HGBEG Art. 95 — Übergangsvorschrift zum Vierten Bürokratieentlastungsgesetz (Einführungsgesetz zum Handelsgesetzbuch)" ;
+    lgo:excerpt "§ 257 Absatz 4 des Handelsgesetzbuchs in der ab dem 1. Januar 2025 geltenden Fassung erstmals auf Unterlagen anzuwenden, deren Aufbewahrungsfrist nach § 257 Absatz 4 des Handelsgesetzbuchs in der bis einschließlich 31. Dezember 2024 geltenden Fassung am 1. Januar 2026 noch nicht abgelaufen ist."@de ;
+    lgo:excerptLocator "Art. 95 Satz 2" ;
+    lgo:linkOnlyReason "official GII single-norm page for the transition provision the HGB § 257 footnote cites; the whole Einführungsgesetz zum Handelsgesetzbuch was not stored as a source — only this article is cited" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/hgbeg/art_95.html"^^xsd:anyURI ;
+    lgo:supports lg:DE-HGB-s257-4 ;
+    rdfs:comment "Transition rule for the BEG IV shortening of HGB § 257 Abs. 4 (Buchungsbelege ten to eight years, in force 1 January 2025): the new version first applies to documents whose old retention period had not expired at 31 December 2024 (Satz 1); for credit institutions, supervised insurers and securities institutions it first applies to documents whose old period had not expired at 1 January 2026 (Satz 2) — the financial-sector exception runs one year later."@en .
 
 lg:ref-de-mlbf-barrierefrei
     a lgo:ExternalReference ;

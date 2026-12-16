@@ -222,8 +222,9 @@ lg:US-CA-R-opt-out-signals a lgo:Obligation ;
 
 lg:US-CA-R-request-deadline a lgo:Obligation ;
     rdfs:label "Answer consumer requests within 45 days"@en ;
-    rdfs:comment "Disclosure, correction and deletion requests are answered within 45 days of a verifiable request, extendable once by 45 days with notice inside the first period (§ 1798.130(a)(2))."@en ;
-    lgo:establishedBy lg:US-CA-CCPA-1798-130-a-2 ;
+    rdfs:comment "Disclosure, correction and deletion requests are answered within 45 days of a verifiable request, extendable once by 45 days with notice inside the first period (§ 1798.130(a)(2)); the right-to-know, correction and deletion provisions (§§ 1798.105(c), 1798.106(c), 1798.110(b), 1798.115(b)) all work through that deadline."@en ;
+    lgo:establishedBy lg:US-CA-CCPA-1798-130-a-2 , lg:US-CA-CCPA-1798-105-c , lg:US-CA-CCPA-1798-106-c ,
+        lg:US-CA-CCPA-1798-110-b , lg:US-CA-CCPA-1798-115-b ;
     lgo:bearer lgv:Controller ;
     lgo:deonticType lgv:Must ;
     lgo:appliesIn lg:US-CA ;
@@ -251,4 +252,68 @@ lg:US-CA-R-reask-after-opt-out a lgo:Obligation ;
     lgo:appliesIn lg:US-CA ;
     lgo:appliesWhen lgv:CcpaBusiness , lgv:SellsOrSharesPersonalData ;
     lgo:requiresAction lgv:Wait12MonthsBeforeReasking ;
+    lgo:reviewStatus lgv:Draft .
+
+# --- CCPA: consumer rights — know, delete, correct -------------------------------------------
+
+lg:US-CA-R-know-personal-information a lgo:Obligation ;
+    rdfs:label "Answer a request to know: what is collected, sold or shared, and to whom"@en ;
+    rdfs:comment "On a verifiable request the business discloses the categories, sources, business or commercial purposes and third-party recipients of the personal information collected about the consumer, the specific pieces collected, and — for a business that sells, shares or discloses for a business purpose — the categories sold or shared with the categories of third parties, and those disclosed for a business purpose. The annual disclosure under § 1798.110(c) and § 1798.115(c) can satisfy the categories-level part of the request."@en ;
+    lgo:establishedBy lg:US-CA-CCPA-1798-110-a , lg:US-CA-CCPA-1798-110-b , lg:US-CA-CCPA-1798-115-a ,
+        lg:US-CA-CCPA-1798-115-b ;
+    lgo:bearer lgv:Controller ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:US-CA ;
+    lgo:appliesWhen lgv:CcpaBusiness , lgv:ProcessesPersonalData , lgv:VerifiableConsumerRequest ;
+    lgo:partOfDisclosure lgv:PrivacyInformation ;
+    lgo:requiresDisclosureOf lgv:CategoriesOfPersonalData , lgv:SourceOfPersonalData , lgv:ProcessingPurposes ,
+        lgv:Recipients , lgv:SpecificPiecesOfPersonalData , lgv:SoldOrSharedCategories ;
+    lgo:requiresAction lgv:DiscloseCcpaRequestedInformation , lgv:AnswerCcpaRequestWithin45Days ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:US-CA-R-delete-personal-information a lgo:Obligation ;
+    rdfs:label "Answer a deletion request: delete, and tell service providers and third parties"@en ;
+    rdfs:comment "On a verifiable deletion request the business deletes the consumer's personal information from its records, directs service providers and contractors to delete it, and notifies the third parties it sold or shared the information to, unless impossible or disproportionate. Retention stays possible only for the eight purposes of § 1798.105(d) — completing the transaction, security, debugging, free speech, the Electronic Communications Privacy Act, research, internal uses and legal obligations."@en ;
+    lgo:establishedBy lg:US-CA-CCPA-1798-105-a , lg:US-CA-CCPA-1798-105-c ;
+    lgo:bearer lgv:Controller ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:US-CA ;
+    lgo:appliesWhen lgv:CcpaBusiness , lgv:ProcessesPersonalData , lgv:VerifiableConsumerRequest ;
+    lgo:requiresAction lgv:DeleteCcpaPersonalInformation , lgv:AnswerCcpaRequestWithin45Days ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:US-CA-R-correct-personal-information a lgo:Obligation ;
+    rdfs:label "Answer a correction request with commercially reasonable efforts"@en ;
+    rdfs:comment "On a verifiable correction request the business uses commercially reasonable efforts to correct the inaccurate personal information as directed by the consumer, pursuant to § 1798.130 and the regulations."@en ;
+    lgo:establishedBy lg:US-CA-CCPA-1798-106-a , lg:US-CA-CCPA-1798-106-c ;
+    lgo:bearer lgv:Controller ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:US-CA ;
+    lgo:appliesWhen lgv:CcpaBusiness , lgv:ProcessesPersonalData , lgv:VerifiableConsumerRequest ;
+    lgo:requiresAction lgv:CorrectCcpaPersonalInformation , lgv:AnswerCcpaRequestWithin45Days ;
+    lgo:reviewStatus lgv:Draft .
+
+# --- CCPA: non-discrimination and financial incentives ----------------------------------------
+
+lg:US-CA-R-no-discrimination a lgo:Obligation ;
+    rdfs:label "Do not discriminate against a consumer who exercises CCPA rights"@en ;
+    rdfs:comment "No denying goods or services, charging different prices or rates, providing a different level or quality, suggesting a different price or quality, or retaliating against an employee, applicant or contractor for exercising a CCPA right. A different price or quality is still allowed where reasonably related to the value the consumer's data provides to the business, and loyalty, rewards, premium features and club-card programmes stay allowed (§ 1798.125(a))."@en ;
+    lgo:establishedBy lg:US-CA-CCPA-1798-125-a ;
+    lgo:bearer lgv:Controller ;
+    lgo:deonticType lgv:MustNot ;
+    lgo:appliesIn lg:US-CA ;
+    lgo:appliesWhen lgv:CcpaBusiness , lgv:ExercisesCcpaRights ;
+    lgo:requiresAction lgv:DiscriminateAgainstConsumers ;
+    lgo:reviewStatus lgv:Draft .
+
+lg:US-CA-R-financial-incentives a lgo:Obligation ;
+    rdfs:label "Financial incentives only with notice, opt-in consent and fair terms"@en ;
+    rdfs:comment "Payments or benefits for the collection, sale, sharing or retention of personal information — or a different price, rate, level or quality of goods or services — must be reasonably related to the value of the consumer's data, notified under § 1798.130, and covered by the consumer's prior opt-in consent, revocable at any time. After a refusal the business waits at least 12 months before asking again, and the practices must not be unjust, unreasonable, coercive or usurious (§ 1798.125(b))."@en ;
+    lgo:establishedBy lg:US-CA-CCPA-1798-125-b ;
+    lgo:bearer lgv:Controller ;
+    lgo:deonticType lgv:Must ;
+    lgo:appliesIn lg:US-CA ;
+    lgo:appliesWhen lgv:CcpaBusiness , lgv:OffersCcpaFinancialIncentives ;
+    lgo:partOfDisclosure lgv:PrivacyInformation ;
+    lgo:requiresAction lgv:OfferCcpaFinancialIncentives ;
     lgo:reviewStatus lgv:Draft .

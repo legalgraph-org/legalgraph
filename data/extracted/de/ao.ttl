@@ -41,6 +41,72 @@ lg:DE-AO-s139c-1-q1
     lgo:sourceUrl "https://www.gesetze-im-internet.de/ao_1977/__139c.html"^^xsd:anyURI ;
     lgo:text "(1) Die Wirtschafts-Identifikationsnummer wird auf Anforderung der zuständigen Finanzbehörde vergeben. Sie beginnt mit den Buchstaben „DE“. Jede Wirtschafts-Identifikationsnummer darf nur einmal vergeben werden."@de .
 
+lg:DE-AO-s147-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-AO ;
+    lgo:citation "§ 147 Abs. 1 AO" ;
+    lgo:regulates lgv:RecordRetention ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-AO-source ;
+    lgo:sourceElement "/dokumente/norm[252]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ao_1977/__147.html"^^xsd:anyURI .
+
+lg:DE-AO-s147-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-AO-s147-1 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-AO-source ;
+    lgo:sourceElement "/dokumente/norm[252]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ao_1977/__147.html"^^xsd:anyURI ;
+    lgo:text """(1) Die folgenden Unterlagen sind geordnet aufzubewahren:
+1. Bücher und Aufzeichnungen, Inventare, Jahresabschlüsse, Lageberichte, die Eröffnungsbilanz sowie die zu ihrem Verständnis erforderlichen Arbeitsanweisungen und sonstigen Organisationsunterlagen,
+2. die empfangenen Handels- oder Geschäftsbriefe,
+3. Wiedergaben der abgesandten Handels- oder Geschäftsbriefe,
+4. Buchungsbelege,
+4a. Unterlagen nach Artikel 15 Absatz 1 und Artikel 163 des Zollkodex der Union,
+5. sonstige Unterlagen, soweit sie für die Besteuerung von Bedeutung sind."""@de .
+
+lg:DE-AO-s147-3
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-AO ;
+    lgo:citation "§ 147 Abs. 3 AO" ;
+    lgo:regulates lgv:RecordRetention ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-AO-source ;
+    lgo:sourceElement "/dokumente/norm[252]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ao_1977/__147.html"^^xsd:anyURI .
+
+lg:DE-AO-s147-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-AO-s147-3 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-AO-source ;
+    lgo:sourceElement "/dokumente/norm[252]/textdaten[1]/text[1]/Content[1]/P[3]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ao_1977/__147.html"^^xsd:anyURI ;
+    lgo:text "(3) Die in Absatz 1 Nummer 1 und 4a aufgeführten Unterlagen sind zehn Jahre, die in Absatz 1 Nummer 4 aufgeführten Unterlagen acht Jahre und die sonstigen in Absatz 1 aufgeführten Unterlagen sechs Jahre aufzubewahren, sofern nicht in anderen Steuergesetzen kürzere Aufbewahrungsfristen zugelassen sind. Kürzere Aufbewahrungsfristen nach außersteuerlichen Gesetzen lassen die in Satz 1 bestimmte Frist unberührt. Bei empfangenen Lieferscheinen, die keine Buchungsbelege nach Absatz 1 Nummer 4 sind, endet die Aufbewahrungsfrist mit dem Erhalt der Rechnung. Für abgesandte Lieferscheine, die keine Buchungsbelege nach Absatz 1 Nummer 4 sind, endet die Aufbewahrungsfrist mit dem Versand der Rechnung. Die Aufbewahrungsfrist läuft jedoch nicht ab, soweit und solange die Unterlagen für Steuern von Bedeutung sind, für welche die Festsetzungsfrist noch nicht abgelaufen ist; § 169 Absatz 2 Satz 2 gilt nicht."@de .
+
+lg:DE-AO-s147-4
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-AO ;
+    lgo:citation "§ 147 Abs. 4 AO" ;
+    lgo:regulates lgv:RecordRetention ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-AO-source ;
+    lgo:sourceElement "/dokumente/norm[252]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ao_1977/__147.html"^^xsd:anyURI .
+
+lg:DE-AO-s147-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-AO-s147-4 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-AO-source ;
+    lgo:sourceElement "/dokumente/norm[252]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ao_1977/__147.html"^^xsd:anyURI ;
+    lgo:text "(4) Die Aufbewahrungsfrist beginnt mit dem Schluss des Kalenderjahrs, in dem die letzte Eintragung in das Buch gemacht, das Inventar, die Eröffnungsbilanz, der Jahresabschluss oder der Lagebericht aufgestellt, der Handels- oder Geschäftsbrief empfangen oder abgesandt worden oder der Buchungsbeleg entstanden ist, ferner die Aufzeichnung vorgenommen worden ist oder die sonstigen Unterlagen entstanden sind."@de .
+
 lg:DE-AO-source
     a lgo:SourceDocument ;
     dcterms:language "de"^^xsd:language ;

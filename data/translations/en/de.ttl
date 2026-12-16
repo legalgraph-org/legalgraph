@@ -11,6 +11,57 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+lg:DE-AGG-s15-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2fa641dece464276a5c117c8d27263fd268ed1ad7c9c8b875a8965d3b21e369b" ;
+    lgo:text "(1) If there is a breach of the prohibition of discrimination, the employer must compensate the damage caused thereby. This does not apply if the employer is not responsible for the breach of duty."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-AGG-s15-1-q1 .
+
+lg:DE-AGG-s15-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a3743d0a254cd057d30a77fa1fe722923d8988b32533d316fa63525e4863c6f2" ;
+    lgo:text "(2) For damage that is not financial loss, the employee may claim appropriate monetary compensation. Where the employee would not have been hired even in a selection free of discrimination, the compensation may not exceed three monthly salaries."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-AGG-s15-2-q1 .
+
+lg:DE-AGG-s15-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c180190b6ca60b858586c1e510b251f36b459957f534f972d8f08724897d2675" ;
+    lgo:text "(4) A claim under paragraph 1 or 2 must be asserted in writing within a period of two months, unless the collective-bargaining parties have agreed otherwise. In the case of an application or a career advancement the period begins with receipt of the rejection and in other cases of discrimination at the time when the employee becomes aware of the discrimination."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-AGG-s15-4-q1 .
+
+lg:DE-AGG-s22-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a54162860ad976c29d3ea51688ad273bb26ce7b4a91ab360984d24b8cfe2d2d8" ;
+    lgo:text "If, in the course of the dispute, one party proves indicia that give rise to the presumption of discrimination on a ground named in § 1, the other party bears the burden of proving that there has been no breach of the provisions protecting against discrimination."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-AGG-s22-q1 .
+
+lg:DE-AGG-source-legalStatus-eebc2df9d23e-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "eebc2df9d23edfb6b1cd188d6a17f26bf2b824f943e2ad11cdb9c897f342f201" ;
+    lgo:text "last amended by Art. 15 of the Act of 22 December 2023 (BGBl. I No. 414)"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translatedProperty lgo:legalStatus ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-AGG-source .
+
 lg:DE-AO-s139c-1-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -20,6 +71,42 @@ lg:DE-AO-s139c-1-q1-en
     lgo:translatedOn "2026-10-31"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-AO-s139c-1-q1 .
+
+lg:DE-AO-s147-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c75476e82cc06ac0b957371c976ff845f4a78d9011b4b1a2d67ab22c289f0dec" ;
+    lgo:text """(1) The following records must be kept in an orderly manner:
+1. Books and records, inventories, annual financial statements, management reports, the opening balance sheet and the working instructions and other organisational documents required to understand them,
+2. the received commercial or business letters,
+3. reproductions of the sent commercial or business letters,
+4. accounting vouchers,
+4a. documents under Article 15(1) and Article 163 of the Union Customs Code,
+5. other documents, in so far as they are relevant to taxation."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-AO-s147-1-q1 .
+
+lg:DE-AO-s147-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8be3e58532ce0e96e30e7185b6acbbd967b4cf20ba2cce97aaf8c3701cdcf092" ;
+    lgo:text "(3) The documents listed in paragraph 1 numbers 1 and 4a must be kept for ten years, those listed in paragraph 1 number 4 for eight years and the other documents listed in paragraph 1 for six years, unless shorter retention periods are permitted in other tax laws. Shorter retention periods under non-tax laws leave the period determined in sentence 1 unaffected. For received delivery notes that are not accounting vouchers under paragraph 1 number 4, the retention period ends with receipt of the invoice. For sent delivery notes that are not accounting vouchers under paragraph 1 number 4, the retention period ends with dispatch of the invoice. However, the retention period does not expire insofar as and as long as the documents are relevant to taxes for which the assessment period has not yet expired; § 169(2) sentence 2 does not apply."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-AO-s147-3-q1 .
+
+lg:DE-AO-s147-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a56c9b89246d32c272c9e6e6b46ba8284e75db0530f6b9166e9e46da6765fe66" ;
+    lgo:text "(4) The retention period begins at the end of the calendar year in which the last entry in the book was made, the inventory, opening balance sheet, annual financial statement or management report was drawn up, the commercial or business letter was received or sent, or the accounting voucher arose; furthermore the record was made or the other documents came into being."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-AO-s147-4-q1 .
 
 lg:DE-AO-source-legalStatus-32a0a7807429-en
     a lgo:Translation ;
@@ -72,6 +159,49 @@ lg:DE-AktG-s80-3-q1-en
     lgo:translatedOn "2026-11-26"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-AktG-s80-3-q1 .
+
+lg:DE-ArbGG-s61b-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5f11f02e30d437bae36275d84d8cfecf3163e4653bbda62ce8379597152d9c11" ;
+    lgo:text "(1) An action for compensation under § 15 of the General Equal Treatment Act must be brought within three months after the claim has been asserted in writing."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-ArbGG-s61b-1-q1 .
+
+lg:DE-ArbGG-source-legalStatus-0712fe32a638-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0712fe32a6384ed3b9f2aa2c3b05814c6d8beb82e347d309696552d1213d79e2" ;
+    lgo:text "Republished in a new version by notice of 2 July 1979 (BGBl. I p. 853, 1036);"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translatedProperty lgo:legalStatus ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-ArbGG-source .
+
+lg:DE-ArbGG-source-legalStatus-976fc0158df9-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "976fc0158df9a3e859dd071dcd9cc6a394cffa7d00a2938e94ff823d38182918" ;
+    lgo:text "last amended by Art. 11 of the Act of 22 October 2026 (BGBl. I No. 321)"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translatedProperty lgo:legalStatus ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-ArbGG-source .
+
+lg:DE-ArbGG-source-legalStatus-d6b983c6db26-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d6b983c6db262b4c3f9c68f256130a5df3da38d4bab7ba6bd055b28fcfdf8fce" ;
+    lgo:text "Indirect amendment by Art. 154a no. 3 lit. a of the Act of 20 November 2019 (BGBl. I p. 1626) cannot take effect, because the amended Act of 21 June 2019 (BGBl. I p. 846) had already entered into force on 1 November 2019 at the time the indirect amending act entered into force"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translatedProperty lgo:legalStatus ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-ArbGG-source .
 
 lg:DE-BApO-s1-q1-en
     a lgo:Translation ;
@@ -3578,6 +3708,44 @@ lg:DE-HGB-s125-2-q1-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-HGB-s125-2-q1 .
 
+lg:DE-HGB-s257-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "29db3b98743a051c5e840e7930ce222ad63f88657b4180976b85061108b4253b" ;
+    lgo:text """(1) Every merchant must keep the following records in an orderly fashion:
+1. commercial books, inventories, opening balance sheets, annual financial statements, separate financial statements under § 325(2a), management reports, consolidated financial statements, consolidated management reports and the working instructions and other organisational documents required to understand them,
+2. the received commercial letters,
+3. reproductions of the sent commercial letters,
+4. vouchers for entries in the books he must keep under § 238(1) (accounting vouchers)."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-HGB-s257-1-q1 .
+
+lg:DE-HGB-s257-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5ac247b393f15fc8d9cb3353d2132a4cb5a9c1f266655b3158d11febe427f925" ;
+    lgo:text """(4) The documents listed in paragraph 1 number 1 must be kept for ten years, those listed in paragraph 1 number 4 for eight years and the other documents listed in paragraph 1 for six years. By way of derogation from sentence 1, for persons or companies that
+1. are institutions within the meaning of § 1(1b) of the Banking Act, including branches under § 53 of the Banking Act,
+2. are subject to supervision under § 1(1) of the Insurance Supervision Act, or
+3. are securities institutions within the meaning of § 2(1) of the Securities Institutions Act,
+the documents listed in paragraph 1 number 4 must be kept for ten years."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-HGB-s257-4-q1 .
+
+lg:DE-HGB-s257-5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f78869dd432e159344cc3124f381af2d345180f7d6e3094bc51fd231cbb96446" ;
+    lgo:text "(5) The retention period begins at the end of the calendar year in which the last entry in the commercial book was made, the inventory was drawn up, the opening balance sheet or annual financial statement was adopted, the separate financial statement under § 325(2a) or the consolidated financial statement was drawn up, the commercial letter was received or sent, or the accounting voucher arose."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-HGB-s257-5-q1 .
+
 lg:DE-HGB-s37a-1-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -7062,6 +7230,36 @@ lg:DE-TDDDG-source-legalStatus-ed6f2bd42558-en
     lgo:translatedProperty lgo:legalStatus ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-TDDDG-source .
+
+lg:DE-UStG-s14b-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "89a25e73a492d015cc0e6c17efd61b41b836283160b1b2a56a665671bbbadff2" ;
+    lgo:text """(1) The entrepreneur must keep for eight years a duplicate of each invoice that he himself or a third party issued in his name and for his account, as well as all invoices that he received or that a recipient of the supply or a third party issued in the recipient's name and for the recipient's account. The invoices must meet the requirements of § 14(3) sentence 1 for the entire period. The retention period begins at the end of the calendar year in which the invoice was issued; § 147(3) of the Fiscal Code remains unaffected. Sentences 1 to 3 also apply
+1. to vehicle suppliers (§ 2a);
+2. in the cases in which the last buyer owes the tax under § 13a(1) no. 5, to the last buyer;
+3. in the cases in which the recipient of the supply owes the tax under § 13b(5), to the recipient of the supply.
+In the cases of § 14(2) sentence 2 number 3, the recipient of the supply must keep the invoice, a payment record or other credible documentation for two years in accordance with sentences 2 and 3, insofar as he
+1. is not an entrepreneur or
+2. is an entrepreneur but uses the supply for his non-business area."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UStG-s14b-1-q1 .
+
+lg:DE-UStG-s27-40-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5f8d66f91f30675bd15f9229be41ea7e97310ffc4e499216dbd24f9dda402f85" ;
+    lgo:text """(40) § 14b(1) sentence 1 in the version in force from 1 January 2025 applies to all invoices whose retention period had not expired on 31 December 2024. For companies that
+1. are institutions within the meaning of § 1(1b) of the Banking Act, including branches under § 53 of the Banking Act,
+2. are subject to supervision under § 1(1) of the Insurance Supervision Act, or
+3. are securities institutions within the meaning of § 2(1) of the Securities Institutions Act,
+§ 14b(1) sentence 1 in the version in force from 1 January 2025 applies, by way of derogation from sentence 1, for the first time to documents whose retention period under § 14b(1) sentence 1 in the version in force up to and including 31 December 2024 had not expired on 1 January 2026."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-16"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UStG-s27-40-q1 .
 
 lg:DE-UStG-s27a-1-q1-en
     a lgo:Translation ;

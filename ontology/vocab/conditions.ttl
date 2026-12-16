@@ -636,12 +636,27 @@ lgv:StatesShareCapital a lgo:Condition ;
 lgv:CcpaBusiness a lgo:Condition ;
     skos:inScheme lgv:Conditions ;
     skos:prefLabel "A business under the CCPA"@en ;
-    lgo:question "Does the business do business in California and meet a CCPA threshold (revenue above about USD 26.6 million, or personal information of 100,000+ Californians, or half its revenue from selling or sharing it)?"@en .
+    lgo:question "Does the business do business in California and meet a CCPA threshold (revenue above USD 26,625,000 as adjusted from 1 January 2025, or personal information of 100,000+ Californians, or half its revenue from selling or sharing it)?"@en .
 
 lgv:SellsOrSharesPersonalData a lgo:Condition ;
     skos:inScheme lgv:Conditions ;
     skos:prefLabel "Sells or shares personal information"@en ;
     lgo:question "Does the business sell personal information, or share it for cross-context behavioural advertising (e.g. third-party advertising pixels)?"@en .
+
+lgv:VerifiableConsumerRequest a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "A verifiable consumer request has been received"@en ;
+    lgo:question "Has a consumer submitted a verifiable request to know, delete or correct their personal information?"@en .
+
+lgv:ExercisesCcpaRights a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "A consumer exercised a CCPA right"@en ;
+    lgo:question "Has a consumer exercised a right under the CCPA — opted out of sale or sharing, limited sensitive-information use, or requested access, deletion or correction?"@en .
+
+lgv:OffersCcpaFinancialIncentives a lgo:Condition ;
+    skos:inScheme lgv:Conditions ;
+    skos:prefLabel "Offers financial incentives for personal information"@en ;
+    lgo:question "Does the business offer payments or other benefits for the collection, sale, sharing or retention of personal information, or a different price, rate or quality of goods or services?"@en .
 
 lgv:PlaceOfPublicAccommodation a lgo:Condition ;
     skos:inScheme lgv:Conditions ;

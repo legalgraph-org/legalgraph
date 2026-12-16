@@ -53,6 +53,182 @@ lg:US-CA-CCR-11-7002-b-q1
     lgo:sourceUrl "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf"^^xsd:anyURI ;
     lgo:text "(b) The purpose(s) for which the personal information was collected or processed shall be consistent with the reasonable expectations of the consumer(s) whose personal information is collected or processed."@en .
 
+lg:US-CA-CCR-11-7013-a
+    a lgo:Provision ;
+    eli:is_part_of lg:US-CA-CCR-11-CCPA ;
+    lgo:citation "Cal. Code Regs. tit. 11, § 7013(a)" ;
+    lgo:refersTo lg:US-CA-CCPA-1798-120-a , lg:US-CA-CCPA-1798-135-a ;
+    lgo:regulates lgv:RightToOptOutOfSale ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:US-CA-CCR-11-CCPA-source ;
+    lgo:sourceElement "/law/section[4]/paragraph[1]" ;
+    lgo:sourceUrl "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf"^^xsd:anyURI .
+
+lg:US-CA-CCR-11-7013-a-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:US-CA-CCR-11-7013-a ;
+    lgo:retrievedOn "2026-11-08"^^xsd:date ;
+    lgo:sourceDocument lg:US-CA-CCR-11-CCPA-source ;
+    lgo:sourceElement "/law/section[4]/paragraph[1]" ;
+    lgo:sourceUrl "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf"^^xsd:anyURI ;
+    lgo:text "(a) The purpose of the Notice of Right to Opt-out of Sale/Sharing is to inform consumers of their right to direct a business that sells or shares their personal information to stop selling or sharing their personal information and to provide them with the opportunity to exercise that right. The purpose of the “Do Not Sell or Share My Personal Information” link is to immediately effectuate the consumer’s right to opt-out of sale/sharing, or in the alternative, direct the consumer to the Notice of Right to Opt-out of Sale/Sharing. Accordingly, clicking the business’s “Do Not Sell or Share My Personal Information” link will either have the immediate effect of opting the consumer out of the sale or sharing of personal information or lead the consumer to a webpage where the consumer can learn about and make that choice."@en .
+
+lg:US-CA-CCR-11-7013-b
+    a lgo:Provision ;
+    eli:is_part_of lg:US-CA-CCR-11-CCPA ;
+    lgo:citation "Cal. Code Regs. tit. 11, § 7013(b)" ;
+    lgo:regulates lgv:RightToOptOutOfSale ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:US-CA-CCR-11-CCPA-source ;
+    lgo:sourceElement "/law/section[4]/paragraph[2]" ;
+    lgo:sourceUrl "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf"^^xsd:anyURI .
+
+lg:US-CA-CCR-11-7013-b-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:US-CA-CCR-11-7013-b ;
+    lgo:retrievedOn "2026-11-08"^^xsd:date ;
+    lgo:sourceDocument lg:US-CA-CCR-11-CCPA-source ;
+    lgo:sourceElement "/law/section[4]/paragraph[2]" ;
+    lgo:sourceUrl "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf"^^xsd:anyURI ;
+    lgo:text "(b) The Notice of Right to Opt-out of Sale/Sharing shall comply with section 7003, subsections (a) and (b)."@en .
+
+lg:US-CA-CCR-11-7013-c
+    a lgo:Provision ;
+    eli:is_part_of lg:US-CA-CCR-11-CCPA ;
+    lgo:citation "Cal. Code Regs. tit. 11, § 7013(c)" ;
+    lgo:regulates lgv:RightToOptOutOfSale ;
+    lgo:requiresDisclosureOf lgv:DoNotSellLink ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:US-CA-CCR-11-CCPA-source ;
+    lgo:sourceElement "/law/section[4]/paragraph[3]" ;
+    lgo:sourceUrl "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf"^^xsd:anyURI .
+
+lg:US-CA-CCR-11-7013-c-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:US-CA-CCR-11-7013-c ;
+    lgo:retrievedOn "2026-11-08"^^xsd:date ;
+    lgo:sourceDocument lg:US-CA-CCR-11-CCPA-source ;
+    lgo:sourceElement "/law/section[4]/paragraph[3]" ;
+    lgo:sourceUrl "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf"^^xsd:anyURI ;
+    lgo:text "(c) The “Do Not Sell or Share My Personal Information” link shall be a conspicuous link that complies with section 7003, subsections (c) and (d) and is located at either the header or footer of the business’s internet homepage(s)."@en .
+
+lg:US-CA-CCR-11-7013-d
+    a lgo:Provision ;
+    eli:is_part_of lg:US-CA-CCR-11-CCPA ;
+    lgo:citation "Cal. Code Regs. tit. 11, § 7013(d)" ;
+    lgo:regulates lgv:OptOutPreferenceSignal , lgv:RightToOptOutOfSale ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:US-CA-CCR-11-CCPA-source ;
+    lgo:sourceElement "/law/section[4]/paragraph[4]" ;
+    lgo:sourceUrl "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf"^^xsd:anyURI .
+
+lg:US-CA-CCR-11-7013-d-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:US-CA-CCR-11-7013-d ;
+    lgo:retrievedOn "2026-11-08"^^xsd:date ;
+    lgo:sourceDocument lg:US-CA-CCR-11-CCPA-source ;
+    lgo:sourceElement "/law/section[4]/paragraph[4]" ;
+    lgo:sourceUrl "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf"^^xsd:anyURI ;
+    lgo:text "(d) In lieu of posting the “Do Not Sell or Share My Personal Information” link, a business may provide the Alternative Opt-out Link in accordance with section 7015 or process opt-out preference signals in a frictionless manner in accordance with section 7025, subsections (f) and (g). The business must still post a Notice of Right to Opt-out of Sale/Sharing in accordance with these regulations."@en .
+
+lg:US-CA-CCR-11-7013-e
+    a lgo:Provision ;
+    eli:is_part_of lg:US-CA-CCR-11-CCPA ;
+    lgo:citation "Cal. Code Regs. tit. 11, § 7013(e)" ;
+    lgo:regulates lgv:PrivacyInformation ;
+    lgo:requiresDisclosureOf lgv:DataSubjectRights ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:US-CA-CCR-11-CCPA-source ;
+    lgo:sourceElement "/law/section[4]/paragraph[5]" ;
+    lgo:sourceUrl "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf"^^xsd:anyURI .
+
+lg:US-CA-CCR-11-7013-e-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:US-CA-CCR-11-7013-e ;
+    lgo:retrievedOn "2026-11-08"^^xsd:date ;
+    lgo:sourceDocument lg:US-CA-CCR-11-CCPA-source ;
+    lgo:sourceElement "/law/section[4]/paragraph[5]" ;
+    lgo:sourceUrl "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf"^^xsd:anyURI ;
+    lgo:text """(e) A business that sells or shares the personal information of consumers shall provide the Notice of Right to Opt-out of Sale/Sharing to consumers as follows:
+(1) A business shall post the Notice of Right to Opt-out of Sale/Sharing on the internet webpage to which the consumer is directed after clicking on the “Do Not Sell or Share My Personal Information” link. The notice shall include the information specified in subsection (f) or be a link that takes the consumer directly to the specific section of the business’s privacy policy that contains the same information. If clicking on the “Do Not Sell or Share My Personal Information” link immediately effectuates the consumer’s right to opt-out of sale/sharing or if the business processes opt-out preference signals in a frictionless manner and chooses not to post a link, the business shall provide the notice within its privacy policy.
+(2) A business that does not operate a website shall establish, document, and comply with another method by which it informs consumers of their right to opt-out of sale/sharing. That method shall comply with the requirements set forth in section 7003.
+(3) A business shall also provide the notice to opt-out of sale/sharing in the same manner in which it collects the personal information that it sells or shares. Illustrative examples and requirements follow.
+(A) A business that sells or shares personal information that it collects in the course of interacting with consumers offline, such as in a brick-and-mortar store, shall provide notice through an offline method, e.g., on the paper forms that collect the personal information or by posting signage in the area where the personal information is collected directing consumers to where the notice can be found online.
+(B) A business that sells or shares personal information that it collects over the phone shall provide notice orally during the call when the information is collected.
+(C) A business that sells or shares personal information that it collects through a connected device (e.g., a smart television or a smart watch) shall provide notice in a manner that ensures that the consumer will encounter the notice before or at the time the device begins collecting the personal information that it sells or shares.
+(D) A business that sells or shares personal information that it collects in augmented or virtual reality, such as through gaming devices or mobile applications, shall provide notice in a manner that ensures that the consumer will encounter the notice either: (1) before or at the time the consumer enters the augmented or virtual reality environment; or (2) before or at the time the consumer encounters the business within the augmented or virtual reality environment."""@en .
+
+lg:US-CA-CCR-11-7013-f
+    a lgo:Provision ;
+    eli:is_part_of lg:US-CA-CCR-11-CCPA ;
+    lgo:citation "Cal. Code Regs. tit. 11, § 7013(f)" ;
+    lgo:refersTo lg:US-CA-CCR-11-7026-a ;
+    lgo:regulates lgv:PrivacyInformation ;
+    lgo:requiresDisclosureOf lgv:DataSubjectRights , lgv:RequestMethods ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:US-CA-CCR-11-CCPA-source ;
+    lgo:sourceElement "/law/section[4]/paragraph[6]" ;
+    lgo:sourceUrl "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf"^^xsd:anyURI .
+
+lg:US-CA-CCR-11-7013-f-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:US-CA-CCR-11-7013-f ;
+    lgo:retrievedOn "2026-11-08"^^xsd:date ;
+    lgo:sourceDocument lg:US-CA-CCR-11-CCPA-source ;
+    lgo:sourceElement "/law/section[4]/paragraph[6]" ;
+    lgo:sourceUrl "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf"^^xsd:anyURI ;
+    lgo:text """(f)
+(1) A description of the consumer’s right to opt-out of the sale or sharing of their personal information by the business; and
+(2) Instructions on how the consumer can submit a request to opt-out of sale/sharing. If notice is provided online, the notice shall include the interactive form by which the consumer can submit their request to opt-out of sale/sharing online, as required by section 7026, subsection (a)(1). If the business does not operate a website, the notice shall explain the offline method by which the consumer can submit their request to opt-out of sale/sharing."""@en .
+
+lg:US-CA-CCR-11-7013-g
+    a lgo:Provision ;
+    eli:is_part_of lg:US-CA-CCR-11-CCPA ;
+    lgo:citation "Cal. Code Regs. tit. 11, § 7013(g)" ;
+    lgo:regulates lgv:RightToOptOutOfSale ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:US-CA-CCR-11-CCPA-source ;
+    lgo:sourceElement "/law/section[4]/paragraph[7]" ;
+    lgo:sourceUrl "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf"^^xsd:anyURI .
+
+lg:US-CA-CCR-11-7013-g-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:US-CA-CCR-11-7013-g ;
+    lgo:retrievedOn "2026-11-08"^^xsd:date ;
+    lgo:sourceDocument lg:US-CA-CCR-11-CCPA-source ;
+    lgo:sourceElement "/law/section[4]/paragraph[7]" ;
+    lgo:sourceUrl "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf"^^xsd:anyURI ;
+    lgo:text """(g) A business does not need to provide a Notice of Right to Opt-out of Sale/Sharing or the “Do Not Sell or Share My Personal Information” link if:
+(1) It does not sell or share personal information; and
+(2) It states in its privacy policy that it does not sell or share personal information."""@en .
+
+lg:US-CA-CCR-11-7013-h
+    a lgo:Provision ;
+    eli:is_part_of lg:US-CA-CCR-11-CCPA ;
+    lgo:citation "Cal. Code Regs. tit. 11, § 7013(h)" ;
+    lgo:regulates lgv:RightToOptOutOfSale ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:US-CA-CCR-11-CCPA-source ;
+    lgo:sourceElement "/law/section[4]/paragraph[8]" ;
+    lgo:sourceUrl "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf"^^xsd:anyURI .
+
+lg:US-CA-CCR-11-7013-h-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:US-CA-CCR-11-7013-h ;
+    lgo:retrievedOn "2026-11-08"^^xsd:date ;
+    lgo:sourceDocument lg:US-CA-CCR-11-CCPA-source ;
+    lgo:sourceElement "/law/section[4]/paragraph[8]" ;
+    lgo:sourceUrl "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf"^^xsd:anyURI ;
+    lgo:text "(h) A business shall not sell or share the personal information it collected during the time the business did not have a Notice of Right to Opt-out of Sale/Sharing posted unless it obtains the consent of the consumer."@en .
+
 lg:US-CA-CCR-11-7025-b
     a lgo:Provision ;
     eli:is_part_of lg:US-CA-CCR-11-CCPA ;
@@ -145,7 +321,7 @@ lg:US-CA-CCR-11-7101-a
     lgo:regulates lgv:PrivacyInformation ;
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:US-CA-CCR-11-CCPA-source ;
-    lgo:sourceElement "/law/section[4]/paragraph[1]" ;
+    lgo:sourceElement "/law/section[5]/paragraph[1]" ;
     lgo:sourceUrl "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf"^^xsd:anyURI .
 
 lg:US-CA-CCR-11-7101-a-q1
@@ -154,7 +330,7 @@ lg:US-CA-CCR-11-7101-a-q1
     lgo:quoteOf lg:US-CA-CCR-11-7101-a ;
     lgo:retrievedOn "2026-11-08"^^xsd:date ;
     lgo:sourceDocument lg:US-CA-CCR-11-CCPA-source ;
-    lgo:sourceElement "/law/section[4]/paragraph[1]" ;
+    lgo:sourceElement "/law/section[5]/paragraph[1]" ;
     lgo:sourceUrl "https://cppa.ca.gov/regulations/pdf/ccpa_statute_eff_20260101.pdf"^^xsd:anyURI ;
     lgo:text "(a) A business shall maintain records of consumer requests made pursuant to the CCPA and how it responded to the requests for at least 24 months. The business shall implement and maintain reasonable security procedures and practices in maintaining these records."@en .
 

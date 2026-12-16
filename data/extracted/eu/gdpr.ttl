@@ -558,6 +558,37 @@ lg:EU-2016-679-art17-3
     lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[3]/DIVISION[3]/ARTICLE[2]/PARAG[3]" ;
     lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
 
+lg:EU-2016-679-art17-3-b
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 17(3)(b) GDPR" ;
+    lgo:regulates lgv:RightToErasure ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[3]/DIVISION[3]/ARTICLE[2]/PARAG[3]/ALINEA[1]/LIST[1]/ITEM[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art17-3-b-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art17-3-b ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[3]/DIVISION[3]/ARTICLE[2]/PARAG[3]/ALINEA[1]/LIST[1]/ITEM[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(b) for compliance with a legal obligation which requires processing by Union or Member State law to which the controller is subject or for the performance of a task carried out in the public interest or in the exercise of official authority vested in the controller;"@en .
+
+lg:EU-2016-679-art17-3-b-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art17-3-b-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art17-3-b ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[3]/DIVISION[3]/ARTICLE[2]/PARAG[3]/ALINEA[1]/LIST[1]/ITEM[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "b) zur Erfüllung einer rechtlichen Verpflichtung, die die Verarbeitung nach dem Recht der Union oder der Mitgliedstaaten, dem der Verantwortliche unterliegt, erfordert, oder zur Wahrnehmung einer Aufgabe, die im öffentlichen Interesse liegt oder in Ausübung öffentlicher Gewalt erfolgt, die dem Verantwortlichen übertragen wurde;"@de .
+
 lg:EU-2016-679-art17-3-e
     a lgo:Provision ;
     eli:is_part_of lg:EU-2016-679 ;
@@ -3264,6 +3295,37 @@ lg:EU-2016-679-art6-1-b-q1-de
     lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[1]/ALINEA[1]/LIST[1]/ITEM[2]" ;
     lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
     lgo:text "b) die Verarbeitung ist für die Erfüllung eines Vertrags, dessen Vertragspartei die betroffene Person ist, oder zur Durchführung vorvertraglicher Maßnahmen erforderlich, die auf Anfrage der betroffenen Person erfolgen;"@de .
+
+lg:EU-2016-679-art6-1-c
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 6(1)(c) GDPR" ;
+    lgo:defines lgv:LawfulBasisLegalObligation ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[1]/ALINEA[1]/LIST[1]/ITEM[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art6-1-c-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art6-1-c ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[1]/ALINEA[1]/LIST[1]/ITEM[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(c) processing is necessary for compliance with a legal obligation to which the controller is subject;"@en .
+
+lg:EU-2016-679-art6-1-c-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art6-1-c-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art6-1-c ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[2]/ARTICLE[2]/PARAG[1]/ALINEA[1]/LIST[1]/ITEM[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "c) die Verarbeitung ist zur Erfüllung einer rechtlichen Verpflichtung erforderlich, der der Verantwortliche unterliegt;"@de .
 
 lg:EU-2016-679-art6-1-f
     a lgo:Provision ;

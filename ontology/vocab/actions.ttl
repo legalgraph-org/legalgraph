@@ -377,6 +377,31 @@ lgv:Wait12MonthsBeforeReasking a lgo:Action ;
     skos:prefLabel "Wait 12 months before asking an opted-out consumer again"@en ;
     skos:definition "After an opt-out, wait at least 12 months before asking the consumer to authorise the sale or sharing of their personal information again (Cal. Civ. Code § 1798.135(c)(4))."@en .
 
+lgv:DeleteCcpaPersonalInformation a lgo:Action ;
+    skos:inScheme lgv:Actions ;
+    skos:prefLabel "Delete personal information and tell recipients"@en ;
+    skos:definition "On a verifiable deletion request, delete the consumer's personal information from the business's records, direct service providers and contractors to delete it, and notify the third parties the information was sold or shared to, unless impossible or disproportionate (Cal. Civ. Code § 1798.105(c))."@en .
+
+lgv:CorrectCcpaPersonalInformation a lgo:Action ;
+    skos:inScheme lgv:Actions ;
+    skos:prefLabel "Correct inaccurate personal information"@en ;
+    skos:definition "On a verifiable correction request, use commercially reasonable efforts to correct the inaccurate personal information as directed by the consumer (Cal. Civ. Code § 1798.106(c))."@en .
+
+lgv:DiscloseCcpaRequestedInformation a lgo:Action ;
+    skos:inScheme lgv:Actions ;
+    skos:prefLabel "Disclose information a consumer asked to know"@en ;
+    skos:definition "On a verifiable request, disclose the categories, sources, purposes and third-party recipients of the personal information collected about the consumer and the specific pieces collected, or of what was sold or shared and to whom (Cal. Civ. Code §§ 1798.110, 1798.115)."@en .
+
+lgv:DiscriminateAgainstConsumers a lgo:Action ;
+    skos:inScheme lgv:Actions ;
+    skos:prefLabel "Discriminate against a consumer for exercising rights"@en ;
+    skos:definition "Deny goods or services, charge different prices or rates, provide a different level or quality of goods or services, suggest a different price or quality, or retaliate against an employee, applicant or contractor because the consumer exercised a CCPA right (Cal. Civ. Code § 1798.125(a))."@en .
+
+lgv:OfferCcpaFinancialIncentives a lgo:Action ;
+    skos:inScheme lgv:Actions ;
+    skos:prefLabel "Offer financial incentives under CCPA conditions"@en ;
+    skos:definition "Offer payments or other benefits for the collection, sale, sharing or retention of personal information — or a different price, rate, level or quality of goods or services — only where reasonably related to the value of the consumer's data, with notice and the consumer's prior opt-in consent, and never unjust, unreasonable, coercive or usurious (Cal. Civ. Code § 1798.125(b))."@en .
+
 lgv:ProcessSpecialCategoriesOnlyUnderAnException a lgo:Action ;
     skos:inScheme lgv:Actions ;
     skos:prefLabel "Process special categories of data only under an exception"@en , "Besondere Kategorien personenbezogener Daten nur aufgrund einer Ausnahme verarbeiten"@de ;
@@ -436,3 +461,8 @@ lgv:ConfirmOrderElectronically a lgo:Action ;
     skos:inScheme lgv:Actions ;
     skos:prefLabel "Confirm the customer's order immediately by electronic means"@en , "Bestellung des Kunden unverzüglich auf elektronischem Wege bestätigen"@de ;
     skos:definition "Provide immediate electronic confirmation that the customer's order has been received (UWG Art. 3 Abs. 1 lit. s Ziff. 4)."@en .
+
+lgv:KeepStatutoryRecords a lgo:Action ;
+    skos:inScheme lgv:Actions ;
+    skos:prefLabel "Keep commercial and tax records for the statutory periods"@en , "Geschäfts- und Steuerunterlagen für die gesetzlichen Fristen aufbewahren"@de ;
+    skos:definition "Keep books, commercial letters, vouchers and invoices for the periods commercial and tax law sets — ten years for annual financial statements and similar, eight years for accounting vouchers (Buchungsbelege) and invoices, six years for the rest (§ 257 HGB, § 147 AO, § 14b UStG), counted from the end of the calendar year in which the record arose."@en .
