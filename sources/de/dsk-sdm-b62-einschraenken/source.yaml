@@ -1,0 +1,25 @@
+# SDM Baustein 62 "Einschränken der Verarbeitung", Version V1.0 (gültig seit 6. Oktober 2020),
+# 11 pages, published by the Datenschutzkonferenz on datenschutz-mv.de (the SDM's Bezugsquelle).
+# The paragraph the graph quotes is transcribed in schemas/law.xsd
+# (dsk-sdm-b62-einschraenken.law.xml) and `legalgraph sources verify` checks it, letter for
+# letter, against the PDF's text. Reuse is allowed, also commercially, if the DSK is credited —
+# the Baustein's own "Anmerkung zur Nutzung dieses Bausteins" permits it under
+# DL-DE-BY-2.0 (www.govdata.de/dl-de/by-2-0). Guidance does not bind courts; it shows how the
+# German supervisory authorities' standard data-protection model reads the GDPR.
+id: de/dsk-sdm-b62-einschraenken
+title: "SDM Baustein 62 – Einschränken der Verarbeitung (V1.0)"
+jurisdiction: DE
+language: de
+publisher: Konferenz der unabhängigen Datenschutzaufsichtsbehörden des Bundes und der Länder (Datenschutzkonferenz) / Ministerium für Inneres und Sport Mecklenburg-Vorpommern
+kind: authored-xml
+licence: reuse-with-attribution
+licence_basis: "The Baustein's own 'Anmerkung zur Nutzung dieses Bausteins' permits commercial and non-commercial reuse, including reproduction and adaptation, if the source 'Konferenz der unabhängigen Datenschutzaufsichtsbehörden des Bundes und der Länder (Datenschutzkonferenz)' is credited; Datenlizenz Deutschland – Namensnennung – Baustein „Einschränken der Verarbeitung“ (www.govdata.de/dl-de/by-2-0)"
+originals:
+  - file: SDM-V2.0_Einschraenken_V1.0.pdf
+    url: https://www.datenschutz-mv.de/static/DS/Dateien/Datenschutzmodell/Bausteine/SDM-V2.0_Einschr%C3%A4nken_V1.0.pdf
+    page: https://www.datenschutz-mv.de/datenschutz/datenschutzmodell/
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-12-17
+    sha256: 32c4e2d9ce092c97cb42d23503c70d2de614f46c78ec5fdc07177856d6105fa0
+annotated: dsk-sdm-b62-einschraenken.law.xml

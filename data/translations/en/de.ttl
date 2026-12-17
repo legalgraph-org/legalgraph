@@ -2963,6 +2963,77 @@ lg:DE-DLInfoV-source-legalStatus-db47b870273c-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-DLInfoV-source .
 
+lg:DE-DSK-KP11-anwendbarkeit-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4f1b959e6a17a29d987b29a865b7909c3a0c8ab43d9fb0b29f120ffc95d588fb" ;
+    lgo:text "However, doubts remain as to whether the restrictions on the right to erasure laid down in Section 35 of the new BDSG are permissible under Article 23 GDPR. In any case, these provisions must in principle be interpreted narrowly and in the interest of maximum transparency. Whether and to what extent a restriction on the right to erasure provided for in Section 35 of the new BDSG can actually be applied on account of the GDPR's primacy of application remains a matter for decision in each individual case."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP11-anwendbarkeit-q1 .
+
+lg:DE-DSK-KP11-ausnahmen-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "271382a509fe7603278ed47972a30b498b0324d0648ad4de35f4b001cd2b785a" ;
+    lgo:text "The duty to erase under Article 17(1) and the duty to inform other controllers under Article 17(2) GDPR do not apply if, pursuant to Article 17(3) GDPR, processing is necessary"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP11-ausnahmen-q1 .
+
+lg:DE-DSK-KP11-beschraenkung-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8ac9703dd34d69934d0e27ed1ae5750740071f1b663f44279572407ddfbf7962" ;
+    lgo:text "Article 23 GDPR empowers the Union and the Member States to restrict erasure by law, provided that such a restriction respects the essence of the fundamental rights and freedoms, constitutes a necessary and proportionate measure and serves (at least) one of the purposes listed in Article 23(1)(a) to (j) GDPR. The federal legislator made use of this in Section 35 of the new BDSG: in the case of non-automated data processing and under the further conditions set out there, a claim to restriction of processing under Article 18 GDPR is provided for instead of the data subject's claim to erasure."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP11-beschraenkung-q1 .
+
+lg:DE-DSK-KP11-loeschungspflicht-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "6e0d89e1712dcb64fb9c2421b1701bb5d30f2a989385ab902021d98a80d238a3" ;
+    lgo:text "As currently provided in Section 35(2) of the old BDSG, Article 17(1) GDPR also provides that personal data must be erased without undue delay by the controller, on the controller's own initiative, at the data subject's request and/or, under certain conditions, without the data subject's request."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP11-loeschungspflicht-q1 .
+
+lg:DE-DSK-KP11-nachbericht-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "26a457def007247716953f8af89f802f3137c18eb200add56588e17b42bf73ca" ;
+    lgo:text "The notification duties regarding erasure that already existed (Section 35(7) of the old BDSG) remain in place. Article 19 GDPR obliges the controller to communicate any erasure of the personal data to all recipients to whom the personal data have been disclosed, unless this proves impossible or involves disproportionate effort."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP11-nachbericht-q1 .
+
+lg:DE-DSK-KP11-title-a9833bd18350-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a9833bd1835066264818e7a73499bf7201d7b68906eae2b72f51afead92a08d6" ;
+    lgo:text "Short paper No. 11: Right to erasure / 'right to be forgotten'"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP11 .
+
+lg:DE-DSK-KP11-unbegrenzt-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5927194d1a04d2df7fcc121c9bbb975da9ce1bb8e8f566867d6e01122df7cce4" ;
+    lgo:text "However, the exceptions named do not entitle anyone to process the personal data concerned for an unlimited period of time. These purposes too will be fulfilled at a certain point and processing of the data will no longer be necessary to achieve the purpose. At that point these data must also be erased."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP11-unbegrenzt-q1 .
+
 lg:DE-EGBGB-a246a-s1-1-1-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -6950,6 +7021,189 @@ lg:DE-PsychThG-source-legalStatus-fca5c8778bca-en
     lgo:translatedProperty lgo:legalStatus ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-PsychThG-source .
+
+lg:DE-SDM-B11-aufbewahrungsdauer-festlegung-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "39f2fbabd0a94d666d219512a20414a87947213ae732d857e11930a5009441e0" ;
+    lgo:text "The controller MUST provide organisational processes governing who sets the retention period according to which specifications and which legal criteria (M11.P01). The specificities during the retention period MUST be indicated in the authorisation and role concept."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SDM-B11-aufbewahrungsdauer-festlegung-q1 .
+
+lg:DE-SDM-B11-loeschen-bei-fristende-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b4495a163406791517a698fa683d4be518491c4e5226ca14876194ea8b48d11f" ;
+    lgo:text "If the deletion of data and documents before the expiry of the legally prescribed retention period is permissible, this MUST be initiated by organisationally authorised users and documented and justified by corresponding logs. The deletion of data and documents after the expiry of the legally prescribed retention period (end of the maximum permissible storage duration) may also be initiated by organisationally authorised users, or by a central process that performs this function for the entire retained body of data and is correspondingly authorised (M11.P09). Where possible, these processes should be carried out with the help of a technically authorised upstream IT application."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SDM-B11-loeschen-bei-fristende-q1 .
+
+lg:DE-SDM-B11-speicherdauer-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "45b124b821b5b3f6be0820df119502b9e87961a61db8b83de68cc29b5ce29ff5" ;
+    lgo:text "Personal data must be stored in order to make them available for processing from the time of collection over the entire legally permissible and, where applicable, mandatory storage period until the time of disposal (transfer to archives, erasure or destruction)."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SDM-B11-speicherdauer-q1 .
+
+lg:DE-SDM-B11-speicherfristen-spanne-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "ad2d4dd860d4a7c256d13ae6008a937cc3cb97024f2ccd4fa67035df5080616c" ;
+    lgo:text "This means storage periods ranging from a few seconds (e.g. checking an IP address against a rule or block list in a firewall) to many decades (e.g. civil status registers: periods of 80 years for marriage and civil partnership registers, 110 years for birth registers and 30 years for death registers) are possible."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SDM-B11-speicherfristen-spanne-q1 .
+
+lg:DE-SDM-B11-speicherung-zweck-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "eac1de2e638fc5d96b6a25428a1490807d81ce26a874b7e0e7f6920eea15cf80" ;
+    lgo:text "Storage comprises the recording, taking in and keeping of data. The storage of personal data for a specific purpose is permissible only for as long as and only to the extent that a legal basis permits it (Article 5(1) GDPR). This must be ensured by suitable technical and organisational measures (Articles 24, 25 and 32 GDPR)."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SDM-B11-speicherung-zweck-q1 .
+
+lg:DE-SDM-B11-title-6037156a4d3b-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "6037156a4d3bcdec2db2c75dc223c659548554a4d3f7f2ecf587b0350736a40f" ;
+    lgo:text "Module 11: Retention (SDM V2.0, V1.0)"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SDM-B11 .
+
+lg:DE-SDM-B60-auftragverarbeiter-datenbestaende-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b13f10f937cbaf47aa1635b282e1c952d663c2cb588de733e691619daafa193a" ;
+    lgo:text "The controller must also ensure that the erasure obligations are complied with for the data holdings processed by its processors."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SDM-B60-auftragverarbeiter-datenbestaende-q1 .
+
+lg:DE-SDM-B60-auftragverarbeiter-weisungen-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a0bda54ea32eef50a2edc5d0b0c3029efd69a075a09dbfd61f391bf7fb4e27c6" ;
+    lgo:text "In order to implement the erasure obligations for the data holdings at processors, contractual arrangements and binding instructions are required (M60.P05). Under certain conditions, the obligation to erase also applies directly to processors (see e.g. Article 28(10) GDPR)."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SDM-B60-auftragverarbeiter-weisungen-q1 .
+
+lg:DE-SDM-B60-berechtigungskonzept-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "08fed782cc69fd308496528f2430725005924af9e4183c9c33405ead3ab3ea0e" ;
+    lgo:text "In addition, an authorisation and role concept MUST be drawn up, on the basis of which an organisational process described in a deletion concept determines which persons of the controller or of the processor are responsible for examining, ordering and carrying out erasures. This can be of particular importance where the erasure of personal data also relates to a specific group of persons or specific roles within the controller or the processor."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SDM-B60-berechtigungskonzept-q1 .
+
+lg:DE-SDM-B60-din-66398-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e4c219b396957dbd2a1b2b877eeddbb96ee8521791cf7f7abb7002c81cdaf02f" ;
+    lgo:text "Helpful for this purpose is the technical standard DIN 66398 ('Guideline for the development of a deletion concept with derivation of deletion periods for personal data'). Among other things, it recommends that a deletion concept record the deletion rules with the deletion periods and the start points from which the period begins to run."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SDM-B60-din-66398-q1 .
+
+lg:DE-SDM-B60-kopien-replikationen-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "6e74bc825827d2aa5386b32ee691a6c09423b9426c013e8767c9994a026c7ed2" ;
+    lgo:text "The erasure of a data item is only complete when no copy or replication of that data item is still stored with the controller or a possible processor."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SDM-B60-kopien-replikationen-q1 .
+
+lg:DE-SDM-B60-loeschfristen-pflicht-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b81b9b473369ac5df3d3a46958ff782036ec0cdcc8c70bb1ec104b1036439f2c" ;
+    lgo:text "A key prerequisite for the proper functioning of deletion processes is the setting of deletion periods (M60.P01). These MUST be laid down in writing and, in accordance with the provisions of the GDPR, entered in the record of processing activities pursuant to Article 30 GDPR (M60.P02). The starting point for the determinations is, where applicable, the statutorily prescribed storage periods. On the basis of and within the framework of their obligations arising from the GDPR, the controller and the processor should specify in a deletion concept how they intend to fulfil the data-protection obligations to erase personal data (M60.P03)."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SDM-B60-loeschfristen-pflicht-q1 .
+
+lg:DE-SDM-B60-maximale-speicherfristen-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "bc04906c3e32ba3c8565e5ed8e3509fddb99ff3833a2417e47f48ed9d5ec724d" ;
+    lgo:text "If there are statutory maximum storage periods, controllers and processors MUST erase the data after expiry of the periods without being asked. Otherwise, such periods should be laid down and implemented wherever possible."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SDM-B60-maximale-speicherfristen-q1 .
+
+lg:DE-SDM-B60-sicherungskopien-protokolldaten-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8ce058ab01e19cc7dda9a7133cf5f9bc43a113475b73414905736e4c4d320c37" ;
+    lgo:text "The obligation to erase concerns not only the active data holdings but in principle also personal data in backups. Insofar as log data contain personal data, these too are subject to the erasure obligation. The storage of log data is often based on legal bases other than those of the data used in the actual processing (see the 'Logging' module). They are subject to specific purpose limitations and generally also to separate storage periods. Log data may, for example, contain data of employees of the controller or the processor, for which further legal provisions must be observed. Finally, care must also be taken that temporary data generated for technical processing reasons are deleted, insofar as they have not already been deleted automatically beforehand owing to their temporary nature."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SDM-B60-sicherungskopien-protokolldaten-q1 .
+
+lg:DE-SDM-B60-title-b052243621a0-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b052243621a0b77e941a778f709dc59f9926b99e357d29c4914358665be115d3" ;
+    lgo:text "Module 60: Erasure and destruction (SDM V2.0, V1.0a)"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SDM-B60 .
+
+lg:DE-SDM-B60-zehn-jahre-medizin-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c3abc824b08b4006f1954ccb4af33f0b6fd87c7d185d9fdba82eb0d8f6a4a240" ;
+    lgo:text "Numerous examples of high protection needs are to be found in the medical field. Health data are generally data from the category of special categories of personal data under Article 9(1) GDPR. Medical records of medical treatments (e.g. medical history, admission and consent forms, findings, medication, nursing orders, doctors' letters, ECG, EEG, CTG, histological reports, surgical reports) must be kept pursuant to Section 10(3) of the model professional code (as of 2015) or Section 630f BGB for a period of 10 years after completion of the treatment, unless a longer retention obligation exists under statutory provisions."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SDM-B60-zehn-jahre-medizin-q1 .
+
+lg:DE-SDM-B62-einschraenkung-statt-loeschung-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "21cfa75741904839e63a95657fbec2775c2478a7f9d443d2292cb2310241e545" ;
+    lgo:text "Restriction of processing (Article 4(3) GDPR) means marking stored personal data with the aim of restricting their future processing — at least temporarily. The data subject's right to restriction of processing under Article 18 GDPR is a complement to the erasure of data, in which personal data are not to be erased but may continue to be processed to a limited extent under certain conditions for a limited time. Only one type of processing, namely the storage of the data, is permissible without further ado. The restriction is intended to cover cases in which the controller actually has the right or the duty to erase (Article 17 GDPR — see the 'Erasing' module) or rectify (Article 16 GDPR — see the 'Rectifying' module) certain data, but interests of the data subject stand in the way of erasure, or in which checking erasure or rectification claims still requires time. Conceptually, restriction of processing is linked to blocking, which was regulated by law before the GDPR entered into force."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SDM-B62-einschraenkung-statt-loeschung-q1 .
+
+lg:DE-SDM-B62-title-450091592d0a-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "450091592d0a3da867ea17452ef09c82f6eec09d970ad7a4e3f06b740d13a810" ;
+    lgo:text "Module 62: Restriction of processing (SDM V2.0, V1.0)"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-17"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-SDM-B62 .
 
 lg:DE-SaechsPresseG-s15-2-q1-en
     a lgo:Translation ;

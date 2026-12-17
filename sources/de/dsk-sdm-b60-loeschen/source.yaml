@@ -1,0 +1,25 @@
+# SDM Baustein 60 "Löschen und Vernichten", Version V1.0a (gültig seit 2. September 2020;
+# V1.0 ran 30 June–1 September 2020), 11 pages, published by the Datenschutzkonferenz on
+# datenschutz-mv.de (the SDM's Bezugsquelle). The paragraphs the graph quotes are transcribed
+# in schemas/law.xsd (dsk-sdm-b60-loeschen.law.xml) and `legalgraph sources verify` checks each,
+# letter for letter, against the PDF's text. Reuse is allowed, also commercially, if the DSK is
+# credited — the Baustein's own "Anmerkung zur Nutzung dieses Bausteins" (§ 7) permits it under
+# DL-DE-BY-2.0 (www.govdata.de/dl-de/by-2-0). Guidance does not bind courts; it shows how the
+# German supervisory authorities' standard data-protection model reads the GDPR.
+id: de/dsk-sdm-b60-loeschen
+title: "SDM Baustein 60 – Löschen und Vernichten (V1.0a)"
+jurisdiction: DE
+language: de
+publisher: Konferenz der unabhängigen Datenschutzaufsichtsbehörden des Bundes und der Länder (Datenschutzkonferenz) / Ministerium für Inneres und Sport Mecklenburg-Vorpommern
+kind: authored-xml
+licence: reuse-with-attribution
+licence_basis: "The Baustein's own 'Anmerkung zur Nutzung dieses Bausteins' (§ 7) permits commercial and non-commercial reuse, including reproduction and adaptation, if the source 'Konferenz der unabhängigen Datenschutzaufsichtsbehörden des Bundes und der Länder (Datenschutzkonferenz)' is credited; Datenlizenz Deutschland – Namensnennung – Baustein Löschen und Vernichten (www.govdata.de/dl-de/by-2-0)"
+originals:
+  - file: SDM-V2.0_Loeschen_und_Vernichten_V1.0a.pdf
+    url: https://www.datenschutz-mv.de/static/DS/Dateien/Datenschutzmodell/Bausteine/SDM-V2.0_L%C3%B6schen_und_Vernichten_V1.0a.pdf
+    page: https://www.datenschutz-mv.de/datenschutz/datenschutzmodell/
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-12-17
+    sha256: e4ce79e5b15eadad4b307c680305fc84ca57e9f236e31c8ab692340e2e8c7f52
+annotated: dsk-sdm-b60-loeschen.law.xml

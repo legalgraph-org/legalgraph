@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SDM Baustein 62 "Einschränken der Verarbeitung", Version V1.0 (gültig seit 6. Oktober 2020),
+  published by the Datenschutzkonferenz on datenschutz-mv.de — the paragraph the graph quotes,
+  written in schemas/law.xsd from the PDF (11 pages). The words are the SDM's; only the structure
+  is ours. `legalgraph sources verify` checks the paragraph against the PDF's text.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-SDM-B62" lga:jurisdiction="DE" lga:act-type="Guidelines"
+     lga:url="https://www.datenschutz-mv.de/static/DS/Dateien/Datenschutzmodell/Bausteine/SDM-V2.0_Einschr%C3%A4nken_V1.0.pdf">
+  <meta>
+    <title>Baustein 62: Einschränken der Verarbeitung (SDM V2.0, V1.0)</title>
+    <short>SDM Baustein 62</short>
+    <date>2020-10-06</date>
+  </meta>
+
+  <section num="2" title="Beschreibung" source="SDM-V2.0_Einschraenken_V1.0.pdf">
+    <paragraph lga:provision="DE-SDM-B62-einschraenkung-statt-loeschung"
+               lga:citation="Baustein 62 'Einschränken der Verarbeitung', Abschnitt 'Beschreibung'"
+               lga:interprets="EU-2016-679-art18-1 EU-2016-679-art18-2 EU-2016-679-art17-1"
+               lga:regulates="RightToRestriction">Einschränkung der Verarbeitung (Art. 4 Nr. 3 DS-GVO) bedeutet das Markieren gespeicherter personenbezogener Daten mit dem Ziel, ihre künftige Verarbeitung – zumindest vorübergehend – einzuschränken. Das Betroffenenrecht auf Einschränkung der Verarbeitung nach Art. 18 DS-GVO stellt eine Ergänzung der Löschung von Daten dar, bei der personenbezogene Daten nicht gelöscht werden sollen, sondern für eine begrenzte Zeit nur unter bestimmten Bedingungen begrenzt weiter verarbeitet werden dürfen. Lediglich eine Art der Verarbeitung, nämlich die Speicherung der Daten, ist ohne weiteres zulässig. Die Einschränkung soll Fälle regeln, in denen eigentlich das Recht oder die Pflicht des Verantwortlichen zur Löschung (Art. 17 DS-GVO – siehe Baustein „Löschen“) oder Berichtigung (Art. 16 DS-GVO – siehe Baustein „Berichtigen“) bestimmter Daten besteht, der Löschung aber Interessen der betroffenen Person entgegenstehen oder in denen die Überprüfung von Löschungs- oder Berichtigungsansprüchen noch Zeit erfordert. Begrifflich knüpft die Einschränkung der Verarbeitung an das Sperren an, das vor In-Kraft-Treten der Datenschutz-Grundverordnung gesetzlich geregelt war.</paragraph>
+  </section>
+</law>

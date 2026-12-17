@@ -166,8 +166,8 @@
   local_copy:
     url: "https://autoriteitpersoonsgegevens.nl/themas/internet-slimme-apparaten/cookies/vuistregels-heldere-cookiebanners"
     file: vuistregels-heldere-cookiebanners.html
-    retrieved_on: 2026-11-15
-    sha256: c9f9791ea83538ef808ff0308d48a313da8b3c7ec978077399053dd22f68003c
+    retrieved_on: 2026-12-17
+    sha256: 584099c44ee19481c1366bd764135a771decee8fd7f670a32635614b940ae6c3
   guidance:
     id: NL-AP-COOKIEBANNERS
     short_name: "AP, Vuistregels heldere cookiebanners"
@@ -478,8 +478,8 @@
   local_copy:
     url: "https://www.zh.ch/de/wirtschaft-arbeit/handelsregister/gut-zu-wissen.html"
     file: gut-zu-wissen.html
-    retrieved_on: 2026-11-28
-    sha256: 961dab2f3351448dbf2540deb5b0d88679ddd87192b27e271fb5fb5bd78aea58
+    retrieved_on: 2026-12-17
+    sha256: 8bca7263220d6005eb5da4c294194fea3cd5ca2600b75946da3ae5c472c8f705
   guidance:
     id: CH-ZHHR-GUT-ZU-WISSEN
     short_name: "Kanton Zürich, Gut zu wissen HR"
@@ -1115,6 +1115,312 @@
         locator: "§ 8.2"
         finding: "In a case the authority handled, rejected applicants' documents stayed publicly retrievable through search-engine caches after removal from the employer's own site; the report notes case law of the Kammergericht Berlin that the controller can be responsible for deleting personal data still held in search engines."
         interprets: [EU-2016-679-art17-1]
+        regulates: [RightToErasure]
+
+# --- German guidance on deletion concepts and retention periods (Löschfristen) -----------------
+# DSK Kurzpapier Nr. 11 and the SDM Bausteine 11/60/62 are stored as sources/de/dsk-* (their PDFs
+# carry the DL-DE-BY-2.0 reuse notice). The documents below are authority guidance without a
+# reuse notice: their points are stated in our words and the originals are linked.
+
+- id: de-mdr-loeschkonzepte
+  title: "Empfehlungen zur Erstellung von Löschkonzepten"
+  publisher: "Der Rundfunkdatenschutzbeauftragte (Rundfunkdatenschutzkonferenz), published on mdr.de"
+  url: "https://www.mdr.de/rundfunkdatenschutz/verantwortliche/empfehlungen-orientierung/empfehlungen-loeschkonzepte-100.pdf"
+  date: 2022-11-30
+  why_link_only: "recommendations of the data-protection officer for the German public broadcasters, drawn from a 2022 review of the Löschkonzepte of BR, SR, WDR, Deutschlandradio and ZDF; no reuse notice found, so its points are stated in our words and the PDF is linked"
+  claim: "Guidance, not binding text: how public broadcasters should build and run a deletion concept — shared standards, clear responsibilities including processors, a catalogue of standard deletion rules per data category, timestamps for retention periods, effective deletion methods and authorisation concepts, documented deletion checks, and instructions to processors."
+  supports: [EU-2016-679-art5-1-e, EU-2016-679-art5-2, EU-2016-679-art17-1, EU-2016-679-art30-1, EU-2016-679-art28-3-h]
+  local_copy:
+    url: "https://www.mdr.de/rundfunkdatenschutz/verantwortliche/empfehlungen-orientierung/empfehlungen-loeschkonzepte-100.pdf"
+    file: empfehlungen-loeschkonzepte.pdf
+    retrieved_on: 2026-12-17
+    sha256: e23efda9d9c4513b28ddfb7698091085416208a1701da1fe695f02867306578b
+  guidance:
+    id: DE-MDR-LOESCH
+    short_name: "RDSK, Empfehlungen Löschkonzepte"
+    title_en: "Recommendations for drawing up deletion concepts (public broadcasting data protection, November 2022)"
+    jurisdiction: DE
+    language: de
+    findings:
+      - id: DE-MDR-LOESCH-accountability
+        locator: "I. Rechtslage"
+        finding: "Storage limitation (Art. 5(1)(e) GDPR) requires deletion routines and their documentation to be planned and implemented sustainably; effective routines and documentation are also needed for the information and record-keeping duties of Arts. 12–14 and 30 GDPR and to handle erasure and restriction requests under Arts. 17–18 — controllers must be able to demonstrate compliance under Art. 5(2)."
+        interprets: [EU-2016-679-art5-1-e, EU-2016-679-art5-2, EU-2016-679-art17-1, EU-2016-679-art30-1]
+        regulates: [Accountability, ProcessingRecord]
+      - id: DE-MDR-LOESCH-zustaendigkeiten
+        locator: "II. Handlungsempfehlung 2"
+        finding: "Deletion is often a cross-cutting task requiring several units: responsibilities for cooperation should be fixed — with IT, but also with archives and central disposal of paper files and data carriers — and, for the erasure right, also towards processors (Auftragsverarbeiter)."
+        interprets: [EU-2016-679-art28-3-h]
+        regulates: [ProcessorResponsibility]
+      - id: DE-MDR-LOESCH-standardloeschfristen
+        locator: "II. Handlungsempfehlung 7"
+        finding: "To support the staff who set concrete deletion periods for the data they manage, the controllers should maintain a catalogue of technology-independent deletion rules for the different data categories."
+        interprets: [EU-2016-679-art5-1-e]
+        regulates: [RecordRetention]
+      - id: DE-MDR-LOESCH-zeitstempel
+        locator: "II. Handlungsempfehlung 8"
+        finding: "Controllers should provide for automated or manually assigned timestamps and ask staff to use them, so that — especially for manually processed data — the start and end points of each deletion period are recognisable."
+        interprets: [EU-2016-679-art5-1-e, EU-2016-679-art5-2]
+        regulates: [RecordRetention]
+      - id: DE-MDR-LOESCH-methoden-berechtigung
+        locator: "II. Handlungsempfehlung 9"
+        finding: "Deletion methods and authorisation concepts need their own standards, also built into templates for deletion concepts and the records of processing: deletion should run automated as far as possible; systems should preserve the integrity of the remaining data set and allow targeted suspension and interruption of deletion runs; authorisation systems should prevent unauthorised deletions and document who performed each deletion."
+        interprets: [EU-2016-679-art17-1, EU-2016-679-art32-1]
+        regulates: [SecurityOfProcessing]
+      - id: DE-MDR-LOESCH-dokumentation
+        locator: "II. Handlungsempfehlung 10"
+        finding: "Checking and documenting deletion runs needs standards: deletion receipts should be data-minimising, complete, verifiable by third parties and available on demand; it must be clarified that the deletion covers copies and backups, what the records contain, that deletion logs hold no data themselves subject to deletion, and where and for how long receipts are kept — templates suit manual deletions."
+        interprets: [EU-2016-679-art5-2, EU-2016-679-art17-1]
+        regulates: [ProcessingRecord]
+      - id: DE-MDR-LOESCH-auftragverarbeiter
+        locator: "II. Handlungsempfehlung 11"
+        finding: "To ensure processors actually implement contractual deletion duties, extra instructions and checks help — e.g. a checklist stating which instructions (such as on setting deletion periods) should be given and what to look at in on-site audits."
+        interprets: [EU-2016-679-art28-3-h]
+        regulates: [ProcessorResponsibility]
+      - id: DE-MDR-LOESCH-din-leitlinie
+        locator: "Fußnote 4"
+        finding: "The recommendations cite, in a footnote, the DIN guideline 'Leitlinie zur Entwicklung eines Löschkonzepts mit Ableitung von Löschfristen für personenbezogene Daten' (version 1.0.4, Hammer & Schuler 2022, published via secorvo.de) on deriving deletion periods; SDM module 60 gives the same title for the technical standard DIN 66398."
+        interprets: [EU-2016-679-art5-1-e]
+        regulates: [RecordRetention]
+
+- id: de-bfdi-loeschkonzept
+  title: "Löschkonzept BfDI"
+  publisher: "Bundesbeauftragter für den Datenschutz und die Informationsfreiheit (BfDI)"
+  url: "https://www.bfdi.bund.de/SharedDocs/Downloads/DE/DokumenteBfDI/AccessForAll/2023/2021_Loeschkonzept-BfDI.html"
+  date: 2021-02-23
+  why_link_only: "the BfDI's own deletion concept, published on bfdi.bund.de without a reuse notice; its points are stated in our words and the PDF is linked"
+  claim: "A concrete published model of a Löschkonzept: per data type and data stock it fixes a deletion rule made of a deletion period and a start point, names the responsible unit and the legal reference, covers backups, and is reviewed once a calendar year."
+  supports: [EU-2016-679-art5-1-e, EU-2016-679-art5-2, EU-2016-679-art17-1, EU-2016-679-art30-1]
+  local_copy:
+    url: "https://www.bfdi.bund.de/SharedDocs/Downloads/DE/DokumenteBfDI/AccessForAll/2023/2021_Loeschkonzept-BfDI.pdf?__blob=publicationFile&v=2"
+    file: 2021_Loeschkonzept-BfDI.pdf
+    retrieved_on: 2026-12-17
+    sha256: 178f166e3865c97ea426b1fd0b4e7b1b3198a16c154cc1f0d60bd86c04870bf3
+  guidance:
+    id: DE-BFDI-LOESCH
+    short_name: "BfDI, Löschkonzept"
+    title_en: "BfDI deletion concept (Stand 23 February 2021)"
+    jurisdiction: DE
+    language: de
+    findings:
+      - id: DE-BFDI-LOESCH-loeschregel
+        locator: "Ziffer 2"
+        finding: "A Löschkonzept first lists the data types subject to the deletion duty for each data stock; it then defines deletion rules, each composed of a deletion period — the span after which the data must normally be deleted, observing contractual and statutory retention periods — and a start point; for each rule it names the responsible unit and, where law or BfDI guidelines already fix deletion, the legal reference."
+        interprets: [EU-2016-679-art5-1-e, EU-2016-679-art30-1]
+        regulates: [RecordRetention, ProcessingRecord]
+      - id: DE-BFDI-LOESCH-beispiel
+        locator: "Ziffer 2, Beispiel"
+        finding: "Concrete example given: applicant data (Petentendaten) in the VIS case-management system — deletion period of 5 years, starting on completion of the case in VIS."
+        interprets: [EU-2016-679-art5-1-e]
+        regulates: [RecordRetention]
+      - id: DE-BFDI-LOESCH-sicherungskopien
+        locator: "Ziffer 4 g)"
+        finding: "The deletion duty also covers personal data arising in backups: where personal data are deleted, it must be ensured that they are deleted from the backups too, observing the deletion periods."
+        interprets: [EU-2016-679-art17-1]
+        regulates: [RightToErasure]
+      - id: DE-BFDI-LOESCH-vis-prozess
+        locator: "Ziffer 5 a)"
+        finding: "In VIS the deletion periods defined in the concept are stored in the system and the process is owned by one unit; complaint files are irreversibly deleted after retention periods of 5 or 10 years by a dedicated procedure, the deletion is logged, and paper files go through the records-disposal process with the Federal Archives."
+        interprets: [EU-2016-679-art5-2, EU-2016-679-art30-1]
+        regulates: [ProcessingRecord]
+      - id: DE-BFDI-LOESCH-fortschreibung
+        locator: "Ziffer 6"
+        finding: "The Löschkonzept is reviewed for currency once per calendar year under the data-protection unit responsible for administrative data protection and updated accordingly."
+        interprets: [EU-2016-679-art5-2]
+        regulates: [Accountability]
+
+- id: de-baylfd-oh-loeschung
+  title: "Das Recht auf Löschung nach der Datenschutz-Grundverordnung – Orientierungshilfe"
+  publisher: "Der Bayerische Landesbeauftragte für den Datenschutz (BayLfD)"
+  url: "https://www.datenschutz-bayern.de/datenschutzreform2018/OH_Loeschung.pdf"
+  date: 2022-06-01
+  why_link_only: "orientation guide of the Bavarian data-protection authority, published on datenschutz-bayern.de as 'kostenfrei abrufbar' without a reuse licence; its points are stated in our words and the PDF is linked"
+  claim: "Guidance, not binding text: how the Bavarian authority reads Art. 17 GDPR — an objective deletion duty independent of any request, the need for regular review and for Löschfristen in the Art. 30(1)(f) register, Löschkonzepte covering archival handover, the distinction between statutory retention periods that end in mandatory deletion and minimum periods, and the archival exception of Art. 17(3)(d)."
+  supports: [EU-2016-679-art17-1, EU-2016-679-art17-3-b, EU-2016-679-art5-1-e, EU-2016-679-art30-1, DE-AO-s147-3, DE-HGB-s257-4]
+  local_copy:
+    url: "https://www.datenschutz-bayern.de/datenschutzreform2018/OH_Loeschung.pdf"
+    file: OH_Loeschung.pdf
+    retrieved_on: 2026-12-17
+    sha256: 408874714527a5b300960376b739480b069238196b7a3cb65842937f4a67f83b
+  guidance:
+    id: DE-BAYLFD-OH-LOESCH
+    short_name: "BayLfD, OH Recht auf Löschung"
+    title_en: "Orientation guide on the right to erasure under the GDPR (BayLfD, June 2022)"
+    jurisdiction: DE
+    language: de
+    findings:
+      - id: DE-BAYLFD-LOESCH-rn7
+        locator: "Rn. 7"
+        finding: "The controller must review the lawfulness of processing regularly: under recital 39 GDPR it should provide deletion periods for the personal data or regular reviews so that data are not kept longer than necessary; precise intervals are not fixed. The review duty follows from the 'without undue delay' of Art. 17(1) — it attaches to the objective onset of a ground for erasure, not to the controller's knowledge — so only regular checking can meet it. For large data sets and data stored only temporarily, drawing up Löschkonzepte with Löschfristen is recommended."
+        interprets: [EU-2016-679-art17-1, EU-2016-679-art5-1-e, EU-2016-679-art5-2]
+        regulates: [RecordRetention, Accountability]
+      - id: DE-BAYLFD-LOESCH-rn8
+        locator: "Rn. 8"
+        finding: "A Löschkonzept should also cover the handover of no-longer-needed records to the competent archive: archival transfer is a deletion surrogate because handing records to the archive takes the place of deletion for the handing-over body."
+        interprets: [EU-2016-679-art17-1, EU-2016-679-art17-3]
+        regulates: [RecordRetention]
+      - id: DE-BAYLFD-LOESCH-rn9
+        locator: "Rn. 9"
+        finding: "In the controller's record of processing activities, the applicable deletion periods should be stated for the different data categories wherever possible (Art. 30(1)(f) GDPR)."
+        interprets: [EU-2016-679-art30-1]
+        regulates: [ProcessingRecord]
+      - id: DE-BAYLFD-LOESCH-rn46
+        locator: "Rn. 46"
+        finding: "A statutory storage period alone does not create the erasure ground of Art. 17(1)(e) when its expiry does not also prescribe deletion: e.g. Art. 110(1) BayBG requires personnel files to be kept for five years, but the deletion duty arises only from Art. 110(4) BayBG, which orders destruction after the retention period unless the archive takes the files."
+        interprets: [EU-2016-679-art17-1, EU-2016-679-art17-3-b]
+        regulates: [RecordRetention]
+      - id: DE-BAYLFD-LOESCH-rn47
+        locator: "Rn. 47"
+        finding: "Retention periods can also be minimum periods (e.g. § 630f(3) BGB for medical patient files): once they expire, the erasure ground of Art. 17(1)(a) may apply if further retention is no longer necessary and no further archiving is planned — so periods ending in mandatory statutory deletion must be distinguished from periods that fall back on the general deletion rules."
+        interprets: [EU-2016-679-art17-1]
+        regulates: [RecordRetention]
+      - id: DE-BAYLFD-LOESCH-rn48
+        locator: "Rn. 48"
+        finding: "Social law also fixes deletion deadlines and duties, e.g. § 50a sentence 2 SGB II, § 282b(3) SGB III, § 304(1) SGB V and § 107(1) SGB IX; the Bavarian legislator ties deletion duties to deletion periods especially in personnel-data protection law."
+        interprets: [EU-2016-679-art17-1]
+        regulates: [RecordRetention]
+      - id: DE-BAYLFD-LOESCH-rn79
+        locator: "Rn. 79"
+        finding: "Statutory retention obligations that stand in the way of deletion under Art. 17(3)(b) can arise from commercial or tax law (e.g. § 147 AO, §§ 238, 257 HGB) or, for medical treatment contracts, from § 630f BGB; for budget administration the retention periods of the VV-BayHO apply (e.g. Nr. 23.1 lit. a VV to Art. 71 BayHO: ten years for bookkeeping records). Purely contractual retention duties can in individual cases ground the Art. 17(3)(e) exception."
+        interprets: [EU-2016-679-art17-3-b, EU-2016-679-art17-3-e, DE-AO-s147-3, DE-HGB-s257-4]
+        regulates: [RecordRetention]
+
+- id: de-baylfd-gda-loeschung-archivierung
+  title: "Löschung oder Archivierung? Archivrechtliche Aufbewahrungs- und datenschutzrechtliche Löschungsregelungen im bayerischen öffentlichen Sektor – Arbeitspapier"
+  publisher: "Der Bayerische Landesbeauftragte für den Datenschutz und die Generaldirektion der Staatlichen Archive Bayerns (BayLfD | GDA)"
+  url: "https://www.datenschutz-bayern.de/datenschutzreform2018/AP_Loeschung_Archivierung.pdf"
+  date: 2022-12-01
+  why_link_only: "joint working paper of the Bavarian data-protection authority and the state archives directorate, published on datenschutz-bayern.de as 'kostenfrei abrufbar' without a reuse licence; its points are stated in our words and the PDF is linked"
+  claim: "Guidance, not binding text: in the Bavarian public sector the data-protection deletion duty and the archival duty meet — objective deletion grounds require deletion periods or regular reviews, archival offering takes precedence over deletion under Art. 26(6) BayDSG (archival transfer is a deletion surrogate), the archival exception of Art. 17(3)(d) is read restrictively, and individual data deletions must be distinguished from system-immanent deletion routines."
+  supports: [EU-2016-679-art17-1, EU-2016-679-art17-3, EU-2016-679-art5-1-e]
+  local_copy:
+    url: "https://www.datenschutz-bayern.de/datenschutzreform2018/AP_Loeschung_Archivierung.pdf"
+    file: AP_Loeschung_Archivierung.pdf
+    retrieved_on: 2026-12-17
+    sha256: e0ce49a277b3df0e3805878195e4b68c2420097ba7d73a271d1fcf76b7ff4572
+  guidance:
+    id: DE-BAYLFD-GDA-ARCHIV
+    short_name: "BayLfD | GDA, Löschung oder Archivierung?"
+    title_en: "Deletion or archiving? Archival retention and data-protection deletion rules in the Bavarian public sector (working paper, December 2022)"
+    jurisdiction: DE
+    language: de
+    findings:
+      - id: DE-ARCHIV-nr6
+        locator: "Nr. 6"
+        finding: "Objective deletion duties of the controller — arising when a ground for erasure applies and no Art. 17(3) exception blocks it — lead in practice to providing deletion periods for the personal data or regular reviews, so that data are not stored longer than necessary (recital 39 GDPR); arrangements with the archive administration should be taken into account."
+        interprets: [EU-2016-679-art17-1, EU-2016-679-art5-1-e]
+        regulates: [RecordRetention]
+      - id: DE-ARCHIV-nr8
+        locator: "Nr. 8"
+        finding: "Whether records must be offered to the state archive is usually measured by fixed retention periods; Art. 6(1) sentence 2 BayArchivG sets a regular maximum of 30 years after the records' creation unless other provisions say otherwise, and retention periods are fixed in retention and disposal notices of the state government and ministries."
+        interprets: [EU-2016-679-art17-3-b]
+        regulates: [RecordRetention]
+      - id: DE-ARCHIV-nr12
+        locator: "Nr. 12"
+        finding: "Where no other erasure ground applies, the data-protection retention duration is determined by whether the personal data are still necessary for the purposes for which they were collected or otherwise processed (Art. 17(1)(a)); the same phase — operational processing or administrative handling — usually ends both the retention period and the need for archiving."
+        interprets: [EU-2016-679-art17-1, EU-2016-679-art5-1-e]
+        regulates: [StorageLimitation]
+      - id: DE-ARCHIV-nr15
+        locator: "Nr. 15"
+        finding: "Art. 26(6) BayDSG gives the archival offering precedence over deletion: deletion is permitted only after the records have been offered to the public archive and not taken over as archival-worthy, or no decision was taken in time; when the archive takes the records, the transfer takes the place of deletion for the handing-over body — archival transfer is a deletion surrogate."
+        interprets: [EU-2016-679-art17-3, EU-2016-679-art17-1]
+        regulates: [RecordRetention]
+      - id: DE-ARCHIV-nr16
+        locator: "Nr. 16"
+        finding: "If the archive does not take the offered records as archival-worthy they must be destroyed, and personal data in them deleted mandatorily under Art. 17(1)(a) — Art. 17(3)(d) then no longer stands in the way because no public archival purpose remains; electronic representations left at the handing-over body after the transfer must likewise be deleted."
+        interprets: [EU-2016-679-art17-3, EU-2016-679-art17-1]
+        regulates: [RightToErasure]
+      - id: DE-ARCHIV-nr19
+        locator: "Nr. 19"
+        finding: "To prevent premature deletion defeating the archival purpose in continuously updated systems, the offering body can be obliged under Art. 26(1) BayDSG to offer personal data for archival purposes even before running deletion and overwrite routines; archival-worthy data can then be blocked for all processing except archival purposes until the archive takes them over."
+        interprets: [EU-2016-679-art17-3, EU-2016-679-art18-1]
+        regulates: [RightToRestriction, RecordRetention]
+      - id: DE-ARCHIV-nr20
+        locator: "Nr. 20"
+        finding: "An individual deletion of personal data under Art. 17(1) must fundamentally be distinguished from system-immanent deletion routines with broad effect on an entire data stock."
+        interprets: [EU-2016-679-art17-1]
+        regulates: [RightToErasure]
+      - id: DE-ARCHIV-nr26
+        locator: "Nr. 26"
+        finding: "The retention duration of a record can differ from the permissible retention duration of individual personal data it contains; where only individual data are to be deleted, making them unrecognisable (e.g. redaction) can suffice — the GDPR provides no general right to delete whole documents that also hold other information."
+        interprets: [EU-2016-679-art17-1, EU-2016-679-art5-1-e]
+        regulates: [RecordRetention]
+
+- id: de-lfd-nds-loeschfristen
+  title: "Hilfestellungen für Verantwortliche bei der Festlegung von Löschfristen"
+  publisher: "Landesbeauftragter für den Datenschutz Niedersachsen (LfD.NDS)"
+  url: "https://www.lfd.niedersachsen.de/startseite/themen/technik_und_organisation/festlegung_von_loschfristen_im_offentlichen_bereich/hilfestellungen-fuer-verantwortliche-bei-der-festlegung-von-loeschfristen-168232.html"
+  date: 2020-09-29
+  why_link_only: "guidance page of the Lower Saxony data-protection authority (created 28 August 2018, last updated 29 September 2020), without a reuse notice; its points are stated in our words and the page is linked"
+  claim: "Guidance, not binding text: the controller must record the planned deletion periods for the data categories in the Art. 30(1)(f) register where possible, inform data subjects of the storage duration or the criteria for fixing it (Arts. 13(2)(a), 14(2)(a)), and take measures so that data are processed only as long as necessary — a Löschkonzept is regularly necessary for the Art. 5(2) accountability; in the Lower Saxony public sector data are deleted without delay once no longer necessary, subject to archival rules."
+  supports: [EU-2016-679-art5-1-e, EU-2016-679-art5-2, EU-2016-679-art17-1, EU-2016-679-art30-1, EU-2016-679-art13-2, EU-2016-679-art14-2]
+  local_copy:
+    url: "https://www.lfd.niedersachsen.de/startseite/themen/technik_und_organisation/festlegung_von_loschfristen_im_offentlichen_bereich/hilfestellungen-fuer-verantwortliche-bei-der-festlegung-von-loeschfristen-168232.html"
+    file: hilfestellungen-loeschfristen.html
+    retrieved_on: 2026-12-17
+    sha256: 108d61fc271a670d865e3903f33232a8db094897ad5b175b5ebd5408da5adcde
+  guidance:
+    id: DE-LFD-NDS-LOESCHFRISTEN
+    short_name: "LfD.NDS, Löschfristen"
+    title_en: "Guidance for controllers on setting deletion periods (LfD Lower Saxony)"
+    jurisdiction: DE
+    language: de
+    findings:
+      - id: DE-LFDNDS-LOESCHFRISTEN-pflichten
+        locator: "Einleitung"
+        finding: "The controller must record the planned deletion periods for the different data categories in the record of processing activities where possible (Art. 30(1)(f) GDPR), inform the data subjects of the duration of storage or, where that is not possible, of the criteria for fixing it (Arts. 13(2)(a) and 14(2)(a) GDPR), and take appropriate technical and organisational measures so that data are processed only as long as necessary — e.g. through default settings."
+        interprets: [EU-2016-679-art30-1, EU-2016-679-art13-2, EU-2016-679-art14-2, EU-2016-679-art5-1-e]
+        regulates: [ProcessingRecord, StorageLimitation]
+      - id: DE-LFDNDS-LOESCHFRISTEN-loeschkonzept
+        locator: "Einleitung"
+        finding: "Drawing up a Löschkonzept is therefore regularly necessary to meet the accountability duty of Art. 5(2) GDPR."
+        interprets: [EU-2016-679-art5-2]
+        regulates: [Accountability]
+      - id: DE-LFDNDS-LOESCHFRISTEN-oeffentlich
+        locator: "Einleitung"
+        finding: "In the public sector in Lower Saxony personal data are in principle to be deleted without delay once processing is no longer necessary, always observing the existing archival rules (e.g. §§ 3 and 7(3) of the Lower Saxony Archives Act); the Art. 17(1)(a)–(f) grounds relate both to the controller's request-independent duty to check and implement (the Löschkonzept) and to data subjects' demands, with Art. 19 notification duties and Art. 17(2) for publicly disclosed data."
+        interprets: [EU-2016-679-art17-1, EU-2016-679-art19]
+        regulates: [RightToErasure]
+      - id: DE-LFDNDS-LOESCHFRISTEN-din-66399
+        locator: "Hinweise zur Vernichtung von Informationsträgern"
+        finding: "For secure destruction of information carriers the page points to DIN 66399 parts 1, 2 and 3, which distinguish five security levels of destruction taking account of the degree of protection required, the physical properties of the information carriers and the technical procedures used; data count as deleted once they have been rendered unrecognisable."
+        interprets: [EU-2016-679-art17-1]
+        regulates: [RightToErasure]
+
+- id: de-lfd-st-teilnehmerlisten
+  title: "Hinweise zu Teilnehmerlisten"
+  publisher: "Landesbeauftragter für den Datenschutz Sachsen-Anhalt (LfD LSA)"
+  url: "https://datenschutz.sachsen-anhalt.de/fileadmin/Bibliothek/Landesaemter/LfD/Informationen/Hinweise/Teilnehmerlisten.pdf"
+  date: 2020-06-01
+  why_link_only: "information note of the Saxony-Anhalt data-protection authority (Stand June 2020), without a reuse notice; its points are stated in our words and the PDF is linked"
+  claim: "Guidance, not binding text: participant lists may only hold the data the event needs (name, represented body, address where identification requires it; no e-mail or phone unless later contact is planned); every further use needs its own legal basis — repurposing the list for new advertising does not inherit the original basis; and organisers must delete participant lists without delay once the data are no longer necessary for the purposes of collection (Art. 17(1)(a))."
+  supports: [EU-2016-679-art5-1-c, EU-2016-679-art5-1-e, EU-2016-679-art17-1, EU-2016-679-art6-1-f]
+  local_copy:
+    url: "https://datenschutz.sachsen-anhalt.de/fileadmin/Bibliothek/Landesaemter/LfD/Informationen/Hinweise/Teilnehmerlisten.pdf"
+    file: Teilnehmerlisten.pdf
+    retrieved_on: 2026-12-17
+    sha256: 9775d33d49a04c65e508989c28e36503c59825a14afc2bbdd394cc37d6563dfa
+  guidance:
+    id: DE-LFD-ST-TEILNEHMER
+    short_name: "LfD LSA, Teilnehmerlisten"
+    title_en: "Notes on participant lists (LfD Saxony-Anhalt, June 2020)"
+    jurisdiction: DE
+    language: de
+    findings:
+      - id: DE-LFDST-TEILNEHMER-minimierung
+        locator: "Abschnitt 'Rechtsgrundlage'"
+        finding: "Only the data required for the event may be collected: name, represented authority/company/institution and — where needed to prove attendance to authorities — the address; collecting e-mail address and phone number is not permitted where no later contact is planned, though different rules can apply where making contacts is itself an aim of the event."
+        interprets: [EU-2016-679-art5-1-c]
+        regulates: [DataMinimisation]
+      - id: DE-LFDST-TEILNEHMER-zweckbindung
+        locator: "Abschnitt 'weitere Verwendung'"
+        finding: "Every further use of the participant data needs its own legal basis: reusing the list later for a new advertising purpose is a different purpose that does not inherit the original basis — legitimate interest under Art. 6(1)(f) is doubtful where the participants' interests normally outweigh the advertising interest; consent under Art. 7 must meet the GDPR requirements."
+        interprets: [EU-2016-679-art6-1-f, EU-2016-679-art5-1-c]
+        regulates: [LawfulBasis]
+      - id: DE-LFDST-TEILNEHMER-loeschung
+        locator: "Abschließend"
+        finding: "The deletion duty of Art. 17(1)(a) applies: organisers are obliged to delete participant lists without delay once the data are no longer necessary for the purposes for which they were collected."
+        interprets: [EU-2016-679-art17-1, EU-2016-679-art5-1-e]
         regulates: [RightToErasure]
 
 # --- BEG IV transition rules for the shortened retention periods ------------------------------

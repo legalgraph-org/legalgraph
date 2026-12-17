@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SDM Baustein 11 "Aufbewahren", Version V1.0 (gültig seit 6. Oktober 2020), published by the
+  Datenschutzkonferenz on datenschutz-mv.de — the paragraphs the graph quotes, written in
+  schemas/law.xsd from the PDF (11 pages). The words are the SDM's; only the structure is ours —
+  the Baustein's numbered sections become the sections, its unnumbered paragraphs are quoted as
+  they stand. `legalgraph sources verify` checks each paragraph against the PDF's text.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-SDM-B11" lga:jurisdiction="DE" lga:act-type="Guidelines"
+     lga:url="https://www.datenschutz-mv.de/static/DS/Dateien/Datenschutzmodell/Bausteine/SDM-V2.0_Aufbewahren_V1.0.pdf">
+  <meta>
+    <title>Baustein 11: Aufbewahren (SDM V2.0, V1.0)</title>
+    <short>SDM Baustein 11</short>
+    <date>2020-10-06</date>
+  </meta>
+
+  <section num="2" title="Beschreibung" source="SDM-V2.0_Aufbewahren_V1.0.pdf">
+    <paragraph lga:provision="DE-SDM-B11-speicherdauer"
+               lga:citation="Baustein 11 'Aufbewahren', Abschnitt 'Beschreibung'"
+               lga:interprets="EU-2016-679-art5-1-e"
+               lga:regulates="StorageLimitation RecordRetention">Personenbezogene Daten müssen gespeichert werden, um sie vom Zeitpunkt der Erhebung über die gesamte rechtlich zulässige und ggf. die verpflichtende Speicherdauer bis zum Zeitpunkt der Aussonderung (Abgabe an Archive, Löschung oder Vernichtung) zur Verarbeitung bereitzustellen.</paragraph>
+    <paragraph lga:provision="DE-SDM-B11-speicherung-zweck"
+               lga:citation="Baustein 11 'Aufbewahren', Abschnitt 'Beschreibung'"
+               lga:interprets="EU-2016-679-art5-1-e EU-2016-679-art24-1 EU-2016-679-art32-1"
+               lga:regulates="StorageLimitation">Speicherung umfasst das Erfassen, Aufnehmen und Aufbewahren von Daten. Die Speicherung personenbezogener Daten für einen bestimmten Zweck ist nur so lange und nur in dem Umfang zulässig, wie eine Rechtsgrundlage dies erlaubt (Art. 5 Abs. 1 DS-GVO). Dies ist durch geeignete technische und organisatorische Maßnahmen sicherzustellen (Art. 24, 25 und 32 DS-GVO).</paragraph>
+    <paragraph lga:provision="DE-SDM-B11-speicherfristen-spanne"
+               lga:citation="Baustein 11 'Aufbewahren', Abschnitt 'Beschreibung'"
+               lga:interprets="EU-2016-679-art5-1-e" lga:regulates="RecordRetention">Damit sind Speicherfristen von wenigen Sekunden (z. B. Prüfung einer IP-Adresse gegen eine Regel oder Blockliste in einer Firewall) bis hin zu vielen <page num="2"/>Jahrzehnten (bspw. Personenstandsregister: Fristen von 80 Jahren für Eheregister und Lebenspartnerschaftsregister, von 110 Jahren für Geburtenregister und von 30 Jahren für Sterberegister) möglich.</paragraph>
+    <paragraph lga:provision="DE-SDM-B11-aufbewahrungsdauer-festlegung"
+               lga:citation="Baustein 11 'Aufbewahren', Abschnitt 'Prozesse'"
+               lga:interprets="EU-2016-679-art5-1-e EU-2016-679-art24-1"
+               lga:regulates="RecordRetention Accountability">Der Verantwortliche MUSS organisatorische Prozesse vorhalten, die regeln, wer nach welchen Vorgaben und nach welchen rechtlichen Kriterien die Aufbewahrungsdauer festlegt (M11.P01). Im Berechtigungs- und Rollenkonzept MÜSSEN die Spezifika während der Aufbewahrungsdauer ausgewiesen werden.</paragraph>
+    <paragraph lga:provision="DE-SDM-B11-loeschen-bei-fristende"
+               lga:citation="Baustein 11 'Aufbewahren', Abschnitt 'Prozesse'"
+               lga:interprets="EU-2016-679-art17-1 EU-2016-679-art5-2"
+               lga:regulates="RightToErasure ProcessingRecord">Sofern das Löschen von Daten und Dokumenten vor Ablauf des gesetzlich vorgeschriebenen Aufbewahrungszeitraums zulässig ist, MUSS dies durch organisatorisch berechtigte Nutzer angestoßen sowie durch entsprechende Protokolle dokumentiert und begründet werden. Auch das Löschen von Daten und Dokumenten nach Ablauf des gesetzlich vorgeschriebenen Aufbewahrungszeitraums (Ende der maximal zulässigen Speicherdauer) kann durch organisatorisch berechtigte Nutzer angestoßen werden, oder durch einen zentralen Prozess, der diese Funktion für den gesamten aufbewahrten Datenbestand ausführt und entsprechend berechtigt ist (M11.P09). Nach Möglichkeit sollten diese Prozesse mit Hilfe einer technisch berechtigten vorgelagerten IT-Anwendung erfolgen.</paragraph>
+  </section>
+</law>

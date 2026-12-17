@@ -1,0 +1,25 @@
+# SDM Baustein 11 "Aufbewahren", Version V1.0 (gültig seit 6. Oktober 2020), 11 pages,
+# published by the Datenschutzkonferenz on datenschutz-mv.de (the SDM's Bezugsquelle). The
+# paragraphs the graph quotes are transcribed in schemas/law.xsd
+# (dsk-sdm-b11-aufbewahren.law.xml) and `legalgraph sources verify` checks each, letter for
+# letter, against the PDF's text. Reuse is allowed, also commercially, if the DSK is credited —
+# the Baustein's own "Anmerkung zur Nutzung dieses Bausteins" permits it under
+# DL-DE-BY-2.0 (www.govdata.de/dl-de/by-2-0). Guidance does not bind courts; it shows how the
+# German supervisory authorities' standard data-protection model reads the GDPR.
+id: de/dsk-sdm-b11-aufbewahren
+title: "SDM Baustein 11 – Aufbewahren (V1.0)"
+jurisdiction: DE
+language: de
+publisher: Konferenz der unabhängigen Datenschutzaufsichtsbehörden des Bundes und der Länder (Datenschutzkonferenz) / Ministerium für Inneres und Sport Mecklenburg-Vorpommern
+kind: authored-xml
+licence: reuse-with-attribution
+licence_basis: "The Baustein's own 'Anmerkung zur Nutzung dieses Bausteins' permits commercial and non-commercial reuse, including reproduction and adaptation, if the source 'Konferenz der unabhängigen Datenschutzaufsichtsbehörden des Bundes und der Länder (Datenschutzkonferenz)' is credited; Datenlizenz Deutschland – Namensnennung – Baustein Aufbewahren (www.govdata.de/dl-de/by-2-0)"
+originals:
+  - file: SDM-V2.0_Aufbewahren_V1.0.pdf
+    url: https://www.datenschutz-mv.de/static/DS/Dateien/Datenschutzmodell/Bausteine/SDM-V2.0_Aufbewahren_V1.0.pdf
+    page: https://www.datenschutz-mv.de/datenschutz/datenschutzmodell/
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-12-17
+    sha256: d7b38b6d23d75519cb6a1396b41ed8d389f3c47661dd3bb4e65c9f19912596a8
+annotated: dsk-sdm-b11-aufbewahren.law.xml

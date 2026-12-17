@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  DSK Kurzpapier Nr. 11 "Recht auf Löschung / „Recht auf Vergessenwerden“" (Stand 17.12.2018),
+  the paragraphs the graph quotes, written in schemas/law.xsd from the DSK's PDF (3 pages; the
+  DSK kurzpapiere page marks the paper "in Überarbeitung"). The words are the DSK's; only the
+  structure is ours — the paper's headings become the sections, its unnumbered paragraphs are
+  quoted as they stand. `legalgraph sources verify` checks each paragraph against the PDF's text.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-DSK-KP11" lga:jurisdiction="DE" lga:act-type="Guidelines"
+     lga:url="https://www.datenschutzkonferenz-online.de/media/kp/dsk_kpnr_11.pdf">
+  <meta>
+    <title>Kurzpapier Nr. 11: Recht auf Löschung / „Recht auf Vergessenwerden“</title>
+    <short>DSK Kurzpapier Nr. 11</short>
+    <date>2018-12-17</date>
+  </meta>
+
+  <section num="1" title="Löschungspflicht" source="dsk_kpnr_11.pdf">
+    <paragraph lga:provision="DE-DSK-KP11-loeschungspflicht"
+               lga:citation="DSK Kurzpapier Nr. 11, Abschnitt 'Löschungspflicht'"
+               lga:interprets="EU-2016-679-art17-1" lga:regulates="RightToErasure">Wie aktuell in § 35 Abs. 2 BDSG-alt vorgesehen, bestimmt auch Art. 17 Abs. 1 DS-GVO, dass personenbezogene Daten auf Verlangen der betroffenen Person und/oder unter bestimmten Voraussetzungen ohne Verlangen der betroffenen Person eigenständig durch den Verantwortlichen unverzüglich gelöscht werden müssen.</paragraph>
+  </section>
+
+  <section num="2" title="Ausnahmen von der Löschungspflicht" source="dsk_kpnr_11.pdf">
+    <paragraph lga:provision="DE-DSK-KP11-ausnahmen"
+               lga:citation="DSK Kurzpapier Nr. 11, Abschnitt 'Ausnahmen von der Löschungspflicht'"
+               lga:interprets="EU-2016-679-art17-3 EU-2016-679-art17-3-b EU-2016-679-art17-3-e"
+               lga:regulates="RightToErasure">Die Pflicht zur Löschung nach Art. 17 Abs. 1 und die Pflicht zur Information weiterer Verantwortlicher nach Art. 17 Abs. 2 DS-GVO entfallen, wenn gemäß Art. 17 Abs. 3 DS-GVO die Verarbeitung erforderlich ist</paragraph>
+    <paragraph lga:provision="DE-DSK-KP11-unbegrenzt"
+               lga:citation="DSK Kurzpapier Nr. 11, Abschnitt 'Ausnahmen von der Löschungspflicht'"
+               lga:interprets="EU-2016-679-art17-3-b EU-2016-679-art5-1-e"
+               lga:regulates="StorageLimitation RightToErasure">Allerdings berechtigen die benannten Ausnahmen nicht zu einer zeitlich unbegrenzten Verarbeitung der jeweiligen personenbezogenen Daten. Auch diese Zwecke werden zu einem bestimmten Zeitpunkt erfüllt und die Verarbeitung der Daten wird zur Zweckerreichung nicht mehr erforderlich sein. Dann sind auch diese Daten zu löschen.</paragraph>
+  </section>
+
+  <section num="3" title="Nachberichtspflichten" source="dsk_kpnr_11.pdf">
+    <paragraph lga:provision="DE-DSK-KP11-nachbericht"
+               lga:citation="DSK Kurzpapier Nr. 11, Abschnitt 'Nachberichtspflichten'"
+               lga:interprets="EU-2016-679-art19" lga:regulates="RightToErasure">Die bislang schon bestehenden Nachberichtspflichten zur Löschung (§ 35 Abs. 7 BDSG-alt) bleiben bestehen. Art. 19 DS-GVO verpflichtet den Verantwortlichen, allen Empfängern, denen personenbezogene Daten offengelegt wurden, jede Löschung der personenbezogenen mitzuteilen, es sei denn, dies erweist sich als unmöglich oder ist mit einem unverhältnismäßigen Aufwand verbunden.</paragraph>
+  </section>
+
+  <section num="4" title="Beschränkung des Löschungsanspruchs" source="dsk_kpnr_11.pdf">
+    <paragraph lga:provision="DE-DSK-KP11-beschraenkung"
+               lga:citation="DSK Kurzpapier Nr. 11, Abschnitt 'Beschränkung des Löschungsanspruchs'"
+               lga:interprets="EU-2016-679-art23-1 EU-2016-679-art18-1 EU-2016-679-art18-2"
+               lga:regulates="RightToRestriction">Art. 23 DS-GVO befugt die Union und die Mitgliedstaaten, die Löschung gesetzlich zu beschränken, sofern eine solche Beschränkung den Wesensgehalt der Grundrechte und Grundfreiheiten achtet, eine notwendige und verhältnismäßige Maßnahme darstellt und (zumindest) einem der in Art. 23 Abs. 1 lit. a bis j DS-GVO genannten Zwecke dient. Hiervon hat der Bundesgesetzgeber in § 35 BDSG-neu Gebrauch<page num="3"/>gemacht: Im Fall nicht automatisierter Datenverarbeitung und unter den weiteren dort genannten Voraussetzungen ist statt des Löschungsanspruchs der betroffenen Person ein Anspruch auf Einschränkung der Verarbeitung gemäß Art. 18 DS-GVO vorgesehen.</paragraph>
+  </section>
+
+  <section num="5" title="Anwendbarkeit der Regelungen des BDSG-neu" source="dsk_kpnr_11.pdf">
+    <paragraph lga:provision="DE-DSK-KP11-anwendbarkeit"
+               lga:citation="DSK Kurzpapier Nr. 11, Abschnitt 'Anwendbarkeit der Regelungen des BDSG-neu'"
+               lga:interprets="EU-2016-679-art23-1 EU-2016-679-art18-1"
+               lga:regulates="RightToRestriction">Es bestehen jedoch Zweifel, ob die in § 35 BDSG-neu vorgesehenen Beschränkungen des Rechts auf Löschung nach Art. 23 DS-GVO zulässig sind. Jedenfalls sind diese Regelungen grundsätzlich eng und im Sinne einer größtmöglichen Transparenz auszulegen. Ob und in welchem Umfang eine in § 35 BDSG-neu vorgesehene Beschränkung des Rechts auf Löschung aufgrund des Anwendungsvorrangs der DS-GVO tatsächlich angewendet werden kann, bleibt einer Entscheidung im jeweiligen konkreten Einzelfall vorbehalten.</paragraph>
+  </section>
+</law>
