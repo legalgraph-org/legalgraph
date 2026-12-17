@@ -142,8 +142,10 @@ def write_downloads(merged: Graph, data: Graph, ontology: Graph, citations: dict
     )
     write_json(downloads / "rules.json", {**checklist_data(merged), "obligations": obligations})
     (downloads / "legalgraph.ttl").write_text(serialize(data, "legalgraph by Aimix GmbH, CC BY 4.0."))
-    data.serialize(destination=downloads / "legalgraph.nt", format="nt", encoding="utf-8")
-    data.serialize(destination=downloads / "legalgraph.jsonld", format="json-ld", encoding="utf-8")
+    # Sorted: rdflib writes both in hash order, so the same graph would give other bytes on each run.
+    (downloads / "legalgraph.nt").write_text("".join(sorted(data.serialize(format="nt").splitlines(keepends=True))))
+    nodes = sorted(json.loads(data.serialize(format="json-ld")), key=lambda node: node["@id"])
+    write_json(downloads / "legalgraph.jsonld", nodes)
     # rdflib's serializer here: the ontology has blank nodes (union ranges) the small writer does not handle.
     ontology.serialize(destination=downloads / "legalgraph-ontology.ttl", format="turtle", encoding="utf-8")
 
@@ -157,13 +159,23 @@ def copy_sources() -> None:
             shutil.copyfile(path, target)
 
 
+def merge(*graphs: Graph) -> Graph:
+    """The graphs in one, added subject by subject. rdflib walks a whole graph in hash order, which
+    differs from run to run; a property with several values would then show another one each time. A
+    single subject's values come in the order its file states them."""
+    merged = new_graph()
+    for graph in graphs:
+        for subject in sorted(set(graph.subjects()), key=str):
+            for triple in graph.triples((subject, None, None)):
+                merged.add(triple)
+    return merged
+
+
 def generate_data(sources: Sources) -> dict[str, int]:
     data, ontology, _, errors = load_all(sources)
     if errors:
         raise SiteError("Turtle syntax errors; run `legalgraph validate`.")
-    merged = new_graph()
-    merged += data
-    merged += ontology
+    merged = merge(data, ontology)
     collections, counts = write_collections(merged, data, ontology)
     citations = write_resources(data, ontology)
     write_downloads(merged, data, ontology, citations, collections["obligations"])

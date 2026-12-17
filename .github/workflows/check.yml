@@ -1,12 +1,21 @@
 # Everything a pull request must pass (see CONTRIBUTING.md), on every push and pull request:
 # - graph: law texts against their originals, generated Turtle up to date, graph validation
 #   (syntax, undefined terms, SHACL shapes, English translations), Python lint and tests;
-# - site: the website's translations, unit tests, type check and a full build.
+# - site: a full build of the website, its translations, unit tests and type check, and tests of the
+#   built site behind its Worker.
+# What passed on the branches test and main is then published, Red/Black:
+# - candidate: the very build the site job tested becomes a Worker version that serves no traffic,
+#   checked at its own address behind Cloudflare Access. From test, that is all.
+# - promote (main only): the candidate goes live on legalgraph.org; the old version comes back if the
+#   check fails. A commit already a candidate from test is promoted as that same version, and so is the
+#   merge commit of a pull request from test, which has the same files.
+# - release: the live build is kept as a GitHub release, from which it can be deployed again.
+# The graph, site and release jobs have no Cloudflare secrets, and pull requests never reach the others.
 name: check
 
 on:
   push:
-    branches: [main]
+    branches: [main, test]
   pull_request:
   workflow_dispatch:
 
@@ -15,15 +24,18 @@ permissions:
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  # A newer push to main or test waits: cancelling could stop a deploy halfway.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   graph:
     name: Graph and Python
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - uses: astral-sh/setup-uv@v6
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e # v6.8.0
         with:
           enable-cache: true
       - name: Install
@@ -41,24 +53,131 @@ jobs:
     name: Website
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - uses: astral-sh/setup-uv@v6
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e # v6.8.0
         with:
           enable-cache: true
-      - uses: oven-sh/setup-bun@v2
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
         with:
           bun-version-file: site/package.json
       - name: Install
         run: |
           uv sync --locked
           cd site && bun install --frozen-lockfile
-      - name: Generate the site's data from the graph
-        run: uv run legalgraph generate-site --data-only
-      - name: Translations complete (i18n-check)
-        run: make i18n-check
-      - name: Unit tests (vitest)
-        run: cd site && bun run test
-      - name: Type check (astro check)
-        run: cd site && bun run check
       - name: Build
-        run: cd site && bun run build
+        run: uv run legalgraph generate-site
+      - name: Translations, unit tests, the built site behind its Worker, type check
+        run: make site-check
+      - name: Compare with production
+        working-directory: site
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALLOW_MASS_REMOVAL: ${{ vars.ALLOW_MASS_REMOVAL }}
+        run: scripts/compare-with-production.sh build/manifest.json build
+      - name: Keep the build for the deploy
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: site-build
+          path: |
+            site/build/site-build.tar.zst
+            site/build/site-build.tar.zst.sha256
+            site/build/manifest-diff.md
+            site/build/changed-paths.txt
+          compression-level: 0
+          retention-days: 7
+          if-no-files-found: error
+          overwrite: true
+
+  candidate:
+    name: Candidate version
+    needs: [graph, site]
+    if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/test') && vars.DEPLOY_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    environment: candidate
+    permissions:
+      contents: read
+    outputs:
+      version_id: ${{ steps.candidate.outputs.version_id }}
+      build_commit: ${{ steps.candidate.outputs.build_commit }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site-build
+          path: artifact
+      - id: candidate
+        uses: ./.github/actions/upload-candidate
+        with:
+          artifact: artifact
+          commit: ${{ github.sha }}
+          cloudflare-api-token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          cloudflare-account-id: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          r2-access-key-id: ${{ secrets.R2_ACCESS_KEY_ID }}
+          r2-secret-access-key: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          r2-bucket: ${{ secrets.R2_BUCKET }}
+          access-client-id: ${{ secrets.CF_ACCESS_CLIENT_ID }}
+          access-client-secret: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
+
+  promote:
+    name: Promote to legalgraph.org
+    needs: [candidate]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    # A required reviewer on this environment makes every promotion wait for approval.
+    environment: production
+    concurrency:
+      group: deploy-production
+      cancel-in-progress: false
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site-build
+          path: artifact
+      - uses: ./.github/actions/go-live
+        with:
+          artifact: artifact
+          commit: ${{ needs.candidate.outputs.build_commit }}
+          version-id: ${{ needs.candidate.outputs.version_id }}
+          cloudflare-api-token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          cloudflare-account-id: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          r2-access-key-id: ${{ secrets.R2_ACCESS_KEY_ID }}
+          r2-secret-access-key: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          r2-bucket: ${{ secrets.R2_BUCKET }}
+
+  release:
+    name: Keep the build as a release
+    needs: [candidate, promote]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site-build
+          path: artifact
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COMMIT: ${{ github.sha }}
+          VERSION_ID: ${{ needs.candidate.outputs.version_id }}
+        run: |
+          (cd artifact && sha256sum --check site-build.tar.zst.sha256)
+          mkdir build
+          tar --zstd -xf artifact/site-build.tar.zst -C build
+          site/scripts/release.sh build artifact/manifest-diff.md

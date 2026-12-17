@@ -54,10 +54,10 @@ upstream: ## Has any official text changed on its portal? (network)
 amendments: ## Do portals show newer amendments than the graph records? (network)
 	uv run legalgraph checks amendments $(if $(ACTS),$(ACTS),)
 
-site: i18n-check ## Build the browsable site into site/dist (needs bun)
+site: i18n-check ## Build the site, split as it is deployed: site/dist, site/dist-r2 (needs bun)
 	uv run legalgraph generate-site
 
-site-check: i18n-check ## Site: translations, unit tests (vitest), type check (astro check)
+site-check: i18n-check ## Site: translations, tests (vitest; of the built site too, after make site), type check
 	cd site && bun run test && bun run check
 
 i18n-extract: ## Site: src/ -> locales/messages.pot -> msgmerge into locales/<locale>.po (needs GNU gettext)

@@ -1,20 +1,26 @@
 {
   "name": "legalgraph",
-  "main": "worker/index.js",
+  "main": "worker/index.ts",
   "compatibility_date": "2026-10-15",
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
     // dist/404.html for any path without a file.
     "not_found_handling": "404-page",
-    // Only resource identifiers need the Worker (content negotiation); everything else is static.
-    "run_worker_first": ["/id/*", "/vocab/*"]
+    // The graph's files are in R2, and the Worker serves them (R2_FOLDERS in src/lib/manifest-shard.ts).
+    // Everything else is a static asset and does not count towards the plan's Worker requests.
+    "run_worker_first": ["/id/*", "/vocab/*", "/graph-node/*", "/graph-text/*", "/sources/*", "/downloads/*"]
   },
+  "r2_buckets": [{ "binding": "DATA", "bucket_name": "legalgraph" }],
+  // The deploy sets it to the commit (--var BUILD_ID:<sha>); sent as X-Build-Id with the graph's files.
+  "vars": { "BUILD_ID": "local" },
   "routes": [{ "pattern": "legalgraph.org", "custom_domain": true }],
-  "workers_dev": true,
+  // No copy of the live site at legalgraph.<subdomain>.workers.dev. Versions that are not live keep their own
+  // addresses there (preview URLs), behind Cloudflare Access.
+  "workers_dev": false,
   "preview_urls": true,
   // Errors only. Per-request (invocation) logs stay off: the privacy policy says we keep no request
-  // logs of our own. The Worker writes no logs itself, so what is kept is its errors.
+  // logs of our own. The Worker logs a file it could not read, never the request.
   "observability": {
     "logs": { "enabled": true, "invocation_logs": false, "head_sampling_rate": 1, "persist": true },
     "traces": { "enabled": false }

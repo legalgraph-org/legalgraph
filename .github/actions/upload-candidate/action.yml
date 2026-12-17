@@ -1,0 +1,84 @@
+# Red/Black, first half: the build becomes a Worker version that serves no traffic,
+# checked at its own address. Nothing on legalgraph.org changes. Runs site/scripts/upload-candidate.sh.
+name: Upload the candidate
+description: Add a tested build's files to R2, upload it as a Worker version, and check it
+
+inputs:
+  artifact:
+    description: Folder with the downloaded artifact site-build
+    required: true
+  source:
+    description: Checkout of the commit the build was made from (its Worker and wrangler.jsonc are uploaded), with its parents (fetch-depth 2)
+    default: .
+  commit:
+    description: That commit's full SHA
+    required: true
+  full:
+    description: "'true' to allow more than 50,000 uploads"
+    default: "false"
+  cloudflare-api-token: { description: Uploads Worker versions, required: true }
+  cloudflare-account-id: { description: The account, required: true }
+  r2-access-key-id: { description: Reads and writes the bucket, required: true }
+  r2-secret-access-key: { description: Reads and writes the bucket, required: true }
+  r2-bucket: { description: The bucket, required: true }
+  access-client-id: { description: "Cloudflare Access service token: its ID", default: "" }
+  access-client-secret: { description: "Cloudflare Access service token: its secret", default: "" }
+
+outputs:
+  version_id:
+    description: The candidate's Worker version
+    value: ${{ steps.upload.outputs.version_id }}
+  build_commit:
+    description: The commit the candidate was built from; another than commit when an earlier candidate with the same files is reused
+    value: ${{ steps.upload.outputs.build_commit }}
+
+runs:
+  using: composite
+  steps:
+    - uses: ./.github/actions/site-tools
+    - name: Unpack the build
+      shell: bash
+      env:
+        ARTIFACT: ${{ inputs.artifact }}
+        SOURCE: ${{ inputs.source }}
+      run: site/scripts/unpack-build.sh "$ARTIFACT" "$SOURCE" >> "$GITHUB_ENV"
+    # A pull request from test merged into main: the merge commit has the files of its second parent, the
+    # commit already a candidate from test. That candidate is reused.
+    - name: Same files as the merged commit?
+      shell: bash
+      working-directory: ${{ inputs.source }}
+      env:
+        COMMIT: ${{ inputs.commit }}
+      run: |
+        if merged="$(git rev-parse --quiet --verify "$COMMIT^2")" &&
+           [[ "$(git rev-parse "$COMMIT^{tree}")" == "$(git rev-parse "$merged^{tree}")" ]]; then
+          echo "SAME_TREE=$merged" >> "$GITHUB_ENV"
+        fi
+    - name: Upload and check
+      id: upload
+      shell: bash
+      working-directory: site
+      env:
+        COMMIT: ${{ inputs.commit }}
+        FULL: ${{ inputs.full }}
+        REPORT: ${{ runner.temp }}/parity-candidate.md
+        CLOUDFLARE_API_TOKEN: ${{ inputs.cloudflare-api-token }}
+        CLOUDFLARE_ACCOUNT_ID: ${{ inputs.cloudflare-account-id }}
+        R2_ACCESS_KEY_ID: ${{ inputs.r2-access-key-id }}
+        R2_SECRET_ACCESS_KEY: ${{ inputs.r2-secret-access-key }}
+        R2_BUCKET: ${{ inputs.r2-bucket }}
+        CF_ACCESS_CLIENT_ID: ${{ inputs.access-client-id }}
+        CF_ACCESS_CLIENT_SECRET: ${{ inputs.access-client-secret }}
+      run: scripts/upload-candidate.sh
+    - name: Summary
+      if: always()
+      shell: bash
+      env:
+        VERSION_ID: ${{ steps.upload.outputs.version_id }}
+        URL: ${{ steps.upload.outputs.url }}
+        ALIAS_URL: ${{ steps.upload.outputs.alias_url }}
+      run: |
+        if [[ -n "$VERSION_ID" ]]; then
+          echo "Candidate \`$VERSION_ID\`: $URL (also $ALIAS_URL until the next candidate). Not live." >> "$GITHUB_STEP_SUMMARY"
+        fi
+        cat "$RUNNER_TEMP/parity-candidate.md" >> "$GITHUB_STEP_SUMMARY" 2> /dev/null || true

@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "package": "bun scripts/package-build.ts",
     "preview": "astro preview",
     "check": "astro check",
     "test": "vitest run",
@@ -24,11 +25,13 @@
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@astrojs/compiler": "4.0.0",
+    "@aws-sdk/client-s3": "3.1192.0",
     "@types/cytoscape": "3.31.0",
     "@types/gettext-parser": "9.0.0",
     "@types/node": "26.6.5",
     "oxc-parser": "0.154.0",
     "typescript": "6.0.3",
-    "vitest": "4.1.12"
+    "vitest": "4.1.12",
+    "wrangler": "4.175.0"
   }
 }

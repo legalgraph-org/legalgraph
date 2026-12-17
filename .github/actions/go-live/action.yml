@@ -1,0 +1,49 @@
+# Red/Black, second half: the candidate takes all traffic; legalgraph.org is checked,
+# and the version that was live comes back if the check fails. Runs site/scripts/go-live.sh.
+name: Go live
+description: Put a checked candidate live, check legalgraph.org, switch back if it fails
+
+inputs:
+  artifact:
+    description: Folder with the downloaded artifact site-build of the candidate's commit
+    required: true
+  commit:
+    description: The candidate's commit
+    required: true
+  version-id:
+    description: The candidate's Worker version
+    required: true
+  cloudflare-api-token: { description: Deploys Worker versions, required: true }
+  cloudflare-account-id: { description: The account, required: true }
+  r2-access-key-id: { description: Reads and writes the bucket, required: true }
+  r2-secret-access-key: { description: Reads and writes the bucket, required: true }
+  r2-bucket: { description: The bucket, required: true }
+
+runs:
+  using: composite
+  steps:
+    - uses: ./.github/actions/site-tools
+    - name: Unpack the build
+      shell: bash
+      env:
+        ARTIFACT: ${{ inputs.artifact }}
+      run: site/scripts/unpack-build.sh "$ARTIFACT" . >> "$GITHUB_ENV"
+    - name: Go live, check legalgraph.org, switch back if it fails
+      shell: bash
+      working-directory: site
+      env:
+        COMMIT: ${{ inputs.commit }}
+        VERSION_ID: ${{ inputs.version-id }}
+        REPORT: ${{ runner.temp }}/parity-production.md
+        CLOUDFLARE_API_TOKEN: ${{ inputs.cloudflare-api-token }}
+        CLOUDFLARE_ACCOUNT_ID: ${{ inputs.cloudflare-account-id }}
+        R2_ACCESS_KEY_ID: ${{ inputs.r2-access-key-id }}
+        R2_SECRET_ACCESS_KEY: ${{ inputs.r2-secret-access-key }}
+        R2_BUCKET: ${{ inputs.r2-bucket }}
+      # Uploading again adds nothing, unless garbage collection removed some of the candidate's files
+      # since it was checked (a candidate older than 30 days, reusing old files).
+      run: |
+        status=0
+        bun scripts/r2-upload.ts "$MANIFEST" "$BUILD_FILES" && scripts/go-live.sh || status=$?
+        cat "$REPORT" >> "$GITHUB_STEP_SUMMARY" 2> /dev/null || true
+        exit "$status"

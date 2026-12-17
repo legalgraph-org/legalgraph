@@ -22,12 +22,14 @@ def site_data(sources: Sources) -> None:
 @click.option("--data-only", is_flag=True, help="Write the data files only; skip the Astro build.")
 @click.pass_obj
 def generate_site(sources: Sources, data_only: bool) -> None:
-    """Build the browsable site into site/dist, ready to serve (needs bun)."""
+    """Build the site, ready to deploy (needs bun): static assets in site/dist, the graph's files for
+    R2 in site/dist-r2, and both in site/build/site-build.tar.zst."""
     site_data(sources)
     if data_only:
         return
     try:
         graph_site.bun("run", "build")
+        graph_site.bun("run", "package")
     except (graph_site.SiteError, subprocess.CalledProcessError) as error:
         raise click.ClickException(str(error)) from error
     click.echo(f"✔ Site built in {graph_site.SITE_DIR / 'dist'}")
