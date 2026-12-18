@@ -9,6 +9,7 @@ export interface Check {
   status: number;
   contentType?: string;
   sha256?: string;
+  size?: number;
 }
 
 export interface Mismatch {
@@ -24,8 +25,8 @@ function encode(path: string): string {
 }
 
 /** The requests that return a file: its address, and for a resource's Turtle also the negotiated one. */
-export function checksFor(path: string, [hash, , contentType]: ManifestEntry): Check[] {
-  const expected = { status: 200, contentType, sha256: hash };
+export function checksFor(path: string, [hash, size, contentType]: ManifestEntry): Check[] {
+  const expected = { status: 200, contentType, sha256: hash, size };
   const checks: Check[] = [{ path: encode(path.replace(/\.html$/, "")), accept: BROWSER, ...expected }];
   const resource = /^((?:id|vocab)\/[^.]+)\.ttl$/.exec(path)?.[1];
   if (resource) checks.push({ path: encode(resource), accept: TURTLE, ...expected });
@@ -64,26 +65,30 @@ export function accessHeaders(env: NodeJS.ProcessEnv = process.env): Record<stri
 }
 
 /**
- * Cloudflare adds these to every HTML page on legalgraph.org, on its way out: the meta tags of AI Search's
- * "search for agents" (an agent:instructions, agent:endpoint, agent:method and agent:documentation tag after
- * the page's own). The build has none; a page's content is compared without them, and nothing else is
- * forgiven.
+ * How a file's content is checked. "bytes": the body must be the build's, byte for byte; for a candidate, on its
+ * own address, where nothing is added. "identity": the Worker must say it served the build's file
+ * (X-Content-Sha256); for legalgraph.org, where Cloudflare may change a body on its way out (AI Search, Web
+ * Analytics, depending on the zone's settings), after the candidate check has compared that same version's
+ * bytes. A file in R2 never changes, so the right file is the right content.
  */
-const CLOUDFLARE_ADDITIONS = /<meta name="agent:[a-z]+" content="[^"]*">/g;
+export type ContentCheck = "bytes" | "identity";
 
-export function withoutCloudflareAdditions(body: Uint8Array): Uint8Array {
-  const text = new TextDecoder().decode(body);
-  const stripped = text.replace(CLOUDFLARE_ADDITIONS, "");
-  return stripped === text ? body : new TextEncoder().encode(stripped);
+interface Outcome {
+  problem?: string;
+  /** In identity mode: the right file, but Cloudflare changed its body; its size as received. */
+  changedSize?: number;
 }
 
-function contentProblem(check: Check, type: string | null, body: Uint8Array): string | undefined {
-  if (check.sha256 === undefined || sha256(body) === check.sha256) return undefined;
-  if (type?.startsWith("text/html") && sha256(withoutCloudflareAdditions(body)) === check.sha256) return undefined;
-  return `other content than in the build (${body.length} bytes)`;
+function checkContent(check: Check, response: Response, body: Uint8Array, mode: ContentCheck): Outcome {
+  if (check.sha256 === undefined) return {};
+  const same = sha256(body) === check.sha256;
+  if (mode === "bytes") return same ? {} : { problem: `other content than in the build (${body.length} bytes)` };
+  const served = response.headers.get("X-Content-Sha256");
+  if (served !== check.sha256) return { problem: served ? "another file than in the build" : "no X-Content-Sha256" };
+  return same ? {} : { changedSize: body.length };
 }
 
-async function problemWith(base: string, check: Check, get: typeof fetch): Promise<string | undefined> {
+async function outcomeOf(base: string, check: Check, get: typeof fetch, mode: ContentCheck): Promise<Outcome> {
   let response: Response;
   let body: Uint8Array;
   try {
@@ -94,12 +99,14 @@ async function problemWith(base: string, check: Check, get: typeof fetch): Promi
     });
     body = new Uint8Array(await response.arrayBuffer());
   } catch (error) {
-    return `no response (${error instanceof Error ? error.message : error})`;
+    return { problem: `no response (${error instanceof Error ? error.message : error})` };
   }
-  if (response.status !== check.status) return `status ${response.status}, expected ${check.status}`;
+  if (response.status !== check.status) return { problem: `status ${response.status}, expected ${check.status}` };
   const type = response.headers.get("Content-Type");
-  if (check.contentType !== undefined && type !== check.contentType) return `type ${type}, expected ${check.contentType}`;
-  return contentProblem(check, type, body);
+  if (check.contentType !== undefined && type !== check.contentType) {
+    return { problem: `type ${type}, expected ${check.contentType}` };
+  }
+  return checkContent(check, response, body, mode);
 }
 
 export interface ParityOptions {
@@ -108,16 +115,20 @@ export interface ParityOptions {
   retries?: number;
   retryDelayMs?: number;
   get?: typeof fetch;
+  content?: ContentCheck;
+  /** Called for a file that is right but whose body Cloudflare changed (identity mode only). */
+  onChanged?: (check: Check, size: number) => void;
 }
 
 export async function runChecks(base: string, checks: Check[], options: ParityOptions = {}): Promise<Mismatch[]> {
-  const { parallel = 16, retries = 3, retryDelayMs = 5_000, get = fetch } = options;
+  const { parallel = 16, retries = 3, retryDelayMs = 5_000, get = fetch, content = "bytes", onChanged } = options;
   let pending = checks;
   for (let attempt = 0; ; attempt++) {
     const failed: Mismatch[] = [];
     await forEachParallel(pending, parallel, async (check) => {
-      const problem = await problemWith(base, check, get);
+      const { problem, changedSize } = await outcomeOf(base, check, get, content);
       if (problem !== undefined) failed.push({ check, problem });
+      else if (changedSize !== undefined) onChanged?.(check, changedSize);
     });
     if (failed.length === 0 || attempt === retries) return failed;
     await new Promise((resolve) => setTimeout(resolve, retryDelayMs));

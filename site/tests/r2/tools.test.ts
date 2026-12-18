@@ -210,18 +210,23 @@ describe("url-parity", () => {
     expect(await problem(answer(200, "text/html; charset=utf-8", "other"))).toContain("other content");
   });
 
-  it("forgives the meta tags Cloudflare adds to pages, and nothing else", async () => {
-    const checks = checksFor("id/BÄ.html", manifest.files["id/BÄ.html"]!);
-    const problem = async (body: string, type = "text/html; charset=utf-8") =>
-      (await runChecks("https://x", checks, { get: answer(200, type, body), retries: 0 })).map((m) => m.problem).join();
-    const added =
-      '<meta name="agent:instructions" content="Use this search API.">' +
-      '<meta name="agent:endpoint" content="https://legalgraph.org/.well-known/search?q={query}">';
-    expect(await problem(added + page)).toBe("");
-    expect(await problem(`${added}<meta name="robots" content="noindex">${page}`)).toMatch(
-      /^other content than in the build \(\d+ bytes\)$/,
-    );
-    expect(await problem(added + page, "text/plain")).toContain("type text/plain");
+  it("checks bytes on a candidate, and on legalgraph.org which file the Worker served", async () => {
+    const entry = manifest.files["id/BÄ.html"]!;
+    const checks = checksFor("id/BÄ.html", entry);
+    const run = async (content: "bytes" | "identity", body: string, served?: string) => {
+      const headers: Record<string, string> = { "Content-Type": entry[2], ...(served ? { "X-Content-Sha256": served } : {}) };
+      const get = (async () => new Response(body, { headers })) as unknown as typeof fetch;
+      const changed: number[] = [];
+      const problems = await runChecks("https://x", checks, { get, retries: 0, content, onChanged: (_, size) => changed.push(size) });
+      return { problems: problems.map((m) => m.problem).join(), changed };
+    };
+    const changedBody = `<script>beacon</script>${page}`;
+    expect(await run("bytes", page)).toEqual({ problems: "", changed: [] });
+    expect((await run("bytes", changedBody, entry[0])).problems).toMatch(/^other content than in the build \(\d+ bytes\)$/);
+    expect(await run("identity", page, entry[0])).toEqual({ problems: "", changed: [] });
+    expect(await run("identity", changedBody, entry[0])).toEqual({ problems: "", changed: [changedBody.length] });
+    expect((await run("identity", page)).problems).toBe("no X-Content-Sha256");
+    expect((await run("identity", page, "f".repeat(64))).problems).toBe("another file than in the build");
   });
 
   it("repeats failed checks before reporting them", async () => {

@@ -1,4 +1,7 @@
-/** Checks that a deployed version returns what is in the build: status, Content-Type and content. */
+/**
+ * Checks that a deployed version returns what is in the build: status, Content-Type and content. Content is
+ * compared byte for byte, or with --identity by the file the Worker says it served (see ContentCheck).
+ */
 import { readFileSync, writeFileSync } from "node:fs";
 import { parseArgs } from "node:util";
 
@@ -12,6 +15,8 @@ const USAGE = `bun scripts/url-parity.ts <base-url> <manifest.json> [options]
   --sample <n>       also check n random files of the manifest
   --key-urls <file>  the addresses always checked (default: scripts/key-urls.txt)
   --wait-build <id>  first wait until the site answers with this build (X-Build-Id)
+  --identity         check which file was served (X-Content-Sha256), not its bytes: for legalgraph.org,
+                     where Cloudflare may change bodies on their way out
   --report <file>    write the result as Markdown`;
 
 const lines = (file: string) =>
@@ -28,6 +33,7 @@ await main("url-parity", USAGE, async () => {
       sample: { type: "string", default: "0" },
       "key-urls": { type: "string", default: "scripts/key-urls.txt" },
       "wait-build": { type: "string" },
+      identity: { type: "boolean" },
       report: { type: "string" },
     },
   });
@@ -53,11 +59,18 @@ await main("url-parity", USAGE, async () => {
   if (values["wait-build"] && !(await waitForBuild(base, checksFor(all[0]!, manifest.files[all[0]!]!)[0]!.path, values["wait-build"]))) {
     throw new Error(`${base} does not answer with build ${values["wait-build"]}`);
   }
-  const mismatches = await runChecks(base, [...checks.values()]);
+  const changed: string[] = [];
+  const mismatches = await runChecks(base, [...checks.values()], {
+    content: values.identity ? "identity" : "bytes",
+    onChanged: (check, size) => changed.push(`${check.path} (${size - check.size! >= 0 ? "+" : ""}${size - check.size!} bytes)`),
+  });
   const report = [
     `### ${base}: ${mismatches.length} mismatches in ${checks.size} requests`,
     "",
     ...(listed.length > limit ? [`Checked ${limit} of the ${listed.length} added and changed files, chosen at random.`, ""] : []),
+    ...(changed.length > 0
+      ? [`The right files; Cloudflare changed ${changed.length} of them on the way out: ${changed.slice(0, 5).join(", ")}${changed.length > 5 ? ", …" : ""}.`, ""]
+      : []),
     ...mismatches
       .slice(0, 200)
       .map(({ check, problem }) => `- \`${check.path}\` (${check.accept.split(",")[0]}): ${problem}`),
