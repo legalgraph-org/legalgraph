@@ -69,7 +69,7 @@ describe.skipIf(!hasJq && !process.env.CI)("go-live.sh", () => {
   it("puts the version live, checks it and records it", () => {
     const { status, live, calls } = go({ CHANGED: "changed.txt" });
     expect([status, live]).toEqual([0, NEW]);
-    expect(calls).toContain(`url-parity.ts https://legalgraph.org m.json --report /dev/null --wait-build ${COMMIT} --paths changed.txt --max-paths 50`);
+    expect(calls).toContain(`url-parity.ts https://legalgraph.org m.json --identity --report /dev/null --wait-build ${COMMIT} --paths changed.txt --max-paths 50`);
     expect(calls).toContain(`r2-manifest.ts log ${COMMIT} ${NEW}`);
   });
 

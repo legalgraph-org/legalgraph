@@ -12,6 +12,9 @@
 # - release: the live build is kept as a GitHub release, from which it can be deployed again.
 # The graph, site and release jobs have no Cloudflare secrets, and pull requests never reach the others.
 # A pull request from test to main runs nothing: the push to test checked the same files.
+# Runners: Blacksmith, 4 vCPUs for the builds and tests, 2 for the jobs that only upload and check. A pull
+# request from a fork runs on GitHub's own runners. useblacksmith/checkout is actions/checkout with a Git
+# cache, and behaves as actions/checkout elsewhere: going back to GitHub's runners is the runs-on lines.
 name: check
 
 on:
@@ -34,9 +37,9 @@ jobs:
     # A pull request from this repository's own test branch has the files the push to test already checked
     # (main only moves by these pull requests): its push results are on the same commit and count.
     if: ${{ !(github.event_name == 'pull_request' && github.head_ref == 'test' && github.event.pull_request.head.repo.full_name == github.repository) }}
-    runs-on: ubuntu-latest
+    runs-on: ${{ github.event.pull_request.head.repo.fork && 'ubuntu-latest' || 'blacksmith-4vcpu-ubuntu-2604' }}
     steps:
-      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: useblacksmith/checkout@75c49b6ed30ce59336e9252425796cfcfac155f8 # v1.8.3
         with:
           persist-credentials: false
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
@@ -58,9 +61,9 @@ jobs:
     # A pull request from this repository's own test branch has the files the push to test already checked
     # (main only moves by these pull requests): its push results are on the same commit and count.
     if: ${{ !(github.event_name == 'pull_request' && github.head_ref == 'test' && github.event.pull_request.head.repo.full_name == github.repository) }}
-    runs-on: ubuntu-latest
+    runs-on: ${{ github.event.pull_request.head.repo.fork && 'ubuntu-latest' || 'blacksmith-4vcpu-ubuntu-2604' }}
     steps:
-      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: useblacksmith/checkout@75c49b6ed30ce59336e9252425796cfcfac155f8 # v1.8.3
         with:
           persist-credentials: false
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
@@ -104,7 +107,7 @@ jobs:
     name: Candidate version
     needs: [graph, site]
     if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/test') && vars.DEPLOY_ENABLED == 'true'
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-2vcpu-ubuntu-2604
     environment: candidate
     permissions:
       contents: read
@@ -112,7 +115,7 @@ jobs:
       version_id: ${{ steps.candidate.outputs.version_id }}
       build_commit: ${{ steps.candidate.outputs.build_commit }}
     steps:
-      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: useblacksmith/checkout@75c49b6ed30ce59336e9252425796cfcfac155f8 # v1.8.3
         with:
           persist-credentials: false
           fetch-depth: 2
@@ -136,7 +139,7 @@ jobs:
     name: Promote to legalgraph.org
     needs: [candidate]
     if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-2vcpu-ubuntu-2604
     # A required reviewer on this environment makes every promotion wait for approval.
     environment: production
     concurrency:
@@ -145,7 +148,7 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: useblacksmith/checkout@75c49b6ed30ce59336e9252425796cfcfac155f8 # v1.8.3
         with:
           persist-credentials: false
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
@@ -165,11 +168,11 @@ jobs:
   release:
     name: Keep the build as a release
     needs: [candidate, promote]
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-2vcpu-ubuntu-2604
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: useblacksmith/checkout@75c49b6ed30ce59336e9252425796cfcfac155f8 # v1.8.3
         with:
           persist-credentials: false
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2

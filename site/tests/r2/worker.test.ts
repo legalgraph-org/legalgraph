@@ -100,6 +100,7 @@ describe("responses", () => {
     expect(response.headers.get("Access-Control-Allow-Origin")).toBe("*");
     expect(response.headers.get("Cache-Control")).toBe("public, max-age=3600");
     expect(response.headers.get("X-Build-Id")).toBe("local");
+    expect(response.headers.get("X-Content-Sha256")).toBe(response.headers.get("ETag")!.replaceAll('"', ""));
   });
 
   it("come from the cache the second time, unchanged", async () => {

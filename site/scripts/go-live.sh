@@ -25,7 +25,8 @@ check() {
   if [[ -n "${CHANGED:-}" ]]; then
     options+=(--paths "$CHANGED" --max-paths 50)
   fi
-  bun scripts/url-parity.ts "$site_url" "$files" --report "${REPORT:-/dev/null}" "${options[@]+"${options[@]}"}"
+  # --identity: Cloudflare may change bodies on legalgraph.org; the candidate check compared the bytes.
+  bun scripts/url-parity.ts "$site_url" "$files" --identity --report "${REPORT:-/dev/null}" "${options[@]+"${options[@]}"}"
 }
 
 # Asked of Cloudflare rather than read from deployed.log: it also knows of rollbacks made in the dashboard.

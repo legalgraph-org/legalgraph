@@ -106,6 +106,9 @@ async function serve(entry: ManifestEntry, extra: HeadersInit, request: Request,
   headers.set("Cache-Control", "public, max-age=3600");
   headers.set("Accept-Ranges", "bytes");
   headers.set("X-Build-Id", env.BUILD_ID);
+  // Which file this is, in a header Cloudflare keeps: it drops the ETag when it changes an HTML page on its
+  // way out (Web Analytics, AI Search), and the deploy check needs to know the right file was served.
+  headers.set("X-Content-Sha256", sha256);
 
   if (isNotModified(request.headers, etag)) {
     return new Response(null, { status: 304, headers });
