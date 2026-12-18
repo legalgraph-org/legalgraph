@@ -10,7 +10,7 @@ const USAGE = `bun scripts/r2-upload.ts <manifest.json> <dist-r2> [--dry-run] [-
   --dry-run  count what is missing in R2; without credentials, as if the bucket were empty
   --full     allow more than 50,000 uploads`;
 
-const emptyBucket = { exists: async () => false } as unknown as BlobStore;
+const emptyBucket = { async *list() {} } as unknown as BlobStore;
 
 await main("r2-upload", USAGE, async () => {
   const { values, positionals } = parseArgs({

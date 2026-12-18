@@ -6,7 +6,8 @@ import { forEachParallel, megabytes, sha256 } from "./files";
 import { distinctBlobs, type Manifest } from "./manifest";
 import type { BlobStore } from "./store";
 
-const PARALLEL = 16;
+/** Uploads at once. Each takes a round trip to the bucket's region, so the first full upload is bound by this. */
+const PARALLEL = 64;
 /** More than this in one run is a first upload, or a mistake. */
 export const UPLOAD_BUDGET = 50_000;
 
@@ -17,13 +18,16 @@ export interface UploadOptions {
   log?: (line: string) => void;
 }
 
-/** The blobs of a build that the bucket lacks, with a path each one is at. */
+/**
+ * The blobs of a build that the bucket lacks, with a path each one is at. One listing of blobs/ (a request per
+ * 1,000 names) rather than a request per blob: seconds instead of minutes, whether or not anything changed.
+ */
 export async function missingBlobs(manifest: Manifest, store: BlobStore): Promise<[sha256: string, path: string][]> {
-  const missing: [string, string][] = [];
-  await forEachParallel(distinctBlobs(manifest), PARALLEL, async ([hash, { path }]) => {
-    if (!(await store.exists(blobKey(hash)))) missing.push([hash, path]);
-  });
-  return missing;
+  const present = new Set<string>();
+  for await (const { key } of store.list(blobKey(""))) present.add(key);
+  return [...distinctBlobs(manifest)]
+    .filter(([hash]) => !present.has(blobKey(hash)))
+    .map(([hash, { path }]) => [hash, path]);
 }
 
 /** Adds the blobs the bucket lacks. Never overwrites or deletes one, so what is live does not change. */

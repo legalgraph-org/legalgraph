@@ -5,15 +5,16 @@ import { join } from "node:path";
 
 import { beforeEach, describe, expect, it } from "vitest";
 
+import { describeError } from "../../scripts/r2/cli";
 import { DEPLOYED_LOG, getManifest, manifestKey, NO_COMMIT, putManifest, readDeploys, recordDeploy } from "../../scripts/r2/deploys";
 import { diffManifests, formatDiff, isMassRemoval } from "../../scripts/r2/diff";
 import { sha256 } from "../../scripts/r2/files";
 import { deleteBlobs, planGc } from "../../scripts/r2/gc";
-import { formatManifest, type Manifest } from "../../scripts/r2/manifest";
+import { distinctBlobs, formatManifest, type Manifest } from "../../scripts/r2/manifest";
 import { buildManifest, split } from "../../scripts/r2/package";
 import { accessHeaders, checksFor, checksForKeyUrl, runChecks, sample } from "../../scripts/r2/parity";
 import { configuredBucket, r2Store } from "../../scripts/r2/store";
-import { uploadBlobs } from "../../scripts/r2/upload";
+import { missingBlobs, uploadBlobs } from "../../scripts/r2/upload";
 import { blobKey, type ManifestFiles } from "../../src/lib/manifest-shard";
 import { MemoryStore, parseJsonc, SITE, writeSite } from "./fixture";
 
@@ -51,6 +52,18 @@ describe("r2-upload", () => {
     await uploadBlobs(manifest, distR2, store, quiet);
     expect(store.objects.get(key)!.text).toBe("already here");
     expect(await uploadBlobs(manifest, distR2, store, quiet)).toBe(0);
+  });
+
+  it("finds what the bucket lacks with one listing, not a request per file", async () => {
+    const present = sha256(SITE["id/DE-DDG.html"]!);
+    await store.create(blobKey(present), SITE["id/DE-DDG.html"]!, "text/html");
+    await store.create(`manifests/${present}`, "not a blob", "text/plain");
+    let asked = 0;
+    const counting = Object.assign(Object.create(store), { exists: async () => (asked++, false) }) as typeof store;
+    const missing = await missingBlobs(manifest, counting);
+    expect(asked).toBe(0);
+    expect(missing.map(([hash]) => hash)).not.toContain(present);
+    expect(missing).toHaveLength(distinctBlobs(manifest).size - 1);
   });
 
   it("refuses a file that does not match the manifest", async () => {
@@ -257,6 +270,12 @@ describe("the R2 client", () => {
     } finally {
       server.close();
     }
+  });
+
+  it("says what a refused request means, not just UnknownError", () => {
+    const refused = Object.assign(new Error("UnknownError"), { name: "Unknown", $metadata: { httpStatusCode: 401 } });
+    expect(describeError(refused)).toMatch(/^HTTP 401, R2 does not know these credentials: check R2_ACCESS_KEY_ID/);
+    expect(describeError(new Error("set R2_ACCESS_KEY_ID"))).toBe("set R2_ACCESS_KEY_ID");
   });
 
   it("uses the bucket the Worker reads from", () => {
