@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import {
   DeleteObjectCommand,
   GetObjectCommand,
@@ -26,7 +27,14 @@ export interface BlobStore {
   remove(key: string): Promise<void>;
 }
 
-export const R2_VARIABLES = ["CLOUDFLARE_ACCOUNT_ID", "R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY", "R2_BUCKET"] as const;
+export const R2_VARIABLES = ["CLOUDFLARE_ACCOUNT_ID", "R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY"] as const;
+
+/** The bucket the Worker reads from: bucket_name in wrangler.jsonc. */
+export function configuredBucket(config = "wrangler.jsonc"): string {
+  const bucket = /"bucket_name":\s*"([^"]+)"/.exec(readFileSync(config, "utf8"))?.[1];
+  if (!bucket) throw new Error(`${config} names no R2 bucket`);
+  return bucket;
+}
 
 export function missingVariables(env: NodeJS.ProcessEnv): string[] {
   return R2_VARIABLES.filter((name) => !env[name]);
@@ -36,7 +44,10 @@ function hasStatus(error: unknown, ...statuses: number[]): boolean {
   return error instanceof S3ServiceException && statuses.includes(error.$metadata.httpStatusCode ?? 0);
 }
 
-/** The bucket named by the environment, over R2's S3-compatible API. Tests pass the address of a fake one. */
+/**
+ * The Worker's bucket (or R2_BUCKET, if set), over R2's S3-compatible API. Tests pass the address of a fake one.
+ * The name is not a secret: as one, GitHub would hide every "legalgraph" in the logs.
+ */
 export function r2Store(env: NodeJS.ProcessEnv, endpoint?: string): BlobStore {
   const missing = missingVariables(env);
   if (missing.length > 0) {
@@ -52,7 +63,7 @@ export function r2Store(env: NodeJS.ProcessEnv, endpoint?: string): BlobStore {
     requestChecksumCalculation: "WHEN_REQUIRED",
     responseChecksumValidation: "WHEN_REQUIRED",
   });
-  const Bucket = env.R2_BUCKET!;
+  const Bucket = env.R2_BUCKET || configuredBucket();
 
   return {
     async exists(Key) {

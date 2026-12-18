@@ -1,6 +1,6 @@
 import { createServer } from "node:http";
 import type { AddressInfo } from "node:net";
-import { writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 import { beforeEach, describe, expect, it } from "vitest";
@@ -12,10 +12,10 @@ import { deleteBlobs, planGc } from "../../scripts/r2/gc";
 import { formatManifest, type Manifest } from "../../scripts/r2/manifest";
 import { buildManifest, split } from "../../scripts/r2/package";
 import { accessHeaders, checksFor, checksForKeyUrl, runChecks, sample } from "../../scripts/r2/parity";
-import { r2Store } from "../../scripts/r2/store";
+import { configuredBucket, r2Store } from "../../scripts/r2/store";
 import { uploadBlobs } from "../../scripts/r2/upload";
 import { blobKey, type ManifestFiles } from "../../src/lib/manifest-shard";
-import { MemoryStore, SITE, writeSite } from "./fixture";
+import { MemoryStore, parseJsonc, SITE, writeSite } from "./fixture";
 
 const commit = (n: number) => n.toString(16).padStart(40, "0");
 const quiet = { log: () => {} };
@@ -257,6 +257,10 @@ describe("the R2 client", () => {
     } finally {
       server.close();
     }
+  });
+
+  it("uses the bucket the Worker reads from", () => {
+    expect(configuredBucket("wrangler.jsonc")).toBe(parseJsonc(readFileSync("wrangler.jsonc", "utf8")).r2_buckets[0].bucket_name);
   });
 
   it("names missing variables, never their values", () => {

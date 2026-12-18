@@ -17,7 +17,6 @@ inputs:
   cloudflare-account-id: { description: The account, required: true }
   r2-access-key-id: { description: Reads and writes the bucket, required: true }
   r2-secret-access-key: { description: Reads and writes the bucket, required: true }
-  r2-bucket: { description: The bucket, required: true }
 
 runs:
   using: composite
@@ -39,7 +38,6 @@ runs:
         CLOUDFLARE_ACCOUNT_ID: ${{ inputs.cloudflare-account-id }}
         R2_ACCESS_KEY_ID: ${{ inputs.r2-access-key-id }}
         R2_SECRET_ACCESS_KEY: ${{ inputs.r2-secret-access-key }}
-        R2_BUCKET: ${{ inputs.r2-bucket }}
       # Uploading again adds nothing, unless garbage collection removed some of the candidate's files
       # since it was checked (a candidate older than 30 days, reusing old files).
       run: |
