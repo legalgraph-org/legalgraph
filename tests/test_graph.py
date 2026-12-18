@@ -23,6 +23,7 @@ def data(sources: Sources) -> Graph:
     return graph
 
 
+@pytest.mark.also_a_make_step  # make validate
 def test_graph_is_valid(sources: Sources) -> None:
     report = validate(sources)
     assert report.ok, "\n".join(report.errors)

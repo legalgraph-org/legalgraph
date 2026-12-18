@@ -17,6 +17,7 @@ from legalgraph.sources import Source
 from legalgraph.sources.text import text_of
 
 
+@pytest.mark.also_a_make_step  # make sources
 def test_every_source_verifies(all_sources: list[Source]) -> None:
     for source in all_sources:
         assert sources.verify(source) == [], source.id

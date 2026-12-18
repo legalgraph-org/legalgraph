@@ -24,11 +24,12 @@ legalgraph = "legalgraph.cli:cli"
 [dependency-groups]
 dev = [
     "pytest==9.2.0",
+    "pytest-xdist==3.9.0",
     "ruff==0.17.3",
 ]
 
 [build-system]
-requires = ["uv_build>=0.13.0,<0.14.0"]
+requires = ["uv_build==0.13.17"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
@@ -90,4 +91,5 @@ addopts = ["-v", "--no-header", "-m", "not live"]
 python_files = ["test_*.py"]
 markers = [
     "live: queries the official legal portals over the network (run with -m live)",
+    "also_a_make_step: what make validate or make sources checks too; CI runs those steps, so its tests skip these",
 ]
