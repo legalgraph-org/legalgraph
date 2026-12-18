@@ -2,7 +2,9 @@
  * The site's stylesheet: Tailwind, DM Sans, the design
  * tokens with their colour themes, and the patterns built on them.
  */
-@import "tailwindcss";
+/* Class names are looked for in src/ only. Otherwise words in scripts/ and tests/ would become rules, and
+   editing a test would change the stylesheet's name in every page. */
+@import "tailwindcss" source("..");
 @import "@fontsource-variable/dm-sans";
 @import "./tokens.css";
 @import "./patterns.css";

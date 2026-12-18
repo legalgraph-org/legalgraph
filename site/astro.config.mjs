@@ -48,5 +48,6 @@ export default defineConfig({
       },
     },
   ],
-  vite: { plugins: [tailwindcss()] },
+  // The packaged build (scripts/package-build.ts) has tens of thousands of files the dev server need not watch.
+  vite: { plugins: [tailwindcss()], server: { watch: { ignored: ["**/dist-r2/**", "**/build/**"] } } },
 });

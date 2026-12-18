@@ -8,3 +8,6 @@ public/vocab/
 public/downloads/
 public/sources/
 .wrangler/
+# The build, split for R2 (scripts/package-build.ts)
+dist-r2/
+build/

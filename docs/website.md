@@ -15,8 +15,8 @@ Requires [bun](https://bun.sh).
 
 ```sh
 make serve       # http://localhost:4321, reloads on changes to site/ (rerun after data changes)
-make site        # data + Astro build into site/dist
-make site-check  # translations, unit tests, type check
+make site        # data + Astro build, split as it is deployed
+make site-check  # translations, tests (of the built site too, after make site), type check
 ```
 
 Python writes the data (`site/src/data/*.json`, one Turtle file per resource in `site/public/id/`
@@ -36,13 +36,26 @@ gettext: `brew install gettext`). `make i18n-check` fails on any missing or fuzz
 `make site` runs it first. Articles and legal pages are Markdown per language (`name.md`,
 `name.de.md`).
 
-## Content negotiation
+## How it is served
 
-`site/dist` is a static site. Requests under `/id/` and `/vocab/` go through
-[site/worker/index.js](../site/worker/index.js) first: `/id/DE-DDG` returns the HTML page to
-browsers and Turtle to clients sending `Accept: text/turtle`. The identifiers live on legalgraph.org
-(`https://legalgraph.org/id/DE-DDG`), so the site is served from that domain's root for each
-identifier to resolve to its page.
+Every resource has several files (its page, its Turtle, its data for the graph view), far more than
+a Cloudflare Worker may have as static assets. So `make site` splits the build:
+
+- `site/dist`: the site's own pages, styles and scripts, a few hundred files: static assets;
+- `site/dist-r2`: everything that grows with the graph (`id/`, `vocab/`, `sources/`, `downloads/`,
+  `graph-node/`, `graph-text/`). These files are stored in Cloudflare R2, each under the SHA-256 of
+  its content, and are never overwritten.
+
+A manifest maps each address to its content. It is part of each Worker version, in 256 small assets
+(`/_m/00.json` … `/_m/ff.json`), so a deploy or a rollback switches all pages at once. The build
+fails if `site/dist` gets more than 2,000 files.
+
+[site/worker/index.ts](../site/worker/index.ts) serves the files in R2, with content negotiation:
+`/id/DE-DDG` returns the HTML page to browsers and Turtle to clients sending `Accept: text/turtle`.
+The identifiers live on legalgraph.org (`https://legalgraph.org/id/DE-DDG`), so the site is served
+from that domain's root for each identifier to resolve to its page.
+
+GitHub Actions deploys every push to `main` that passes the checks.
 
 ## Search engines
 

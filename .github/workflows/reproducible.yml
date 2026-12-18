@@ -1,0 +1,38 @@
+# The same commit must give the same files: rollback by rebuilding an old commit relies on it, and
+# content that changes by itself would be uploaded again on every deploy.
+name: reproducible
+
+on:
+  schedule:
+    - cron: "41 3 * * 3"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-twice:
+    name: Two builds, one result
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version-file: site/package.json
+      - name: Install
+        run: |
+          uv sync --locked
+          cd site && bun install --frozen-lockfile
+      - name: Build twice
+        # Python's hash seed is what most often makes output differ from run to run.
+        run: |
+          PYTHONHASHSEED=1 uv run legalgraph generate-site
+          cp site/build/manifest.json "$RUNNER_TEMP/first.json"
+          PYTHONHASHSEED=2 uv run legalgraph generate-site
+          diff "$RUNNER_TEMP/first.json" site/build/manifest.json

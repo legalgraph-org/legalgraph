@@ -1,0 +1,55 @@
+# Files in R2 that no recent deploy uses. Weekly, a report; they are deleted only by a
+# manual run with "delete" ticked.
+name: r2-gc
+
+on:
+  schedule:
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+    inputs:
+      delete:
+        description: Delete them (otherwise only report)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  gc:
+    name: Unused files in R2
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: production
+    concurrency:
+      # Deleting must not overlap with a deploy; a report must not take a waiting deploy's place.
+      group: ${{ inputs.delete && 'deploy-production' || 'r2-gc-report' }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version-file: site/package.json
+      - name: Install
+        working-directory: site
+        run: bun install --frozen-lockfile
+      - name: Find them
+        working-directory: site
+        env:
+          DELETE: ${{ inputs.delete }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          options=()
+          if [[ "$DELETE" == true ]]; then options+=(--delete); fi
+          bun scripts/r2-gc.ts --report "$RUNNER_TEMP/r2-gc.txt" "${options[@]}"
+          head -n 1 "$RUNNER_TEMP/r2-gc.txt" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: r2-gc
+          path: ${{ runner.temp }}/r2-gc.txt
+          if-no-files-found: ignore

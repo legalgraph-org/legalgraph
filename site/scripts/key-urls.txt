@@ -1,0 +1,27 @@
+# Addresses checked on every deploy (scripts/url-parity.ts): "<status> <path>".
+# Files from R2 are compared with the build in full; for the rest, the status is checked.
+301 /
+301 /about
+200 /en
+200 /de
+200 /en/graph
+200 /en/download
+200 /graph-index.json
+200 /robots.txt
+200 /sitemap.xml
+404 /no-such-page
+200 /id/DE-DDG
+200 /id/DE-DDG-s5-1
+200 /id/DE-DDG-source
+200 /id/EU-2000-31
+200 /vocab/ProviderName
+200 /graph-node/DE-DDG.json
+200 /sources/de/ddg/source.yaml
+200 /downloads/legalgraph.ttl
+200 /downloads/legalgraph.nt
+200 /downloads/legalgraph.jsonld
+200 /downloads/legalgraph-ontology.ttl
+200 /downloads/citations.json
+200 /downloads/rules.json
+404 /id/no-such-resource
+404 /sources/no-such-source.xml
