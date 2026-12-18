@@ -13,8 +13,8 @@ sources: ## Verify annotated law texts against the originals; check generated Tu
 validate: ## Turtle syntax, undefined terms, reasoning + SHACL shapes, English translations
 	uv run legalgraph validate
 
-test: ## Run the test suite
-	uv run pytest
+test: ## Run the test suite, on every core (a test module stays on one, to load its graph once)
+	uv run pytest -n auto --dist loadscope $(PYTEST_ARGS)
 
 lint: ## Ruff lint (incl. cyclomatic complexity) and format check
 	uv run ruff check src tests

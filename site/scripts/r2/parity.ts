@@ -63,6 +63,26 @@ export function accessHeaders(env: NodeJS.ProcessEnv = process.env): Record<stri
   return id && secret ? { "CF-Access-Client-Id": id, "CF-Access-Client-Secret": secret } : {};
 }
 
+/**
+ * Cloudflare adds these to every HTML page on legalgraph.org, on its way out: the meta tags of AI Search's
+ * "search for agents" (an agent:instructions, agent:endpoint, agent:method and agent:documentation tag after
+ * the page's own). The build has none; a page's content is compared without them, and nothing else is
+ * forgiven.
+ */
+const CLOUDFLARE_ADDITIONS = /<meta name="agent:[a-z]+" content="[^"]*">/g;
+
+export function withoutCloudflareAdditions(body: Uint8Array): Uint8Array {
+  const text = new TextDecoder().decode(body);
+  const stripped = text.replace(CLOUDFLARE_ADDITIONS, "");
+  return stripped === text ? body : new TextEncoder().encode(stripped);
+}
+
+function contentProblem(check: Check, type: string | null, body: Uint8Array): string | undefined {
+  if (check.sha256 === undefined || sha256(body) === check.sha256) return undefined;
+  if (type?.startsWith("text/html") && sha256(withoutCloudflareAdditions(body)) === check.sha256) return undefined;
+  return `other content than in the build (${body.length} bytes)`;
+}
+
 async function problemWith(base: string, check: Check, get: typeof fetch): Promise<string | undefined> {
   let response: Response;
   let body: Uint8Array;
@@ -79,8 +99,7 @@ async function problemWith(base: string, check: Check, get: typeof fetch): Promi
   if (response.status !== check.status) return `status ${response.status}, expected ${check.status}`;
   const type = response.headers.get("Content-Type");
   if (check.contentType !== undefined && type !== check.contentType) return `type ${type}, expected ${check.contentType}`;
-  if (check.sha256 !== undefined && sha256(body) !== check.sha256) return "other content than in the build";
-  return undefined;
+  return contentProblem(check, type, body);
 }
 
 export interface ParityOptions {

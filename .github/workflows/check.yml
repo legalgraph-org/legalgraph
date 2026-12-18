@@ -11,6 +11,7 @@
 #   merge commit of a pull request from test, which has the same files.
 # - release: the live build is kept as a GitHub release, from which it can be deployed again.
 # The graph, site and release jobs have no Cloudflare secrets, and pull requests never reach the others.
+# A pull request from test to main runs nothing: the push to test checked the same files.
 name: check
 
 on:
@@ -30,6 +31,9 @@ concurrency:
 jobs:
   graph:
     name: Graph and Python
+    # A pull request from this repository's own test branch has the files the push to test already checked
+    # (main only moves by these pull requests): its push results are on the same commit and count.
+    if: ${{ !(github.event_name == 'pull_request' && github.head_ref == 'test' && github.event.pull_request.head.repo.full_name == github.repository) }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
@@ -46,11 +50,14 @@ jobs:
         run: make validate
       - name: Lint (ruff)
         run: make lint
-      - name: Tests (pytest)
-        run: make test
+      - name: Tests (pytest), without those that repeat the two steps above
+        run: make test PYTEST_ARGS="-m 'not live and not also_a_make_step'"
 
   site:
     name: Website
+    # A pull request from this repository's own test branch has the files the push to test already checked
+    # (main only moves by these pull requests): its push results are on the same commit and count.
+    if: ${{ !(github.event_name == 'pull_request' && github.head_ref == 'test' && github.event.pull_request.head.repo.full_name == github.repository) }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0

@@ -41,6 +41,33 @@ PREFIXES = """
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 """
 
+# Each of these mistakes is about different resources, so one validation of the graph with all of them in
+# finds each one's error: reasoning and SHACL over the whole graph take most of a minute, once instead of
+# once per mistake.
+LONG_EXCERPT = "word " * 80
+MISTAKES = f"""
+lg:DE-OLGK-2024-0119 lgo:hasOutcome lg:test-unstated-outcome .
+lg:test-unstated-outcome a lgo:Outcome ; lgo:outcomeType lgv:Fine ; lgo:against "Example GmbH" ;
+    lgo:amount 1000.0 ; lgo:reviewStatus lgv:Draft .
+
+lg:DE-OLGK-2024-0119 lgo:hasOutcome lg:test-misplaced-outcome .
+lg:test-misplaced-outcome a lgo:Outcome ; lgo:outcomeType lgv:Injunction ; lgo:against "Example GmbH" ;
+    lgo:statedIn lg:CJEU-C-673-17-ruling-1 ; lgo:reviewStatus lgv:Draft .
+
+lg:EU-2016-679 lgo:illustrates lg:EU-R-cookie-consent .
+
+lg:CJEU-C-673-17-ruling-1 lgo:readUnder lg:EU-1995-46-art2-d .
+
+lg:ref-test a lgo:ExternalReference ; dcterms:title "A news report" ; dcterms:publisher "A newspaper" ;
+    lgo:sourceUrl "https://example.org/news"^^xsd:anyURI ; lgo:linkOnlyReason "third-party work" ;
+    lgo:supports lg:DE-OLGK-2024-0119 ; lgo:excerpt "{LONG_EXCERPT}"@en ; lgo:excerptLocator "para. 1" .
+"""
+
+
+@pytest.fixture(scope="module")
+def mistakes_found(graphs: tuple[Graph, Graph, Graph, Graph]) -> list[str]:
+    return violations_after(graphs, PREFIXES + MISTAKES)
+
 
 def test_penalty_provisions_point_to_what_they_penalise(graphs: tuple[Graph, Graph, Graph, Graph]) -> None:
     data, *_ = graphs
@@ -60,57 +87,29 @@ def test_an_outcome_is_stated_in_a_quoted_point_of_its_decision(graphs: tuple[Gr
     assert "250.000,00 €" in str(data.value(LG[f"{point.removeprefix(str(LG))}-q1"], LGO.text))
 
 
-def test_an_outcome_without_its_statement_is_caught(graphs: tuple[Graph, Graph, Graph, Graph]) -> None:
-    errors = violations_after(
-        graphs,
-        PREFIXES
-        + """
-        lg:DE-OLGK-2024-0119 lgo:hasOutcome lg:test-outcome .
-        lg:test-outcome a lgo:Outcome ; lgo:outcomeType lgv:Fine ; lgo:against "Example GmbH" ;
-            lgo:amount 1000.0 ; lgo:reviewStatus lgv:Draft .
-        """,
-    )
-    assert any("test-outcome" in e and "statedIn" in e for e in errors), errors
-    assert any("test-outcome" in e and "currency" in e for e in errors), errors
+def test_an_outcome_without_its_statement_is_caught(mistakes_found: list[str]) -> None:
+    assert any("test-unstated-outcome" in e and "statedIn" in e for e in mistakes_found), mistakes_found
+    assert any("test-unstated-outcome" in e and "currency" in e for e in mistakes_found), mistakes_found
 
 
-def test_an_outcome_stated_in_another_decision_is_caught(graphs: tuple[Graph, Graph, Graph, Graph]) -> None:
-    errors = violations_after(
-        graphs,
-        PREFIXES
-        + """
-        lg:DE-OLGK-2024-0119 lgo:hasOutcome lg:test-outcome .
-        lg:test-outcome a lgo:Outcome ; lgo:outcomeType lgv:Injunction ; lgo:against "Example GmbH" ;
-            lgo:statedIn lg:CJEU-C-673-17-ruling-1 ; lgo:reviewStatus lgv:Draft .
-        """,
-    )
-    assert any("test-outcome" in e and "point of the decision" in e for e in errors), errors
+def test_an_outcome_stated_in_another_decision_is_caught(mistakes_found: list[str]) -> None:
+    assert any("test-misplaced-outcome" in e and "point of the decision" in e for e in mistakes_found), mistakes_found
 
 
-def test_only_decisions_illustrate_rules(graphs: tuple[Graph, Graph, Graph, Graph]) -> None:
-    errors = violations_after(graphs, PREFIXES + "lg:EU-2016-679 lgo:illustrates lg:EU-R-cookie-consent .")
-    assert any("EU-2016-679" in e for e in errors), errors
+def test_only_decisions_illustrate_rules(mistakes_found: list[str]) -> None:
+    assert any(e.startswith("lg:EU-2016-679 ") for e in mistakes_found), mistakes_found
 
 
-def test_read_under_needs_the_continuing_provision(graphs: tuple[Graph, Graph, Graph, Graph]) -> None:
+def test_read_under_needs_the_continuing_provision(
+    graphs: tuple[Graph, Graph, Graph, Graph], mistakes_found: list[str]
+) -> None:
     data, *_ = graphs
     assert (LG["EU-2016-679-art4-7"], LGO.continues, LG["EU-1995-46-art2-d"]) in data
-    errors = violations_after(graphs, PREFIXES + "lg:CJEU-C-673-17-ruling-1 lgo:readUnder lg:EU-1995-46-art2-d .")
-    assert any("CJEU-C-673-17-ruling-1" in e and "continues" in e for e in errors), errors
+    assert any("CJEU-C-673-17-ruling-1" in e and "continues" in e for e in mistakes_found), mistakes_found
 
 
-def test_a_long_excerpt_of_someone_elses_work_is_caught(graphs: tuple[Graph, Graph, Graph, Graph]) -> None:
-    long = "word " * 80
-    errors = violations_after(
-        graphs,
-        PREFIXES
-        + f"""
-        lg:ref-test a lgo:ExternalReference ; dcterms:title "A news report" ; dcterms:publisher "A newspaper" ;
-            lgo:sourceUrl "https://example.org/news"^^xsd:anyURI ; lgo:linkOnlyReason "third-party work" ;
-            lgo:supports lg:DE-OLGK-2024-0119 ; lgo:excerpt "{long}"@en ; lgo:excerptLocator "para. 1" .
-        """,
-    )
-    assert any("ref-test" in e and "300" in e for e in errors), errors
+def test_a_long_excerpt_of_someone_elses_work_is_caught(mistakes_found: list[str]) -> None:
+    assert any("ref-test" in e and "300" in e for e in mistakes_found), mistakes_found
 
 
 def test_link_only_list_becomes_external_references(tmp_path: Path) -> None:

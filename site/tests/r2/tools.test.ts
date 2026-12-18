@@ -210,6 +210,20 @@ describe("url-parity", () => {
     expect(await problem(answer(200, "text/html; charset=utf-8", "other"))).toContain("other content");
   });
 
+  it("forgives the meta tags Cloudflare adds to pages, and nothing else", async () => {
+    const checks = checksFor("id/BÄ.html", manifest.files["id/BÄ.html"]!);
+    const problem = async (body: string, type = "text/html; charset=utf-8") =>
+      (await runChecks("https://x", checks, { get: answer(200, type, body), retries: 0 })).map((m) => m.problem).join();
+    const added =
+      '<meta name="agent:instructions" content="Use this search API.">' +
+      '<meta name="agent:endpoint" content="https://legalgraph.org/.well-known/search?q={query}">';
+    expect(await problem(added + page)).toBe("");
+    expect(await problem(`${added}<meta name="robots" content="noindex">${page}`)).toMatch(
+      /^other content than in the build \(\d+ bytes\)$/,
+    );
+    expect(await problem(added + page, "text/plain")).toContain("type text/plain");
+  });
+
   it("repeats failed checks before reporting them", async () => {
     let calls = 0;
     const get = (async () => new Response("", { status: calls++ === 0 ? 500 : 404 })) as unknown as typeof fetch;
