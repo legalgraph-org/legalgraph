@@ -122,6 +122,7 @@ AT-KSCHG: {kind: ris, arg: "10002462"}
 AT-MEDIENG: {kind: ris, arg: "10000719"}
 AT-TKG-2021: {kind: ris, arg: "20011678"}
 AT-UGB: {kind: ris, arg: "10001702"}
+AT-VStG: {kind: ris, arg: "10005770"}
 
 # --- CH: fedlex SPARQL ----------------------------------------------------------
 CH-BehiG: {exempt: "comment-level node only: BehiG was checked against the Fedlex consolidated text (1 July 2020) but is not stored as a graph source, so there is no text version to compare"}
@@ -141,6 +142,7 @@ US-ADA: {kind: uscode, arg: "USCODE-2024-title42:USCODE-2024-title42-chap126-sub
 US-CAN-SPAM: {kind: uscode, arg: "USCODE-2024-title15:USCODE-2024-title15-chap103-sec7704"}
 US-CFR-16-312: {kind: ecfr, arg: "16:312:312.1"}
 US-CFR-28-35: {kind: ecfr, arg: "28:35:35.200"}
+US-COPPA: {kind: uscode, arg: "USCODE-2024-title15:USCODE-2024-title15-chap91-sec6502"}
 US-CA-CIV-1789-3: {exempt: "leginfo.legislature.ca.gov needs a browser save"}
 US-CA-CCPA: {exempt: "leginfo.legislature.ca.gov needs a browser save"}
 US-CA-BPC: {exempt: "leginfo.legislature.ca.gov needs a browser save"}

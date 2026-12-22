@@ -28,20 +28,25 @@ whole original, not a quotation of it.
 
 ## Link-only sources
 
-Someone else's writing (news, law-firm articles, enforcement databases, press releases that add
-context) is **not** kept in the repository. It goes into `sources/link-only.yaml`:
+Official material that may not be kept, or is not worth keeping as a source (an authority's
+guidance without a reuse notice, a press release that adds context, a chamber's rules, a law
+portal's page), goes into `sources/link-only.yaml`. The graph cites **official publishers only**:
+legislatures, courts, authorities, public-law chambers, EU and international bodies, and archived
+copies of their publications. Law firms, companies, news sites and individual authors are not
+cited, not even as a link; `publisher_kind` admits none of them.
 
-- the link, and why it is only linked;
+- the link, its publisher and the kind of publisher, and why it is only linked;
 - the claim it backs up, and the graph identifiers it supports;
 - at most one short verbatim excerpt: 300 characters, with its locator.
 
 ```yaml
-- id: example-report
+- id: example-press-release
   title: "Regulator fines a shop over its cookie banner"
-  publisher: "Example News"
-  url: "https://example.org/report"
+  publisher: "Example Data Protection Authority"
+  publisher_kind: authority  # legislation | court | authority | chamber | eu-body | archive
+  url: "https://dpa.example.org/press/2022-01-06"
   date: 2022-01-06
-  why_link_only: "news report; third-party work"
+  why_link_only: "official press release; adds how the fine was set, which the decision leaves out"
   claim: "A shop was fined for its cookie banner"
   supports: [DE-OLGK-2024-0119]
   quote: {text: "Refusing must be as easy as accepting.", locator: "para. 2", language: en}

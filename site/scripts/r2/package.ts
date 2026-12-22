@@ -90,13 +90,15 @@ export function limitProblems(assets: FileSize[], blobs: FileSize[]): string[] {
     );
   }
   for (const { path, size } of assets) {
-    if (size > LIMITS.assetBytes) problems.push(`dist/${path} is ${megabytes(size)}, over the 20 MiB limit for an asset`);
+    if (size > LIMITS.assetBytes)
+      problems.push(`dist/${path} is ${megabytes(size)}, over the 20 MiB limit for an asset`);
     if (path === "graph-index.json" && size > LIMITS.graphIndexBytes) {
       problems.push(`graph-index.json is ${megabytes(size)}: the graph view loads it whole, so it has to be split`);
     }
   }
   for (const { path, size } of blobs) {
-    if (size > LIMITS.blobBytes) problems.push(`dist-r2/${path} is ${megabytes(size)}: over 4 GiB needs multipart uploads`);
+    if (size > LIMITS.blobBytes)
+      problems.push(`dist-r2/${path} is ${megabytes(size)}: over 4 GiB needs multipart uploads`);
   }
   return problems;
 }

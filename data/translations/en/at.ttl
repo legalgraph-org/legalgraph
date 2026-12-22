@@ -1270,3 +1270,57 @@ lg:AT-UGB-s14-5-q1-en
     lgo:translatedOn "2026-11-27"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:AT-UGB-s14-5-q1 .
+
+lg:AT-VStG-s33a-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4280e80a60a1e558e963c4fb1fafa9740cbc5c2bb7a6168179a7796c906606b8" ;
+    lgo:text "(1) If the authority establishes an administrative offence and the significance of the legally protected interest, the intensity of its impairment by the act and the offender's culpability are minor, the authority shall — unless the administrative regulations provide otherwise — advise the person, with the aim of bringing the offending conduct or activities to an end as effectively as possible, and require him or her in writing, stating the facts established, to restore the state conforming to the administrative regulations and official orders within a reasonable time."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-VStG-s33a-1-q1 .
+
+lg:AT-VStG-s33a-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "64b7a9f5f166a7879e8ac97f4c160e1dc8d301b0f6061c5f0181124a0fdb41de" ;
+    lgo:text "(2) If the written request is complied with within the period set or extended by the authority, further prosecution of a person for those offences in respect of which the state conforming to the legal provisions and official orders has been restored is inadmissible."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-VStG-s33a-2-q1 .
+
+lg:AT-VStG-s33a-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "aacae24bca1ab2f927b1a96fc305b9315d27c7d51b0b3ba3def92890a4e8b2b1" ;
+    lgo:text "(3) The intensity of the impairment of the legally protected interest is in any event not minor where the offence has caused adverse effects on persons or property or where such effects are to be expected even if the offending conduct or activities continue only for a short time."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-VStG-s33a-3-q1 .
+
+lg:AT-VStG-s33a-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "1a71886fd0589138008a36f8aaf932c6e19ac913fcdb1046f2f0c4e69c4f09d5" ;
+    lgo:text "(4) The intensity of the impairment of the legally protected interest is deemed minor where only slight deviations from technical standards have been established and none of the circumstances referred to in para. 3 is present."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-VStG-s33a-4-q1 .
+
+lg:AT-VStG-s33a-5-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "059cc826f7ca50d2318335dca7ee7986dfe25867cba0148ac0710d5617885bf2" ;
+    lgo:text """(5) Paras. 1 and 2 do not apply in any case to
+1. offences under administrative regulations that require intentional conduct for punishability;
+2. offences that, within the three years preceding the establishment of the offence, have already been the subject of advice and a written request by the authority or for which relevant administrative fines not yet paid are recorded with the authority;
+3. offences that give rise to provisional coercive and protective measures provided for in the administrative regulations; and
+4. offences for which the administrative regulations provide the measure of withdrawal of licences."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:AT-VStG-s33a-5-q1 .

@@ -18,8 +18,12 @@ export function diffManifests(previous: Manifest, next: Manifest): ManifestDiff 
   const after = next.files;
   return {
     previous: Object.keys(before).length,
-    added: Object.keys(after).filter((path) => !Object.hasOwn(before, path)).sort(),
-    removed: Object.keys(before).filter((path) => !Object.hasOwn(after, path)).sort(),
+    added: Object.keys(after)
+      .filter((path) => !Object.hasOwn(before, path))
+      .sort(),
+    removed: Object.keys(before)
+      .filter((path) => !Object.hasOwn(after, path))
+      .sort(),
     changed: Object.keys(after)
       .filter((path) => Object.hasOwn(before, path) && JSON.stringify(before[path]) !== JSON.stringify(after[path]))
       .sort(),
@@ -45,7 +49,11 @@ export function formatDiff(diff: ManifestDiff, previousName: string): string {
     "",
     `Against ${previousName}: ${added.length} added, ${changed.length} changed, ${removed.length} removed (of ${diff.previous}).`,
     ...section("Removed identifiers and sources", removed.filter(isIdentifier), 500),
-    ...section("Removed, other", removed.filter((path) => !isIdentifier(path)), 50),
+    ...section(
+      "Removed, other",
+      removed.filter((path) => !isIdentifier(path)),
+      50,
+    ),
     ...section("Added", added, 50),
     ...section("Changed", changed, 50),
     "",

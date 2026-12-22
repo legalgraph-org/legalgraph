@@ -56,20 +56,29 @@ await main("url-parity", USAGE, async () => {
     checks.set(`${check.accept} ${check.path}`, check);
   }
 
-  if (values["wait-build"] && !(await waitForBuild(base, checksFor(all[0]!, manifest.files[all[0]!]!)[0]!.path, values["wait-build"]))) {
+  if (
+    values["wait-build"] &&
+    !(await waitForBuild(base, checksFor(all[0], manifest.files[all[0]])[0].path, values["wait-build"]))
+  ) {
     throw new Error(`${base} does not answer with build ${values["wait-build"]}`);
   }
   const changed: string[] = [];
   const mismatches = await runChecks(base, [...checks.values()], {
     content: values.identity ? "identity" : "bytes",
-    onChanged: (check, size) => changed.push(`${check.path} (${size - check.size! >= 0 ? "+" : ""}${size - check.size!} bytes)`),
+    onChanged: (check, size) =>
+      changed.push(`${check.path} (${size - check.size! >= 0 ? "+" : ""}${size - check.size!} bytes)`),
   });
   const report = [
     `### ${base}: ${mismatches.length} mismatches in ${checks.size} requests`,
     "",
-    ...(listed.length > limit ? [`Checked ${limit} of the ${listed.length} added and changed files, chosen at random.`, ""] : []),
+    ...(listed.length > limit
+      ? [`Checked ${limit} of the ${listed.length} added and changed files, chosen at random.`, ""]
+      : []),
     ...(changed.length > 0
-      ? [`The right files; Cloudflare changed ${changed.length} of them on the way out: ${changed.slice(0, 5).join(", ")}${changed.length > 5 ? ", …" : ""}.`, ""]
+      ? [
+          `The right files; Cloudflare changed ${changed.length} of them on the way out: ${changed.slice(0, 5).join(", ")}${changed.length > 5 ? ", …" : ""}.`,
+          "",
+        ]
       : []),
     ...mismatches
       .slice(0, 200)

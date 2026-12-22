@@ -45,9 +45,7 @@ export function isSupportedLocale(value: string): value is SupportedLocale {
  */
 export function requireLocale(value: string | undefined): SupportedLocale {
   if (value === undefined || !isSupportedLocale(value)) {
-    throw new Error(
-      `Unsupported locale ${JSON.stringify(value)}; expected one of ${SUPPORTED_LOCALES.join(", ")}`,
-    );
+    throw new Error(`Unsupported locale ${JSON.stringify(value)}; expected one of ${SUPPORTED_LOCALES.join(", ")}`);
   }
   return value;
 }

@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "bun:test";
 
 import checklist from "../../src/data/checklist.json";
 import obligations from "../../src/data/obligations.json";

@@ -258,12 +258,12 @@ lg:EU-2024-1689
 
 lg:EU-2024-1689-amendment-check
     a lgo:AmendmentCheck ;
-    lgo:checkedOn "2026-11-07"^^xsd:date ;
+    lgo:checkedOn "2026-12-22"^^xsd:date ;
     lgo:sourceUrl "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"^^xsd:anyURI ;
     lgo:lastKnownAmendment "Regulation (EU) 2026/1744" ;
     lgo:lastKnownAmendmentDate "2026-07-08"^^xsd:date ;
     lgo:sourceIsCurrent true ;
-    rdfs:comment "Consolidated text 02024R1689-20260727 covers the amendment; latest corrigendum 4.5.2026."@en .
+    rdfs:comment "Consolidated text 02024R1689-20260727 covers the amendment; latest corrigendum 4.5.2026. Regulation (EU) 2026/1744 (OJ L 24.7.2026, in force 27.7.2026) is the only adopted amending act. Pending proposals that would touch the Act: COM(2025) 837 (Digital Omnibus on data/privacy — stored as lg:EU-COM-2025-837, not adopted) and COM(2026) 1184 of 10 December 2026 (European Product Act, would amend the AI Act among other acts — not adopted)."@en .
 
 lg:EU-2024-3228
     lgo:amendmentCheck lg:EU-2024-3228-amendment-check .

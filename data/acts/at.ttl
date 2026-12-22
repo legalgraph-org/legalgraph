@@ -102,3 +102,32 @@ lg:AT-BAFG
     lgo:sourceUrl "https://www.ris.bka.gv.at/eli/bgbl/I/2023/76"^^xsd:anyURI ;
     lgo:reviewStatus lgv:SourceChecked ;
     rdfs:comment "Austria's accessibility act (EAA transposition, in force 28.06.2025). § 2(2) Z 6 brings e-commerce services for consumers within scope; § 4(3) points to the accessibility requirements of Anlage 1 for services; § 6(1) exempts microenterprises (< 10 staff, turnover or balance sheet ≤ EUR 2m — § 3 Z 19); § 14(2) requires the service provider to create the Annex 3 information and make it available to the public in writing and orally, in a form accessible to people with disabilities — the accessibility statement."@en .
+
+lg:AT-VStG
+    a lgo:LegalAct ;
+    eli:title "Bundesgesetz über das Verwaltungsstrafverfahren"@de , "Federal Act on Administrative Penal Proceedings"@en ;
+    lgo:shortName "VStG" ;
+    lgo:actType lgv:Statute ;
+    lgo:jurisdiction lg:AT ;
+    eli:id_local "BGBl. Nr. 52/1991" ;
+    lgo:sourceUrl "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005770"^^xsd:anyURI ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    rdfs:comment "Austria's general administrative penal procedure act: it governs the prosecution of the Verwaltungsübertretungen that sectoral laws create — including § 26 ECG — unless those laws provide otherwise (§ 33a Abs. 1 VStG itself yields to 'Verwaltungsvorschriften' that do). Sourced from the consolidated RIS text: § 33a 'Beratung' is the 'Beraten statt strafen' advice-first rule."@en .
+
+lg:AT-VStG-s33a-1
+    rdfs:comment "The 'Beraten statt strafen' duty: where the authority finds an offence and the significance of the protected interest, the intensity of its impairment and the offender's culpability are all minor, it must advise the person and require in writing that the state conforming to the administrative rules and official orders be restored within a reasonable time — unless the sectoral statute provides otherwise. It applies to the ECG § 26 Verwaltungsübertretungen: § 26 ECG has no advice-first rule of its own (Abs. 2 only rules out the offence where the act is a criminal offence or is punished more severely by other administrative penalty provisions), and because § 26 requires no intent, the § 33a Abs. 5 Nr. 1 VStG carve-out for offences punishable only for intentional conduct does not exclude ECG breaches. Our reading: a continuing breach such as a missing Impressum can still qualify as the Dauerdelikt the rule presupposes; the authority's oesterreich.gv.at guidance confirms advice is only possible while the offence continues."@en .
+
+lg:AT-VStG-s33a-2
+    rdfs:comment "If the person complies with the written request within the set or extended deadline, further prosecution for those offences is inadmissible — the advice-first route ends the matter without a fine."@en .
+
+lg:AT-VStG-s33a-3
+    rdfs:comment "The intensity of the impairment is in any case not minor where the offence has caused — or, even for a short duration, could be expected to cause — adverse effects on persons or property."@en .
+
+lg:AT-VStG-s33a-4
+    rdfs:comment "The intensity is deemed minor where only slight deviations from technical standards were found and none of the Abs. 3 circumstances is present."@en .
+
+lg:AT-VStG-s33a-5
+    rdfs:comment "Abs. 1 and 2 do not apply to: offences whose statute requires intent for punishability; offences already subject of advice or unpaid administrative fines within the last three years; offences giving cause for provisional coercive and protective measures under the statute; and offences for which the statute provides withdrawal of licences. Our reading: § 26 ECG does not require intent (negligence suffices under § 5 Abs. 1 VStG), so Nr. 1 does not exclude ECG breaches."@en .
+
+lg:AT-ECG-s26-1
+    rdfs:comment "Makes breaches of the information duties of §§ 5(1), 6, 9(1)/(2), 10(1) and 11 ECG Verwaltungsübertretungen punishable with a fine of up to EUR 3,000; Abs. 2 rules out the offence where the act is a criminal offence or is punished more severely by other administrative penalty provisions. The section has no advice-first rule of its own. Our reading: its offences therefore fall under the general 'Beraten statt strafen' duty of § 33a VStG (lg:AT-VStG-s33a-1), which yields only where the sectoral statute provides otherwise — and § 26 ECG does not; § 33a itself names no particular statute."@en .

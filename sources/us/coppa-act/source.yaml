@@ -1,0 +1,39 @@
+# Children's Online Privacy Protection Act of 1998 (15 U.S.C. ch. 91): the official annual edition
+# of the United States Code (2024) as govinfo.gov publishes it, one HTML page per section. govinfo has
+# no XML per section, so the parts the graph uses — the definitions of § 6501, the prohibition and the
+# regulation content of § 6502, and the enforcement provisions of §§ 6504–6505 — are transcribed in
+# schemas/law.xsd and `legalgraph sources verify` checks them word for word against the pages.
+id: us/coppa-act
+title: Children's Online Privacy Protection Act of 1998 (15 U.S.C. ch. 91)
+jurisdiction: US
+language: en
+publisher: U.S. Government Publishing Office, govinfo.gov (Office of the Law Revision Counsel)
+kind: authored-xml
+licence: public-domain
+licence_basis: "17 U.S.C. § 105: works of the US federal government are not protected by copyright"
+originals:
+  - file: USCODE-2024-title15-chap91-sec6501.htm
+    url: https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap91-sec6501.htm
+    fetch: file
+    media_type: text/html
+    retrieved_on: 2026-12-22
+    sha256: 23db127527b0f5f048a8143ec3b6f1379bd11c896fa04400c49e03fc6c31c96b
+  - file: USCODE-2024-title15-chap91-sec6502.htm
+    url: https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap91-sec6502.htm
+    fetch: file
+    media_type: text/html
+    retrieved_on: 2026-12-22
+    sha256: 019202fb7d756918bced071c46b75c082d88c37a365f9fd0d8e3ccfa1f483980
+  - file: USCODE-2024-title15-chap91-sec6504.htm
+    url: https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap91-sec6504.htm
+    fetch: file
+    media_type: text/html
+    retrieved_on: 2026-12-22
+    sha256: 00f155e1ae35cb8c2d7ca50c44b6db23bd9deed89dc314a97d5f752aa6786298
+  - file: USCODE-2024-title15-chap91-sec6505.htm
+    url: https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap91-sec6505.htm
+    fetch: file
+    media_type: text/html
+    retrieved_on: 2026-12-22
+    sha256: 22ddfec26f100d9bc40f9fcc0a056147ec9d040d289f066c32238a2bfc661e6f
+annotated: coppa-act.law.xml

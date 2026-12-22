@@ -84,8 +84,7 @@ export function sourceMappedLines(generated: string, mappings: string): LineReso
     const { line, column } = position(starts, offset);
     for (let current = line; current >= 0; current -= 1) {
       const segments = lines[current] ?? [];
-      const onLine =
-        current === line ? segments.filter((s) => s.generatedColumn <= column) : segments;
+      const onLine = current === line ? segments.filter((s) => s.generatedColumn <= column) : segments;
       const segment = onLine.at(-1);
       if (segment) {
         return segment.originalLine + 1;

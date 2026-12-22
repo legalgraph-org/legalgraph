@@ -1,0 +1,47 @@
+# Judgment of the Court of Justice of the EU, Case C-252/21 (Meta Platforms and Others v
+# Bundeskartellamt), 4 July 2023 (ECLI:EU:C:2023:537, Grand Chamber): (1) Art. 9(1) GDPR covers
+# processing that allows information of a special category to be revealed — including data on
+# visits to websites or apps — irrespective of whether that information is correct or was aimed
+# at; (2) Art. 6(1)(f) GDPR applies only where the controller has informed the data subjects of
+# the legitimate interest pursued, the processing is strictly necessary for it, and the balancing
+# test is satisfied; plus the other Art. 6(1) points in the rulings. Language of the case:
+# German (the authentic version, kept as the parallel original); English is the Court's
+# translation, annotated for the paragraphs and the operative part.
+id: eu/cjeu-c252-21
+title: "CJEU C-252/21, Meta Platforms and Others (4 July 2023)"
+jurisdiction: EU
+language: en
+publisher: Court of Justice of the European Union, via the Publications Office (Cellar, EUR-Lex)
+kind: official-xml
+licence: reuse-with-attribution
+licence_basis: "Commission Decision 2011/833/EU and the EUR-Lex legal notice: reuse is authorised provided the source is acknowledged"
+authentic: de
+originals:
+  - file: ECR_62021CJ0252_EN_01.xml
+    page: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0252
+    url: https://publications.europa.eu/resource/celex/62021CJ0252
+    fetch: zip-member
+    member: ECR_62021CJ0252_EN_01.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: eng
+    media_type: application/xml
+    authentic: false
+    notes:
+      - "Language of the case: German. This English text is the Court's translation; the authentic version is the German one (kept as a parallel original)."
+    retrieved_on: 2026-12-22
+    sha256: 5eb5f48d9e914265858221f1826e0d1a2b5474889d73ba2033ced5735d983c9c
+  - file: ECR_62021CJ0252_DE_01.xml
+    role: parallel
+    language: de
+    page: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62021CJ0252
+    url: https://publications.europa.eu/resource/celex/62021CJ0252
+    fetch: zip-member
+    member: ECR_62021CJ0252_DE_01.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: deu
+    media_type: application/xml
+    retrieved_on: 2026-12-22
+    sha256: 8d84810887bbe251dccf2b15b8c451ad91a98b589201f66bbcb3863e5d1ee75d
+annotated: ECR_62021CJ0252_EN_01.annotated.xml

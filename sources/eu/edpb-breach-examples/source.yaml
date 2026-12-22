@@ -1,0 +1,23 @@
+# EDPB Guidelines 01/2021 on examples regarding personal data breach notification under
+# Regulation 2016/679, version 2.0: adopted 14 December 2021, published 3 January 2022. Published
+# only as PDF. The case paragraphs the graph quotes are transcribed in schemas/law.xsd
+# (edpb-breach-examples.law.xml) and `legalgraph sources verify` checks each, letter for letter,
+# against the PDF's text. Reuse is allowed, also commercially, if the EDPB is credited and the
+# meaning is not altered (https://edpb.europa.eu/copyright_en). Guidance does not bind courts; it
+# shows how the supervisory authorities read the GDPR.
+id: eu/edpb-breach-examples
+title: EDPB Guidelines 01/2021 on examples regarding personal data breach notification under Regulation 2016/679
+jurisdiction: EU
+language: en
+publisher: European Data Protection Board
+kind: authored-xml
+licence: reuse-with-attribution
+licence_basis: "EDPB Copyright page (edpb.europa.eu/copyright_en): reuse of website information is authorised for commercial and non-commercial purposes provided the source is acknowledged and the meaning is not distorted"
+originals:
+  - file: edpb_guidelines_012021_pdbnotification_adopted_en.pdf
+    url: https://www.edpb.europa.eu/system/files/documents/2022-01/edpb_guidelines_012021_pdbnotification_adopted_en.pdf
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-12-22
+    sha256: 3a488520ab3a14500911ae44ac9cc5bcc3aa2242b2457f87bcd5286a10ae5949
+annotated: edpb-breach-examples.law.xml

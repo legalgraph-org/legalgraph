@@ -1,8 +1,14 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "bun:test";
 
 import { GraphSearch, fold, words, type SearchNode } from "../../src/lib/graph-search";
 
-const node = (id: string, label: string, type: string, law?: string): SearchNode => ({ id, label, title: label, type, ...(law ? { law } : {}) });
+const node = (id: string, label: string, type: string, law?: string): SearchNode => ({
+  id,
+  label,
+  title: label,
+  type,
+  ...(law ? { law } : {}),
+});
 
 const nodes: SearchNode[] = [
   node("EU-2016-679", "GDPR", "act"),
@@ -39,7 +45,11 @@ describe("GraphSearch", () => {
     expect(hits[0]?.alias).toBe("DSGVO");
     // Then what mentions it by name, then the law's provisions.
     expect(hits[1]?.node.id).toBe("GdprEprivacy");
-    expect(hits.slice(2).map((hit) => hit.node.id)).toEqual(["EU-2016-679-art6-1", "EU-2016-679-art13-1", "EU-2016-679-art60"]);
+    expect(hits.slice(2).map((hit) => hit.node.id)).toEqual([
+      "EU-2016-679-art6-1",
+      "EU-2016-679-art13-1",
+      "EU-2016-679-art60",
+    ]);
   });
 
   it("finds a provision by its law's other name", () => {

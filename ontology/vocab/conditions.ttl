@@ -320,7 +320,7 @@ lgv:HoldsProfessionHandwerksmeister a lgo:Condition ;
     skos:prefLabel "Holds the title of Meister / Meisterin (craft master)"@en ;
     skos:altLabel "Führt die Ausbildungsbezeichnung Meister/Meisterin"@de ;
     lgo:question "Does the business practise a zulassungspflichtiges Handwerk (HwO Anlage A) as a Meister / Meisterin who passed the Meisterprüfung (§ 51 HwO)?"@en ;
-    skos:scopeNote "Deliberately not part of lgv:RegulatedProfession: whether § 5 Abs. 1 Nr. 5 DDG reaches every Anlage-A craft is disputed, and the craft bodies' own guidance (ZDH, HWK Leipzig, HWK Halle) limits it to the Gesundheitshandwerke (lgv:PractisesGesundheitshandwerk), against e-recht24's broader reading. For other crafts the graph states no duty; naming the Handwerkskammer is the ZDH's recommendation, which a generator may offer as optional."@en .
+    skos:scopeNote "Deliberately not part of lgv:RegulatedProfession: whether § 5 Abs. 1 Nr. 5 DDG reaches every Anlage-A craft is disputed, and the craft bodies' own guidance (ZDH, HWK Leipzig, HWK Halle) limits it to the Gesundheitshandwerke (lgv:PractisesGesundheitshandwerk), against a broader reading that would cover every Anlage-A craft. For other crafts the graph states no duty; naming the Handwerkskammer is the ZDH's recommendation, which a generator may offer as optional."@en .
 
 lgv:PractisesGesundheitshandwerk a lgo:Condition ;
     skos:inScheme lgv:Conditions ;

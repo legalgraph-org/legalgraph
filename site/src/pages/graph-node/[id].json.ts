@@ -4,7 +4,8 @@ import type { APIRoute, GetStaticPaths } from "astro";
 
 import { nodeShard, wholeGraph } from "../../lib/graph-export";
 
-export const getStaticPaths = (() => [...wholeGraph().nodes.keys()].map((id) => ({ params: { id } }))) satisfies GetStaticPaths;
+export const getStaticPaths = (() =>
+  [...wholeGraph().nodes.keys()].map((id) => ({ params: { id } }))) satisfies GetStaticPaths;
 
 export const GET: APIRoute = async ({ params }) =>
   new Response(JSON.stringify(await nodeShard(params.id!)), { headers: { "Content-Type": "application/json" } });

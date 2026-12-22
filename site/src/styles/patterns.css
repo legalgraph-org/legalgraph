@@ -335,13 +335,19 @@
     border: 1.5px solid transparent;
     border-radius: 16px;
     background:
-      linear-gradient(90deg, color-mix(in oklab, var(--teal-600) 7%, var(--background)), var(--background) 70%) padding-box,
+      linear-gradient(90deg, color-mix(in oklab, var(--teal-600) 7%, var(--background)), var(--background) 70%)
+        padding-box,
       linear-gradient(90deg, var(--teal-600), var(--blue-600)) border-box;
     box-shadow: 0 10px 24px -16px color-mix(in oklab, var(--blue-700) 55%, transparent);
   }
   .section-head.is-featured {
     background:
-      linear-gradient(90deg, color-mix(in oklab, var(--teal-600) 16%, var(--background)), color-mix(in oklab, var(--blue-600) 8%, var(--background))) padding-box,
+      linear-gradient(
+          90deg,
+          color-mix(in oklab, var(--teal-600) 16%, var(--background)),
+          color-mix(in oklab, var(--blue-600) 8%, var(--background))
+        )
+        padding-box,
       linear-gradient(90deg, var(--teal-600), var(--blue-600)) border-box;
   }
   .section-badge,

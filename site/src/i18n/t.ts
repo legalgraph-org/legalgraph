@@ -16,21 +16,12 @@ function reportMissing(locale: SupportedLocale, key: string): void {
   const id = `${locale}:${key}`;
   if (!reportedMissing.has(id)) {
     reportedMissing.add(id);
-    console.warn(
-      `[i18n] ${locale}: missing or fuzzy translation, using English: ${JSON.stringify(key)}`,
-    );
+    console.warn(`[i18n] ${locale}: missing or fuzzy translation, using English: ${JSON.stringify(key)}`);
   }
 }
 
-export function translator(
-  locale: SupportedLocale,
-  catalog: ReadonlyMap<string, string>,
-): Translate {
-  const lookup = (
-    msgid: string,
-    context: string | undefined,
-    values: MessageValues | undefined,
-  ) => {
+export function translator(locale: SupportedLocale, catalog: ReadonlyMap<string, string>): Translate {
+  const lookup = (msgid: string, context: string | undefined, values: MessageValues | undefined) => {
     const key = messageKey(msgid, context);
     const translated = catalog.get(key);
     if (translated === undefined && locale !== SOURCE_LOCALE) {

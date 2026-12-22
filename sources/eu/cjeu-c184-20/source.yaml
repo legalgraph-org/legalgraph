@@ -1,0 +1,57 @@
+# Judgment of the Court of Justice of the EU, Case C-184/20 (OT v Vyriausioji tarnybinės
+# etikos komisija), 1 August 2022 (ECLI:EU:C:2022:601, Grand Chamber): personal data that
+# are liable to disclose indirectly — by an intellectual operation of comparison or deduction —
+# a special category (here: sexual orientation) are processing of special categories of personal
+# data under Art. 9(1) GDPR (and Art. 8(1) of Directive 95/46). Language of the case: Lithuanian;
+# English is the Court's translation, annotated for the paragraphs and the operative part.
+id: eu/cjeu-c184-20
+title: "CJEU C-184/20, Vyriausioji tarnybinės etikos komisija (1 August 2022)"
+jurisdiction: EU
+language: en
+publisher: Court of Justice of the European Union, via the Publications Office (Cellar, EUR-Lex)
+kind: official-xml
+licence: reuse-with-attribution
+licence_basis: "Commission Decision 2011/833/EU and the EUR-Lex legal notice: reuse is authorised provided the source is acknowledged"
+authentic: lt
+originals:
+  - file: ECR_62020CJ0184_EN_01.xml
+    page: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62020CJ0184
+    url: https://publications.europa.eu/resource/celex/62020CJ0184
+    fetch: zip-member
+    member: ECR_62020CJ0184_EN_01.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: eng
+    media_type: application/xml
+    authentic: false
+    notes:
+      - "Language of the case: Lithuanian. This English text is the Court's translation; the authentic version is the Lithuanian one (kept as a parallel original)."
+    retrieved_on: 2026-12-22
+    sha256: 86a5c5f9b40457a75b6158da61ebcf88b81aaf78a7ba95cde32acf9e0872f32a
+  - file: ECR_62020CJ0184_LT_01.xml
+    role: parallel
+    language: lt
+    page: https://eur-lex.europa.eu/legal-content/LT/TXT/?uri=CELEX:62020CJ0184
+    url: https://publications.europa.eu/resource/celex/62020CJ0184
+    fetch: zip-member
+    member: ECR_62020CJ0184_LT_01.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: lit
+    media_type: application/xml
+    retrieved_on: 2026-12-22
+    sha256: 2e3201e21a979f5fde16db3f404970b1d588037c58667b3cea589c05ec727a5d
+  - file: ECR_62020CJ0184_DE_01.xml
+    role: parallel
+    language: de
+    page: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62020CJ0184
+    url: https://publications.europa.eu/resource/celex/62020CJ0184
+    fetch: zip-member
+    member: ECR_62020CJ0184_DE_01.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: deu
+    media_type: application/xml
+    retrieved_on: 2026-12-22
+    sha256: a639e38228d1a09cf624acde10c0bb01f4e66c652e578509223146fd659c3bc3
+annotated: ECR_62020CJ0184_EN_01.annotated.xml

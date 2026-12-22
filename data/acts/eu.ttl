@@ -74,6 +74,7 @@ lg:EU-2019-882
 lg:EU-2024-1689
     lgo:shortName "AI Act" ;
     eli:id_local "32024R1689" ;
+    eli:first_date_entry_in_force "2024-08-01"^^xsd:date ;
     rdfs:seeAlso <http://data.europa.eu/eli/reg/2024/1689/oj> ;
     rdfs:comment "Article 50 (transparency for chatbots and AI-generated content) applies from 2 August 2026; for marking AI outputs of systems already on the market, a grace period runs to 2 December 2026 (Article 111(4), added by the Digital Omnibus on AI). Article 113(3), as amended, staggers application: Chapters I–II from 2 February 2025 (Article 5(1a),(1b) from 2 December 2026), Chapter III Section 4, V, VII, XII and Article 78 from 2 August 2025, Chapter III Sections 1–3 from 2 December 2027 (Annex III) or 2 August 2028 (Annex I), and Articles 102–110 from 27 July 2026."@en .
 
@@ -104,6 +105,15 @@ lg:EU-2024-1689-art99-6a
 
 lg:EU-2024-1689-art111-4 lgo:amendedBy lg:EU-2026-1744 .
 lg:EU-2024-1689-art113-3 lgo:amendedBy lg:EU-2026-1744 .
+
+lg:EU-2024-1689-art113-1
+    rdfs:comment "Entry into force: the twentieth day following publication in the Official Journal. The Act was published on 12 July 2024, so it entered into force on 1 August 2024 (recital (1) of Regulation (EU) 2026/1744 confirms the date)."@en .
+
+lg:EU-2024-1689-art113-2
+    rdfs:comment "General application from 2 August 2026 — already in force. Article 50 (Chapter IV transparency duties, the website-facing rules) is not listed in Article 113(3), so it applies from this date; only the Article 50(2) machine-readable marking duty for systems already on the market was extended to 2 December 2026 by Article 111(4)."@en .
+
+lg:EU-2024-1689-art113-3
+    rdfs:comment "Staggered application, as replaced by Regulation (EU) 2026/1744 (Digital Omnibus on AI, OJ L 24.7.2026, in force 27 July 2026): (a) Chapters I–II from 2 February 2025, except Article 5(1) first subparagraph points (ba) and (bb) and Article 5(1a) and (1b), which apply from 2 December 2026; (b) Chapter III Section 4, Chapter V (general-purpose AI models), Chapter VII, Chapter XII and Article 78 from 2 August 2025, except Article 101; (c) Chapter III Sections 1–3, except Article 6(5), from 2 December 2027 for high-risk systems under Article 6(2) and Annex III, and from 2 August 2028 for high-risk systems under Article 6(1) and Annex I — this replaces the original point (c), under which Article 6(1) and the corresponding obligations applied from 2 August 2027 while the rest of those sections followed the general date of 2 August 2026; (d) Articles 102–110 from 27 July 2026."@en .
 
 # --- Regulation (EU) 2026/1744 (Digital Omnibus on AI; additions to data/extracted/eu/ai-omnibus.ttl) --
 
@@ -184,6 +194,27 @@ lg:EU-2016-679
     eli:first_date_entry_in_force "2016-05-24"^^xsd:date ;
     rdfs:seeAlso <http://data.europa.eu/eli/reg/2016/679/oj> ;
     rdfs:comment "Applies from 25 May 2018. A regulation, so it applies directly in every member state without transposition; national law only fills the gaps it leaves open (in Germany the BDSG). Equally authentic in all 24 official languages: the graph quotes the English and German texts from the Official Journal. Never amended; corrected by three corrigenda, none of which touches the provisions quoted here."@en .
+
+lg:EU-2016-679-art4-5
+    rdfs:comment "Pseudonymised data remain personal data: they can still be attributed to a data subject with the use of the additional information that is kept separately under technical and organisational measures."@en .
+
+lg:EU-2016-679-art12-6
+    rdfs:comment "When a person exercises a data subject right, the controller may ask for additional information needed to confirm their identity only where it has reasonable doubts about it; recital 64 allows verification by reasonable means."@en .
+
+lg:EU-2016-679-art30-5
+    rdfs:comment "The record-keeping duty does not apply to controllers and processors with fewer than 250 employees, unless their processing is not occasional, risks the rights and freedoms of data subjects, or covers special categories under Article 9(1) or criminal-offence data under Article 10. A small business with regular processing — a contact form or a newsletter, for example — therefore keeps a record of that processing."@en .
+
+lg:EU-2016-679-art33-4
+    rdfs:comment "Where not all the information required for the notification is available at once, the controller may notify in phases as the information becomes available."@en .
+
+lg:EU-2016-679-art33-5
+    rdfs:comment "Every personal data breach must be documented, with its facts, its effects and the remedial action taken — whether or not it was notified to the supervisory authority."@en .
+
+lg:EU-2016-679-art34-3
+    rdfs:comment "No communication to the data subjects is needed where appropriate technical and organisational protection measures — such as encryption — render the personal data unintelligible to unauthorised persons, where subsequent measures ensure that the high risk to their rights and freedoms is no longer likely to materialise, or where notification would involve disproportionate effort, provided a public communication or an equally effective measure informs the public."@en .
+
+lg:EU-2016-679-art34-4
+    rdfs:comment "The supervisory authority may require the controller to notify the data subjects of the breach, or may itself notify them where the controller has not done so."@en .
 
 # --- Directive 2002/58/EC (ePrivacy; additions to data/extracted/eu/eprivacy.ttl) --
 

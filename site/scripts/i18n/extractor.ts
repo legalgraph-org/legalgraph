@@ -103,22 +103,13 @@ function staticString(node: AstValue): string | undefined {
   if (node.type === "Literal" && typeof node.value === "string") {
     return node.value;
   }
-  if (
-    node.type === "TemplateLiteral" &&
-    Array.isArray(node.expressions) &&
-    node.expressions.length === 0
-  ) {
+  if (node.type === "TemplateLiteral" && Array.isArray(node.expressions) && node.expressions.length === 0) {
     const quasis = node.quasis;
     if (Array.isArray(quasis) && quasis.length === 1) {
       const quasi = quasis[0];
       // TemplateElement.value is { raw, cooked }, not a node.
       const value = isNode(quasi) ? quasi.value : undefined;
-      if (
-        typeof value === "object" &&
-        value !== null &&
-        "cooked" in value &&
-        typeof value.cooked === "string"
-      ) {
+      if (typeof value === "object" && value !== null && "cooked" in value && typeof value.cooked === "string") {
         return value.cooked;
       }
     }

@@ -55,7 +55,10 @@ export function wholeGraph(): GraphData {
  * A page's mini graph: the node, at most `limit` of its neighbours, the laws they share, and the
  * edges between them. Undefined when the node is not in the graph.
  */
-export function neighbourhood(id: string, limit: number): { ids: string[]; nodes: GraphNode[]; edges: GraphEdge[] } | undefined {
+export function neighbourhood(
+  id: string,
+  limit: number,
+): { ids: string[]; nodes: GraphNode[]; edges: GraphEdge[] } | undefined {
   const graph = wholeGraph();
   if (!graph.nodes.has(id)) return undefined;
   const ids = graph.around(id, limit);
@@ -119,7 +122,11 @@ export async function searchTerms(graph: Graph): Promise<Record<string, string[]
   }
   for (const { data } of await getCollection("glossary")) {
     if (!data.graph) continue;
-    add(data.graph, data.original?.text, ...SUPPORTED_LOCALES.flatMap((locale) => [...data[locale].match, data[locale].expansion]));
+    add(
+      data.graph,
+      data.original?.text,
+      ...SUPPORTED_LOCALES.flatMap((locale) => [...data[locale].match, data[locale].expansion]),
+    );
   }
   const nodes = wholeGraph().nodes;
   return Object.fromEntries(
@@ -140,9 +147,13 @@ export function graphIndex(): Promise<GraphIndex> {
   index ??= (async () => {
     const graph = await loadGraph();
     const whole = wholeGraph();
-    const jurisdictions = new Set([...whole.nodes.values()].filter((node) => JURISDICTION_TYPES.has(node.type)).map((node) => node.id));
+    const jurisdictions = new Set(
+      [...whole.nodes.values()].filter((node) => JURISDICTION_TYPES.has(node.type)).map((node) => node.id),
+    );
     return {
-      nodes: [...whole.nodes.values()].map(({ title, ...node }): IndexNode => (title === node.label ? node : { ...node, title })),
+      nodes: [...whole.nodes.values()].map(({ title, ...node }): IndexNode =>
+        title === node.label ? node : { ...node, title },
+      ),
       edges: whole.edgesAmong(jurisdictions),
       laws: lawNames(graph),
       terms: await searchTerms(graph),
@@ -188,7 +199,10 @@ function collectProperties(graph: Graph): Map<string, Property[]> {
     properties.set(
       id,
       values
-        .filter((pair): pair is [string, string | number] => pair[1] !== null && pair[1] !== undefined && pair[1] !== false && pair[1] !== "")
+        .filter(
+          (pair): pair is [string, string | number] =>
+            pair[1] !== null && pair[1] !== undefined && pair[1] !== false && pair[1] !== "",
+        )
         .map(([key, value]) => [key, String(value)]),
     );
   };
@@ -233,12 +247,21 @@ function collectProperties(graph: Graph): Map<string, Property[]> {
       ["Citation", d.citation],
       ["Part of", act ? lawName(act) : d.act],
       ["Jurisdiction", jurisdiction(d.jurisdiction)],
-      ["Quotes", d.quotes.length ? `${d.quotes.length} (${[...new Set(d.quotes.map((q) => languageName(q.lang)))].join(", ")})` : null],
+      [
+        "Quotes",
+        d.quotes.length
+          ? `${d.quotes.length} (${[...new Set(d.quotes.map((q) => languageName(q.lang)))].join(", ")})`
+          : null,
+      ],
       ["Review status", status(d.reviewStatus)],
       ["Official text", d.sourceUrl],
     ]);
   }
-  const DEONTIC: Record<string, string> = { Must: "Obligation (must)", MustNot: "Prohibition (must not)", May: "Permission (may)" };
+  const DEONTIC: Record<string, string> = {
+    Must: "Obligation (must)",
+    MustNot: "Prohibition (must not)",
+    May: "Permission (may)",
+  };
   for (const o of graph.obligations.values()) {
     const d = o.data;
     set(o.id, [
@@ -260,7 +283,10 @@ function collectProperties(graph: Graph): Map<string, Property[]> {
       ["Label", d.label],
       ["Kind", d.kind],
       ["Scheme", d.scheme ? concept(d.scheme) : null],
-      ["Also called", [...d.labels.filter((l) => l.text !== d.label), ...d.altLabels].map((l) => `${l.text} (${l.lang})`).join(", ")],
+      [
+        "Also called",
+        [...d.labels.filter((l) => l.text !== d.label), ...d.altLabels].map((l) => `${l.text} (${l.lang})`).join(", "),
+      ],
       ["Definition", d.definition],
       ["Question", d.question],
     ]);

@@ -43,11 +43,7 @@ export function checkTemplate(pot: PoFile, extractedKeys: ReadonlySet<string>): 
  * translated and not fuzzy; the same {placeholders} and <n> tags as the msgid; Plural-Forms set
  * when plurals exist; no obsolete entries.
  */
-export function checkCatalog(
-  locale: SupportedLocale,
-  pot: PoFile,
-  catalog: PoFile,
-): CheckProblem[] {
+export function checkCatalog(locale: SupportedLocale, pot: PoFile, catalog: PoFile): CheckProblem[] {
   const problems: CheckProblem[] = [];
   const byKey = new Map(catalog.entries.map((entry) => [keyOf(entry), entry]));
   const potKeys = new Set(pot.entries.map(keyOf));
@@ -67,10 +63,7 @@ export function checkCatalog(
       });
     }
   }
-  if (
-    catalog.entries.some((entry) => entry.plural) &&
-    !(catalog.headers["Plural-Forms"] ?? "").includes("nplurals")
-  ) {
+  if (catalog.entries.some((entry) => entry.plural) && !(catalog.headers["Plural-Forms"] ?? "").includes("nplurals")) {
     problems.push({
       locale,
       message: "plural messages exist but the Plural-Forms header is empty",

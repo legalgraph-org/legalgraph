@@ -15,11 +15,17 @@ export const getStaticPaths = (async () => {
 
 export const GET: APIRoute = ({ props }) => {
   const { provision } = props as { provision: Provision };
-  const quote = provision.data.quotes[0]!;
+  const quote = provision.data.quotes[0];
   const version = quote.versions[0];
   const translation = quote.translation;
   const counterpart = version
-    ? { kind: "version", lang: version.lang, text: version.text, official: version.official, sourceUrl: version.sourceUrl }
+    ? {
+        kind: "version",
+        lang: version.lang,
+        text: version.text,
+        official: version.official,
+        sourceUrl: version.sourceUrl,
+      }
     : translation?.text
       ? {
           kind: "translation",
@@ -31,7 +37,13 @@ export const GET: APIRoute = ({ props }) => {
       : null;
   const body = {
     citation: provision.data.citation,
-    original: { lang: quote.lang, text: quote.text, official: quote.official, sourceUrl: quote.sourceUrl, retrievedOn: quote.retrievedOn },
+    original: {
+      lang: quote.lang,
+      text: quote.text,
+      official: quote.official,
+      sourceUrl: quote.sourceUrl,
+      retrievedOn: quote.retrievedOn,
+    },
     counterpart,
   };
   return new Response(JSON.stringify(body), { headers: { "Content-Type": "application/json" } });

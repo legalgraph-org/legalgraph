@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
-import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { afterAll, beforeAll, describe, expect, it } from "bun:test";
 
 import { sha256 } from "../../scripts/r2/files";
 import { buildManifest, split, writeShards } from "../../scripts/r2/package";
@@ -11,7 +11,8 @@ import { parseJsonc, SITE, writeSite } from "./fixture";
 import { startWorker } from "./server";
 
 let worker: Awaited<ReturnType<typeof startWorker>>;
-const get = (path: string, headers: Record<string, string> = {}, method = "GET") => worker.get(path, { headers, method });
+const get = (path: string, headers: Record<string, string> = {}, method = "GET") =>
+  worker.get(path, { headers, method });
 const BROWSER = { Accept: "text/html,application/xhtml+xml,*/*;q=0.8" };
 
 beforeAll(async () => {
@@ -20,9 +21,13 @@ beforeAll(async () => {
   const files = await buildManifest(join(root, "dist-r2"));
   writeShards(files, join(root, "dist"));
   worker = await startWorker(join(root, "dist"));
-  await worker.seed(files, join(root, "dist-r2"), Object.keys(files).filter((path) => path !== "id/LOST.html"));
+  await worker.seed(
+    files,
+    join(root, "dist-r2"),
+    Object.keys(files).filter((path) => path !== "id/LOST.html"),
+  );
 }, 60_000);
-afterAll(() => worker?.server.close());
+afterAll(() => worker?.close());
 
 describe("content negotiation", () => {
   it.each(["text/turtle", "application/n-triples", "application/rdf+xml", "application/ld+json"])(
@@ -122,7 +127,7 @@ describe("responses", () => {
   });
 
   it("are 304 for content the client has", async () => {
-    const etag = `"${sha256(SITE["id/DE-DDG.html"]!)}"`;
+    const etag = `"${sha256(SITE["id/DE-DDG.html"])}"`;
     expect((await get("/id/DE-DDG")).headers.get("ETag")).toBe(etag);
     expect((await get("/id/DE-DDG", { "If-None-Match": etag })).status).toBe(304);
     expect((await get("/id/DE-DDG", { "If-None-Match": '"other"' })).status).toBe(200);
@@ -144,7 +149,9 @@ describe("responses", () => {
 describe("wrangler.jsonc", () => {
   it("sends every folder in R2 to the Worker, and nothing else", () => {
     const config = parseJsonc(readFileSync("wrangler.jsonc", "utf8"));
-    expect([...config.assets.run_worker_first].sort()).toEqual(R2_FOLDERS.map((folder) => `/${folder}/*`).sort());
+    expect(new Set<string>(config.assets.run_worker_first)).toEqual(
+      new Set(R2_FOLDERS.map((folder) => `/${folder}/*`)),
+    );
   });
 });
 
@@ -172,7 +179,11 @@ describe("conditional requests", () => {
   it("compare ETags weakly, in lists too", () => {
     const matches = (value: string) => isNotModified(new Headers({ "If-None-Match": value }), '"a"');
     expect([matches('"a"'), matches('W/"a"'), matches('"b", W/"a"'), matches("*"), matches('"b"')]).toEqual([
-      true, true, true, true, false,
+      true,
+      true,
+      true,
+      true,
+      false,
     ]);
   });
 });

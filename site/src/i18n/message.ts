@@ -18,16 +18,12 @@ export function messageKey(msgid: string, context?: string): string {
 
 /** `{name}` placeholders, sorted and de-duplicated. Plain gettext text, not ICU. */
 export function placeholdersOf(message: string): string[] {
-  return [
-    ...new Set([...message.matchAll(/\{([A-Za-z_][A-Za-z0-9_]*)\}/g)].map((m) => m[1] ?? "")),
-  ].sort();
+  return [...new Set([...message.matchAll(/\{([A-Za-z_][A-Za-z0-9_]*)\}/g)].map((m) => m[1] ?? ""))].sort();
 }
 
 /** `<n>` tag indexes used by rich-text messages (see rich-text.ts), sorted and de-duplicated. */
 export function tagsOf(message: string): number[] {
-  return [...new Set([...message.matchAll(/<(\d+)>/g)].map((m) => Number(m[1])))].sort(
-    (a, b) => a - b,
-  );
+  return [...new Set([...message.matchAll(/<(\d+)>/g)].map((m) => Number(m[1])))].sort((a, b) => a - b);
 }
 
 export type MessageValues = Readonly<Record<string, string | number>>;

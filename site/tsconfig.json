@@ -1,5 +1,9 @@
 {
   "extends": "astro/tsconfigs/strict",
   "include": [".astro/types.d.ts", "src", "scripts", "tests", "worker"],
-  "exclude": ["dist", "tests/i18n/fixtures"]
+  "exclude": ["dist", "tests/i18n/fixtures"],
+  "compilerOptions": {
+    // bun-types: the tests run on bun test and import bun:test.
+    "types": ["node", "bun-types"]
+  }
 }

@@ -17,22 +17,77 @@ export const GITHUB_URL = "https://github.com/legalgraph-org/legalgraph";
 
 function explore(t: Translate): Entry[] {
   return [
-    { label: t("Checklist"), href: pagePath("checklist", t.locale), icon: "✓", description: t("Answer a few questions, see which rules apply") },
-    { label: t("Countries"), href: pagePath("countries", t.locale), icon: "◎", description: t("Jurisdictions, their laws and provisions") },
-    { label: t("Laws"), href: pagePath("acts", t.locale), icon: "⚖", description: t("Laws, judgments and guidelines, by country") },
-    { label: t("Provisions"), href: pagePath("provisions", t.locale), icon: "≡", description: t("Every provision, with its quote and its English") },
-    { label: t("Rules"), href: pagePath("rules", t.locale), icon: "§", description: t("Obligations, the conditions they apply under") },
-    { label: t("Compare"), href: pagePath("items", t.locale), icon: "▦", description: t("Which information each country's law requires") },
-    { label: t("Graph"), href: pagePath("graph", t.locale), icon: "⌘", description: t("Click through laws, provisions and concepts") },
+    {
+      label: t("Checklist"),
+      href: pagePath("checklist", t.locale),
+      icon: "✓",
+      description: t("Answer a few questions, see which rules apply"),
+    },
+    {
+      label: t("Countries"),
+      href: pagePath("countries", t.locale),
+      icon: "◎",
+      description: t("Jurisdictions, their laws and provisions"),
+    },
+    {
+      label: t("Laws"),
+      href: pagePath("acts", t.locale),
+      icon: "⚖",
+      description: t("Laws, judgments and guidelines, by country"),
+    },
+    {
+      label: t("Provisions"),
+      href: pagePath("provisions", t.locale),
+      icon: "≡",
+      description: t("Every provision, with its quote and its English"),
+    },
+    {
+      label: t("Rules"),
+      href: pagePath("rules", t.locale),
+      icon: "§",
+      description: t("Obligations, the conditions they apply under"),
+    },
+    {
+      label: t("Compare"),
+      href: pagePath("items", t.locale),
+      icon: "▦",
+      description: t("Which information each country's law requires"),
+    },
+    {
+      label: t("Graph"),
+      href: pagePath("graph", t.locale),
+      icon: "⌘",
+      description: t("Click through laws, provisions and concepts"),
+    },
   ];
 }
 
 function data(t: Translate): Entry[] {
   return [
-    { label: t("Law texts"), href: pagePath("sources", t.locale), icon: "¶", description: t("The official originals, their hashes and annotations") },
-    { label: t("Method"), href: pagePath("method", t.locale), icon: "↻", description: t("How the text is fetched, checked and turned into data") },
-    { label: t("Downloads"), href: pagePath("download", t.locale), icon: "↓", description: t("Turtle, N-Triples, JSON-LD and the ontology") },
-    { label: t("Glossary"), href: pagePath("glossary", t.locale), icon: "Aa", description: t("The abbreviations on this site, explained") },
+    {
+      label: t("Law texts"),
+      href: pagePath("sources", t.locale),
+      icon: "¶",
+      description: t("The official originals, their hashes and annotations"),
+    },
+    {
+      label: t("Method"),
+      href: pagePath("method", t.locale),
+      icon: "↻",
+      description: t("How the text is fetched, checked and turned into data"),
+    },
+    {
+      label: t("Downloads"),
+      href: pagePath("download", t.locale),
+      icon: "↓",
+      description: t("Turtle, N-Triples, JSON-LD and the ontology"),
+    },
+    {
+      label: t("Glossary"),
+      href: pagePath("glossary", t.locale),
+      icon: "Aa",
+      description: t("The abbreviations on this site, explained"),
+    },
   ];
 }
 
@@ -40,8 +95,18 @@ function data(t: Translate): Entry[] {
 function solutions(t: Translate): Entry[] {
   const aimix = `https://aimix.io/${t.locale === "de" ? "de" : "en"}`;
   return [
-    { label: t("Impressum template generator"), href: `${aimix}/impressum-template-generator`, icon: "✎", description: t("By Aimix: your imprint as a template, built on this graph") },
-    { label: t("Built on legalgraph"), href: pagePath(`blog/${BUILT_ON_SLUG}`, t.locale), icon: "→", description: t("A guest article: from the dataset to a product") },
+    {
+      label: t("Impressum template generator"),
+      href: `${aimix}/impressum-template-generator`,
+      icon: "✎",
+      description: t("By Aimix: your imprint as a template, built on this graph"),
+    },
+    {
+      label: t("Built on legalgraph"),
+      href: pagePath(`blog/${BUILT_ON_SLUG}`, t.locale),
+      icon: "→",
+      description: t("A guest article: from the dataset to a product"),
+    },
   ];
 }
 
@@ -49,7 +114,7 @@ function solutions(t: Translate): Entry[] {
 const BUILT_ON_SLUG = "built-on-legalgraph-impressum-generator";
 
 function isCurrent(href: string, path: string): boolean {
-  const target = href.split("#")[0]!;
+  const target = href.split("#")[0];
   return target === "/" ? path === "/" : path === target || path.startsWith(`${target}/`);
 }
 
@@ -87,7 +152,11 @@ export function footerColumns(t: Translate): FooterColumn[] {
     },
     {
       title: t("Legal"),
-      links: [page(t("Imprint"), "legal/imprint"), page(t("Privacy"), "legal/privacy"), page(t("Terms of use"), "legal/terms")],
+      links: [
+        page(t("Imprint"), "legal/imprint"),
+        page(t("Privacy"), "legal/privacy"),
+        page(t("Terms of use"), "legal/terms"),
+      ],
     },
   ];
 }

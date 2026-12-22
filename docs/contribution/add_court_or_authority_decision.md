@@ -62,11 +62,12 @@ them ("[X]", "the defendant"), the graph does too. If an earlier publication nam
 `sources/link-only.yaml` so the fact stays checkable, but don't copy the named text
 ([Link-only sources](licences_and_link_only.md#link-only-sources)).
 
-## Press releases and news
+## Press releases
 
-A regulator's press release or a news report can add context the decision lacks: how an order was
-later closed, how a fine was split. Link it through `sources/link-only.yaml`, with the decision's
-identifier in `supports`.
+A regulator's or court's press release can add context the decision lacks: how an order was later
+closed, how a fine was split. Link it through `sources/link-only.yaml`, with the decision's
+identifier in `supports`. News reports and law-firm write-ups are not cited: the graph keeps to
+official publishers.
 
 `make check` validates every outcome: it must be stated in a point of its own decision, and only
 decisions may have outcomes or illustrate rules.

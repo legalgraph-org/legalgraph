@@ -34,8 +34,28 @@ export function originalLine(entry: GlossaryEntry, locale: SupportedLocale) {
 }
 
 // Inside these, a term is left alone: it is already a link, code, a heading or a figure.
-const SKIP = new Set(["a", "abbr", "button", "code", "figure", "h1", "h2", "h3", "h4", "h5", "h6", "label", "pre", "script", "style", "svg", "textarea", "title"]);
-const escape = (text: string) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const SKIP = new Set([
+  "a",
+  "abbr",
+  "button",
+  "code",
+  "figure",
+  "h1",
+  "h2",
+  "h3",
+  "h4",
+  "h5",
+  "h6",
+  "label",
+  "pre",
+  "script",
+  "style",
+  "svg",
+  "textarea",
+  "title",
+]);
+const escape = (text: string) =>
+  text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const pattern = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 let tooltips = 0;
@@ -80,7 +100,7 @@ export function markAbbreviations(html: string, entries: readonly GlossaryEntry[
     .map((part) => {
       if (part.startsWith("<")) {
         const tag = /^<(\/?)([a-zA-Z][a-zA-Z0-9-]*)/.exec(part);
-        if (tag && SKIP.has(tag[2]!.toLowerCase()) && !part.endsWith("/>")) skipping += tag[1] ? -1 : 1;
+        if (tag && SKIP.has(tag[2].toLowerCase()) && !part.endsWith("/>")) skipping += tag[1] ? -1 : 1;
         return part;
       }
       if (skipping > 0) return part;

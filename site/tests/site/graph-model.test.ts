@@ -1,4 +1,4 @@
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { afterEach, describe, expect, it, vi } from "bun:test";
 
 import { GraphData, type GraphEdge, type GraphNode } from "../../src/lib/graph-model";
 import { LazyGraph } from "../../src/scripts/graph-view";
@@ -26,13 +26,20 @@ describe("GraphData", () => {
 
   it("finds a provision's law from its node or its edges", () => {
     expect(graph.partOf("DE-DDG-s6-1")).toBe("DE-DDG");
-    expect(new GraphData(nodes.map(({ law: _law, ...node }) => node), edges).partOf("DE-DDG-s6-1")).toBe("DE-DDG");
-    expect(graph.withParents(["DE-DDG-s5-1", "DE-DDG-s6-1"])).toEqual(new Set(["DE-DDG-s5-1", "DE-DDG-s6-1", "DE-DDG"]));
+    expect(
+      new GraphData(
+        nodes.map(({ law: _law, ...node }) => node),
+        edges,
+      ).partOf("DE-DDG-s6-1"),
+    ).toBe("DE-DDG");
+    expect(graph.withParents(["DE-DDG-s5-1", "DE-DDG-s6-1"])).toEqual(
+      new Set(["DE-DDG-s5-1", "DE-DDG-s6-1", "DE-DDG"]),
+    );
   });
 
   it("does not add an edge twice", () => {
     const grown = new GraphData(nodes, edges);
-    grown.addEdges([edges[0]!, edges[0]!]);
+    grown.addEdges([edges[0], edges[0]]);
     expect(grown.edgesOf("DE")).toHaveLength(1);
   });
 });
@@ -74,7 +81,9 @@ describe("LazyGraph", () => {
     let calls = 0;
     vi.stubGlobal("fetch", () => {
       calls += 1;
-      return Promise.resolve(calls === 1 ? new Response("", { status: 503 }) : new Response(JSON.stringify(shard("DE"))));
+      return Promise.resolve(
+        calls === 1 ? new Response("", { status: 503 }) : new Response(JSON.stringify(shard("DE"))),
+      );
     });
     const graph = new LazyGraph(nodes, [], {}, {});
     await expect(graph.ensure(["DE"])).rejects.toThrow("503");

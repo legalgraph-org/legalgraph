@@ -13,13 +13,7 @@ import { join } from "node:path";
 import { LOCALES_DIR } from "../../src/i18n/catalog";
 import { TRANSLATED_LOCALES } from "../../src/i18n/locales";
 import { extractMessages, type ExtractedMessage, type ExtractionProblem } from "./extractor";
-import {
-  checkGettextVersion,
-  dropFuzzy,
-  msgmergeFromCompendium,
-  msgmergeUpdate,
-  pruneObsolete,
-} from "./gettext";
+import { checkGettextVersion, dropFuzzy, msgmergeFromCompendium, msgmergeUpdate, pruneObsolete } from "./gettext";
 import { ensureHeaders } from "./headers";
 import { collectEntries, compilePot } from "./pot";
 import { translatableSources } from "./sources";
@@ -76,6 +70,4 @@ for (const locale of TRANSLATED_LOCALES) {
   pruneObsolete(poPath);
   ensureHeaders(poPath, locale);
 }
-console.log(
-  "Next: translate the empty and fuzzy entries (a translator or a translation tool), then make i18n-check",
-);
+console.log("Next: translate the empty and fuzzy entries (a translator or a translation tool), then make i18n-check");

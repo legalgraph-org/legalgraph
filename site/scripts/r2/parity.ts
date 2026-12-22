@@ -38,19 +38,19 @@ export function checksForKeyUrl(line: string, manifest: Manifest): Check[] {
   const match = /^(\d{3}) (\/\S*)$/.exec(line);
   if (!match) throw new Error(`key URLs: cannot read "${line}"`);
   const status = Number(match[1]);
-  const path = decodeURIComponent(match[2]!.slice(1));
+  const path = decodeURIComponent(match[2].slice(1));
   const files = [path, `${path}.html`, `${path}.ttl`].filter((file) => Object.hasOwn(manifest.files, file));
   if (status === 200 && files.length > 0) {
-    return files.flatMap((file) => checksFor(file, manifest.files[file]!));
+    return files.flatMap((file) => checksFor(file, manifest.files[file]));
   }
-  return [{ path: match[2]!, accept: BROWSER, status }];
+  return [{ path: match[2], accept: BROWSER, status }];
 }
 
 export function sample<T>(items: T[], count: number): T[] {
   const pool = [...items];
   for (let i = 0; i < Math.min(count, pool.length); i++) {
     const j = i + Math.floor(Math.random() * (pool.length - i));
-    [pool[i], pool[j]] = [pool[j]!, pool[i]!];
+    [pool[i], pool[j]] = [pool[j], pool[i]];
   }
   return pool.slice(0, count);
 }
@@ -99,7 +99,7 @@ async function outcomeOf(base: string, check: Check, get: typeof fetch, mode: Co
     });
     body = new Uint8Array(await response.arrayBuffer());
   } catch (error) {
-    return { problem: `no response (${error instanceof Error ? error.message : error})` };
+    return { problem: `no response (${error instanceof Error ? error.message : String(error)})` };
   }
   if (response.status !== check.status) return { problem: `status ${response.status}, expected ${check.status}` };
   const type = response.headers.get("Content-Type");
@@ -139,9 +139,13 @@ export async function runChecks(base: string, checks: Check[], options: ParityOp
 /** Waits until the address answers with the given build several times in a row. False if it does not in time. */
 export async function waitForBuild(base: string, path: string, build: string, timeoutMs = 120_000): Promise<boolean> {
   const deadline = Date.now() + timeoutMs;
-  for (let inARow = 0; inARow < 5; ) {
+  for (let inARow = 0; inARow < 5;) {
     if (Date.now() > deadline) return false;
-    const response = await fetch(new URL(path, base), { method: "HEAD", redirect: "manual", headers: accessHeaders() }).catch(() => undefined);
+    const response = await fetch(new URL(path, base), {
+      method: "HEAD",
+      redirect: "manual",
+      headers: accessHeaders(),
+    }).catch(() => undefined);
     inARow = response?.headers.get("X-Build-Id") === build ? inARow + 1 : 0;
     await new Promise((resolve) => setTimeout(resolve, 1_000));
   }

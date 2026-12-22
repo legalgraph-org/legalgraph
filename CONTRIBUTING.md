@@ -105,8 +105,11 @@ number, outcomes (injunction, fine, damages: who, how much, for breach of which 
 rules it illustrates go into `data/cases/<country>.ttl`. Every outcome names the point of the
 decision that states it (`lgo:statedIn`), so it can be checked against the quoted words.
 
-News reports and law-firm articles are other people's work: they are linked, not copied, through
-`sources/link-only.yaml` (see [Licences and link-only sources](docs/contribution/licences_and_link_only.md)).
+The graph cites official sources only: legislation, court decisions, and the publications of
+authorities, public-law chambers and EU or international bodies. It does not cite law firms,
+companies, news sites or individual authors, not even as a link. Official material that may not be
+kept (guidance without a reuse notice, press releases) is linked through `sources/link-only.yaml`
+(see [Licences and link-only sources](docs/contribution/licences_and_link_only.md)).
 
 ### A rule
 

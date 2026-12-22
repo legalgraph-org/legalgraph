@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  DSK Kurzpapier Nr. 3 "Verarbeitung personenbezogener Daten für Werbung" (Stand 17.12.2018),
+  the paragraphs the graph quotes, written in schemas/law.xsd from the DSK's PDF (3 pages). The
+  words are the DSK's; only the structure is ours — the paper's headings become the sections, its
+  unnumbered paragraphs are quoted as they stand. `legalgraph sources verify` checks each
+  paragraph against the PDF's text.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-DSK-KP3" lga:jurisdiction="DE" lga:act-type="Guidelines"
+     lga:url="https://www.datenschutzkonferenz-online.de/media/kp/dsk_kpnr_3.pdf">
+  <meta>
+    <title>Kurzpapier Nr. 3: Verarbeitung personenbezogener Daten für Werbung</title>
+    <short>DSK Kurzpapier Nr. 3</short>
+    <date>2018-12-17</date>
+  </meta>
+
+  <section num="1" title="Keine Detailregelung für Werbung" source="dsk_kpnr_3.pdf">
+    <paragraph lga:provision="DE-DSK-KP3-keine-detailregelung"
+               lga:citation="DSK Kurzpapier Nr. 3, Abschnitt 'Keine Detailregelung für Werbung'"
+               lga:interprets="EU-2016-679-art6-1" lga:regulates="ElectronicDirectMarketing">Mit der DS-GVO fallen alle detaillierten Regelungen des Bundesdatenschutzgesetzes (BDSG) zur
+Verarbeitung personenbezogener Daten für werbliche Zwecke weg.</paragraph>
+  </section>
+
+  <section num="2" title="Werbung nach Interessenabwägung" source="dsk_kpnr_3.pdf">
+    <paragraph lga:provision="DE-DSK-KP3-interessenabwaegung"
+               lga:citation="DSK Kurzpapier Nr. 3, Abschnitt 'Werbung nach Interessenabwägung'"
+               lga:interprets="EU-2016-679-art6-1-f" lga:regulates="LawfulBasisLegitimateInterests ElectronicDirectMarketing">Grundlage für die Beurteilung der Zulässigkeit von Werbung ist in Zukunft, abgesehen von einer
+Einwilligung, eine Interessenabwägung nach Art. 6 Abs. 1 lit. f DS-GVO. Ausgangspunkt für die zu
+treffende Abwägungsentscheidung ist Erwägungsgrund (ErwGr.) 47 DS-GVO, der u. a. ausführt:
+„Die Verarbeitung personenbezogener Daten zum Zwecke der Direktwerbung kann als eine einem
+berechtigten Interesse dienende Verarbeitung betrachtet werden.“ Ferner gibt ErwGr. 47 DS-GVO im
+Rahmen der durchzuführenden Interessenabwägung vor, die „vernünftigen Erwartungen der
+betroffenen Person“, die auf ihrer Beziehung zu dem Verantwortlichen beruhen, in den
+Abwägungsprozess einzubeziehen. Wann diese Voraussetzungen vorliegen, ist derzeit noch nicht
+abschließend geklärt. Dem Working Paper der Art. 29 Datenschutzgruppe (WP 217, S. 51), das
+sich allerdings auf die Datenschutzrichtlinie 95/46/EG bezieht, können insoweit erste
+Interpretationshinweise entnommen werden.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP3-erwartungen"
+               lga:citation="DSK Kurzpapier Nr. 3, Abschnitt 'Werbung nach Interessenabwägung'"
+               lga:interprets="EU-2016-679-art13-1 EU-2016-679-art14-1" lga:regulates="ElectronicDirectMarketing LawfulBasisLegitimateInterests">Die vernünftigen Erwartungen der betroffenen Person werden bei Maßnahmen zur werblichen Ansprache
+maßgebend durch die Informationen nach Art. 13, 14 DS-GVO zu den Zwecken der
+Datenverarbeitung bestimmt werden. Informiert der Verantwortliche transparent und umfassend
+über eine vorgesehene werbliche Nutzung der Daten, geht die Erwartung der betroffenen Person
+in aller Regel auch dahin, dass ihre Kundendaten entsprechend genutzt werden.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP3-widerspruch"
+               lga:citation="DSK Kurzpapier Nr. 3, Abschnitt 'Werbung nach Interessenabwägung'"
+               lga:interprets="EU-2016-679-art21-2 EU-2016-679-art21-3 EU-2016-679-art21-4" lga:regulates="RightToObject ElectronicDirectMarketing">Insoweit ist im Rahmen der Interessenabwägung zu berücksichtigen, dass die von Werbung
+betroffenen Personen ein jederzeitiges und umfassendes Widerspruchsrecht haben (Art. 21 Abs. 2
+DS-GV0), auf das sie ausdrücklich hinzuweisen sind (Art. 21 Abs. 4 DS-GVO). Der
+Werbewiderspruch hat nach Art. 21 Abs. 3 DS-GVO zur Folge, dass personenbezogene Daten für
+Werbezwecke nicht mehr verarbeitet, insbes. verwendet werden dürfen. Im Übrigen ist zu
+berücksichtigen, ob die betroffene Person bereits Kunde des Verantwortlichen ist oder dessen
+Dienste nutzt (ErwGr. 47 DS-GVO).</paragraph>
+    <paragraph lga:provision="DE-DSK-KP3-art5-grundsaetze"
+               lga:citation="DSK Kurzpapier Nr. 3, Abschnitt 'Werbung nach Interessenabwägung'"
+               lga:regulates="ElectronicDirectMarketing LawfulBasisLegitimateInterests">Ferner sind bei der Interessenabwägung auch die allgemeinen Grundsätze aus Art. 5 Abs. 1 DS-GVO zu
+berücksichtigen, also insbesondere:
+      <list>
+        <item num="-">faire Verfahrensweise</item>
+        <item num="-">dem Verarbeitungszweck angemessen</item>
+        <item num="-">in einer für die betroffene Person nachvollziehbaren Weise (insbesondere Nennung
+        der Quelle der Daten)</item>
+      </list></paragraph>
+    <paragraph lga:provision="DE-DSK-KP3-profilbildung"
+               lga:citation="DSK Kurzpapier Nr. 3, Abschnitt 'Werbung nach Interessenabwägung'"
+               lga:interprets="EU-2016-679-art5-1-c" lga:regulates="ElectronicDirectMarketing DataMinimisation">Diese Grundsätze sprechen jedenfalls dagegen, Profile zur werblichen Ansprache (Werbescores) zu<page num="2"/>
+erstellen, die z. B. Informationen aus sozialen Netzwerken berücksichtigen. Eingriffsintensivere
+Maßnahmen wie Profilbildung sprechen eher dafür, dass ein Interesse der betroffenen Person am
+Ausschluss der Datenverarbeitung überwiegt.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP3-informationspflichten"
+               lga:citation="DSK Kurzpapier Nr. 3, Abschnitt 'Werbung nach Interessenabwägung'"
+               lga:interprets="EU-2016-679-art13-1 EU-2016-679-art14-1" lga:regulates="ElectronicDirectMarketing">Unabhängig von der Interessenabwägung müssen die Informationspflichten nach den Art. 13, 14 DS-GVO
+eingehalten werden.</paragraph>
+  </section>
+
+  <section num="3" title="Ohne Einwilligung keine werbliche Nutzung besonderer Datenkategorien" source="dsk_kpnr_3.pdf">
+    <paragraph lga:provision="DE-DSK-KP3-besondere-kategorien"
+               lga:citation="DSK Kurzpapier Nr. 3, Abschnitt 'Ohne Einwilligung keine werbliche Nutzung besonderer Datenkategorien'"
+               lga:interprets="EU-2016-679-art9-1 EU-2016-679-art9-2 EU-2016-679-art7-1" lga:regulates="SpecialCategoriesOfData ElectronicDirectMarketing Consent">Art. 9 DS-GVO enthält keine Erlaubnisnorm für die Verarbeitung besonderer Kategorien
+personenbezogener Daten für Zwecke der Werbung. Dies ist nur bei Vorliegen einer
+ausdrücklichen Einwilligung der betroffenen Person zulässig. Von Relevanz ist dies z. B. für
+Unternehmen und Berufe des Gesundheitswesens (Apotheken, Sanitätshäuser, Optiker,
+Orthopäden usw.).</paragraph>
+  </section>
+
+  <section num="4" title="Besondere Grenzen aus § 7 UWG" source="dsk_kpnr_3.pdf">
+    <paragraph lga:provision="DE-DSK-KP3-uwg"
+               lga:citation="DSK Kurzpapier Nr. 3, Abschnitt 'Besondere Grenzen aus § 7 UWG'"
+               lga:interprets="DE-UWG-s7-2 DE-UWG-s7-3" lga:regulates="ElectronicDirectMarketing Consent">Auch nach neuem Recht wird die Interessenabwägung bei der Nutzung der Kontaktdaten von
+Verbrauchern für Telefon- und Faxwerbung dazu führen, dass diese weiterhin nur mit einer
+vorherigen ausdrücklichen Einwilligung erlaubt ist. Alles andere wäre im Hinblick auf die klaren
+Regelungen in § 7 des Gesetzes gegen den unlauteren Wettbewerb (UWG) mit den vernünftigen
+Erwartungen der Betroffenen (ErwGr. 47 DS-GVO) nicht zu vereinbaren. Ebenso ist eine
+Kontaktdatennutzung für E-Mail- und SMS-Werbung außerhalb einer Einwilligung nur im Fall der
+Eigenwerbung bei Bestandskunden unter den Maßgaben von § 7 Abs. 3 UWG zulässig. Im
+Übrigen bleibt abzuwarten, inwieweit die geplante neue ePrivacy-Verordnung im Bereich der
+elektronischen Werbung konkrete Regelungen (z. B. ausschließliche Opt-in-Lösung) für
+werbliche Ansprachen enthalten wird.</paragraph>
+  </section>
+
+  <section num="5" title="Fortgeltung von Einwilligungen" source="dsk_kpnr_3.pdf">
+    <paragraph lga:provision="DE-DSK-KP3-einwilligungen"
+               lga:citation="DSK Kurzpapier Nr. 3, Abschnitt 'Fortgeltung von Einwilligungen'"
+               lga:interprets="EU-2016-679-art7-4 EU-2016-679-art8-1 EU-2016-679-art7-1" lga:regulates="Consent ElectronicDirectMarketing">Bisher erteilte Einwilligungen wirken nach Erwägungsgrund 171 der DS-GVO fort, sofern sie
+der Art nach den Bedingungen der Datenschutz-Grundverordnung entsprechen. Die im
+Wirtschaftsleben EU-weit vorhandenen Einwilligungen sind auf ihre Wirksamkeit hin zu
+überprüfen. Dabei ist u.a. von Bedeutung, ob auf Grundlage der neuen Anforderungen nach Art.
+7 Abs. 4 der DS-GVO eine freiwillige Erklärung abgegeben und dass die Altersgrenze für die
+Einwilligungsfähigkeit bei Inanspruchnahme von Diensten der Informationsgesellschaft nach
+Art. 8 Abs. 1 der DS-GVO berücksichtigt wurde.</paragraph>
+  </section>
+
+  <section num="6" title="„Koppelungsverbot“ bei Einwilligungen für Werbung" source="dsk_kpnr_3.pdf">
+    <paragraph lga:provision="DE-DSK-KP3-koppelungsverbot"
+               lga:citation="DSK Kurzpapier Nr. 3, Abschnitt '„Koppelungsverbot“ bei Einwilligungen für Werbung'"
+               lga:interprets="EU-2016-679-art7-4 EU-2016-679-art7-1" lga:regulates="Consent ElectronicDirectMarketing">Das bisher schon bestehende Koppelungsverbot für Werbung findet sich auch in der DS-GVO wieder, ist
+aber nicht mehr davon abhängig, ob ein anderer Zugang zu gleichwertigen vertraglichen
+Leistungen möglich ist. Bei der Beurteilung, ob die Einwilligung freiwillig erteilt wurde, ist
+dem Umstand in größtmöglichem Umfang Rechnung zu tragen, ob unter anderem die Erfüllung
+eines Vertrags, einschließlich der Erbringung einer Dienstleistung, von der Einwilligung zu einer
+Verarbeitung von personenbezogenen Daten abhängig ist, die für die Erfüllung des Vertrages
+nicht erforderlich ist (Art. 7 Abs. 4 DS-GVO).</paragraph>
+    <paragraph lga:provision="DE-DSK-KP3-gegenleistung"
+               lga:citation="DSK Kurzpapier Nr. 3, Abschnitt '„Koppelungsverbot“ bei Einwilligungen für Werbung'"
+               lga:interprets="EU-2016-679-art7-4" lga:regulates="Consent ElectronicDirectMarketing">Bei „kostenlosen“ Dienstleistungsangeboten, die die Nutzer mit der Zustimmung für eine
+werbliche Nutzung ihrer Daten „bezahlen“ (z. B. kostenloser E-Mail-Account gegen
+Zustimmung für Newsletter-Zusendung als „Gegenfinanzierung“), muss diese vertraglich
+ausbedungene Gegenleistung des Nutzers bei Vertragsabschluss klar und verständlich
+dargestellt werden. Nur dann besteht keine Notwendigkeit mehr für eine Einwilligung.</paragraph>
+  </section>
+
+  <section num="7" title="Ausblick für den künftigen Umgang mit personenbezogenen Daten für Werbung" source="dsk_kpnr_3.pdf">
+    <paragraph lga:provision="DE-DSK-KP3-ausblick"
+               lga:citation="DSK Kurzpapier Nr. 3, Abschnitt 'Ausblick für den künftigen Umgang mit personenbezogenen Daten für Werbung'"
+               lga:interprets="EU-2016-679-art6-1-f" lga:regulates="LawfulBasisLegitimateInterests ElectronicDirectMarketing">Soweit Werbung nicht auf einer wirksamen Einwilligung der betroffenen Person beruht, wird für die
+Zulässigkeit von Werbung in Zukunft fast ausschließlich die nach Art. 6 Abs. 1 lit. f DS-GVO
+vorgeschriebene Interessenabwägung maßgeblich sein. Inwieweit es in Europa gelingen wird, die
+in Deutschland entwickelten Maßstäbe auch unter Geltung der DS-GVO aufrechtzuerhalten, wird
+sich zeigen. Anzustreben sind für diesen Bereich möglichst EU-weite Verhaltensregeln. Sollte
+das nicht für die wesentlichen Bereiche der Werbung gelingen, wird mit Leitlinien des
+Europäischen Datenschutzausschusses auch zu diesem Thema zu rechnen sein.</paragraph>
+  </section>
+</law>

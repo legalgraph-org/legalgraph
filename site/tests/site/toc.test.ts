@@ -1,12 +1,21 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "bun:test";
 
 import { tableOfContents } from "../../src/components/ds/toc";
 
 describe("tableOfContents", () => {
   it("nests each h3 under the h2 before it", () => {
-    const { groups } = tableOfContents('<h2 id="a">A</h2><p>x</p><h3 id="a1">A1</h3><h3 id="a2">A2</h3><h2 id="b">B</h2>');
+    const { groups } = tableOfContents(
+      '<h2 id="a">A</h2><p>x</p><h3 id="a1">A1</h3><h3 id="a2">A2</h3><h2 id="b">B</h2>',
+    );
     expect(groups).toEqual([
-      { id: "a", text: "A", children: [{ id: "a1", text: "A1" }, { id: "a2", text: "A2" }] },
+      {
+        id: "a",
+        text: "A",
+        children: [
+          { id: "a1", text: "A1" },
+          { id: "a2", text: "A2" },
+        ],
+      },
       { id: "b", text: "B", children: [] },
     ]);
   });

@@ -69,6 +69,12 @@ lg:CJEU-C-649-17 lgo:caseNumber "C-649/17" ;
 lg:CJEU-C-487-21 lgo:caseNumber "C-487/21" ;
     lgo:illustrates lg:EU-R-access-request .
 
+lg:CJEU-C-579-21 lgo:caseNumber "C-579/21" ;
+    lgo:ecli "ECLI:EU:C:2023:501" ;
+    lgo:shortName "Pankki S" ;
+    lgo:illustrates lg:EU-R-access-request ;
+    rdfs:comment "Judgment of 22 June 2023 (First Chamber; reference from the Korkein hallinto-oikeus, Finland; data subject anonymised as 'J.M.'): (1) Art. 15 GDPR applies to a request for access concerning processing operations carried out before the Regulation became applicable, where the request was submitted after that date (ruling 1); (2) Art. 15(1) gives the right to information on consultation operations carried out on the data subject's personal data — the dates and purposes of those operations — but not, in principle, information on the identity of the controller's employees who carried them out, unless that identity is essential to enable the data subject effectively to exercise the GDPR rights and the rights and freedoms of those employees are taken into account (Rn. 61–83, ruling 2); (3) the fact that the controller acts within a regulated activity (banking) and that the data subject was also its employee has, in principle, no effect on the scope of the right of access (Rn. 85–89, ruling 3)."@en .
+
 lg:CJEU-C-394-23 lgo:caseNumber "C-394/23" ;
     lgo:ecli "ECLI:EU:C:2025:2" ;
     lgo:shortName "Mousse" ;
@@ -79,3 +85,19 @@ lg:CJEU-C-160-15 lgo:caseNumber "C-160/15" ;
     lgo:ecli "ECLI:EU:C:2016:644" ;
     lgo:shortName "GS Media" ;
     rdfs:comment "Judgment of 8 September 2016 (Grand Chamber; reference from the Hoge Raad der Nederlanden): posting hyperlinks to copyright-protected works that are freely accessible on another website, without the rightsholder's consent, is a 'communication to the public' under Article 3(1) Directive 2001/29/EC only where the person who posts the link knew, or could reasonably have known, that the work was published without consent — for links posted for profit the knowledge of the unlawful nature is presumed (ruling 1). A non-profit link provider who did not and could not reasonably have known is not making such a communication; for-profit linking shifts the presumption the other way. German counterpart doctrine: BGH I ZR 317/01 and I ZR 74/14 (zu Eigen machen / Störerhaftung / Prüfungspflichten)."@en .
+
+lg:CJEU-C-184-20 lgo:caseNumber "C-184/20" ;
+    lgo:ecli "ECLI:EU:C:2022:601" ;
+    lgo:illustrates lg:EU-R-special-categories ;
+    rdfs:comment "Judgment of 1 August 2022 (Grand Chamber; reference from the Vilniaus apygardos administracinis teismas; applicant anonymised as 'OT'): personal data that are not inherently sensitive but are liable to disclose a special category indirectly — by an intellectual operation of comparison or deduction, such as name-specific data on a declarant's partner giving away sexual orientation — fall under Art. 9(1) GDPR (and Art. 8(1) Directive 95/46); the verb 'revealing' covers indirect disclosure, and the strengthened protection cannot be circumvented by that distinction (Rn. 120–128, ruling 2)."@en .
+
+lg:CJEU-C-252-21 lgo:caseNumber "C-252/21" ;
+    lgo:ecli "ECLI:EU:C:2023:537" ;
+    lgo:shortName "Meta Platforms" ;
+    lgo:illustrates lg:EU-R-special-categories , lg:EU-R-lawful-basis ;
+    rdfs:comment "Judgment of 4 July 2023 (Grand Chamber; reference from the Oberlandesgericht Düsseldorf, Bundeskartellamt proceedings): (1) Art. 9(1) GDPR covers processing by the operator of an online social network that allows information of a special category to be revealed — including data on visits to websites or apps collected via integrated interfaces, cookies or similar storage technologies — irrespective of whether that information is correct or was aimed at, subject to the referring court's verification (Rn. 67–73, ruling 2); (2) Art. 6(1)(f) applies only where the controller has informed the data subjects of the legitimate interest pursued, the processing is carried out only in so far as strictly necessary for it, and the balancing of interests does not override it (Rn. 105–108, 126, ruling 5)."@en .
+
+lg:CJEU-C-340-21 lgo:caseNumber "C-340/21" ;
+    lgo:ecli "ECLI:EU:C:2023:986" ;
+    lgo:illustrates lg:EU-R-data-security ;
+    rdfs:comment "Judgment of 14 December 2023 (Third Chamber; reference from the Varhoven administrativen sad, Bulgaria; applicant anonymised as 'VB'): unauthorised disclosure of, or access to, personal data by a third party is not sufficient, in itself, to hold that the controller's technical and organisational measures under Arts 24 and 32 GDPR were not appropriate — the controller must be able to adduce evidence to the contrary (Rn. 31–32, ruling 1); and the fear of possible misuse of personal data can, in itself, constitute non-material damage under Art. 82(1), provided the data subject demonstrates it and the court verifies that the fear is well founded (Rn. 80–86, ruling 6)."@en .

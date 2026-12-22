@@ -488,6 +488,114 @@ lg:DE-BLNBDI-JB2022
     lgo:supports lg:DE-AGG-s15-4 , lg:DE-ArbGG-s61b-1 , lg:EU-2016-679-art17-1 , lg:EU-2016-679-art17-3-e , lg:EU-2016-679-art5-1-e ;
     rdfs:comment "Guidance, not binding text: after rejection, application documents and selection documentation may be kept for up to six months — the period the AGG and ArbGG deadlines plus service delays allow — while a withdrawn application must be deleted at once; the authority also intervened against a recruiting agency demanding unlimited retention consent."@en .
 
+lg:DE-DLM-DRPR-2020-deals
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-DLM-DRPR-2020 ;
+    lgo:citation "Medienanstalten/DRPR 2020, Fließtext" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.medienanstalt-nrw.de/presse/pressemitteilungen/pressemitteilungen-2020/2020/oktober/medienanstalten-und-drpr-vorgehen-gegen-content-marketing-deals-ohne-werbekennzeichnung.html"^^xsd:anyURI ;
+    rdfs:comment "The Landesmedienanstalten and the DRPR warned blog and online-portal operators against accepting advertising cooperations without labelling: agencies had offered payment for articles on the condition of waiving the labelling; such deals breach the advertising provisions of the Rundfunkstaatsvertrag and the forthcoming Medienstaatsvertrag and can lead to supervisory measures by the Landesmedienanstalten. The authorities had already contacted more than 200 website operators seated in Germany with indications that they had placed paid content without labelling, and both sides called on operators to report such cases."@en .
+
+lg:DE-DM-WK-773-2023
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-DM-2023-ERHEBUNG ;
+    lgo:citation "Medienanstalten, 773 Fälle 2023, Fließtext" ;
+    lgo:interprets lg:DE-DDG-s6-1 , lg:DE-MStV-s22-1 ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.die-medienanstalten.de/pressemitteilungen/werberegeln-auch-im-internet-durchsetzen/"^^xsd:anyURI ;
+    rdfs:comment "In 2023 the Landesmedienanstalten recorded 773 supervisory measures in the field of advertising labelling in social media and online media, acting in each case because of missing or insufficient labelling of influencer advertising in Germany; in most cases they reacted by sending notices to the social-media providers concerned asking them to comply with the rules, and fines follow only in persistent individual cases. The figures come from a quantitative survey the authorities published with the release."@en .
+
+lg:DE-DM-ZAK-2021-monitoring
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-DM-ZAK-2021 ;
+    lgo:citation "Medienanstalten, ZAK-Rückblick 2021, Abschnitt 'Über die ZAK'" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.die-medienanstalten.de/presse/pressemitteilungen/rueckblick-auf-ein-jahr-zulassung-und-aufsicht-nach-dem-neuen-medienstaatsvertrag/"^^xsd:anyURI ;
+    rdfs:comment "The release states that the Landesmedienanstalten act continuously as supervisors through regular monitoring and priority analyses (Schwerpunktanalysen) of broadcast and online-media offers and on the basis of public reports; it points to the ZAK register of licensing and supervisory cases since 2016."@en .
+
+lg:DE-DM-ZAK-2021-telemedien
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-DM-ZAK-2021 ;
+    lgo:citation "Medienanstalten, ZAK-Rückblick 2021, Abschnitt 'Programm- und Werbeaufsicht Rundfunk und Telemedien'" ;
+    lgo:interprets lg:DE-MStV-s22-1 ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.die-medienanstalten.de/presse/pressemitteilungen/rueckblick-auf-ein-jahr-zulassung-und-aufsicht-nach-dem-neuen-medienstaatsvertrag/"^^xsd:anyURI ;
+    rdfs:comment "In 2021 the ZAK decided more than 150 cases under the new Medienstaatsvertrag; for nationwide online media it found influencer advertising violations of the separation-of-content-and-advertising rule in three cases via Instagram or YouTube, and in many further supervisory cases violations were remedied before formal proceedings following hints by the competent Landesmedienanstalt."@en .
+
+lg:DE-DM-ZAK-2023-wk
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-DM-ZAK-2023 ;
+    lgo:citation "Medienanstalten, ZAK 2023, Abschnitt 'Werbe- und Programmaufsicht'" ;
+    lgo:interprets lg:DE-MStV-s22-1 ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.die-medienanstalten.de/presse/pressemitteilungen/im-zeichen-der-vielfalt-medienaufsicht-setzt-neue-massstaebe-im-jahr-2023/"^^xsd:anyURI ;
+    rdfs:comment "In 2023 many influencers still struggled to label their advertising recognisably and separate it from editorial content; the number of ZAK decisions on influencer violations tripled compared with the previous year. In the third year of advertising supervision of nationwide online media the ZAK found missing separation of programme and advertising in 12 decisions, and in 6 of them imposed a fine in the offence proceeding alongside the media-law objection; a large number of advertising violations in influencer marketing were also remedied before formal proceedings following informal regulatory hints by the Landesmedienanstalten."@en .
+
+lg:DE-DM-ZAK-HJ2021-monitoring
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-DM-ZAK-HJ2021 ;
+    lgo:citation "Medienanstalten, ZAK HJ 2021, Abschnitt 'Über die ZAK'" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.die-medienanstalten.de/presse/pressemitteilungen/werbeverstoesse-schleichwerbung-und-diskriminierungsfreiheit-im-internet-zulassung-und-aufsichtstaetigkeit-der-medienanstalten-im-ersten-halbjahr-2021/"^^xsd:anyURI ;
+    rdfs:comment "The release states that the Landesmedienanstalten act continuously as supervisors through regular monitoring and priority analyses (Schwerpunktanalysen) of broadcast and online-media offers and on the basis of public reports."@en .
+
+lg:DE-DM-ZAK-HJ2021-wk
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-DM-ZAK-HJ2021 ;
+    lgo:citation "Medienanstalten, ZAK HJ 2021, Abschnitt 'Werberecht'" ;
+    lgo:interprets lg:DE-MStV-s22-1 ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.die-medienanstalten.de/presse/pressemitteilungen/werbeverstoesse-schleichwerbung-und-diskriminierungsfreiheit-im-internet-zulassung-und-aufsichtstaetigkeit-der-medienanstalten-im-ersten-halbjahr-2021/"^^xsd:anyURI ;
+    rdfs:comment "In the first half of 2021 the ZAK took over 50 decisions under the Medienstaatsvertrag; among them it imposed a fine on an influencer for violating the § 22(1) Satz 1 MStV advertising-labelling duty — she had repeatedly and despite multiple hints from the competent Landesmedienanstalt failed to label Instagram posts featuring paid partnerships in fashion and cosmetics as advertising."@en .
+
+lg:DE-DM-ZAKREG-bussgelder
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-DM-ZAK-REGISTER ;
+    lgo:citation "ZAK-Zulassungs- und Aufsichtsfälle, Fallliste, Entscheidungen mit Bußgeld" ;
+    lgo:interprets lg:DE-MStV-s22-1 ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.die-medienanstalten.de/service/datenbanken/zak-zulassungs-und-aufsichtsfaelle/"^^xsd:anyURI ;
+    rdfs:comment "Of the 81 creator-account entries, 20 decisions imposed or set a fine (wordings 'Verhängung eines Bußgeldes', 'Beanstandung und Bußgeld', 'Festsetzung eines Bußgeldes', 'Feststellung eines Rechtsverstoßes und Bußgeld'); by year: 2021: 2, 2022: 3, 2023: 5, 2024: 4, 2025: 5, 2026: 1. The remaining decisions are formal objections (Beanstandungen), findings of a legal violation, discontinuations (Einstellungen) or combinations thereof."@en .
+
+lg:DE-DM-ZAKREG-impressum
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-DM-ZAK-REGISTER ;
+    lgo:citation "ZAK-Zulassungs- und Aufsichtsfälle, Fallliste, Eintrag 25-37 (mabb, 2025)" ;
+    lgo:interprets lg:DE-MStV-s18-1 , lg:DE-MStV-s22-1 ;
+    lgo:regulates lgv:CommercialCommunication , lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.die-medienanstalten.de/service/datenbanken/zak-zulassungs-und-aufsichtsfaelle/"^^xsd:anyURI ;
+    rdfs:comment "Only one of the 81 entries concerns an Impressum violation in addition to advertising labelling: Aktenzeichen 25-37, decided by the mabb in 2025, combines 'Werbung - Trennung- und Kennzeichnungsgebot' with an Impressumsverstoß (Beanstandung). All other entries concern advertising rules (76 separation-and-labelling, 2 surreptitious advertising, 1 impermissible advertising) or, in one case, journalistic standards."@en .
+
+lg:DE-DM-ZAKREG-reichweite
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-DM-ZAK-REGISTER ;
+    lgo:citation "ZAK-Zulassungs- und Aufsichtsfälle, Hinweis der Datenbank" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.die-medienanstalten.de/service/datenbanken/zak-zulassungs-und-aufsichtsfaelle/"^^xsd:anyURI ;
+    rdfs:comment "The register covers ZAK licensing and supervisory decisions since 2016, including objections up to enforcement measures, but only for matters within ZAK competence (nationwide broadcast and online media); proceedings decided solely by a Landesmedienanstalt's own organs — such as the mabb media council's 2020 Impressum fine or MA HSH's 2017 Telemedien fine — are documented in that authority's own publications, not necessarily here, and pre-2021 influencer cases predate the ZAK's Telemedien competence under the Medienstaatsvertrag (in force November 2020)."@en .
+
+lg:DE-DM-ZAKREG-umgang
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-DM-ZAK-REGISTER ;
+    lgo:citation "ZAK-Zulassungs- und Aufsichtsfälle, Fallliste, Einträge mit Anbieter 'Influencer'/'Youtuber' oder Social-Media-Profil als Programm" ;
+    lgo:interprets lg:DE-MStV-s22-1 ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.die-medienanstalten.de/service/datenbanken/zak-zulassungs-und-aufsichtsfaelle/"^^xsd:anyURI ;
+    rdfs:comment "Snapshot of 21 December 2026: the register lists 81 ZAK proceedings or decisions concerning creator accounts on Instagram, TikTok or YouTube between 2021 and 2026 — 2 in 2021, 4 in 2022, 13 in 2023, 19 in 2024, 30 in 2025 and 13 in 2026 — spread across twelve Landesmedienanstalten (NLM 23, mabb 14, LFK 10, Landesanstalt für Medien NRW 8, MA Hessen 6, MA HSH 5, Medienanstalt Sachsen-Anhalt 5, BLM 4, LMS 4, Medienanstalt Hessen 3, brema 1, TLM 1); Instagram appears in 75 of them, TikTok in three and YouTube in two."@en .
+
 lg:DE-DSK-OH-DD
     a lgo:ExternalReference , lgo:Guidance ;
     dcterms:date "2024-11-21"^^xsd:date ;
@@ -623,6 +731,152 @@ lg:DE-DSK-OH-DD-rn78
     lgo:reviewStatus lgv:Draft ;
     lgo:sourceUrl "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html"^^xsd:anyURI ;
     rdfs:comment "'Unbedingt erforderlich' means strict technical necessity for the specifically requested digital service: storage or access needed only for the provider's business model does not qualify, and a legitimate-interest balancing under Art. 6(1)(f) GDPR does not establish the exception."@en .
+
+lg:DE-DSK-OH-W
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:date "2022-02-18"^^xsd:date ;
+    dcterms:publisher "Konferenz der unabhängigen Datenschutzaufsichtsbehörden des Bundes und der Länder (DSK), redigiert vom Bayerischen Landesamt für Datenschutzaufsicht" ;
+    dcterms:title "Orientierungshilfe der Aufsichtsbehörden zur Verarbeitung von personenbezogenen Daten für Zwecke der Direktwerbung unter Geltung der DS-GVO (Februar 2022)" ;
+    eli:date_document "2022-02-18"^^xsd:date ;
+    eli:title "Guidance of the supervisory authorities on processing personal data for direct marketing purposes under the GDPR (DSK, February 2022)"@en , "Orientierungshilfe der Aufsichtsbehörden zur Verarbeitung von personenbezogenen Daten für Zwecke der Direktwerbung unter Geltung der DS-GVO (Februar 2022)"@de ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "guidance edited for the DSK by a Land data protection authority; unlike the DSK Kurzpapiere it carries no reuse notice (no DL-DE-BY-2.0 statement in the PDF or on the DSK site for Orientierungshilfen), so its points are stated in our words and the guidance is linked, with the copy pinned in the private guidance store" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "DSK, OH Direktwerbung" ;
+    lgo:sourceUrl "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html"^^xsd:anyURI ;
+    lgo:supports lg:EU-2016-679-art12-3 , lg:EU-2016-679-art17-3 , lg:EU-2016-679-art21-2 , lg:EU-2016-679-art21-3 , lg:EU-2016-679-art21-4 , lg:EU-2016-679-art24-1 , lg:EU-2016-679-art6-1-f ;
+    rdfs:comment "Guidance, not binding on courts: how the German supervisory authorities read the GDPR for direct marketing — legitimate-interest basis and reasonable expectations, information duties, consent design, how long contact data may be used for advertising, and above all what happens after an objection: a Werbesperrdatei (suppression file) may keep the minimal contact entry needed to stop further advertising, but only where the advertising processing it prevents itself rests on Art. 6(1)(f) GDPR; the objection must be honoured without undue delay and on every channel used."@en .
+
+lg:DE-DSK-OH-W-abmeldung
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DSK-OH-W ;
+    lgo:citation "DSK, OH Direktwerbung, § 5.3 (S. 19)" ;
+    lgo:interprets lg:EU-2016-679-art12-1 , lg:EU-2016-679-art21-2 ;
+    lgo:regulates lgv:ElectronicDirectMarketing , lgv:RightToObject ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html"^^xsd:anyURI ;
+    rdfs:comment "Unsubscribing from e-mail advertising should be possible with a single click and no extra hurdles, and asking for the reason for unsubscribing must not be mandatory; an objection can equally be declared by replying to the advertising e-mail."@en .
+
+lg:DE-DSK-OH-W-kanalae
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DSK-OH-W ;
+    lgo:citation "DSK, OH Direktwerbung, § 5.3 (S. 18–19)" ;
+    lgo:interprets lg:EU-2016-679-art12-1 , lg:EU-2016-679-art21-2 , lg:EU-2016-679-art24-1 ;
+    lgo:regulates lgv:ControllerResponsibility , lgv:ElectronicDirectMarketing , lgv:RightToObject ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html"^^xsd:anyURI ;
+    rdfs:comment "An objection to direct marketing may be made in any manner; the controller must ensure it can be exercised effectively on every communication channel it uses and may not confine data subjects to a dedicated address, though a preferred channel is allowed if other routes are still processed. An electronic means of objecting must be offered (Art. 12(2) GDPR); using 'no-reply' addresses for advertising e-mail risks hindering the exercise of rights, so a 'reply-to' address is recommended, and spam filters must not block e-mails relating to data-subject rights (Art. 24 GDPR)."@en .
+
+lg:DE-DSK-OH-W-nutzungsdauer
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DSK-OH-W ;
+    lgo:citation "DSK, OH Direktwerbung, § 4.6 (S. 16)" ;
+    lgo:interprets lg:EU-2016-679-art6-1-f ;
+    lgo:regulates lgv:ElectronicDirectMarketing , lgv:LawfulBasisLegitimateInterests , lgv:StorageLimitation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html"^^xsd:anyURI ;
+    rdfs:comment "German law sets no explicit time limit for advertising use of contact data after the last active business or advertising contact; in the Art. 6(1)(f) balancing, the time elapsed since the last active contact and the nature of the underlying transaction must be weighed, the controller must plausibly show the continued use is necessary, and reasonable expectations are not unlimited in time — data collected for a one-off query justify less continued marketing than a long-standing customer relationship."@en .
+
+lg:DE-DSK-OH-W-robinsonlisten
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DSK-OH-W ;
+    lgo:citation "DSK, OH Direktwerbung, § 5.1 (S. 17)" ;
+    lgo:interprets lg:EU-2016-679-art21-2 ;
+    lgo:regulates lgv:ElectronicDirectMarketing , lgv:RightToObject ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html"^^xsd:anyURI ;
+    rdfs:comment "For an objection to advertising by all companies, the guidance suggests pointing to the industry's Robinson lists (e.g. ichhabediewahl.de); matching against them is voluntary for companies in Germany and is no guarantee against unwanted advertising."@en .
+
+lg:DE-DSK-OH-W-sperrdatei
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DSK-OH-W ;
+    lgo:citation "DSK, OH Direktwerbung, § 5.1 (S. 17)" ;
+    lgo:interprets lg:EU-2016-679-art17-3 , lg:EU-2016-679-art21-3 , lg:EU-2016-679-art6-1-f ;
+    lgo:regulates lgv:ElectronicDirectMarketing , lgv:LawfulBasisLegitimateInterests , lgv:RightToObject ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html"^^xsd:anyURI ;
+    rdfs:comment "If a data subject wants only to prevent further advertising contact, recording their contact data in a suppression file (Werbesperrdatei) at that company is the right means of honouring the objection. Such files may be kept under Art. 21(3), Art. 6(1)(f) read with Art. 17(3)(b) GDPR — but only where the advertising processing they prevent itself rests on Art. 6(1)(f); if advertising is lawful only via consent, a suppression file cannot in the end be lawful either, since every contact then needs its own consent."@en .
+
+lg:DE-DSK-OH-W-sperrdatei-loeschung
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DSK-OH-W ;
+    lgo:citation "DSK, OH Direktwerbung, § 5.1 (S. 17)" ;
+    lgo:interprets lg:EU-2016-679-art17-1 , lg:EU-2016-679-art21-3 ;
+    lgo:regulates lgv:RightToErasure , lgv:RightToObject ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html"^^xsd:anyURI ;
+    rdfs:comment "If the data subject explicitly asks for all their data to be deleted from the suppression file, they should be warned that they may then receive advertising again."@en .
+
+lg:DE-DSK-OH-W-sperrdatei-transparenz
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DSK-OH-W ;
+    lgo:citation "DSK, OH Direktwerbung, § 5.1 (S. 17)" ;
+    lgo:interprets lg:EU-2016-679-art12-3 , lg:EU-2016-679-art21-3 ;
+    lgo:regulates lgv:ElectronicDirectMarketing , lgv:RightToObject ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html"^^xsd:anyURI ;
+    rdfs:comment "When confirming that an objection has been honoured, the controller must also inform the data subject (Art. 12(3) GDPR) about the purpose of storing their data in the suppression file."@en .
+
+lg:DE-DSK-OH-W-umsetzungsfrist
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-DSK-OH-W ;
+    lgo:citation "DSK, OH Direktwerbung, § 5.4 (S. 20)" ;
+    lgo:interprets lg:EU-2016-679-art12-3 , lg:EU-2016-679-art21-3 , lg:EU-2016-679-art24-1 ;
+    lgo:regulates lgv:ControllerResponsibility , lgv:ElectronicDirectMarketing , lgv:RightToObject ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.datenschutzkonferenz-online.de/orientierungshilfen.html"^^xsd:anyURI ;
+    rdfs:comment "An objection to future processing of contact data for direct marketing must be implemented without undue delay (Art. 21(3) GDPR). Already-running campaigns can in individual cases be impracticable to stop (e.g. picking one addressed letter out of a large print run), but the controller must have technical and organisational measures to process objections immediately and must use current data for every campaign; where practical, a reply should confirm the objection was honoured and explain that advertising may still arrive for a short, identifiable period. Once the objection arrives via an e-mail link or customer-portal setting, the data are no longer processed for that purpose and no new processing — such as new print jobs — may start."@en .
+
+lg:DE-HSH-BER23-impressen
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-HSH-BER2023 ;
+    lgo:citation "MA HSH, Bericht 2023, Kapitel 'Anbieterinformationen'" ;
+    lgo:interprets lg:DE-DDG-s5-1 , lg:DE-MStV-s18-1 ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.ma-hsh.de/files/infothek/Jahresbericht/2023/MA%20HSH-Jahresbericht%202023.pdf"^^xsd:anyURI ;
+    rdfs:comment "In the reporting period MA HSH received 239 hints about missing or defective Impressen and checked a total of 423 Impressen of the providers concerned, who operate several Telemedien offers including on Instagram, YouTube and TikTok; in the majority of cases a violation was found, in a few the offer was no longer accessible; about a quarter of the hints concerned sales platforms, and providers seated outside MA HSH's jurisdiction were referred to the competent institution."@en .
+
+lg:DE-HSH-BER23-tiktok-schwerpunkt
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-HSH-BER2023 ;
+    lgo:citation "MA HSH, Bericht 2023, Kapitel 'Werbekennzeichnung online'" ;
+    lgo:interprets lg:DE-MStV-s22-1 ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.ma-hsh.de/files/infothek/Jahresbericht/2023/MA%20HSH-Jahresbericht%202023.pdf"^^xsd:anyURI ;
+    rdfs:comment "As part of a joint priority analysis of the Landesmedienanstalten, MA HSH put 40 TikTok offers from Hamburg and Schleswig-Holstein under advertising-law review, examining the advertising activities of influencers around Black Friday/Cyber Monday; surprisingly few irregularities were found — only three TikTok offers had insufficiently labelled advertising posts, two providers received notices and a regulatory and offence proceeding was initiated against one provider. MA HSH also told TikTok that labelling must use terms such as 'Werbung', 'Anzeige' or 'bezahlte Werbepartnerschaft' and that TikTok's own 'bezahlte Partnerschaft' labelling tool was not suitable to make the advertising character sufficiently clear; TikTok agreed to review the matter."@en .
+
+lg:DE-HSH-BER23-wk-beschwerden
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-HSH-BER2023 ;
+    lgo:citation "MA HSH, Bericht 2023, Kapitel 'Werbekennzeichnung online'" ;
+    lgo:interprets lg:DE-MStV-s22-1 ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.ma-hsh.de/files/infothek/Jahresbericht/2023/MA%20HSH-Jahresbericht%202023.pdf"^^xsd:anyURI ;
+    rdfs:comment "Telemedien complaints at MA HSH rose by more than 70 percent to 72 in 2023; in all cases they concerned missing or insufficient marking of advertising content, and the labelling rules were unknown or barely known to the providers — after MA HSH's explanation all providers remedied immediately, so no supervisory measures were required. A further 115 advertising-related complaints about offers outside MA HSH's jurisdiction were forwarded to the competent bodies."@en .
+
+lg:DE-KJM-HIGH-monitoring
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-KJM-HIGH-2023 ;
+    lgo:citation "KJM/Medienanstalten, #High 2022, Abschnitte 1 und 5" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.kjm-online.de/fileadmin/user_upload/KJM/Service/Publikationen/Studien_Gutachten/Bericht_zur_Schwerpunktanalyse_der_Medienanstalten_High_fuer_Website.pdf"^^xsd:anyURI ;
+    rdfs:comment "In 2022 all fourteen Landesmedienanstalten jointly conducted a priority analysis of youth-protection-relevant alcohol and drug depictions on Instagram, TikTok and YouTube offers; drug glorification was found in about 60 percent of the checked offers. The authorities initiated first proceedings and reported offers with unknown providers to the platforms; most providers showed a strong interest in making their offers compliant once contacted."@en .
+
+lg:DE-KJM-HIGH-werbung-weitergabe
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-KJM-HIGH-2023 ;
+    lgo:citation "KJM/Medienanstalten, #High 2022, Abschnitt 5, 'Weitere Auffälligkeiten'" ;
+    lgo:interprets lg:DE-MStV-s22-1 ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.kjm-online.de/fileadmin/user_upload/KJM/Service/Publikationen/Studien_Gutachten/Bericht_zur_Schwerpunktanalyse_der_Medienanstalten_High_fuer_Website.pdf"^^xsd:anyURI ;
+    rdfs:comment "During the monitoring, missing or insufficient labelling of advertising content was found in the checked offers but was not pursuable under the JMStV; these matters were referred to the advertising officers (Werbereferentinnen und -referenten) of the competent Landesmedienanstalten for further review and action — i.e., the platform monitoring feeds the authorities' advertising-labelling supervision."@en .
 
 lg:DE-LFD-NDS-BEWERBUNG
     a lgo:ExternalReference , lgo:Guidance ;
@@ -770,14 +1024,398 @@ lg:DE-LFDST-TEILNEHMER-zweckbindung
     lgo:sourceUrl "https://datenschutz.sachsen-anhalt.de/fileadmin/Bibliothek/Landesaemter/LfD/Informationen/Hinweise/Teilnehmerlisten.pdf"^^xsd:anyURI ;
     rdfs:comment "Every further use of the participant data needs its own legal basis: reusing the list later for a new advertising purpose is a different purpose that does not inherit the original basis — legitimate interest under Art. 6(1)(f) is doubtful where the participants' interests normally outweigh the advertising interest; consent under Art. 7 must meet the GDPR requirements."@en .
 
+lg:DE-LFK-3JB-230-influencer
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-LFK-3JB ;
+    lgo:citation "LFK, Dreijahresbericht 2020–2023, Fallbeispiel 'Rechtsdurchsetzung im Bereich Social Media'" ;
+    lgo:interprets lg:DE-MStV-s18-1 , lg:DE-MStV-s22-1 ;
+    lgo:regulates lgv:CommercialCommunication , lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.lfk.de/fileadmin/epaper/epaper-lfk-3-jahres-bericht-2023/epaper/document.pdf"^^xsd:anyURI ;
+    rdfs:comment "Over the three years the LFK informed more than 230 influencers about the legal requirements of the Impressum and advertising-labelling duties, pointing to the joint guides; providers were first informed of the rules and asked to revise the offers, and only in the few cases not remedied after the hint were proceedings opened — including the case of the Instagram influencer sentenced to a €9,500 fine, whose fine notice of 28 September 2021 was fully confirmed by the Amtsgericht Stuttgart on 11 November 2022 (the first nationwide conviction for advertising-labelling breaches under the MStV)."@en .
+
+lg:DE-LFK-3JB-beschwerden
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-LFK-3JB ;
+    lgo:citation "LFK, Dreijahresbericht 2020–2023, Kapitel 'Medienaufsicht nach dem Medienstaatsvertrag: Zahlen aus der Aufsichtspraxis'" ;
+    lgo:interprets lg:DE-MStV-s18-1 , lg:DE-MStV-s22-1 ;
+    lgo:regulates lgv:CommercialCommunication , lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.lfk.de/fileadmin/epaper/epaper-lfk-3-jahres-bericht-2023/epaper/document.pdf"^^xsd:anyURI ;
+    rdfs:comment "About 150–200 complaints reach the LFK each year; two thirds concern the Impressum duty, the rest mainly advertising labelling and journalistic principles, and violations against legal requirements are confirmed in about 70 percent of cases. Complaints about social-media offers rose from about ten in 2019 to more than 40 in 2022; LFK programme observers identify providers seated in Baden-Württemberg on platforms such as Instagram and YouTube and examine their content for irregularities, supported since 2020 by a recording system that also archives Stories. The report's chart records 480 Telemedien complaints in 2020–2022, split 72 percent Impressum, 16 percent advertising, 6 percent journalistic principles and 6 percent other."@en .
+
+lg:DE-LFK-3JB-verfahren
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-LFK-3JB ;
+    lgo:citation "LFK, Dreijahresbericht 2020–2023, Kapitel 'Medienaufsicht nach dem Medienstaatsvertrag'" ;
+    lgo:interprets lg:DE-DDG-s5-1 , lg:DE-MStV-s18-1 , lg:DE-MStV-s22-1 ;
+    lgo:regulates lgv:CommercialCommunication , lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.lfk.de/fileadmin/epaper/epaper-lfk-3-jahres-bericht-2023/epaper/document.pdf"^^xsd:anyURI ;
+    rdfs:comment "By January 2023 the LFK had initiated nine proceedings against influencers and influencers in the reporting period; in a few cases where offers were not revised after the initial hint, proceedings were opened for breach of the Impressum duty under § 18(1) MStV or § 5 TMG, or for breach of the advertising recognisability duty under § 22(1) Satz 1 MStV."@en .
+
+lg:DE-LFK-WK-BUSS-2022
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-LFK-2022 ;
+    lgo:citation "LFK, PM 20/2022, Fließtext" ;
+    lgo:interprets lg:DE-MStV-s22-1 ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.lfk.de/service/presse/influencerin-muss-bussgeld-in-hoehe-von-9500-euro-zahlen"^^xsd:anyURI ;
+    rdfs:comment "The Amtsgericht Stuttgart fully confirmed the fine notice the LFK had originally issued, sentencing a lifestyle influencer with over 400,000 followers to a fine of €9,500 for repeated advertising on her Instagram channel for various brands without adequate labelling — described as the first nationwide conviction in an offence proceeding for wrong or missing advertising labelling under the Medienstaatsvertrag. In its oral reasoning the court held that the commercial purpose of a post must be immediately and beyond doubt recognisable; the LFK also reports that the BGH's competition-law reasoning in its influencer-marketing rulings can be drawn on in media-law supervision proceedings. The judgment was not yet final."@en .
+
+lg:DE-LFK-WK-BUSS-2026
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-LFK-2026 ;
+    lgo:citation "LFK, Geldbuße 36.000 € 2026, Fließtext" ;
+    lgo:interprets lg:DE-MStV-s22-1 ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.lfk.de/service/presse/lfk-verhaengt-geldbusse-von-36000-euro-gegen-stuttgarter-influencerin"^^xsd:anyURI ;
+    rdfs:comment "The LFK imposed a fine of €36,000 on a Stuttgart-based influencer for repeated violations of the advertising-labelling rules on Instagram — plus a procedural fee and expenses for a total of €37,803.50; the fine notice is final and implements a ZAK decision. The proceedings concerned several paid collaborations presented in Instagram Stories between May and July 2025 on a profile reaching about 750,000 followers; part of the advertising posts had no labelling at all, others had labelling so inconspicuous that the commercial character was not recognisable at first glance. The LFK had already pointed out the labelling requirements to her in 2020 and 2022; the fine was set taking account of the repeated violations, the reach, the economic significance of the cooperations and the prior warnings."@en .
+
+lg:DE-LFMNRW-B49-lemgo
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-LFMNRW-B49-2026 ;
+    lgo:citation "LfM NRW, MK-Beschluss 49/2026, Beschluss Nr. 2, Aufsichtsverfahren 'Lemgo Radio'" ;
+    lgo:interprets lg:DE-MStV-s8-3 , lg:DE-MStV-s8-7 ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.medienanstalt-nrw.de/fileadmin/user_upload/NeueWebsite_0120/Ueber_Uns/Medienkommission/Beschluss-_und_Teilnahmelisten/18.09.2026_Beschlussliste_49_MK.pdf"^^xsd:anyURI ;
+    rdfs:comment "The LfM Medienkommission found that HörfunkBund e.V., as provider of the broadcast-like online media offers on Instagram, Facebook and TikTok under 'lemgoradio', violated the surreptitious-advertising ban (§ 38 LMG NRW i.V.m. § 74 Satz 1 i.V.m. § 8(3) Satz 1 and § 8(7) Satz 1 MStV) in nine listed posts of March–May 2026; it formally objected to the publication under § 118(1) Satz 2 LMG NRW, prohibited further publication without proper labelling — the provider complies by labelling the posts properly or removing them — and imposed a €1,650 administrative fee under § 116(2) LMG NRW."@en .
+
+lg:DE-LFMNRW-WK-2025-statistik
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-LFMNRW-WK-2025 ;
+    lgo:citation "LfM NRW, Werbekennzeichnung, Abschnitt 'Werbekennzeichnung in Online-Medien'" ;
+    lgo:interprets lg:DE-MStV-s22-1 ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://medienanstalt-nrw.de/werbung.html"^^xsd:anyURI ;
+    rdfs:comment "The Landesanstalt für Medien NRW states that in 2025 alone it checked 496 profiles in social media and sent 232 notices for insufficient advertising labelling; in most cases the notices led to a quick adjustment of the labelling by those responsible. The page also points to the joint guidelines on advertising labelling in online and social media."@en .
+
+lg:DE-MA-DLM-DRPR-2020
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:date "2020-10-13"^^xsd:date ;
+    dcterms:publisher "Landesanstalt für Medien NRW (LfM), republishing the DLM press release of 13 October 2020" ;
+    dcterms:title "Medienanstalten und DRPR: Vorgehen gegen Content-Marketing-'Deals' ohne Werbekennzeichnung (DLM-Pressemitteilung 15/2020)" ;
+    eli:date_document "2020-10-13"^^xsd:date ;
+    eli:title "Joint warning on paid content placed without ad labelling; over 200 site operators contacted (13 October 2020)"@en , "Medienanstalten und DRPR: Vorgehen gegen Content-Marketing-'Deals' ohne Werbekennzeichnung (DLM-Pressemitteilung 15/2020)"@de ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "joint press release of the Directors' Conference of the Landesmedienanstalten republished on the North Rhine-Westphalia media authority's site, no reuse notice; its content is stated in our words and the page is linked, with the HTML copy pinned in the private guidance store" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "Medienanstalten/DRPR 2020" ;
+    lgo:sourceUrl "https://www.medienanstalt-nrw.de/presse/pressemitteilungen/pressemitteilungen-2020/2020/oktober/medienanstalten-und-drpr-vorgehen-gegen-content-marketing-deals-ohne-werbekennzeichnung.html"^^xsd:anyURI ;
+    lgo:supports lg:DE-MStV-s22-1 , lg:DE-R-advertising-disclosure ;
+    rdfs:comment "Enforcement record, not guidance: in October 2020 the Landesmedienanstalten and the DRPR warned blog and website operators against accepting paid cooperation offers conditioned on waiving advertising labelling; in the preceding months the authorities had received several reports that agencies offered website operators payment for articles with the condition of no labelling, and had already contacted over 200 website operators seated in Germany with indications of unlabelled paid content. Such deals breach the advertising rules of the Rundfunkstaatsvertrag and the forthcoming Medienstaatsvertrag and can lead to supervisory measures."@en .
+
+lg:DE-MA-DM-2023-ERHEBUNG
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:date "2024-05-06"^^xsd:date ;
+    dcterms:publisher "die medienanstalten – ALM GbR (Gemeinsame Geschäftsstelle der Landesmedienanstalten)" ;
+    dcterms:title "Werberegeln auch im Internet durchsetzen (Pressemitteilung 04/2024)" ;
+    eli:date_document "2024-05-06"^^xsd:date ;
+    eli:title "Landesmedienanstalten: 773 advertising-labelling supervisory cases in 2023 (6 May 2024)"@en , "Werberegeln auch im Internet durchsetzen (Pressemitteilung 04/2024)"@de ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "press release of the joint office of the Landesmedienanstalten, no reuse notice; its content is stated in our words and the page is linked, with the HTML copy pinned in the private guidance store" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "Medienanstalten, 773 Fälle 2023" ;
+    lgo:sourceUrl "https://www.die-medienanstalten.de/pressemitteilungen/werberegeln-auch-im-internet-durchsetzen/"^^xsd:anyURI ;
+    lgo:supports lg:DE-DDG-s6-1 , lg:DE-MStV-s22-1 ;
+    rdfs:comment "Enforcement aggregate, not guidance: the joint press release reports that in 2023 the Landesmedienanstalten took 773 supervisory measures in the field of advertising labelling in social media and online media — in each case acting because of missing or insufficient labelling of influencer advertising in Germany; in most cases they reacted by sending notices to the social-media providers concerned, and only in persistent individual cases did proceedings follow."@en .
+
+lg:DE-MA-DM-ZAK-2021
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:date "2022-01-27"^^xsd:date ;
+    dcterms:publisher "die medienanstalten – ALM GbR (Gemeinsame Geschäftsstelle der Landesmedienanstalten)" ;
+    dcterms:title "Rückblick auf ein Jahr Zulassung und Aufsicht nach dem neuen Medienstaatsvertrag (Pressemitteilung 01/2022)" ;
+    eli:date_document "2022-01-27"^^xsd:date ;
+    eli:title "Rückblick auf ein Jahr Zulassung und Aufsicht nach dem neuen Medienstaatsvertrag (Pressemitteilung 01/2022)"@de , "ZAK year-one review under the MStV: influencer advertising cases in 2021 (27 January 2022)"@en ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "press release of the joint office of the Landesmedienanstalten, no reuse notice; its content is stated in our words and the page is linked, with the HTML copy pinned in the private guidance store" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "Medienanstalten, ZAK-Rückblick 2021" ;
+    lgo:sourceUrl "https://www.die-medienanstalten.de/presse/pressemitteilungen/rueckblick-auf-ein-jahr-zulassung-und-aufsicht-nach-dem-neuen-medienstaatsvertrag/"^^xsd:anyURI ;
+    lgo:supports lg:DE-MStV-s22-1 ;
+    rdfs:comment "Enforcement aggregate, not guidance: the ZAK's year-one review under the Medienstaatsvertrag reports more than 150 ZAK decisions in 2021; for nationwide online media the ZAK found influencer advertising violations of the separation rule in three cases via Instagram or YouTube, while many further violations were remedied before formal proceedings after hints from the competent Landesmedienanstalt. The release also states that the authorities supervise continuously through regular monitoring and priority analyses (Schwerpunktanalysen) of broadcast and online-media offers."@en .
+
+lg:DE-MA-DM-ZAK-2023
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:date "2023-12-21"^^xsd:date ;
+    dcterms:publisher "die medienanstalten – ALM GbR (Gemeinsame Geschäftsstelle der Landesmedienanstalten)" ;
+    dcterms:title "Medienaufsicht setzt neue Maßstäbe im Jahr 2023 (Pressemitteilung 04/2023)" ;
+    eli:date_document "2023-12-21"^^xsd:date ;
+    eli:title "Medienaufsicht setzt neue Maßstäbe im Jahr 2023 (Pressemitteilung 04/2023)"@de , "ZAK decisions in 2023: 12 influencer ad-labelling findings, 6 with fines (21 December 2023)"@en ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "press release of the joint office of the Landesmedienanstalten, no reuse notice; its content is stated in our words and the page is linked, with the HTML copy pinned in the private guidance store" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "Medienanstalten, ZAK 2023" ;
+    lgo:sourceUrl "https://www.die-medienanstalten.de/presse/pressemitteilungen/im-zeichen-der-vielfalt-medienaufsicht-setzt-neue-massstaebe-im-jahr-2023/"^^xsd:anyURI ;
+    lgo:supports lg:DE-MStV-s22-1 ;
+    rdfs:comment "Enforcement aggregate, not guidance: the ZAK's year-three review reports that decisions on influencer violations tripled compared with the previous year — in the third year of advertising supervision of nationwide online media the ZAK found missing separation of programme and advertising in 12 decisions and in 6 of them imposed a fine in the offence proceeding alongside the media-law objection; many further violations were remedied before formal proceedings after informal regulatory hints."@en .
+
+lg:DE-MA-DM-ZAK-HJ2021
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:date "2021-07-07"^^xsd:date ;
+    dcterms:publisher "die medienanstalten – ALM GbR (Gemeinsame Geschäftsstelle der Landesmedienanstalten)" ;
+    dcterms:title "Werbeverstöße, Schleichwerbung und Diskriminierungsfreiheit im Internet: Zulassung- und Aufsichtstätigkeit der Medienanstalten im ersten Halbjahr 2021 (Pressemitteilung 04/2021)" ;
+    eli:date_document "2021-07-07"^^xsd:date ;
+    eli:title "Werbeverstöße, Schleichwerbung und Diskriminierungsfreiheit im Internet: Zulassung- und Aufsichtstätigkeit der Medienanstalten im ersten Halbjahr 2021 (Pressemitteilung 04/2021)"@de , "ZAK activity in the first half of 2021, including an influencer fine (7 July 2021)"@en ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "press release of the joint office of the Landesmedienanstalten, no reuse notice; its content is stated in our words and the page is linked, with the HTML copy pinned in the private guidance store" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "Medienanstalten, ZAK HJ 2021" ;
+    lgo:sourceUrl "https://www.die-medienanstalten.de/presse/pressemitteilungen/werbeverstoesse-schleichwerbung-und-diskriminierungsfreiheit-im-internet-zulassung-und-aufsichtstaetigkeit-der-medienanstalten-im-ersten-halbjahr-2021/"^^xsd:anyURI ;
+    lgo:supports lg:DE-MStV-s22-1 ;
+    rdfs:comment "Enforcement aggregate, not guidance: in the first half of 2021 the ZAK took over 50 decisions under the new Medienstaatsvertrag; among them a fine against an influencer for violating the § 22(1) Satz 1 MStV advertising-labelling duty — she had repeatedly, despite multiple hints from the competent Landesmedienanstalt, failed to label her Instagram posts featuring paid fashion and cosmetics partnerships as advertising."@en .
+
+lg:DE-MA-DM-ZAK-REGISTER
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:publisher "die medienanstalten – ALM GbR (Gemeinsame Geschäftsstelle der Landesmedienanstalten)" ;
+    dcterms:title "ZAK-Zulassungs- und Aufsichtsfälle (register of ZAK licensing and supervisory cases since 2016)" ;
+    eli:title "ZAK register of licensing and supervisory cases (snapshot of 21 December 2026)"@en , "ZAK-Zulassungs- und Aufsichtsfälle (register of ZAK licensing and supervisory cases since 2016)"@de ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "official public register of all ZAK decisions since 2016, served as a live database without a reuse notice; the snapshot read is stated in our words with its figures, the database is linked, and the JSON list downloaded on the retrieval date is pinned in the private guidance store" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "ZAK-Zulassungs- und Aufsichtsfälle" ;
+    lgo:sourceUrl "https://www.die-medienanstalten.de/service/datenbanken/zak-zulassungs-und-aufsichtsfaelle/"^^xsd:anyURI ;
+    lgo:supports lg:DE-MStV-s18-1 , lg:DE-MStV-s22-1 ;
+    rdfs:comment "Enforcement register, not guidance: as of 21 December 2026 the ZAK register lists 81 proceedings or decisions concerning creator accounts on Instagram, TikTok or YouTube (the provider anonymised as 'Influencer'/'Youtuber' or the social profile) between 2021 and 2026 — 2021: 2, 2022: 4, 2023: 13, 2024: 19, 2025: 30, 2026: 13 — spread across twelve Landesmedienanstalten; 20 of these decisions imposed or set a fine. Almost all concern the advertising separation-and-labelling rules; one 2025 mabb decision (25-37) additionally found an Impressum violation. The register covers ZAK decisions on nationwide online media and proceedings decided solely by a Landesmedienanstalt's own organs may not appear; pre-2021 cases predate the ZAK's Telemedien competence under the Medienstaatsvertrag (in force November 2020)."@en .
+
+lg:DE-MA-HSH-2017
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:date "2017-12-14"^^xsd:date ;
+    dcterms:publisher "Medienanstalt Hamburg/Schleswig-Holstein (MA HSH)" ;
+    dcterms:title "MA HSH verhängt Bußgeld – Verfahren wegen Werbeverstößen (Pressemitteilung 24/17)" ;
+    eli:date_document "2017-12-14"^^xsd:date ;
+    eli:title "MA HSH proceedings against three online creators (14 December 2017)"@en , "MA HSH verhängt Bußgeld – Verfahren wegen Werbeverstößen (Pressemitteilung 24/17)"@de ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "press release of the Hamburg/Schleswig-Holstein media authority, no reuse notice; its content is stated in our words and the page is linked, with the official PDF pinned in the private guidance store; the people concerned are not named here" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "MA HSH, PM 24/17" ;
+    lgo:sourceUrl "https://www.ma-hsh.de/files/infothek/pressemitteilungen/2017/MA%20HSH-PM%2024-17_MA%20HSH%20verh%C3%A4ngt%20Bu%C3%9Fgeld_Verfahren%20wegen%20Werbeverst%C3%B6%C3%9Fen.pdf"^^xsd:anyURI ;
+    lgo:supports lg:DE-R-advertising-disclosure , lg:DE-R-telemedia-identification ;
+    rdfs:comment "Enforcement record, not guidance: on 14 December 2017 MA HSH reported three proceedings against online creators — a €1,050 fine against a YouTuber for not providing the legally required provider and contact particulars correctly in the Impressum of his offers on YouTube, Instagram, Google+ and Facebook (after several unanswered information letters); supervisory proceedings plus an offence proceeding against a second YouTuber for unlabelled advertising (two unlabelled teleshopping-format videos and an unlabelled product placement); and a formal objection by the media council against a lifestyle blogger for unlabelled advertising on her lifestyle blog and Twitter. The release applies the predecessor statutes (§ 5 TMG, RStV), not the current MStV/DDG."@en .
+
+lg:DE-MA-HSH-BER2023
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:publisher "Medienanstalt Hamburg/Schleswig-Holstein (MA HSH)" ;
+    dcterms:title "MA HSH Bericht 2023 (Jahresbericht der Medienanstalt Hamburg/Schleswig-Holstein)" ;
+    eli:title "MA HSH Bericht 2023 (Jahresbericht der Medienanstalt Hamburg/Schleswig-Holstein)"@de , "MA HSH annual report 2023: advertising-labelling complaints, TikTok priority analysis, Impressum checks"@en ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "annual report of the Hamburg/Schleswig-Holstein media authority, no reuse notice; the relevant passages are stated in our words and the PDF is linked, with the copy pinned in the private guidance store" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "MA HSH, Bericht 2023" ;
+    lgo:sourceUrl "https://www.ma-hsh.de/files/infothek/Jahresbericht/2023/MA%20HSH-Jahresbericht%202023.pdf"^^xsd:anyURI ;
+    lgo:supports lg:DE-DDG-s5-1 , lg:DE-MStV-s18-1 , lg:DE-MStV-s22-1 ;
+    rdfs:comment "Enforcement record in an annual report, not guidance: MA HSH's Bericht 2023 documents (a) 72 Telemedien complaints in 2023, all about missing or insufficient advertising labelling, all remedied after explanation so no supervisory measure was needed; (b) a joint priority analysis of 40 TikTok offers from Hamburg and Schleswig-Holstein around Black Friday/Cyber Monday that found only three offers with insufficiently labelled advertising — two providers received notices, one a regulatory and offence proceeding was initiated; and (c) 239 hints on missing or defective Impressen leading to checks of 423 Impressen of providers operating on Instagram, YouTube, TikTok and elsewhere, with violations found in most cases."@en .
+
+lg:DE-MA-HSH-IMP-BUSS-2017
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-HSH-2017 ;
+    lgo:citation "MA HSH, PM 24/17, Absatz 1" ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.ma-hsh.de/files/infothek/pressemitteilungen/2017/MA%20HSH-PM%2024-17_MA%20HSH%20verh%C3%A4ngt%20Bu%C3%9Fgeld_Verfahren%20wegen%20Werbeverst%C3%B6%C3%9Fen.pdf"^^xsd:anyURI ;
+    rdfs:comment "MA HSH imposed a fine of €1,050 on a YouTuber under § 16(2) Nr. 1, (3) Telemediengesetz: he did not provide the legally required provider and contact particulars correctly in the Impressum of his offers on YouTube, Instagram, Google+ and Facebook — an offence under § 5(1) Nr. 1 and 2 TMG. The fine notice followed several information letters from MA HSH to which he did not or only insufficiently responded."@en .
+
+lg:DE-MA-HSH-WK-BLOG-2017
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-HSH-2017 ;
+    lgo:citation "MA HSH, PM 24/17, Absatz 3" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.ma-hsh.de/files/infothek/pressemitteilungen/2017/MA%20HSH-PM%2024-17_MA%20HSH%20verh%C3%A4ngt%20Bu%C3%9Fgeld_Verfahren%20wegen%20Werbeverst%C3%B6%C3%9Fen.pdf"^^xsd:anyURI ;
+    rdfs:comment "The MA HSH media council formally objected to four posts by a lifestyle blogger published on her blog and the associated Twitter account: recipe suggestions and beauty recommendations created in cooperation with or on behalf of companies are advertising and must be clearly recognisable as such and separated from the rest of the content — they were not sufficiently labelled, and the provider had not or only insufficiently remedied this even after MA HSH's notice; the council ordered the violations to be remedied."@en .
+
+lg:DE-MA-HSH-WK-VIDEO-2017
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-HSH-2017 ;
+    lgo:citation "MA HSH, PM 24/17, Absatz 2" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.ma-hsh.de/files/infothek/pressemitteilungen/2017/MA%20HSH-PM%2024-17_MA%20HSH%20verh%C3%A4ngt%20Bu%C3%9Fgeld_Verfahren%20wegen%20Werbeverst%C3%B6%C3%9Fen.pdf"^^xsd:anyURI ;
+    rdfs:comment "MA HSH opened proceedings against a second YouTuber for unlabelled advertising: two of his videos were teleshopping-format broadcasts without any advertising labelling (§ 58(3) Satz 1 i.V.m. § 7(5) Satz 2 RStV) and a further video showed product placement without labelling, contrary to the surreptitious-advertising ban (§ 7(7) Satz 1 RStV); both a media-law proceeding and an offence proceeding were initiated, the latter punishable by up to €500,000 under § 49(1) Satz 2 Nr. 19, 20 RStV."@en .
+
+lg:DE-MA-KJM-HIGH-2023
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:date "2023-04-05"^^xsd:date ;
+    dcterms:publisher "Kommission für Jugendmedienschutz (KJM) / die medienanstalten – ALM GbR" ;
+    dcterms:title "Bericht zur Schwerpunktanalyse der Medienanstalten 2022: '#High – Jugendbeeinträchtigung durch Alkohol- und Cannabisdarstellungen auf Instagram, TikTok und YouTube'" ;
+    eli:date_document "2023-04-05"^^xsd:date ;
+    eli:title "Bericht zur Schwerpunktanalyse der Medienanstalten 2022: '#High – Jugendbeeinträchtigung durch Alkohol- und Cannabisdarstellungen auf Instagram, TikTok und YouTube'"@de , "Joint priority analysis '#High' on alcohol and drug depictions on Instagram, TikTok and YouTube (2022, report of 5 April 2023)"@en ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "joint research report of all fourteen Landesmedienanstalten on youth protection, no reuse notice; its findings are stated in our words and the PDF is linked, with the copy pinned in the private guidance store" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "KJM/Medienanstalten, #High 2022" ;
+    lgo:sourceUrl "https://www.kjm-online.de/fileadmin/user_upload/KJM/Service/Publikationen/Studien_Gutachten/Bericht_zur_Schwerpunktanalyse_der_Medienanstalten_High_fuer_Website.pdf"^^xsd:anyURI ;
+    lgo:supports lg:DE-MStV-s22-1 ;
+    rdfs:comment "Monitoring record, not guidance: in 2022 all fourteen Landesmedienanstalten jointly examined Instagram, TikTok and YouTube offers for alcohol and drug depictions under the Jugendmedienschutz rules — drug glorification appeared in about 60 percent of the checked offers; first proceedings were initiated and unknown providers reported to the platforms. Advertising-labelling defects found during the monitoring were not pursuable under the JMStV and were referred to the advertising officers of the competent Landesmedienanstalten for further review."@en .
+
+lg:DE-MA-LFK-2022
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:date "2022-11-23"^^xsd:date ;
+    dcterms:publisher "Landesanstalt für Kommunikation Baden-Württemberg (LFK)" ;
+    dcterms:title "Influencerin muss Bußgeld in Höhe von 9.500 Euro zahlen (LFK-Pressemitteilung Nr. 20/2022)" ;
+    eli:date_document "2022-11-23"^^xsd:date ;
+    eli:title "Influencerin muss Bußgeld in Höhe von 9.500 Euro zahlen (LFK-Pressemitteilung Nr. 20/2022)"@de , "LFK: first-instance court confirms €9,500 fine for missing ad labelling on Instagram (23 November 2022)"@en ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "press release of the Baden-Württemberg media authority, no reuse notice; its content is stated in our words and the page is linked, with the official PDF pinned in the private guidance store" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "LFK, PM 20/2022" ;
+    lgo:sourceUrl "https://www.lfk.de/service/presse/influencerin-muss-bussgeld-in-hoehe-von-9500-euro-zahlen"^^xsd:anyURI ;
+    lgo:supports lg:DE-MStV-s22-1 ;
+    rdfs:comment "Enforcement record, not guidance: the LFK reports that the Amtsgericht Stuttgart fully confirmed, in first instance on 11 November 2022, the fine notice it had originally issued on 28 September 2021 — a €9,500 fine against a lifestyle influencer with over 400,000 followers who regularly advertised brands on her Instagram channel without adequate labelling. The LFK calls it the first nationwide conviction in an offence proceeding for wrong or missing advertising labelling under the Medienstaatsvertrag; the judgment was not yet final as remedies had been lodged."@en .
+
+lg:DE-MA-LFK-2026
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:date "2026-07-28"^^xsd:date ;
+    dcterms:publisher "Landesanstalt für Kommunikation Baden-Württemberg (LFK)" ;
+    dcterms:title "LFK verhängt Geldbuße von 36.000 Euro gegen Stuttgarter Influencerin" ;
+    eli:date_document "2026-07-28"^^xsd:date ;
+    eli:title "LFK imposes €36,000 fine on a Stuttgart influencer for repeated ad-labelling violations on Instagram (28 July 2026)"@en , "LFK verhängt Geldbuße von 36.000 Euro gegen Stuttgarter Influencerin"@de ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "press release of the Baden-Württemberg media authority, no reuse notice; its content is stated in our words and the page is linked, with the HTML copy pinned in the private guidance store" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "LFK, Geldbuße 36.000 € 2026" ;
+    lgo:sourceUrl "https://www.lfk.de/service/presse/lfk-verhaengt-geldbusse-von-36000-euro-gegen-stuttgarter-influencerin"^^xsd:anyURI ;
+    lgo:supports lg:DE-MStV-s22-1 ;
+    rdfs:comment "Enforcement record, not guidance: the LFK reports that it imposed a fine of €36,000 (plus procedural fee and expenses, €37,803.50 total) on a Stuttgart-based influencer for repeated violations of the advertising-labelling rules on Instagram; the fine notice is final and implements a ZAK decision. The posts concerned were paid Instagram Stories collaborations from May to July 2025 on a profile with about 750,000 followers — some unlabelled, others labelled so inconspicuously that the commercial character was not recognisable at first glance; the LFK had already warned her in 2020 and 2022."@en .
+
+lg:DE-MA-LFK-3JB
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:publisher "Landesanstalt für Kommunikation Baden-Württemberg (LFK)" ;
+    dcterms:title "Den Wandel gestalten: Medienregulierung im digitalen Zeitalter — LFK-Dreijahresbericht April 2020 bis März 2023" ;
+    eli:title "Den Wandel gestalten: Medienregulierung im digitalen Zeitalter — LFK-Dreijahresbericht April 2020 bis März 2023"@de , "LFK three-year report April 2020–March 2023: supervision figures for Telemedien"@en ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "three-year report of the Baden-Württemberg media authority covering April 2020 to March 2023, no reuse notice; the relevant passages are stated in our words and the PDF is linked, with the copy pinned in the private guidance store" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "LFK, Dreijahresbericht 2020–2023" ;
+    lgo:sourceUrl "https://www.lfk.de/fileadmin/epaper/epaper-lfk-3-jahres-bericht-2023/epaper/document.pdf"^^xsd:anyURI ;
+    lgo:supports lg:DE-DDG-s5-1 , lg:DE-MStV-s18-1 , lg:DE-MStV-s22-1 ;
+    rdfs:comment "Enforcement record in a periodic report, not guidance: the LFK's three-year report documents roughly 150–200 complaints per year, two thirds of them about the Impressum duty, with violations confirmed in about 70 percent; 480 Telemedien complaints in 2020–2022 split 72 percent Impressum, 16 percent advertising; LFK programme observers identified Baden-Württemberg providers on Instagram and YouTube and nine proceedings against influencers were initiated by January 2023; over 230 influencers were informed about the Impressum and advertising-labelling duties, with formal proceedings only in the few cases that were not remedied after the first hint."@en .
+
+lg:DE-MA-LFMNRW-B49-2026
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:date "2026-09-18"^^xsd:date ;
+    dcterms:publisher "Landesanstalt für Medien NRW (LfM)" ;
+    dcterms:title "Beschlüsse der 49. Sitzung der Medienkommission der Landesanstalt für Medien NRW (18. September 2026), Nr. 2 Aufsichtsverfahren 'Lemgo Radio'" ;
+    eli:date_document "2026-09-18"^^xsd:date ;
+    eli:title "Beschlüsse der 49. Sitzung der Medienkommission der Landesanstalt für Medien NRW (18. September 2026), Nr. 2 Aufsichtsverfahren 'Lemgo Radio'"@de , "LfM NRW media commission decision of 18 September 2026: surreptitious advertising on social-media accounts"@en ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "official list of decisions of the North Rhine-Westphalia media commission, no reuse notice; the relevant decision is stated in our words and the PDF is linked, with the copy pinned in the private guidance store" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "LfM NRW, MK-Beschluss 49/2026" ;
+    lgo:sourceUrl "https://www.medienanstalt-nrw.de/fileadmin/user_upload/NeueWebsite_0120/Ueber_Uns/Medienkommission/Beschluss-_und_Teilnahmelisten/18.09.2026_Beschlussliste_49_MK.pdf"^^xsd:anyURI ;
+    lgo:supports lg:DE-MStV-s8-3 , lg:DE-MStV-s8-7 ;
+    rdfs:comment "Enforcement record, not guidance: at its meeting of 18 September 2026 the LfM Medienkommission found that HörfunkBund e.V., as provider of the broadcast-like online media offers on Instagram, Facebook and TikTok under 'lemgoradio', had violated the surreptitious-advertising ban in nine posts of March–May 2026; it formally objected to the posts under § 118(1) Satz 2 LMG NRW, prohibited further publication without labelling, and imposed a €1,650 administrative fee under § 116(2) LMG NRW."@en .
+
+lg:DE-MA-LFMNRW-WK-2025
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:publisher "Landesanstalt für Medien NRW (LfM)" ;
+    dcterms:title "Werbung – Werbekennzeichnung in Online-Medien (Informationen der Landesanstalt für Medien NRW)" ;
+    eli:title "Landesanstalt für Medien NRW: advertising-labelling monitoring figures for 2025"@en , "Werbung – Werbekennzeichnung in Online-Medien (Informationen der Landesanstalt für Medien NRW)"@de ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "information page of the North Rhine-Westphalia media authority, no reuse notice; its monitoring figures are stated in our words and the page is linked, with the HTML copy pinned in the private guidance store" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "LfM NRW, Werbekennzeichnung" ;
+    lgo:sourceUrl "https://medienanstalt-nrw.de/werbung.html"^^xsd:anyURI ;
+    lgo:supports lg:DE-MStV-s22-1 ;
+    rdfs:comment "Enforcement record, not guidance: the authority's own page on advertising labelling in online media states that in 2025 alone it checked 496 social-media profiles and sent 232 notices (Hinweisschreiben) for insufficient advertising labelling; in most cases the notices led to a quick adjustment of the labelling by those responsible."@en .
+
+lg:DE-MA-MABB-IMP-BUSS
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:date "2020-11-04"^^xsd:date ;
+    dcterms:publisher "Medienanstalt Berlin-Brandenburg (mabb)" ;
+    dcterms:title "Verstoß gegen die Impressumspflicht: mabb-Medienrat verhängt Bußgeld" ;
+    eli:date_document "2020-11-04"^^xsd:date ;
+    eli:title "Verstoß gegen die Impressumspflicht: mabb-Medienrat verhängt Bußgeld"@de , "mabb media council imposes a fine for a missing Impressum on an Instagram account (4 November 2020)"@en ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "announcement page of the Berlin-Brandenburg media authority, no reuse notice; its content is stated in our words and the page is linked, with the HTML copy pinned in the private guidance store" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "mabb, Bußgeld Impressum 2020" ;
+    lgo:sourceUrl "https://www.mabb.de/uber-die-mabb/aktuelles/neuigkeiten-details/verstoss-gegen-die-impressumspflicht-mabb-medienrat-verhaengt-bussgeld"^^xsd:anyURI ;
+    lgo:supports lg:DE-DDG-s5-1 , lg:DE-MStV-s18-1 ;
+    rdfs:comment "Enforcement record, not guidance: on 4 November 2020 the mabb media council announced a fine (Geldbuße) against an Instagram influencer who had not provided an Impressum even after the authority's advance notice and hearing letter; the commercial account had about 2.5 million subscribers. The authority states that the Telemedien Impressum duty also covers Instagram profiles and TikTok accounts."@en .
+
+lg:DE-MA-MABB-INF-2018
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:date "2018-07-05"^^xsd:date ;
+    dcterms:publisher "Medienanstalt Berlin-Brandenburg (mabb)" ;
+    dcterms:title "mabb-Medienrat beanstandet erstmals Influencer-Fall" ;
+    eli:date_document "2018-07-05"^^xsd:date ;
+    eli:title "mabb media council objects to the first influencer case for unlabelled advertising (5 July 2018)"@en , "mabb-Medienrat beanstandet erstmals Influencer-Fall"@de ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "press release of the Berlin-Brandenburg media authority, no reuse notice; its content is stated in our words and the page is linked, with the HTML copy pinned in the private guidance store" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "mabb, erster Influencer-Fall 2018" ;
+    lgo:sourceUrl "https://www.mabb.de/uber-die-mabb/presse/pressemitteilungen-details/mabb-medienrat-beanstandet-erstmals-influencer-fall"^^xsd:anyURI ;
+    lgo:supports lg:DE-R-advertising-disclosure ;
+    rdfs:comment "Enforcement record, not guidance: on 3 July 2018 the mabb media council formally objected to the authority's first influencer case — a Berlin provider who, despite several hints and deadline extensions, had made almost no changes to offers on YouTube, Facebook and Instagram mixing editorial and paid content. The council banned further dissemination in the current form and allowed 14 days to remedy. The release describes 2018 as a year in which the authority informed a number of providers of violations; it predates the Medienstaatsvertrag (in force November 2020), so the applicable rules were the older RStV/TMG provisions."@en .
+
+lg:DE-MA-NLM-2023
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:date "2023-12-19"^^xsd:date ;
+    dcterms:publisher "Niedersächsische Landesmedienanstalt (NLM)" ;
+    dcterms:title "Amtsgericht Hannover verurteilt Influencer zu Bußgeld wegen unzureichender Werbekennzeichnung (NLM-Pressemitteilung Nr. 21/2023)" ;
+    eli:date_document "2023-12-19"^^xsd:date ;
+    eli:title "Amtsgericht Hannover verurteilt Influencer zu Bußgeld wegen unzureichender Werbekennzeichnung (NLM-Pressemitteilung Nr. 21/2023)"@de , "NLM: Amtsgericht Hannover confirms €9,000 fine for insufficient ad labelling on Instagram (19 December 2023)"@en ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "press release of the Lower Saxony media authority, no reuse notice; its content is stated in our words and the page is linked, with the official PDF pinned in the private guidance store" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "NLM, PM 21/2023" ;
+    lgo:sourceUrl "https://www.nlm.de/aktuell/pressemitteilungen/pressemeldungen/amtsgericht-hannover-verurteilt-influencer-zu-bussgeld-wegen-unzureichender-werbekennzeichnung"^^xsd:anyURI ;
+    lgo:supports lg:DE-MStV-s22-1 ;
+    rdfs:comment "Enforcement record, not guidance: on 18 December 2023 the Amtsgericht Hannover imposed a fine of €9,000 on an influencer for insufficient advertising labelling on Instagram, following an objection to the NLM's fine notice; the NLM had imposed the fine for multiple incorrect and missing labelling of advertising on Instagram, a breach of the § 22(1) Satz 1 MStV separation-and-labelling duty."@en .
+
+lg:DE-MA-NLM-2024
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:date "2024-11-07"^^xsd:date ;
+    dcterms:publisher "Niedersächsische Landesmedienanstalt (NLM)" ;
+    dcterms:title "Influencer muss Bußgeld in Höhe von 12.500 Euro zahlen (NLM-Pressemitteilung Nr. 18/2024)" ;
+    eli:date_document "2024-11-07"^^xsd:date ;
+    eli:title "Influencer muss Bußgeld in Höhe von 12.500 Euro zahlen (NLM-Pressemitteilung Nr. 18/2024)"@de , "NLM: Amtsgericht Hannover imposes €12,500 fine for insufficient ad labelling on Instagram and TikTok (7 November 2024)"@en ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:DE ;
+    lgo:linkOnlyReason "press release of the Lower Saxony media authority, no reuse notice; its content is stated in our words and the page is linked, with the official PDF pinned in the private guidance store" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "NLM, PM 18/2024" ;
+    lgo:sourceUrl "https://www.nlm.de/aktuell/pressemitteilungen/pressemeldungen/influencer-muss-bussgeld-in-hoehe-von-12500-euro-zahlen"^^xsd:anyURI ;
+    lgo:supports lg:DE-MStV-s22-1 ;
+    rdfs:comment "Enforcement record, not guidance: on 6 November 2024 the Amtsgericht Hannover imposed a fine of €12,500 on a high-reach influencer for insufficient advertising labelling on Instagram and TikTok, following an objection to the NLM's fine notice; the NLM had imposed the fine for multiple incorrect and missing labelling of advertising on both platforms, a breach of the § 22(1) Satz 1 MStV separation-and-labelling duty."@en .
+
 lg:DE-MA-RP-IMPRESSUM
     a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:date "2026-09-01"^^xsd:date ;
     dcterms:publisher "Medienanstalt Rheinland-Pfalz" ;
     dcterms:title "Leitfaden zur Impressumspflicht bei Druckwerken" ;
+    eli:date_document "2026-09-01"^^xsd:date ;
     eli:title "Guidelines of the RP media authority: imprint duty for print works (LMG)"@en , "Leitfaden zur Impressumspflicht bei Druckwerken"@de ;
     lgo:actType lgv:Guidelines ;
     lgo:jurisdiction lg:DE ;
-    lgo:linkOnlyReason "the RP media authority's official guidance on the LMG impressum duty; the statute itself sits on landesrecht.rlp.de, a juris portal whose robots.txt disallows all automated access, so the guidance — which quotes the provisions — is linked and its points stated in our words" ;
+    lgo:linkOnlyReason "the RP media authority's official guidance on the LMG impressum duty (PDF footer 'Stand 09/2026'); the statute itself sits on landesrecht.rlp.de, a juris portal whose robots.txt disallows all automated access, so the guidance — which quotes the provisions — is linked and its points stated in our words" ;
     lgo:reviewStatus lgv:Draft ;
     lgo:shortName "Medienanstalt RLP, Leitfaden Impressum" ;
     lgo:sourceUrl "https://medienanstalt-rlp.de/fileadmin/dateien/medienvielfalt/Medienregulierung/Merkblaetter_intern/Leitfaden_Impressum_Druckwerke.pdf"^^xsd:anyURI ;
@@ -896,6 +1534,26 @@ lg:DE-MA-wk-vereinbarung
     lgo:reviewStatus lgv:Draft ;
     lgo:sourceUrl "https://www.die-medienanstalten.de/service/merkblaetter-und-leitfaeden/leitfaden-werbekennzeichnung-bei-online-medien/"^^xsd:anyURI ;
     rdfs:comment "Mentioning or showing products, brands, services, companies, regions, events or travel because of an agreement or cooperation is always advertising; a cooperation is presumed whenever consideration is paid for the mention — money or any other advantage, including free sent products, covered travel costs or event invitations."@en .
+
+lg:DE-MABB-IMP-BUSS-2020
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-MABB-IMP-BUSS ;
+    lgo:citation "mabb, Bußgeld Impressum 2020, Fließtext" ;
+    lgo:interprets lg:DE-DDG-s5-1 , lg:DE-MStV-s18-1 ;
+    lgo:regulates lgv:ProviderIdentification ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.mabb.de/uber-die-mabb/aktuelles/neuigkeiten-details/verstoss-gegen-die-impressumspflicht-mabb-medienrat-verhaengt-bussgeld"^^xsd:anyURI ;
+    rdfs:comment "The mabb media council decided to impose a fine on an Instagram influencer who, even after the authority's notice and hearing letter, had provided no Impressum; the commercial Instagram account had about 2.5 million subscribers. The authority notes that providers of Telemedien must provide Impressum particulars unless the offer serves exclusively personal or family purposes — which also applies to Instagram profiles and TikTok accounts."@en .
+
+lg:DE-MABB-INF-2018
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-MABB-INF-2018 ;
+    lgo:citation "mabb, erster Influencer-Fall 2018, Fließtext" ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.mabb.de/uber-die-mabb/presse/pressemitteilungen-details/mabb-medienrat-beanstandet-erstmals-influencer-fall"^^xsd:anyURI ;
+    rdfs:comment "The mabb media council formally objected to content of a Berlin influencer who reports on beard and hair care and lifestyle on YouTube, Facebook and Instagram while mixing editorial topics and paid content without sufficient advertising labelling; the council found violations of the then-applicable labelling rules at nine URLs, banned further dissemination in the current form and gave the provider 14 days from service of the notice to remedy. Paid cooperations were not clearly recognisable to users."@en .
 
 lg:DE-MDR-LOESCH
     a lgo:ExternalReference , lgo:Guidance ;
@@ -1057,6 +1715,28 @@ lg:DE-MLBF-inkraft
     lgo:reviewStatus lgv:Draft ;
     lgo:sourceUrl "https://gvbl.rlp.de/fileadmin/gvbl/2025/GVBl.Nr._09_vom_26.06.2025.pdf"^^xsd:anyURI ;
     rdfs:comment "The treaty required ratification by all Länder and entered into force the day after the last ratification instrument was deposited with the Saxony-Anhalt State Chancellery; the Sächsische Staatskanzlei announced on 8 October 2025 that this occurred on 26 September 2025."@en .
+
+lg:DE-NLM-WK-BUSS-2023
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-NLM-2023 ;
+    lgo:citation "NLM, PM 21/2023, Fließtext" ;
+    lgo:interprets lg:DE-MStV-s22-1 ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.nlm.de/aktuell/pressemitteilungen/pressemeldungen/amtsgericht-hannover-verurteilt-influencer-zu-bussgeld-wegen-unzureichender-werbekennzeichnung"^^xsd:anyURI ;
+    rdfs:comment "The Amtsgericht Hannover imposed a fine of €9,000 on an influencer for insufficient advertising labelling on Instagram; the ruling was based on a fine notice of the Niedersächsische Landesmedienanstalt against which the influencer had lodged an objection. The NLM had imposed the fine for multiple incorrect and missing labelling of advertising on Instagram — a breach of the duty that advertising in Telemedien be clearly recognisable and unambiguously separated from the rest of the content (§ 22(1) Satz 1 MStV). The influencer may lodge a complaint with the Oberlandesgericht Celle."@en .
+
+lg:DE-NLM-WK-BUSS-2024
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-MA-NLM-2024 ;
+    lgo:citation "NLM, PM 18/2024, Fließtext" ;
+    lgo:interprets lg:DE-MStV-s22-1 ;
+    lgo:regulates lgv:CommercialCommunication ;
+    lgo:requiresDisclosureOf lgv:AdvertisementMarking ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://www.nlm.de/aktuell/pressemitteilungen/pressemeldungen/influencer-muss-bussgeld-in-hoehe-von-12500-euro-zahlen"^^xsd:anyURI ;
+    rdfs:comment "The Amtsgericht Hannover imposed a fine of €12,500 on a high-reach influencer for insufficient advertising labelling on Instagram and TikTok; the ruling was based on a fine notice of the Niedersächsische Landesmedienanstalt against which the influencer had lodged an objection. The NLM had imposed the fine for multiple incorrect and missing labelling of advertising on Instagram and TikTok — a breach of the § 22(1) Satz 1 MStV separation-and-labelling duty. The influencer may lodge a complaint with the Oberlandesgericht Celle."@en .
 
 lg:DE-RP-always
     a lgo:Provision ;
@@ -1370,6 +2050,82 @@ lg:EU-AI-ACT-ART50-GUIDELINES
     lgo:sourceUrl "https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems"^^xsd:anyURI ;
     lgo:supports lg:EU-2024-1689-art111-4 , lg:EU-2024-1689-art113-3 , lg:EU-2024-1689-art3-60 , lg:EU-2024-1689-art50-2 , lg:EU-2024-1689-art50-4 , lg:EU-2024-1689-art50-7 , lg:EU-2024-1689-art99-4 ;
     rdfs:comment "Guidance, not binding text: how the Commission reads the Article 50 transparency obligations — who is a provider or deployer, what counts as a deep fake, when the human-review exception applies, how codes of practice demonstrate compliance, and the application dates including the Digital Omnibus transitional period."@en .
+
+lg:GB-ICO-SAT
+    a lgo:ExternalReference , lgo:Guidance ;
+    dcterms:date "2026-04-29"^^xsd:date ;
+    dcterms:publisher "Information Commissioner's Office (ICO)" ;
+    dcterms:title "Guidance on the use of storage and access technologies" ;
+    eli:date_document "2026-04-29"^^xsd:date ;
+    eli:title "Guidance on the use of storage and access technologies (ICO, finalised 29 April 2026)"@en , "Guidance on the use of storage and access technologies"@en ;
+    lgo:actType lgv:Guidelines ;
+    lgo:jurisdiction lg:GB ;
+    lgo:linkOnlyReason "ICO guidance on ico.org.uk; its terms do not grant reuse, so its points are stated in our words and the guidance is linked" ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:shortName "ICO, storage and access technologies guidance" ;
+    lgo:sourceUrl "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/"^^xsd:anyURI ;
+    lgo:supports lg:GB-SI-2003-2426-r6-1 , lg:GB-SI-2003-2426-schA1-p2-1 , lg:GB-SI-2003-2426-schA1-p4-1 , lg:GB-SI-2003-2426-schA1-p5-1 , lg:GB-SI-2003-2426-schA1-p6-1 ;
+    rdfs:comment "Guidance, not binding text: how the ICO reads the five Schedule A1 exceptions to the PECR storage-and-access rule since 5 February 2026 — the statistical-purposes and appearance exceptions need clear information and a free means of objecting, and the statistical one also bars sharing the collected information beyond those helping to improve the service."@en .
+
+lg:GB-ICO-sa-appearance-scope
+    a lgo:Provision ;
+    eli:is_part_of lg:GB-ICO-SAT ;
+    lgo:citation "ICO, storage and access technologies guidance, What is the 'appearance' exception?" ;
+    lgo:interprets lg:GB-SI-2003-2426-schA1-p6-1 ;
+    lgo:regulates lgv:WebsiteFunctionalityAccess ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/"^^xsd:anyURI ;
+    rdfs:comment "The appearance exception covers storage or access whose sole purpose is adapting how the website appears or functions to the user's preferences or otherwise enhancing its appearance or functionality on the device; like the statistics exception it needs clear and comprehensive information and a simple means of objecting, free of charge, that the user has not used — the statute sets no no-sharing condition for it."@en .
+
+lg:GB-ICO-sa-five-exceptions
+    a lgo:Provision ;
+    eli:is_part_of lg:GB-ICO-SAT ;
+    lgo:citation "ICO, storage and access technologies guidance, What are the exceptions?" ;
+    lgo:interprets lg:GB-SI-2003-2426-r6-1 ;
+    lgo:regulates lgv:StatisticalPurposesAccess , lgv:StrictlyNecessaryAccess , lgv:TerminalEquipmentAccess , lgv:TransmissionOnlyAccess , lgv:WebsiteFunctionalityAccess ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/"^^xsd:anyURI ;
+    rdfs:comment "The ICO lists five cases where storing or accessing information on a device needs no consent: the sole purpose of transmitting a communication, strict necessity for the service the user requests, collecting statistics to improve the service or website (the 'analytics' exception), improving or adapting appearance or functionality to the user's preference (the 'appearance' exception), and locating a user who needs emergency assistance — and warns that the exceptions are narrow and will not apply in all cases."@en .
+
+lg:GB-ICO-sa-preference-cookies
+    a lgo:Provision ;
+    eli:is_part_of lg:GB-ICO-SAT ;
+    lgo:citation "ICO, storage and access technologies guidance, How do we manage consent in practice?" ;
+    lgo:interprets lg:GB-SI-2003-2426-schA1-p6-1 ;
+    lgo:regulates lgv:WebsiteFunctionalityAccess ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/"^^xsd:anyURI ;
+    rdfs:comment "Technologies that remember a user's choice — such as language, font size or contrast — likely fall within the appearance exception and need no consent, but only where they serve no other purpose and do not persist beyond the user's current session; otherwise consent is required."@en .
+
+lg:GB-ICO-sa-simple-objection
+    a lgo:Provision ;
+    eli:is_part_of lg:GB-ICO-SAT ;
+    lgo:citation "ICO, storage and access technologies guidance, What does a 'simple means of objecting' mean?" ;
+    lgo:interprets lg:GB-SI-2003-2426-schA1-p5-1 , lg:GB-SI-2003-2426-schA1-p6-1 ;
+    lgo:regulates lgv:StatisticalPurposesAccess , lgv:WebsiteFunctionalityAccess ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/"^^xsd:anyURI ;
+    rdfs:comment "A simple means of objecting can be provided through an existing consent tool, for example with the statistical or appearance settings switched on by default and a control to switch them off at any time; once a user objects the storage or access must stop, and the site cannot rely solely on browser settings to show that the user does not object."@en .
+
+lg:GB-ICO-sa-statistics-scope
+    a lgo:Provision ;
+    eli:is_part_of lg:GB-ICO-SAT ;
+    lgo:citation "ICO, storage and access technologies guidance, What is the 'statistical purposes' exception?" ;
+    lgo:interprets lg:GB-SI-2003-2426-schA1-p5-1 ;
+    lgo:regulates lgv:StatisticalPurposesAccess ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/"^^xsd:anyURI ;
+    rdfs:comment "The analytics exception is for an information-society-service provider whose sole purpose is collecting statistics about how the service or website is used to improve it — how the service is used, not who uses it; it is not for identifying, tracking or monitoring people and does not cover online advertising or collecting information automatically emitted by the device, such as wifi probe requests."@en .
+
+lg:GB-ICO-sa-statistics-sharing
+    a lgo:Provision ;
+    eli:is_part_of lg:GB-ICO-SAT ;
+    lgo:citation "ICO, storage and access technologies guidance, What is the 'statistical purposes' exception?" ;
+    lgo:interprets lg:GB-SI-2003-2426-schA1-p5-1 ;
+    lgo:regulates lgv:StatisticalPurposesAccess ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceUrl "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/"^^xsd:anyURI ;
+    rdfs:comment "Statistics collected under the exception may be shared with a third party only where that party is using them to help make the improvements to the service or website."@en .
 
 lg:IE-DPC-COOKIES
     a lgo:ExternalReference , lgo:Guidance ;
@@ -1700,6 +2456,18 @@ lg:ref-cnil-san-2022-023-archived-publication
     lgo:sourceUrl "http://web.archive.org/web/20221222104937/https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046768989/"^^xsd:anyURI ;
     lgo:supports lg:FR-CNIL-SAN-2022-023 ;
     rdfs:comment "The first publication of SAN-2022-023 names the company shown today as […] (fined €60m), the website shown as […] and the cookies shown as […], in the same operative points the graph quotes from the current text."@en .
+
+lg:ref-cppa-ccpa-monetary-thresholds
+    a lgo:ExternalReference ;
+    dcterms:date "2026-12-08"^^xsd:date ;
+    dcterms:publisher "California Privacy Protection Agency (CalPrivacy), privacy.ca.gov" ;
+    dcterms:title "Monetary thresholds in the CCPA" ;
+    lgo:excerpt "Civil Code § 1798.140(d)(1)(A): Annual gross revenue amount within the definition of “business” $28,488,750 $26,625,000 $25,000,000"@en ;
+    lgo:excerptLocator "thresholds table, first row" ;
+    lgo:linkOnlyReason "the posting § 1798.199.95(d)(3) requires of the agency; a data table on the agency's public site, not a normative text to store" ;
+    lgo:sourceUrl "https://privacy.ca.gov/laws-and-regulations/monetary-thresholds-in-the-ccpa/"^^xsd:anyURI ;
+    lgo:supports lg:US-CA-CCPA-1798-140-d-1 , lg:US-CA-CCPA-1798-199-95-d ;
+    rdfs:comment "CCPA monetary thresholds as adjusted under § 1798.199.95(d): the business revenue trigger is USD 26,625,000 for 2025–2026 (from 1 January 2025) and USD 28,488,750 from 1 January 2027; the CPPA posted the 2027 amounts on 8 December 2026."@en .
 
 lg:ref-de-amvo
     a lgo:ExternalReference ;

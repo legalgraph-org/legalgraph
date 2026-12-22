@@ -10,12 +10,9 @@ export const GETTEXT_VERSION = process.env.GETTEXT_VERSION ?? "1.0";
 function run(tool: string, args: readonly string[]): string {
   const result = spawnSync(tool, args, { encoding: "utf8" });
   if (result.error) {
-    throw new Error(
-      `${tool} is not installed (GNU gettext ${GETTEXT_VERSION}): brew install gettext`,
-      {
-        cause: result.error,
-      },
-    );
+    throw new Error(`${tool} is not installed (GNU gettext ${GETTEXT_VERSION}): brew install gettext`, {
+      cause: result.error,
+    });
   }
   if (result.status !== 0) {
     throw new Error(`${tool} ${args.join(" ")} failed:\n${result.stderr}`);
@@ -55,11 +52,7 @@ export function msgmergeUpdate(poPath: string, potPath: string, compendiumPath?:
 }
 
 /** Creates a catalog for the template, pre-filled from an existing catalog (the compendium). */
-export function msgmergeFromCompendium(
-  outPath: string,
-  potPath: string,
-  compendiumPath: string,
-): void {
+export function msgmergeFromCompendium(outPath: string, potPath: string, compendiumPath: string): void {
   run("msgmerge", [
     "--quiet",
     "--previous",

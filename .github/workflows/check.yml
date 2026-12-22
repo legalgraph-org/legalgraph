@@ -81,7 +81,8 @@ jobs:
           cd site && bun install --frozen-lockfile
       - name: Build
         run: uv run legalgraph generate-site
-      - name: Translations, unit tests, the built site behind its Worker, type check
+      # Lint is type-aware, so it runs after the build: it needs src/data and the Astro types.
+      - name: Translations, format and lint, type check, unit tests, the built site behind its Worker
         run: make site-check
       - name: Compare with production
         working-directory: site

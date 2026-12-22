@@ -31,11 +31,16 @@ export async function missingBlobs(manifest: Manifest, store: BlobStore): Promis
 }
 
 /** Adds the blobs the bucket lacks. Never overwrites or deletes one, so what is live does not change. */
-export async function uploadBlobs(manifest: Manifest, distR2: string, store: BlobStore, options: UploadOptions = {}): Promise<number> {
+export async function uploadBlobs(
+  manifest: Manifest,
+  distR2: string,
+  store: BlobStore,
+  options: UploadOptions = {},
+): Promise<number> {
   const { dryRun = false, full = false, budget = UPLOAD_BUDGET, log = console.log } = options;
   const total = distinctBlobs(manifest).size;
   const missing = await missingBlobs(manifest, store);
-  const bytes = missing.reduce((sum, [, path]) => sum + manifest.files[path]![1], 0);
+  const bytes = missing.reduce((sum, [, path]) => sum + manifest.files[path][1], 0);
   log(
     `${Object.keys(manifest.files).length} paths, ${total} different contents: ` +
       `${total - missing.length} already in R2, ${missing.length} to upload (${megabytes(bytes)})`,
@@ -53,7 +58,7 @@ export async function uploadBlobs(manifest: Manifest, distR2: string, store: Blo
     if (sha256(body) !== hash) {
       throw new Error(`${path} does not match its SHA-256 in the manifest; nothing was uploaded for it`);
     }
-    if (await store.create(blobKey(hash), body, manifest.files[path]![2])) uploaded++;
+    if (await store.create(blobKey(hash), body, manifest.files[path][2])) uploaded++;
   });
   log(`Uploaded ${uploaded}`);
   return uploaded;
