@@ -57,7 +57,7 @@ amendments: ## Do portals show newer amendments than the graph records? (network
 site: i18n-check ## Build the site, split as it is deployed: site/dist, site/dist-r2 (needs bun)
 	uv run legalgraph generate-site
 
-site-lint: ## Site and renderer: bun fmt --check, bun lint (type-aware, no warnings); `bun run format` fixes the layout
+site-lint: ## Site and renderer: bun fmt --check, bun lint (type-aware, no warnings; needs make site first); `bun run format` fixes the layout
 	cd site && bun run format:check && bun run lint
 	cd tools/render && bun fmt --no-script --check . && bun lint --no-script --deny-warnings .
 

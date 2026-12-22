@@ -17,7 +17,7 @@ run Wrangler's local Worker under Node, which Bun cannot host yet.
 ```sh
 make serve       # http://localhost:4321, reloads on changes to site/ (rerun after data changes)
 make site        # data + Astro build, split as it is deployed
-make site-lint   # bun fmt --check and bun lint (type-aware, no warnings); cd site && bun run format fixes layout
+make site-lint   # bun fmt --check and bun lint (type-aware, no warnings; after make site); cd site && bun run format fixes layout
 make site-check  # translations, format and lint, type check, tests (of the built site too, after make site)
 ```
 
