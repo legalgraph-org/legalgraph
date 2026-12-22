@@ -28,6 +28,10 @@ from.
   letters only (Unicode NFKC, without whitespace and hyphens), line by line, since page headers and
   footers can fall between lines. Footnote marks are written `<note num="27"/>` and a page break
   that falls inside a paragraph `<page num="15"/>`; the text is compared on either side.
+  Where the PDF's text layer, as `verify` reads it, puts something else inside a sentence (a margin
+  note or margin number beside the line, footnotes before a boxed example, the next column), write
+  `<aside/>` at that spot. The text is compared on either side of it too. `legalgraph sources verify`
+  names the paragraph; the PDF's text is `legalgraph.sources.text.pdf_text`.
 
 Transcribe whole sections, not only the paragraphs the graph uses, so the reviewer sees the
 provision in context.

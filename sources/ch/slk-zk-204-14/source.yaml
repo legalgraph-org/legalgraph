@@ -15,10 +15,10 @@
 # 2026-11-28. The SLK's site states that its published decisions may be
 # reproduced by third parties in full or in part provided the wording is
 # unaltered and the decision is cited with the SLK's name and case number —
-# hence `reuse-with-attribution`. The PDF's fonts carry no Unicode map, so the
-# original declares `pdf_encoding: mac_roman` (the codec of the bytes its pages
-# show). `legalgraph sources verify` checks each transcribed paragraph word for
-# word against the decoded text layer.
+# hence `reuse-with-attribution`. The PDF's fonts carry no Unicode map, but
+# their encoding is Mac Roman, which the text extractor applies, so no
+# `pdf_encoding` is declared. `legalgraph sources verify` checks each
+# transcribed paragraph word for word against the text layer.
 #
 # CONTEXT: the Plenum rejected the recourse on 6 May 2015 (source
 # ch/slk-plenum-204-14), noting the question is disputed in the literature and
@@ -41,5 +41,4 @@ originals:
     media_type: application/pdf
     retrieved_on: 2026-11-28
     sha256: b6db64a57bbf63343d2397bc9fa2c7a58dc8a706e3fc55c0356616439f14aad4
-    pdf_encoding: mac_roman
 annotated: slk-zk-204-14.law.xml

@@ -6,6 +6,7 @@ import logging
 import re
 import unicodedata
 
+import pdf_oxide
 from bs4 import BeautifulSoup
 from pypdf import PdfReader
 from pypdf.generic import ContentStream, NumberObject
@@ -54,8 +55,11 @@ def same_text(original: Original, data: bytes) -> bool:
 
 @functools.cache
 def pdf_text(data: bytes) -> str:
-    reader = PdfReader(io.BytesIO(data))
-    return collapse(" ".join(page.extract_text() or "" for page in reader.pages))
+    """A PDF's text layer, page by page, as pdf_oxide reads it. Where a margin note, a margin number,
+    footnotes or the next column are read into a passage, its authored XML marks the spot with
+    <aside/>."""
+    doc = pdf_oxide.PdfDocument.from_bytes(data)
+    return collapse(" ".join(doc.to_plain_text(i) for i in range(doc.page_count)))
 
 
 @functools.cache

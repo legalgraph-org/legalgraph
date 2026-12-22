@@ -1,13 +1,11 @@
 """Portals outside the EU and EEA: the United Kingdom, Canada, the United States and Türkiye."""
 
-import io
 import json
 import re
 from datetime import datetime
 
-from pypdf import PdfReader
-
 from legalgraph.amendments.model import LiveAmendment, get, page_text, parse_date
+from legalgraph.sources.text import pdf_text
 
 
 def check_legislation_gov(path: str) -> LiveAmendment:
@@ -87,7 +85,7 @@ def check_cppa(url: str) -> LiveAmendment:
 
 def check_mevzuat(act: str) -> LiveAmendment:
     pdf = get(f"https://www.mevzuat.gov.tr/mevzuatmetin/{act}.pdf")
-    text = "\n".join(p.extract_text() or "" for p in PdfReader(io.BytesIO(pdf)).pages)
+    text = pdf_text(pdf)
     changes = re.findall(r"(?:Değişik|Ek|Mülga|İptal|İhdas):\s*(\d{1,2}/\d{1,2}/\d{4})-(\d+)", text)
     if changes:
         latest = max(((parse_date(c[0]), c[1]) for c in changes if parse_date(c[0])), key=lambda t: t[0])

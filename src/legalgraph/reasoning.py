@@ -5,11 +5,12 @@ instead of walking lgo:memberOf and lgo:subdivisionOf themselves. Properties mar
 produced only here: the data must not state them.
 """
 
-from pyshacl import shacl_rules
-from rdflib import Graph, Literal, URIRef
+import pyoxigraph as ox
+from rdflib import RDF, Graph, Literal, URIRef
+from rdflib.namespace import SH
 
 from legalgraph import LGO
-from legalgraph.load import Sources, parse_files
+from legalgraph.load import Sources, add_quads, parse_files
 
 
 def load_rules(sources: Sources) -> Graph:
@@ -18,13 +19,63 @@ def load_rules(sources: Sources) -> Graph:
     return rules
 
 
+PREFIXES = (
+    "PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n"
+)
+
+
+def to_store(*graphs: Graph) -> ox.Store:
+    """The graphs in an Oxigraph store, the SPARQL engine the rules and the RDFS closure run in."""
+    store = ox.Store()
+    for graph in graphs:
+        store.bulk_load(input=graph.serialize(format="nt", encoding="utf-8"), format=ox.RdfFormat.N_TRIPLES)
+    return store
+
+
+def until_fixpoint(store: ox.Store, updates: list[str]) -> None:
+    """Applies the SPARQL updates in turn until a round adds nothing."""
+    size = -1
+    while size != len(store):
+        size = len(store)
+        for update in updates:
+            store.update(PREFIXES + update)
+
+
+def rule_updates(rules: Graph) -> list[str]:
+    """Each sh:SPARQLRule as one INSERT over all focus nodes of its shape at once. The rules target
+    classes (sh:targetClass), whose instances include those of their subclasses, as in SHACL."""
+    updates = []
+    for shape, rule in rules.subject_objects(SH.rule):
+        if (rule, RDF.type, SH.SPARQLRule) not in rules:
+            raise ValueError(f"{rule}: a reasoning rule is an sh:SPARQLRule")
+        classes = list(rules.objects(shape, SH.targetClass))
+        if not classes or set(rules.predicates(shape)) & {SH.targetNode, SH.targetSubjectsOf, SH.targetObjectsOf}:
+            raise ValueError(f"{shape}: a reasoning rule's shape targets classes (sh:targetClass) only")
+        construct = str(rules.value(rule, SH.construct))
+        head, _, body = construct.partition("CONSTRUCT")
+        template, _, where = body.partition("WHERE")
+        where = where.strip()
+        if not (where.startswith("{") and where.endswith("}")):
+            raise ValueError(f"{rule}: CONSTRUCT … WHERE {{ … }} expected")
+        targets = " UNION ".join(f"{{ ?this a/rdfs:subClassOf* <{c}> }}" for c in classes)
+        updates.append(
+            f"{head}INSERT {template.strip().replace('$this', '?this')}\n"
+            f"WHERE {{ {targets} {where[1:-1].replace('$this', '?this')} }}"
+        )
+    return updates
+
+
+def infer_into(store: ox.Store, rules: Graph) -> None:
+    """Everything the rules infer, added to the store until nothing new follows."""
+    if len(rules):
+        until_fixpoint(store, rule_updates(rules))
+
+
 def infer(graph: Graph, rules: Graph) -> Graph:
     """A copy of the graph with everything the rules infer, applied until nothing new follows."""
-    inferred = Graph()
-    inferred += graph
-    if len(rules):
-        shacl_rules(inferred, shacl_graph=rules, inplace=True, iterate_rules=True)
-    return inferred
+    store = to_store(graph)
+    infer_into(store, rules)
+    return add_quads(Graph(), store.quads_for_pattern(None, None, None, ox.DefaultGraph()))
 
 
 def inferred_properties(ontology: Graph) -> set[URIRef]:

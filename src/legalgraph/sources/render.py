@@ -91,7 +91,7 @@ class LineRenderer:
         """Elements whose content is not text: skipped, or replaced by one character."""
         if name in SKIPPED:
             return True
-        if name in ("note", "page"):  # footnote mark or page break in authored XML: not part of the text
+        if name in ("note", "page", "aside"):  # footnote mark, page break, margin text: not part of the text
             if self.marks:
                 self.text(NOTE_MARK)
             return True

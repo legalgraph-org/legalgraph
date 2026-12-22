@@ -2,15 +2,13 @@
 
 from dataclasses import dataclass, field
 
-from pyshacl import validate as shacl_validate
-from rdflib import RDF, Graph, Literal, URIRef
-from rdflib.namespace import SH
+from rdflib import RDF, Graph, URIRef
 from rdflib.term import Node
 
-from legalgraph import LG, LGO, LGV
+from legalgraph import LG, LGO, LGV, shacl
 from legalgraph.load import Sources, load_all
 from legalgraph.localisation import describe, line_mismatches, orphans, pending
-from legalgraph.reasoning import infer, load_rules, stated_inferences
+from legalgraph.reasoning import load_rules, stated_inferences
 
 
 @dataclass
@@ -49,33 +47,15 @@ def undefined_terms(data: Graph, ontology: Graph) -> list[str]:
 
 def shacl_results(data: Graph, ontology: Graph, shapes: Graph, rules: Graph) -> tuple[list[str], list[str]]:
     """Violations and warnings of the shapes, on the data with the ontology and everything the rules infer."""
-    # The ontology is merged into the data graph here rather than passed as ont_graph: pyshacl's own
-    # mixing left vocabulary types invisible to some sh:class and SPARQL constraints (pyshacl 0.40).
-    merged = Graph()
-    merged += data
-    merged += ontology
-    conforms, results, _ = shacl_validate(infer(merged, rules), shacl_graph=shapes, inference="rdfs")
-    if conforms:
-        return [], []
-    found: dict[Node, set[str]] = {SH.Violation: set(), SH.Warning: set()}
-    for result in results.subjects(RDF.type, SH.ValidationResult):
-        severity = results.value(result, SH.resultSeverity)
-        found.setdefault(severity, set()).add(result_message(data, results, result))
-    return sorted(found[SH.Violation]), sorted(found[SH.Warning])
-
-
-def result_message(data: Graph, results: Graph, result: Node) -> str:
-    focus = results.value(result, SH.focusNode)
-    path = results.value(result, SH.resultPath)
-    value = results.value(result, SH.value)
-    message = results.value(result, SH.resultMessage)
-    where = qname(data, focus) if focus is not None else "?"
-    if isinstance(path, URIRef):
-        where += f" {qname(data, path)}"
-    if isinstance(value, URIRef):
-        where += f" ({qname(data, value)})"
-    text = str(message) if isinstance(message, Literal) else "violates a shape"
-    return f"{where}: {text}"
+    found: dict[str, set[str]] = {"Violation": set(), "Warning": set()}
+    for result in shacl.validate(data, ontology, shapes, rules):
+        where = qname(data, URIRef(result.focus))
+        if result.path:
+            where += f" {qname(data, URIRef(result.path))}"
+        if result.value and result.value_is_iri:
+            where += f" ({qname(data, URIRef(result.value))})"
+        found[result.severity].add(f"{where}: {result.message or 'violates a shape'}")
+    return sorted(found["Violation"]), sorted(found["Warning"])
 
 
 def shacl_violations(data: Graph, ontology: Graph, shapes: Graph, rules: Graph) -> list[str]:

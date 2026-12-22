@@ -104,6 +104,18 @@ the rules against them. The website's checklist evaluates the same rules in the 
 4. Every non-English text has a current English translation (see [translations.md](translations.md)),
    unless it is an official language version of an English text (EU law).
 
+Python runs the tools; the heavy work is done in Rust libraries with Python bindings:
+[Oxigraph](https://github.com/oxigraph/oxigraph) parses the Turtle, applies the reasoning rules and
+the RDFS closure as SPARQL updates until nothing new follows, and
+[rudof](https://github.com/rudof-project/rudof) checks the SHACL shapes. `legalgraph sources verify`
+reads PDF originals with [pdf_oxide](https://github.com/yfedoseev/pdf_oxide), except one that declares a
+`pdf_encoding`, whose shown bytes pypdf reads. The data itself is handled as an rdflib graph.
+
+rudof, like the SHACL specification, evaluates a SPARQL constraint once per focus node. A
+`FILTER NOT EXISTS` that walks a property path (`eli:is_part_of*`) inside it is then walked again
+for every node; write it as an `OPTIONAL` that binds a flag, then `FILTER (!BOUND(?flag))`, as in
+`GroundedDisclosureShape`.
+
 ## Identifiers
 
 | Prefix | Namespace | Used for |

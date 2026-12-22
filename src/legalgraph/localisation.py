@@ -24,6 +24,7 @@ from rdflib import RDF, XSD, Graph, Literal, URIRef
 from rdflib.term import Node
 
 from legalgraph import LG, LGO, LGV
+from legalgraph.load import parse_turtle
 from legalgraph.turtle import serialize
 
 TRANSLATIONS_SUBDIR = Path("translations") / "en"
@@ -163,7 +164,7 @@ def read_worklist(path: Path) -> list[WorkItem]:
 def read_translations(data_dir: Path) -> Graph:
     translations = Graph()
     for path in sorted((data_dir / TRANSLATIONS_SUBDIR).glob("*.ttl")):
-        translations.parse(path, format="turtle")
+        parse_turtle(path, translations)
     return translations
 
 

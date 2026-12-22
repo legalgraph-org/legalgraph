@@ -7,7 +7,7 @@ from rdflib import Graph, Literal
 
 from legalgraph import ELI, LG, LGO, LGV, localisation
 from legalgraph.cli import QUERIES_DIR, cli, run_query
-from legalgraph.load import DEFAULT_DATA_DIR, DEFAULT_ONTOLOGY_DIR, Sources, load_all
+from legalgraph.load import DEFAULT_DATA_DIR, DEFAULT_ONTOLOGY_DIR, Sources, load_all, parse_files
 from legalgraph.validate import validate
 
 
@@ -149,3 +149,14 @@ def test_an_official_language_version_needs_no_translation(sources: Sources) -> 
     german = LG["EU-2016-679-art13-1-q1-de"]
     assert (german, LGO.languageVersionOf, LG["EU-2016-679-art13-1-q1"]) in data
     assert not any(item.subject == str(german) for item in localisation.pending(data, ontology))
+
+
+def test_a_turtle_mistake_is_reported_with_its_file_and_line(tmp_path: Path) -> None:
+    good = tmp_path / "good.ttl"
+    good.write_text('@prefix lg: <https://legalgraph.org/id/> .\nlg:a lg:b "c"@de, 1 .\n')
+    bad = tmp_path / "bad.ttl"
+    bad.write_text('@prefix lg: <https://legalgraph.org/id/> .\nlg:a lg:b "unterminated .\n')
+    graph, errors = parse_files([good, bad])
+    assert len(graph) == 2
+    assert [error.path for error in errors] == [bad]
+    assert "line 2" in errors[0].message

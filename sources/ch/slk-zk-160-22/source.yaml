@@ -14,9 +14,9 @@
 # 2026-11-28. The SLK's site states that its published decisions may be
 # reproduced by third parties in full or in part provided the wording is
 # unaltered and the decision is cited with the SLK's name and case number —
-# hence `reuse-with-attribution`. pypdf reads the text layer as Unicode, so no
+# hence `reuse-with-attribution`. The text layer reads as Unicode, so no
 # `pdf_encoding` is declared. `legalgraph sources verify` checks each
-# transcribed paragraph word for word against the decoded text layer.
+# transcribed paragraph word for word against the text layer.
 #
 # CONTEXT: the SLK's own summary of its 2022 annual report states the holding
 # in plain terms — whoever creates a Facebook page to sell through it must give
