@@ -3,11 +3,14 @@
 const escape = (text: string) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 export function highlightXml(xml: string): string {
-  return escape(xml).replace(/&lt;(\/?)([\w:.-]+)((?:\s+[\w:.-]+="[^"]*")*)\s*(\/?)&gt;/g, (_match, close, name, attrs, selfClose) => {
-    const attributes = (attrs as string).replace(/\s+([\w:.-]+)="([^"]*)"/g, (_m, key: string, value: string) => {
-      const annotated = key.startsWith("lga:") || key === "xmlns:lga";
-      return ` <span class="${annotated ? "xml-mla" : "xml-attr"}">${key}</span>=<span class="${annotated ? "xml-mla-value" : "xml-value"}">"${value}"</span>`;
-    });
-    return `<span class="xml-tag">&lt;${close}${name}</span>${attributes}<span class="xml-tag">${selfClose}&gt;</span>`;
-  });
+  return escape(xml).replace(
+    /&lt;(\/?)([\w:.-]+)((?:\s+[\w:.-]+="[^"]*")*)\s*(\/?)&gt;/g,
+    (_match, close, name, attrs, selfClose) => {
+      const attributes = (attrs as string).replace(/\s+([\w:.-]+)="([^"]*)"/g, (_m, key: string, value: string) => {
+        const annotated = key.startsWith("lga:") || key === "xmlns:lga";
+        return ` <span class="${annotated ? "xml-mla" : "xml-attr"}">${key}</span>=<span class="${annotated ? "xml-mla-value" : "xml-value"}">"${value}"</span>`;
+      });
+      return `<span class="xml-tag">&lt;${close}${name}</span>${attributes}<span class="xml-tag">${selfClose}&gt;</span>`;
+    },
+  );
 }

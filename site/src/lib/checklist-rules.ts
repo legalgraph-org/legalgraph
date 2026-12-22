@@ -39,7 +39,12 @@ export function offeredIn(established: string, markets: Set<string>): Set<string
 
 /** The conditions that hold: the facts, those tied to where the business is established or offers its
  * services, and every derived condition they imply. */
-export function holding(conditions: Condition[], facts: Set<string>, established: string, markets: Set<string>): Set<string> {
+export function holding(
+  conditions: Condition[],
+  facts: Set<string>,
+  established: string,
+  markets: Set<string>,
+): Set<string> {
   established = establishment(conditions, facts, established);
   const offered = offeredIn(established, markets);
   const holds = new Set(facts);
@@ -52,7 +57,10 @@ export function holding(conditions: Condition[], facts: Set<string>, established
     changed = false;
     for (const c of conditions) {
       if (holds.has(c.id)) continue;
-      if ((c.anyOf.length && c.anyOf.some((x) => holds.has(x))) || (c.allOf.length && c.allOf.every((x) => holds.has(x)))) {
+      if (
+        (c.anyOf.length && c.anyOf.some((x) => holds.has(x))) ||
+        (c.allOf.length && c.allOf.every((x) => holds.has(x)))
+      ) {
         holds.add(c.id);
         changed = true;
       }

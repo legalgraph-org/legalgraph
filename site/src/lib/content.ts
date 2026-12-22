@@ -24,6 +24,8 @@ async function localized<C extends "blog" | "legal">(
   slug: string,
   locale: SupportedLocale,
 ): Promise<Localized<CollectionEntry<C>>> {
+  // Astro types getEntry() with a template-literal id as possibly not a Promise; it is an async function.
+  // oxlint-disable-next-line typescript/await-thenable
   const own = locale === SOURCE_LOCALE ? undefined : await getEntry(collection, `${slug}.${locale}`);
   const english = await getEntry(collection, slug);
   const entry = (own ?? english) as CollectionEntry<C> | undefined;
@@ -35,7 +37,10 @@ async function localized<C extends "blog" | "legal">(
 
 /** Published articles in a language, newest first. Drafts are visible in `astro dev` only. */
 export async function articles(locale: SupportedLocale): Promise<Localized<CollectionEntry<"blog">>[]> {
-  const english = await getCollection("blog", (entry) => !isTranslation(entry.id) && (import.meta.env.DEV || !entry.data.draft));
+  const english = await getCollection(
+    "blog",
+    (entry) => !isTranslation(entry.id) && (import.meta.env.DEV || !entry.data.draft),
+  );
   const posts = await Promise.all(english.map((entry) => localized("blog", entry.id, locale)));
   return posts.sort((a, b) => b.entry.data.published.getTime() - a.entry.data.published.getTime());
 }

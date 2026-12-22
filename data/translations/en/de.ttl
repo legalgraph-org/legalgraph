@@ -266,6 +266,36 @@ lg:DE-BApO-source-legalStatus-d09f82888dae-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-BApO-source .
 
+lg:DE-BDSG-s35-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "0601c44035478f5c51e015eb4772377c99a2a251604b656de4d40aa21baf7a3d" ;
+    lgo:text "(1) If erasure in the case of non-automated data processing is impossible or possible only with disproportionate effort because of the special nature of the storage, and the data subject's interest in erasure is to be regarded as minor, the data subject's right to and the controller's duty to erase personal data pursuant to Article 17(1) of Regulation (EU) 2016/679 — in addition to the exceptions named in Article 17(3) of that Regulation — do not exist. In that case, restriction of processing pursuant to Article 18 of Regulation (EU) 2016/679 takes the place of erasure. The first and second sentences do not apply where the personal data were processed unlawfully."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BDSG-s35-1-q1 .
+
+lg:DE-BDSG-s35-2-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7f1f55748f0b6012d2f72f35df06b9bd9fadb5eed2e5f3274eeae1448e7f0fe0" ;
+    lgo:text "(2) In addition to Article 18(1)(b) and (c) of Regulation (EU) 2016/679, paragraph 1 sentences 1 and 2 apply correspondingly in the case of Article 17(1)(a) and (d) of that Regulation, for as long as and to the extent that the controller has reason to assume that erasure would impair the data subject's legitimate interests. The controller shall inform the data subject of the restriction of processing, unless the information proves impossible or would require disproportionate effort."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BDSG-s35-2-q1 .
+
+lg:DE-BDSG-s35-3-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "72c27916bf594075628c2f9f109527744f554d1bf3ef227b3810803dd3f9826d" ;
+    lgo:text "(3) In addition to Article 17(3)(b) of Regulation (EU) 2016/679, paragraph 1 applies correspondingly in the case of Article 17(1)(a) of that Regulation where statutory or contractual retention periods stand in the way of erasure."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BDSG-s35-3-q1 .
+
 lg:DE-BDSG-s38-1-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -1484,6 +1514,107 @@ lg:DE-BGH-2020-0528-title-556234141f67-en
     lgo:translatedProperty eli:title ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-BGH-2020-0528 .
+
+lg:DE-BGH-2021-0615-rn17-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5393a88924ef051c45b17988eaad1c9380a74d05eca97ab6e4f241cd10fef457" ;
+    lgo:text "aa) The appeal court is, however, correct in holding that the claimant's data-protection right of access is governed by Article 15 GDPR, which has applied directly since 25 May 2018 (Art. 99(2) GDPR; cf. Senate judgment of 27 July 2020 - VI ZR 405/18, BGHZ 226, 285 Rn. 12). Under Article 15(1) GDPR the data subject has the right to obtain from the controller confirmation as to whether personal data concerning him or her are being processed; if that is the case, he or she has a right of access to those personal data and certain further information. Pursuant to Article 15(3) sentence 1 GDPR the controller shall provide a copy of the personal data undergoing processing."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0615-rn17-q1 .
+
+lg:DE-BGH-2021-0615-rn22-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "1a2619ed84d9510640ffe2a4c25efe9f280598665a7a1f258d9dfc41d047d40d" ;
+    lgo:text "(a) Under Article 4(1) first sentence GDPR, 'personal data' means all information relating to an identified or identifiable natural person. Under this definition and the case-law of the Court of Justice of the European Union the concept must be interpreted broadly. It is not confined to sensitive or private information, but potentially covers all kinds of information, both objective and subjective, in the form of statements or assessments, provided that they are information about the person concerned. The latter condition is satisfied where, by reason of its content, its purpose or its effects, the information is linked to a particular person (cf. — still on Article 2(a) of Directive 95/46/EC — CJEU, judgment of 20 December 2017 - Case C-434/16, NJW 2018, 767 Rn. 33-35 with further references; Art. 29 Data Protection Working Party, Opinion 4/2007, WP 136, 10 ff.; on Article 4(1) GDPR cf. Arning/Rothkegel in Taeger/Gabel, DS-GVO/BDSG, 3rd ed. 2019, Art. 4 DS-GVO Rn. 8 ff. with further references; Klar/Kühling in Kühling/Buchner, DS-GVO/BDSG, 3rd ed. 2020, Art. 4(1) DS-GVO Rn. 11 ff.; Klabunde in Ehmann/Selmayr, DS-GVO, 2nd ed. 2018, Art. 4 Rn. 10 f.). Insofar as the respondent's reply in support of the revision argues that Article 15 GDPR should be teleologically reduced, for the purposes of the concept of 'personal data', so that the link to a person within the framework of Article 15 GDPR requires 'significant biographical information' that stands 'in the foreground' of the document in question (so also Härting, CR 2019, 219, 224; for a teleological reduction also Britz/Beyer, VersR 2020, 65, 73 with further references), that view is evidently not reconcilable with the cited case-law of the Court of Justice of the European Union, which can indisputably be applied to the concept of personal data within the meaning of Article 15 read in conjunction with Article 4(1) first sentence GDPR (rejecting also König, CR 2019, 295 Rn. 47; against a limitation at the level of the factual elements also Lembke, NJW 2020, 1841, 1843; Schulte/Welge, NZA 2019, 1110, 1111; Brink/Joos, ZD 2019, 483, 488)."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0615-rn22-q1 .
+
+lg:DE-BGH-2021-0615-rn23-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "bd8dc2b72298b8d2f5482bf6cd2a78a9a862c3197be42801a093b03ef206ae73" ;
+    lgo:text "Pursuant to recital 63 sentence 1 GDPR, the data subject's right of access to the personal data concerning him or her serves the purpose of making him or her aware of the processing (for the concept cf. Art. 4(2) GDPR; for the area of processing covered by the Regulation's material scope cf. Art. 2(1), Art. 4(6) GDPR) and enabling him or her to verify its lawfulness."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0615-rn23-q1 .
+
+lg:DE-BGH-2021-0615-rn24-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f4c948b043692afd68bff4e8be958ab78650993d814cfa2d50a614730e308627" ;
+    lgo:text "(b) On these principles, contrary to the view of the appeal court, the parties' past correspondence, the claimant's 'premium account' and data from the insurance policy as well as the defendant's internal notes and communications cannot be categorically excluded from the scope of Article 15(1) GDPR."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0615-rn24-q1 .
+
+lg:DE-BGH-2021-0615-rn25-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c3c6d7d3aa388756736fdc578b6d4ce727aa6446cc77ef55b6cd566f3976f90e" ;
+    lgo:text "(aa) Letters from the claimant to the defendant are in principle to be regarded as personal data within the meaning of Article 4(1) GDPR in their entire content. The personal information already consists in the fact that the claimant expressed himself as set out in the letter (cf. still on § 4(1) BDSG 1990 — Senate judgment of 23 June 2009 - VI ZR 196/08, BGHZ 181, 328 Rn. 17; on Article 15 GDPR cf. LArbG Baden-Württemberg, BB 2020, 2169, 2174). The defendant's letters to the claimant likewise fall under the right of access insofar as they contain information about the claimant according to the criteria set out above. That the letters are already known to the claimant does not in itself exclude the data-protection right of access, contrary to the view of the appeal court (cf. Brink/Joos ZD 2019, 483, 485; Schmidt-Wudy in BeckOK DatenschutzR, 35th ed. 1.2.2021, Art. 15 DS-GVO Rn. 52.2; but see probably LArbG Niedersachsen, judgment of 9 June 2020 - 9 Sa 608/19, juris Rn. 66; on the contrary regulatory approach regarding the information duties under Articles 13 and 14 GDPR cf. Art. 13(4), Art. 14(5)(a) GDPR and recital 62). The defendant is to state whether it currently processes, in particular stores, the personal data contained in the correspondence. As already set out, the information is to enable the claimant to become aware of the data processing and to verify its lawfulness. He should in particular be able to satisfy himself that the data concerning him are correct and are processed in a permissible manner (cf. CJEU, judgment of 20 December 2017 - Case C-434/16, NJW 2018, 767 Rn. 57). Any awareness the claimant may have had that the correspondence in question was once exchanged is not sufficient in this respect. It must also be borne in mind that the person entitled to access can in principle demand access repeatedly (cf. recital 63 sentence 1, Art. 12(5) sentence 2 GDPR). This likewise speaks against the view of the appeal court that the right of access under Article 15 GDPR is confined to data not yet known to the data subject. Accordingly, any duplicate copies and supplements to the insurance policy to which the claimant's request for access extends, according to the record of the hearing, are also not in principle excluded from the data-protection right of access, insofar as the personal data contained therein are processed by the defendant. It is likewise not apparent why data processed by the defendant on the claimant's premium payments should not in principle be the subject of the right of access."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0615-rn25-q1 .
+
+lg:DE-BGH-2021-0615-rn26-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "ec873ea1bc9683b48e2cea5817bf17ad83870ded9162217c561dd5e6a0df8d92" ;
+    lgo:text "The defendant's correspondence with third parties can, as the appeal court also assumes, likewise contain data relating to the claimant's person. In that respect, however, the appeal court found, unchallenged, that the defendant had stated that such correspondence had not gone beyond the information already provided. With this definitive negative answer the claimant's right of access in respect of this subject matter of the request is fulfilled."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0615-rn26-q1 .
+
+lg:DE-BGH-2021-0615-rn27-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "fc322fe35561e8594bab20f500f298345d1198cf05dc73b03594aa7479f7bcf6" ;
+    lgo:text "(bb) Internal notes or internal communication at the defendant containing information about the claimant can likewise in principle be the subject of the right of access under Article 15(1) GDPR. This is the case, for example corresponding to the assessment of the claimant's letters, in respect of notes recording how the claimant expressed himself by telephone or in personal conversations (cf. OLG Köln, VersR 2020, 81, 85; Schaffland/Holthaus in Schaffland/Wiltfang, DS-GVO/BDSG, Lfg. 3/21, Art. 15 DS-GVO Rn. 1d). Notes on the claimant's state of health also contain personal data. The appeal court's consideration that notes constitute 'internal processes of the defendant' is irrelevant to the concept of personal data. The right of access under Article 15(1) GDPR obviously presupposes, neither in its wording nor in its purpose, that the data in question are externally accessible."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0615-rn27-q1 .
+
+lg:DE-BGH-2021-0615-rn28-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a31900a8cd83a543850c1dc461415cf503dfdf7fc2ce455ab94ec69d876f92e6" ;
+    lgo:text "Insofar as the claimant demands access to the defendant's internal assessments of the claimant's claims under the insurance policy in dispute, it must however be noted that, according to the case-law of the Court of Justice of the European Union, legal analyses can indeed contain personal data, but the assessment of the legal situation made on the basis of those personal data is not itself information about the data subject and hence not personal data (cf. CJEU, judgment of 17 July 2014 - Cases C-141/12 and C-372/12, CR 2015, 103 Rn. 39 ff.). Data on the defendant's commission payments to third parties likewise have no connection to the claimant's person under the criteria developed by the European Court of Justice. The claimant's request for access, which according to the submission in support of the revision is also directed at this, can therefore not be based on the GDPR."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0615-rn28-q1 .
+
+lg:DE-BGH-2021-0615-tenor-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "92b35968a0608d7743ee71f8d854964e0603243f1a7daf3b527dbf3e95084e22" ;
+    lgo:text "The claimant's appeal on points of law against the judgment of the 26th Civil Senate of the Regional Court of Cologne of 19 June 2019 is dismissed as inadmissible insofar as it is directed against the dismissal of the action for a declaratory judgment (claim 5). On the claimant's appeal on points of law, the said judgment is set aside in respect of costs and insofar as the claimant's appeal concerning claims 3 and 4 was dismissed. To the extent of the setting aside, the matter is remanded to the appeal court for new hearing and decision, including on the costs of the appeal proceedings."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0615-tenor-1-q1 .
+
+lg:DE-BGH-2021-0615-title-51845b47994c-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "51845b47994c532093cf774ba9e4c60fd9a8a11865075c26609aa5e748109f1a" ;
+    lgo:text "Federal Court of Justice, judgment of 15 June 2021 – VI ZR 576/19"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-BGH-2021-0615 .
 
 lg:DE-BGH-2021-0909-ls-d-q1-en
     a lgo:Translation ;
@@ -2963,6 +3094,150 @@ lg:DE-DLInfoV-source-legalStatus-db47b870273c-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-DLInfoV-source .
 
+lg:DE-DSK-KP1-altes-recht-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8cba694a826bdab9b5384f31aa69f6b6a35dc2dd5ca9b94dea0cd8900b1082fd" ;
+    lgo:text "The register of processing ('Verfahrensverzeichnis') known from the BDSG (§ 4g(2) and (2a) BDSG; called an 'overview' there) is replaced under the GDPR by a (written or electronic) register of all processing activities involving personal data. This register covers all — including partially — automated processing as well as non-automated processing of personal data that is stored in, or is to be stored in, a filing system."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP1-altes-recht-q1 .
+
+lg:DE-DSK-KP1-ausblick-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "eea406ebfc8c4c79fab8d4956b5d2c2c86bdef7dc8ccdc48dfb7ef6c1cb80faa" ;
+    lgo:text "The register of processing activities under the GDPR, like the previous internal processing registers, will play an essential role in being able to comply with data protection requirements at all. Only those who know their own processing processes can take targeted measures to ensure lawful processing of personal data. The German supervisory authorities will provide a model template and further guidance for a register of processing activities under Art. 30 GDPR in 2017."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP1-ausblick-q1 .
+
+lg:DE-DSK-KP1-empfehlung-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c097089be8ab545dd2daab7e849d8e8bc18c1259f8c519adfe6289f90f244e1d" ;
+    lgo:text "It is advisable to draw up a complete register of processing activities in good time, in one's own interest. The register of processing activities serves as an essential basis for structured data protection documentation and helps the controller demonstrate under Art. 5(2) GDPR that the requirements of the GDPR are complied with (accountability). The transitional period until the GDPR applies on 25 May 2018 should be used to adapt the existing process documentation to the new requirements."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP1-empfehlung-q1 .
+
+lg:DE-DSK-KP1-fallgruppen-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8f98a8b6520377fcedb080e95ca03cba071b8964eb8a5ba96277a9a4c63b000d" ;
+    lgo:text "The obligation to keep a register of processing activities therefore already exists if at least one of the stated groups of cases is met. Since, unlike Art. 35 GDPR (data protection impact assessment), it does not depend on the processing being likely to entail a high risk to the rights and freedoms of natural persons, but every risk to rights and freedoms regarding the processing must be considered, compiling a register of processing activities will often be required."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP1-fallgruppen-q1 .
+
+lg:DE-DSK-KP1-inhalt-auftragsverarbeiter-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "25f91293d2877e99f734e6055d16b3a366363cc5dc5030148552528aeac39ddb" ;
+    lgo:text "A register at the processor covering all categories of activities carried out on behalf of a controller was not previously required under the BDSG. Under Art. 30(2) GDPR, however, such a register must now be drawn up. Here too the mandatory details are manageable, so the effort of producing this register will be classified as rather low."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP1-inhalt-auftragsverarbeiter-q1 .
+
+lg:DE-DSK-KP1-inhalt-verantwortliche-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8cfd2b427cfb3bbd4946d2c718354ed4c70a0d780eee1be972b55b640b007f7c" ;
+    lgo:text "Under Art. 30(1) GDPR, the controllers' register must contain essential information on the processing, such as the purposes of processing and a description of the categories of personal data, data subjects and recipients. Controllers that already have a structured register of processing or structured data protection documentation for their processes should have no problems with the mandatory details required by the new GDPR article."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP1-inhalt-verantwortliche-q1 .
+
+lg:DE-DSK-KP1-kein-oeffentlich-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7b82542418c542e5fbea876821cf46db7ef7c5dbeeb54cc89914ac84fc333407" ;
+    lgo:text "Unlike under the previous BDSG, the GDPR does not provide for any possibility for everyone to inspect the register of processing activities. Likewise, the notification obligations previously laid down in § 4d and § 4e BDSG for certain companies to notify the supervisory authority lapse with the GDPR."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP1-kein-oeffentlich-q1 .
+
+lg:DE-DSK-KP1-rechenschaft-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2b6d5d329a22306a9d5a45f9d1571979e7aea98d7792b8c8c1515996d4febaa9" ;
+    lgo:text "Drawing up the register of processing activities does not by any means fulfil all documentation obligations required by the GDPR. The register is only one building block for complying with the accountability principle laid down in Art. 5(2). For example, the existence of consents (Art. 7(1)), the lawfulness of the entire processing (Art. 24(1)) and the outcome of data protection impact assessments (Art. 35(7)) must also be demonstrated by corresponding documentation."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP1-rechenschaft-q1 .
+
+lg:DE-DSK-KP1-rechtsfolgen-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a11dc19e650e8684d3d5772ba229928714e074c7bc88aa07143ccfb4daeeb6dc" ;
+    lgo:text "Violations arising from a missing or incomplete register or from failing to present the register when requested by the supervisory authority can be sanctioned with a fine under Art. 83(4)(a) GDPR."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP1-rechtsfolgen-q1 .
+
+lg:DE-DSK-KP1-title-5019af1d5ff4-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5019af1d5ff459a436177ccfa8f8485835759c118a37fc0b92eb7cee28c8fd42" ;
+    lgo:text "Kurzpapier Nr. 1: Register of processing activities – Art. 30 GDPR"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP1 .
+
+lg:DE-DSK-KP1-tom-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "6df3297cd7e815751afb30e8121e0a1b38a54b422ee1fca2236635577ee25920" ;
+    lgo:text "Art. 30(1)(g) and Art. 30(2)(d) GDPR provide that the register should, where possible, contain a general description of the technical and organisational measures pursuant to Art. 32(1) GDPR. The GDPR does not directly indicate how detailed this description must be. In any event, the description of the measures under Art. 32 GDPR should be specific enough to enable the supervisory authorities to carry out an initial review of lawfulness."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP1-tom-q1 .
+
+lg:DE-DSK-KP1-unter-250-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e024be1201ee5f1ac6d9675f3c18b5d9362c988b3447216b611fc63672fe2de8" ;
+    lgo:text """Companies and organisations with fewer than 250 employees do not have to keep a register of processing activities, unless the controller or processor carries out processing of personal data that
+- poses a risk to the rights and freedoms of data subjects (this regularly includes cases of scoring and monitoring measures) or
+- is not merely occasional (e.g. regular processing of customer or employee data) or
+- concerns special categories of data within the meaning of Art. 9(1) GDPR (religious data, health data, etc.) or criminal convictions and offences within the meaning of Art. 10 GDPR."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP1-unter-250-q1 .
+
+lg:DE-DSK-KP1-verpflichtet-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e1bb0a4cb584bbfa5ae9e128957b5485e995f06ed33a05d23b646d9e408389ee" ;
+    lgo:text "In principle, every controller (e.g. company, freelancer, association) — and, new under the GDPR — every processor is obliged to draw up and keep such a register. In practice, given the differences in the processes used, it will necessarily often have to consist of a series of individual contributions. The register of processes will thus be the sum of the individual process descriptions."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP1-verpflichtet-q1 .
+
+lg:DE-DSK-KP1-vorlage-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "08d9d0cf40e2c1f8ad8e91935b47961c3a321533d801ff7d95c3ad07ccaf79cc" ;
+    lgo:text "The registers must nevertheless be drawn up and kept, since they must be made available to the supervisory authorities at any time on request (see Art. 30(4) GDPR and Recital 82)."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP1-vorlage-q1 .
+
 lg:DE-DSK-KP11-anwendbarkeit-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -3033,6 +3308,796 @@ lg:DE-DSK-KP11-unbegrenzt-q1-en
     lgo:translatedOn "2026-12-17"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-DSK-KP11-unbegrenzt-q1 .
+
+lg:DE-DSK-KP18-abhilfemassnahmen-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "adc4671e07649a947d8c109ca6fbae6ed89107f67af822e8a195a50bba976ff3" ;
+    lgo:text "In principle, the risk of a processing must be contained by means of remedial measures. Often this will be achieved with technical and organisational measures (TOMs) corresponding to the state of the art, which are suitable for adequately safeguarding the rights and freedoms of the data subjects by containing the probability of occurrence and/or the severity of the possible damage. This also includes measures to contain undesirable events (e.g. attacks by cybercriminals), such as the classic security measures from information security, which however must be assessed with regard to the protection of the data subjects and not of the controllers."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-abhilfemassnahmen-q1 .
+
+lg:DE-DSK-KP18-abschaetzung-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "ed0a93ed817d38f483f8f6f8e6bb9503fd774d6c3d5c5c152f7f31d9f1c475cb" ;
+    lgo:text "For each possible damage, the probability of occurrence and severity are estimated. In all but a few exceptional cases these cannot be expressed mathematically. Nevertheless, the GDPR requires the risk to be assessed on the basis of objective criteria (Recital 76). In particular in cases of immaterial damage, such as damage to reputation, it must also be assessed — on the basis of objective criteria — how serious the possible negative consequences for the conduct of life of the data subjects are to be classified."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-abschaetzung-q1 .
+
+lg:DE-DSK-KP18-ausgangsrisiko-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "494933be13cf9a586efb013cec46d586c9743723d9d78fac07d1feea6fbc35f1" ;
+    lgo:text "The procedure described up to this point determines the baseline risk of a data processing, taking into account the circumstances of the processing."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-ausgangsrisiko-q1 .
+
+lg:DE-DSK-KP18-beispiel-kreditwuerdigkeit-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "bce294295762ebdc7d578f9bfc8e907a545e520fea5af4ef286e53df70e5429c" ;
+    lgo:text "An example of this can be an erroneous entry in a file for house bans or an incorrect classification of creditworthiness — a violation of the accuracy principle under Art. 5(1)(d) GDPR — which can in turn lead to financial consequential damage and damage to reputation."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-beispiel-kreditwuerdigkeit-q1 .
+
+lg:DE-DSK-KP18-beispiel-offenlegung-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "27f453d9cebdb38c7a4046c76a507d2d9daf4a286cc62e3cb50a71cbcb44725c" ;
+    lgo:text "If the damage event is, for example, the unintended disclosure of a person's sexual orientation, then both the probability of this disclosure and of the further damage resulting from it must be estimated. The probabilities of the various paths that can lead to such disclosure accumulate here. In the example given, insufficient precautions by the controller, careless handling of the information by employees under his direct responsibility, technical malfunctions or spying by third parties are among the paths to be considered."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-beispiel-offenlegung-q1 .
+
+lg:DE-DSK-KP18-beispiele-schaeden-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "cebaf7b2c9dc76b5cc07d35ae603478eb4307b2263de4f265377a4f99e62be8c" ;
+    lgo:text """Examples of possible damage include:
+- discrimination
+- identity theft or fraud
+- financial loss
+- damage to reputation
+- economic or social disadvantages
+- hindrance of the exercise of rights and prevention of control by data subjects
+- exclusion from or restriction of the exercise of rights and freedoms
+- profiling by evaluation of personal aspects
+- physical damage resulting from actions based on incorrect or disclosed data"""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-beispiele-schaeden-q1 .
+
+lg:DE-DSK-KP18-beschreibung-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f399ab6d2987517de986766aa4c7a8fa0f4f83959c817e45479762d213b513cd" ;
+    lgo:text "The basis of a risk assessment must be a concrete description of the facts on which the risk is to be assessed."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-beschreibung-q1 .
+
+lg:DE-DSK-KP18-denkbare-folgen-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4df0aa5def09984907f67318b7ec96d261abc8b6b649e58ef22c662b0732d509" ;
+    lgo:text "Ultimately, all conceivable negative consequences of the data processing for the rights and freedoms of natural persons, their economic, financial and immaterial interests, their access to goods or services, their professional and social standing, their state of health and all their other legitimate interests must be considered."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-denkbare-folgen-q1 .
+
+lg:DE-DSK-KP18-eindaemmung-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f3e1a36f899393fb4d75de37f8a98d65dd1016b0da08cb8eac42ecc6dd69be4a" ;
+    lgo:text "The next step is to determine the measures for adequate containment of the risks, in the context of a data protection impact assessment or — if no high risk is to be expected — in a simplified procedure."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-eindaemmung-q1 .
+
+lg:DE-DSK-KP18-eintrittswahrscheinlichkeit-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "3e52331053bc22a43b5733ad2f5c415efc8ff69a2bd1eb1c5c4b2196a73d884b" ;
+    lgo:text "The probability of occurrence of a risk describes with what probability a certain event (which may itself also be damage) occurs and with what further probability consequential damage can result."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-eintrittswahrscheinlichkeit-q1 .
+
+lg:DE-DSK-KP18-er-eintritt-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "35214f218bb58bcd81d01329ec0ed4b45ad622faa3f3e0b1d96ad2ba680dc8e5" ;
+    lgo:text """For each already identified possible damage, the events that can lead to its realisation are determined. These consist of non-compliance with the data protection principles under Art. 5(1) GDPR and the non-granting of data subject rights under Arts. 12 ff. GDPR, in particular:
+- unauthorised or unlawful processing
+- processing in bad faith
+- processing that is non-transparent to the data subject
+- unauthorised disclosure of and access to data
+- unintended loss, destruction or damage to data
+- refusal of data subject rights
+- use of the data by the controller for incompatible purposes
+- processing of unanticipated data
+- processing of incorrect data
+- processing beyond the storage period"""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-er-eintritt-q1 .
+
+lg:DE-DSK-KP18-ereignis-verarbeitung-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "30e4703aa724cab54eeac72deedd490740a8e7be02e67cb0401efc0c5b83462d" ;
+    lgo:text "For damage arising from the processing itself, the event consists in precisely that processing."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-ereignis-verarbeitung-q1 .
+
+lg:DE-DSK-KP18-fazit-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7a587bdcf52bc1c9bb38f24e0361cc983fd45df39d1ac4fc47392d8e3266a650" ;
+    lgo:text "The objective determination and assessment of the risk of processing personal data in the sense described above is necessary in order to establish how the rights and freedoms of natural persons are effectively protected."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-fazit-q1 .
+
+lg:DE-DSK-KP18-fragen-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "7c5dcc12b65923c1afc958093e4790ea8d7f9f915fb0a54afd6ca14ef8971ae0" ;
+    lgo:text """To identify data protection risks, it is advisable to start from the following questions:
+a. What damage can be caused to natural persons on the basis of the data to be processed?
+b. What can cause the damage, i.e. through which events can it arise?
+c. Through which actions and circumstances can these events occur?"""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-fragen-q1 .
+
+lg:DE-DSK-KP18-grenzfaelle-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "68022906f19917f1d628b65ba2f832fc5caf8299963ebe2ce674a0cd11a03a84" ;
+    lgo:text "When assessing the risk using the matrix, cases can arise in which the occurrence of the damage is relatively probable or the potential damage would be particularly severe, so that boundary areas between the risk levels may be affected. Two colours are entered in the fields of the matrix. This shows that in these borderline cases an individual case-by-case assessment is necessary. In case of doubt this can lead to the conclusion that, despite the result of the generic assessment using the matrix, the individual case appears so serious that a high risk nevertheless exists. Conversely, in an individual case, for example, a minor possible damage with an assessable probability of occurrence can represent a low risk."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-grenzfaelle-q1 .
+
+lg:DE-DSK-KP18-grundrechte-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e58ff47d5e39b4beedc0c2c0f87018d584f664298c906b9cfd4f553095526659" ;
+    lgo:text "Every processing of personal data involves at least an interference with the fundamental right to protection of personal data (cf. Art. 8 CFR). In addition, other fundamental rights may be affected, such as respect for family life in Art. 7 CFR or freedom of opinion and assembly in Arts. 11 and 12 CFR or the right to non-discrimination in Art. 21 CFR. These interferences lead to damage if they are not justified."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-grundrechte-q1 .
+
+lg:DE-DSK-KP18-hoechste-klasse-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "eb2322c3cf4ce919a9150686b973a2041cdc40a70e199af165ac2593b8c7a114" ;
+    lgo:text "As the risk of the processing as a whole, the highest risk class of the individual risks is in principle to be assumed. If many individual risks are present in this risk class, however, it may be necessary in individual cases to assume a higher risk class."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-hoechste-klasse-q1 .
+
+lg:DE-DSK-KP18-negative-folgen-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c71f2f74969bb7016f12e0dd79925d0c04dd16df3e37ca8d0bf38c2fd4b18933" ;
+    lgo:text "The negative consequences of the planned processing itself must be considered. This also includes restrictions on rights and freedoms, for example when data subjects refrain from exercising their rights out of fear of disadvantages (e.g. abstaining from participating in a demonstration due to extensive surveillance). Negative consequences of deviations from the planned processing must also be considered (e.g. data access by unauthorised persons or bodies, unauthorised disclosure or linking of data, accidental destruction of data, failure of or restrictions to planned processes, unintended or intentional unauthorised alteration of data, non-fulfilment of a right of access). The deviations can lead to unlawful processing or processing violating the data protection principles."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-negative-folgen-q1 .
+
+lg:DE-DSK-KP18-phasen-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "93392b9156bf2834c587fbeba72753dff8a683e2dfb371277cf3fb9dac0ac57b" ;
+    lgo:text """The following phases must be gone through for the risk assessment:
+1. Risk identification
+2. Estimation of the probability of occurrence and severity of possible damage
+3. Assignment to risk levels"""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-phasen-q1 .
+
+lg:DE-DSK-KP18-pruefung-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "297f2eb1d508d37db6df77f85abfddcf0cdf673fc7061526ef27e1cb5148e4d2" ;
+    lgo:text "The controller must carefully examine (and, in accordance with Art. 5(2) GDPR, have documented as evidence of compliance with the requirements of the GDPR) whether he has taken all measures available to him under the principle of proportionality to contain the risk before commencing a processing."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-pruefung-q1 .
+
+lg:DE-DSK-KP18-rechte-auslegung-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "11f87644c34a62d5f8e5e10df52e77b298f29ece5407815be970753e09e66991" ;
+    lgo:text "The starting point for interpreting this concept is the fundamental right to protection of personal data under Art. 8 CFR, but it in principle covers all fundamental rights that are protected at least indirectly by data protection law. In particular, the principles for the processing of personal data laid down in Art. 5 GDPR and the provisions on data subject rights (Art. 12 ff. GDPR) also serve this protection."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-rechte-auslegung-q1 .
+
+lg:DE-DSK-KP18-rechte-begriff-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "09a187d5a920ba71158a6d2a461a7d816c3250a7f8d7fc0c7d243cb41099def3" ;
+    lgo:text "'Rights and freedoms of natural persons' is a central concept in the GDPR. Pursuant to Art. 1(2) GDPR, the aim of the GDPR is to protect the fundamental rights and freedoms of natural persons. These are determined by the Charter of Fundamental Rights of the European Union (Charter of Fundamental Rights – CFR) and the European Convention on Human Rights (ECHR). The concept of rights and freedoms of natural persons also includes statutory individual rights under ordinary law. It is to be interpreted in the context of European law and not according to purely national understanding."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-rechte-begriff-q1 .
+
+lg:DE-DSK-KP18-rechte-zentral-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "27c7b8c8558e7248ecce55b6b2c3a83a0992a58cfda2b98e076586b5165783eb" ;
+    lgo:text "The rights and freedoms of natural persons are central to the assessment of a risk under the GDPR. Every processing of personal data is at least an interference with the fundamental right to the protection of personal data, which must be justified by a legal basis (Art. 8 CFR and Art. 6 GDPR)."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-rechte-zentral-q1 .
+
+lg:DE-DSK-KP18-rechtsfolgen-bei-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "80251b2c7d003779d61af0201da8ac0b38d0ec156f54db0506b9cd9b95e75d15" ;
+    lgo:text """The risk with regard to legal consequences under the GDPR is relevant in particular for:
+- the responsibility of the controller (Art. 24(1) GDPR)
+- data protection by design (Art. 25(1) GDPR)
+- security of processing (Art. 32 GDPR)
+- dealing with a personal data breach (Arts. 33, 34 GDPR)
+- data protection impact assessment and prior consultation (Arts. 35, 36 GDPR)"""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-rechtsfolgen-bei-q1 .
+
+lg:DE-DSK-KP18-rechtsfolgen-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5fcf362347dff7903c7fee1bd3191d6efa94832ea6034c9c463ad0511bf4af26" ;
+    lgo:text "The GDPR uses the distinctions 'risk' and 'high risk' (e.g. Recital 76). In addition, the formulation 'unlikely to result in a risk' is used throughout (Art. 27(2)(a) and Art. 33(1) GDPR). Since there can be no completely risk-free processing, the formulation 'not result in a risk' is to be understood, in accordance with its purpose and meaning, as 'only result in a low risk'. The aim of the risk assessment is therefore to determine the risks according to the levels 'low risk', 'risk' and 'high risk'."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-rechtsfolgen-q1 .
+
+lg:DE-DSK-KP18-restrisiko-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "74196ab5b4fb994ad351c68a5bf59944263e4463a8466d483ca9c8171a15816b" ;
+    lgo:text "The risk remaining after implementation of these measures is called the residual risk. If this residual risk is to be classified as high, the obligation of prior consultation under Art. 36 GDPR arises."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-restrisiko-q1 .
+
+lg:DE-DSK-KP18-risiko-begriff-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b521ac45df9d54797e1349ef9cb16094856e626cd32573e5146a0ec1700863a7" ;
+    lgo:text "A risk within the meaning of the GDPR is the existence of the possibility that an event occurs which itself constitutes damage (including unjustified interference with the rights and freedoms of natural persons) or can lead to further damage for one or more natural persons. It has two dimensions: first, the severity of the damage, and second, the probability that the event and the consequential damage will occur."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-risiko-begriff-q1 .
+
+lg:DE-DSK-KP18-risiko-definition-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "ee32bec12541898bf306517ff36fe465f534ae8c1785d1aad614d999558d32e9" ;
+    lgo:text "The term 'risk' is not expressly defined in the GDPR. From Recitals 75 and 94 sentence 2 GDPR, the following definition can be derived:"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-risiko-definition-q1 .
+
+lg:DE-DSK-KP18-risikomatrix-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "86902982c6820092c21fe90dc1c1eb5216335e3f55f95febb2a61c9b2dc28b09" ;
+    lgo:text "The following matrix can be used to assess the risk of processing according to the probability of occurrence and the severity of the possible damage:"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-risikomatrix-q1 .
+
+lg:DE-DSK-KP18-risikoquellen-beschaeftigte-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "df6fe2e107c3fd4a7c9bad1a412600eebeceb39a6dbbdf66261b20eda6fd7dcb" ;
+    lgo:text "Another example is employees who intentionally violate instructions on handling personal data or intentionally act without authorisation in pursuit of their own interests."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-risikoquellen-beschaeftigte-q1 .
+
+lg:DE-DSK-KP18-risikoquellen-externe-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "39f4297edc2593f3fd0ffbdeed36c71de989d99cad68fdfac4bd1edff22e28f5" ;
+    lgo:text "Furthermore, risks from unauthorised attackers such as cybercriminals must be taken into account. Risk sources may also be state authorities that can gain unauthorised access. Finally, risk sources can lie with communication partners with whom personal data are lawfully exchanged, or with manufacturers and service providers that provide or maintain information technology, including the software used with it, employed for the processing of personal data or in its environment. Finally, technical malfunctions and external influences, e.g. force majeure, must be considered as risk sources."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-risikoquellen-externe-q1 .
+
+lg:DE-DSK-KP18-risikoquellen-interner-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "373942ae4f4f8446b57df6c069a167f96d9e3ea20d6edf1ddde1c2f5e3fa415b" ;
+    lgo:text "A relevant part of the risk sources is to be attributed to the sphere of the controller or processor and the processing carried out in accordance with plan by them. It must also be considered to what extent persons in the area of the controller or any processors could deliberately or unintentionally exceed the framework intended for processing (e.g. a sales department that could change the purpose limitation of customer data, for instance to meet a sales target)."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-risikoquellen-interner-q1 .
+
+lg:DE-DSK-KP18-schadensereignis-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "9c5e9c571ac765d73afa30ccbb06c92f55af5c2a0df3ce4665be63ddab1eedfd" ;
+    lgo:text "Accordingly, the term 'damage events' is used below in general, and this also includes the occurrence of an unjustified interference with the rights and freedoms of natural persons."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-schadensereignis-q1 .
+
+lg:DE-DSK-KP18-schaeden-arten-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "4f7b430d7d5a43fcd180e0c774b669c9b8f83bdfc279f5f7b9d3a201b4f4b326" ;
+    lgo:text "According to Recital 75, possible damage includes physical, material and immaterial damage. Unjustified interferences with the rights and freedoms of natural persons (violations of fundamental rights) are counted among the immaterial damage."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-schaeden-arten-q1 .
+
+lg:DE-DSK-KP18-schaeden-aus-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b3df9381ab8b90572880a184b2968614ab588cf42e1fe0a92621c52a64b31fda" ;
+    lgo:text """Damage can in principle arise from:
+a) the planned processing itself,
+b) deviations from the planned processing made on one's own responsibility and
+c) deviations caused by third parties (e.g. third-party effects, natural disasters, hardware defects, ...)"""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-schaeden-aus-q1 .
+
+lg:DE-DSK-KP18-schaeden-natur-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d65ae219cb4bf889f07f637a4e171f756c0c7957a56536c7ee9313d981da1ee4" ;
+    lgo:text "Under the GDPR, damage can be of a physical, material or immaterial nature (Recital 75 sentence 1). The concept of damage is thus to be understood in a comprehensive sense and is not limited to monetarily quantifiable damage."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-schaeden-natur-q1 .
+
+lg:DE-DSK-KP18-schwere-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "fc0aa187245b7df4a9b163314b4db46fb6fbd4d7fce90126048bdd136420acb7" ;
+    lgo:text """The severity of a possible damage must be determined in each individual case, taking into account in particular the nature, extent, circumstances and purposes of the processing (Recital 76). Essential factors include in particular:
+- the processing of specially protected data within the meaning of Arts. 9 and 10 GDPR, for which the GDPR expressly provides for increased protection needs;
+- processing of data of vulnerable groups of persons (e.g. children, employees);
+- processing of unalterable and uniquely identifying data such as unique personal identifiers compared with pseudonymised data;
+- automated processing involving a systematic and comprehensive assessment of personal aspects (e.g. profiling) on the basis of which decisions with significant legal effects for data subjects are then taken (cf. Art. 35(3)(a) GDPR);
+- if the damage is not or hardly reversible, or the data subject has only few or limited possibilities to examine the processing itself or to have it examined by a court or to withdraw from the processing, for instance because they have no knowledge of the processing at all;
+- if the processing enables systematic monitoring;
+- the number of data subjects, the number of records and the number of attributes in a record, as well as the geographical coverage achieved with the processed data."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-schwere-q1 .
+
+lg:DE-DSK-KP18-skala-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "59caa481a2194b0503446ccda5475c8a1d5f198d4992827c9b9f35df441d3b42" ;
+    lgo:text """One possibility for measuring a risk is to represent a gradation of the manifestations of severity and probability of occurrence of a possible damage on a scale — with, for example, four manifestations. Both for differentiating the probability of occurrence and for possible damage, the following gradations could be used:
+- minor (geringfügig)
+- manageable (überschaubar)
+- substantial (substanziell)
+- great (groß)
+The assignment to the levels must be justified."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-skala-q1 .
+
+lg:DE-DSK-KP18-title-249bd3f95dc3-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "249bd3f95dc3fc4d97bd25694bdc4521fc6855c9455780448c0c92393fbad5d0" ;
+    lgo:text "Kurzpapier Nr. 18: Risk to the rights and freedoms of natural persons"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18 .
+
+lg:DE-DSK-KP18-ueberwachung-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "1efd3f8266977197a4c0dc952fb385fade8368e9d998bd684c15c4551c13ba58" ;
+    lgo:text "After implementation of the remedial measures, they must be tested for their effectiveness and continuously monitored. It may become apparent in the implementation of the measures that further risks exist, which must also be addressed."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-ueberwachung-q1 .
+
+lg:DE-DSK-KP18-weitere-risiken-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "30d4ab780c1888f73a61a53421a3bbc44263299212d0fba9b1bb5511077b0a75" ;
+    lgo:text "A damage event can entail the emergence of further risks. Unlawful processing activities or processing activities that do not correspond to the principles of Art. 5 GDPR are in themselves interferences with the fundamental right to data protection and therefore already constitute a damage event. In addition, they can entail additional risks, such as discrimination of natural persons."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-weitere-risiken-q1 .
+
+lg:DE-DSK-KP18-zuordnung-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2a65136f721ba726731aede1f3c0b4d7a8c681a4029c626a94735c4ad8cce14c" ;
+    lgo:text "Once the probability of occurrence and the severity of possible damage have been determined, these must be assigned to the risk levels 'low risk', 'risk' and 'high risk'. How this mapping is concretely carried out is not described in more detail in the GDPR — there is therefore in principle room for different models."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP18-zuordnung-q1 .
+
+lg:DE-DSK-KP3-art5-grundsaetze-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "750fb86465996c3a6bf6d8e9b70a9c1b0d9d6d330a3ec7ed045f94e81276133d" ;
+    lgo:text """Furthermore, the general principles of Art. 5(1) GDPR must also be taken into account in the balancing of interests, namely in particular:
+- fair processing
+- appropriate to the purpose of processing
+- in a manner comprehensible to the data subject (in particular naming the source of the data)"""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP3-art5-grundsaetze-q1 .
+
+lg:DE-DSK-KP3-ausblick-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "098d40f6554358e4703b8b7824c7006e2aabec2a5c89091c7516dc65028442bd" ;
+    lgo:text "Insofar as advertising is not based on valid consent of the data subject, the balancing of interests prescribed by Art. 6(1)(f) GDPR will in future be almost exclusively decisive for the permissibility of advertising. The extent to which the standards developed in Germany can be maintained in Europe under the GDPR remains to be seen. For this area, EU-wide codes of conduct should be aimed for as far as possible. If this does not succeed for the essential areas of advertising, guidelines on this topic from the European Data Protection Board are to be expected."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP3-ausblick-q1 .
+
+lg:DE-DSK-KP3-besondere-kategorien-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2293a343dc57878e4420a8751cfac016a0a9e1a5a7d1d094d13decf2e122d6ae" ;
+    lgo:text "Art. 9 GDPR contains no authorising provision for the processing of special categories of personal data for advertising purposes. This is only permissible where the data subject has given explicit consent. This is relevant, for example, for companies and professions in the health sector (pharmacies, medical supply stores, opticians, orthopaedists, etc.)."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP3-besondere-kategorien-q1 .
+
+lg:DE-DSK-KP3-einwilligungen-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "96720ff90fbe0a256967976b6d0f17e16a70bf72f8478ef0e28908585054a8a8" ;
+    lgo:text "Previously given consents continue to have effect under Recital 171 GDPR, provided they correspond in nature to the conditions of the GDPR. The consents existing throughout the EU in economic life must be examined for their validity. Among other things, it is significant whether a voluntary declaration was made on the basis of the new requirements under Art. 7(4) GDPR and whether the age threshold for the capacity to consent when using information society services under Art. 8(1) GDPR was taken into account."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP3-einwilligungen-q1 .
+
+lg:DE-DSK-KP3-erwartungen-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2a9ced44677af7559e8265c2906bd78362c72f0020e602b1861db4eaa1568955" ;
+    lgo:text "The reasonable expectations of the data subject will be determined decisively, for measures of advertising contact, by the information under Arts. 13, 14 GDPR on the purposes of data processing. If the controller informs transparently and comprehensively about an intended advertising use of the data, the expectation of the data subject will as a rule also be that their customer data will be used accordingly."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP3-erwartungen-q1 .
+
+lg:DE-DSK-KP3-gegenleistung-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "9b395b4581701ceaa5af704623ee9c1ec5b1b18f9b8a84d850a43b4db6dbbd82" ;
+    lgo:text "For 'free' service offerings where users 'pay' for the advertising use of their data with their consent (e.g. a free e-mail account in return for consent to newsletter dispatch as 'cross-financing'), this contractually agreed consideration of the user must be clearly and understandably presented when the contract is concluded. Only then is consent no longer necessary."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP3-gegenleistung-q1 .
+
+lg:DE-DSK-KP3-informationspflichten-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "d809ddcafe81b8bb417e9da708cf833a74489558295e04b1a88a3a02932145e4" ;
+    lgo:text "Independently of the balancing of interests, the information obligations under Arts. 13, 14 GDPR must be complied with."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP3-informationspflichten-q1 .
+
+lg:DE-DSK-KP3-interessenabwaegung-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5ce38721b08dfa504c3d83f9f40252ceb3168692a3ecf7184afc3a1922515fd5" ;
+    lgo:text "In future, apart from consent, the basis for assessing the permissibility of advertising will be a balancing of interests under Art. 6(1)(f) GDPR. The starting point for the balancing decision to be taken is Recital 47 GDPR, which states, among other things: 'The processing of personal data for direct marketing purposes may be regarded as carried out for a legitimate interest.' Recital 47 GDPR also requires, in the course of the balancing of interests to be carried out, that the 'reasonable expectations of the data subject' based on their relationship with the controller be included in the weighing process. When these conditions are met is not yet conclusively clarified. Initial interpretive guidance can be drawn, in this respect, from the Working Party 29's Working Paper (WP 217, p. 51), which however refers to Directive 95/46/EC."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP3-interessenabwaegung-q1 .
+
+lg:DE-DSK-KP3-keine-detailregelung-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f8d3d31341d8925e554957b64335a98c043b748fc62ca86929868370e094caf7" ;
+    lgo:text "With the GDPR, all the detailed rules of the Federal Data Protection Act (BDSG) on the processing of personal data for advertising purposes lapse."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP3-keine-detailregelung-q1 .
+
+lg:DE-DSK-KP3-koppelungsverbot-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a216d3ce21381d58e4a6d2a1abed9e6aaf893331c5d07c6b57c1d90f92f8966a" ;
+    lgo:text "The prohibition on bundling consent for advertising that already existed is also found in the GDPR, but it is no longer dependent on whether another access to equivalent contractual services is possible. In assessing whether consent was given voluntarily, the utmost account must be taken of whether, among other things, the performance of a contract, including the provision of a service, is dependent on consent to a processing of personal data that is not necessary for the performance of the contract (Art. 7(4) GDPR)."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP3-koppelungsverbot-q1 .
+
+lg:DE-DSK-KP3-profilbildung-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c5ba500e1fdc9244a5b2fb89904f532bcb331f30a7f160c2657f2ec7107f552b" ;
+    lgo:text "These principles in any case speak against creating profiles for advertising contact (advertising scores) that take into account, for example, information from social networks. More intrusive measures such as profiling rather suggest that an interest of the data subject in excluding the processing outweighs."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP3-profilbildung-q1 .
+
+lg:DE-DSK-KP3-title-b29f265eb0b2-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b29f265eb0b22fe0c07863ef1112a5442e6f81181b7e155cd1b859a4aae754a4" ;
+    lgo:text "Kurzpapier Nr. 3: Processing of personal data for advertising"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP3 .
+
+lg:DE-DSK-KP3-uwg-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "17a721015c9e95863ca8f0f21ebbb1953d1984c1b3e2f992ac9894a4999258e1" ;
+    lgo:text "Under the new law too, the balancing of interests in the use of consumers' contact data for telephone and fax advertising will lead to this continuing to be permitted only with prior express consent. Anything else would not be compatible, in view of the clear rules in § 7 of the Act against Unfair Competition (UWG), with the reasonable expectations of data subjects (Recital 47 GDPR). Likewise, the use of contact data for e-mail and SMS advertising outside consent is only permissible in the case of own advertising to existing customers under the conditions of § 7(3) UWG. It remains to be seen to what extent the planned new ePrivacy Regulation will contain concrete rules (e.g. an exclusive opt-in solution) for advertising contacts in the area of electronic advertising."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP3-uwg-q1 .
+
+lg:DE-DSK-KP3-widerspruch-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "c7a855c8c6afbb2061c477b01f7d1a77023de87e1c4ce0dc5944bd0782a38a0e" ;
+    lgo:text "In this respect, the balancing of interests must take into account that data subjects affected by advertising have a right to object at any time and comprehensively (Art. 21(2) GDPR), to which they must be expressly pointed out (Art. 21(4) GDPR). Under Art. 21(3) GDPR, an objection to advertising has the consequence that personal data may no longer be processed, in particular used, for advertising purposes. In addition, it must be considered whether the data subject is already a customer of the controller or uses their services (Recital 47 GDPR)."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP3-widerspruch-q1 .
+
+lg:DE-DSK-KP6-abgestuft-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "70b5b1d0fc0254899d1701d52cca9ad8266157716e86a1450308a3d37334176e" ;
+    lgo:text "Under Art. 15(1) GDPR, the data subject has a graduated right of access. On the one hand, the data subject can demand from the controller confirmation of whether personal data concerning them are being processed there. A negative response is also required if the controller either processes no data relating to that person or has irreversibly anonymised personal data."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP6-abgestuft-q1 .
+
+lg:DE-DSK-KP6-anwendungsvorrang-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "145f50475110040d9ad25f1f1947fe4d92743ddc40549ab9714ad17619b16c6b" ;
+    lgo:text "Whether and to what extent the rules of the new BDSG restricting data subject rights can be applied, given the GDPR's primacy of application, remains a decision reserved for the individual case."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP6-anwendungsvorrang-q1 .
+
+lg:DE-DSK-KP6-bdsg34-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "def34fa99e4c1f8a2280494bea6a1a76f1b74ef5e9142886842c5c3a2c2f91a2" ;
+    lgo:text "The new BDSG contains in § 34 further restrictions of the right of access, in particular for archive data and logging data."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP6-bdsg34-q1 .
+
+lg:DE-DSK-KP6-drittlaender-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "56f6918223072799e9f177951d80e9911d6da689ad5d7fe99494429e762a4aca" ;
+    lgo:text "In the case of data transfers to third countries, information must be given about the guarantees provided for in this respect under Art. 46 GDPR (e.g. agreed standard data protection clauses, binding corporate rules, i.e. BCRs). Third countries do not include EU member states and the contracting states of the EEA."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP6-drittlaender-q1 .
+
+lg:DE-DSK-KP6-empfehlung-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "cfc3b62baa29c52be2756c5ad88cc53e9d3a85eeb8476b99463aee1faff319cf" ;
+    lgo:text "It is advisable for controllers to make organisational arrangements in good time, in their own interest, for prompt and correct responses to access requests."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP6-empfehlung-q1 .
+
+lg:DE-DSK-KP6-form-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "a9289aabffdccf111a03505d866bb7042788359c57b8b5b061b227e2e3ec01e2" ;
+    lgo:text "Under Art. 12(1) sentences 2 and 3 GDPR, the response to a data subject can, depending on the circumstances, be given in writing, electronically or — at the data subject's request — orally. The controller provides a copy of the data (Art. 15(3) sentence 1 GDPR). If the data subject submits their access request electronically, the response must be provided under Art. 15(3) sentence 2 GDPR in a commonly used electronic format (e.g. PDF format). Recital 63 sentence 4 describes as the most data-protection-friendly arrangement remote access set up by the controller for the data subject to their own data. All communication channels must meet appropriate security requirements."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP6-form-q1 .
+
+lg:DE-DSK-KP6-frist-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "97d4fe0c480d0be60466c5c0a099711fbcd35a5d126ada206270d0c0c0d05357" ;
+    lgo:text "Under Art. 12(3) GDPR, access responses must be provided without undue delay, but at the latest within one month; only in justified exceptional cases can the one-month period be exceeded, about which the data subject must be informed (Art. 12(3) sentence 3 GDPR). The controller must take (preparatory) suitable organisational measures so that the data subject can receive a requested response promptly and in an understandable form (Art. 12(1) sentence 1 and Art. 5(2) GDPR)."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP6-frist-q1 .
+
+lg:DE-DSK-KP6-grosse-menge-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "e4e7b41bc5e74647cf0f5555c05e7ceec32d17a34d034b2e27ea956e7265718c" ;
+    lgo:text "Where there is a large amount of stored information about the data subject, the controller may require the request to be specified as to which information or processing operations the access request specifically relates (Recital 63 sentence 7). This may be the case, for example, with banks or insurers having extensive contractual relationships with the data subject."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP6-grosse-menge-q1 .
+
+lg:DE-DSK-KP6-identitaet-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "acd6f93a3dc26643b357e91f4fac2784654150fb59bfdf82d863b51220807c97" ;
+    lgo:text "It must be ensured that the data to be disclosed are not made available to unauthorised third parties. This must be observed in particular in the case of oral or electronic responses. If the controller has justified doubts about the identity of an applicant for data access, it may, under Art. 12(6) GDPR, request additional information to confirm identity (e.g. a postal address in the case of an electronic access request)."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP6-identitaet-q1 .
+
+lg:DE-DSK-KP6-informationen-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f7dde2d6a4ae7624e2072bc8b89b2c17b559f35e0507e2be18d4a587b7cc3369" ;
+    lgo:text """Furthermore, the following information in particular must additionally be communicated when personal data are disclosed by the controller under Art. 15(1) GDPR:
+- purposes of processing,
+- categories of personal data processed (with group designations such as health data, creditworthiness data, etc.),
+- recipients or categories of recipients who have already received or will in future receive this data,
+- planned storage period if possible, otherwise the criteria for determining the storage period,
+- rights to rectification, erasure or restriction of processing,
+- right to object to this processing under Art. 21 GDPR,
+- right of the data subject to lodge a complaint with the supervisory authority,
+- origin of the data, insofar as it was not collected from the data subject themselves, and
+- the existence of automated decision-making, including profiling, with meaningful information about the logic involved and the significance and envisaged consequences of such processing."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP6-informationen-q1 .
+
+lg:DE-DSK-KP6-konkret-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "75958762f54bfe8989503ecba40ec8554651717608eaff9d218997bff923799e" ;
+    lgo:text "On the other hand, the data subject can demand quite concretely information about which personal data are processed by the controller (e.g. surname, first name, address, date of birth, occupation, medical findings)."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP6-konkret-q1 .
+
+lg:DE-DSK-KP6-kosten-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "5c4923f506e9278f42a76368a0364ddeb2a9f99f78a12d5e0f7afe5bed72b2e9" ;
+    lgo:text "The response to the data subject (e.g. as a copy) must as a rule be provided free of charge by the controller, Art. 12(5) sentence 1 GDPR. For further copies, it may charge a reasonable fee. In addition, a reasonable fee may be charged for access in the case of manifestly unfounded or excessive requests (Art. 12(5) sentence 2, Recital 63)."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP6-kosten-q1 .
+
+lg:DE-DSK-KP6-rechte-dritter-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "9eb9cec7fbe9b5191bfb9eff7398974c2bad00eae59857d01d4f6e0bb6fb874b" ;
+    lgo:text "Under Art. 15(4) GDPR and Recital 63 sentence 5, the response to the data subject may not impair the rights of the controller or other persons, which may be the case with trade secrets or with data relating also to other persons. In the end, however, this must not lead to any response being refused at all."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP6-rechte-dritter-q1 .
+
+lg:DE-DSK-KP6-rechtsfolgen-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "f3b4863e4534c925a0b6dcf1cbc03a3c94c4c71831b241d96d2db97fb76f5fbb" ;
+    lgo:text "Failure to respond or incomplete responses to data subjects are threatened with a high fine under Art. 83(5)(b) GDPR."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP6-rechtsfolgen-q1 .
+
+lg:DE-DSK-KP6-title-b3bf8121ed05-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b3bf8121ed0563d2d3d6da8dedeea2291e394761425a0173ff9d9c03108f1aa8" ;
+    lgo:text "Kurzpapier Nr. 6: Right of access of the data subject, Art. 15 GDPR"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translatedProperty eli:title ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP6 .
+
+lg:DE-DSK-KP6-unbegruendet-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "1e5f6b2b89aa9e2cbf0f6ac4682218492ad74b24adde01a1a331f356dcdd91de" ;
+    lgo:text "Manifestly unfounded or excessive requests by a data subject can lead to refusal or to an obligation to reimburse costs (Art. 12(5) sentence 2 GDPR). However, the data subject must be able to exercise their right (free of charge) at reasonable intervals in order to be aware of the processing and to be able to verify its lawfulness (Recital 63). A refusal or cost reimbursement is therefore only conceivable in exceptional cases. The controller bears the burden of proof for the existence of an unfounded or excessive request (Art. 12(5) sentence 3 GDPR). As a rule, it must inform the data subject of the reasons for refusing access and inform them of possibilities of legal redress (Art. 12(4) GDPR)."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP6-unbegruendet-q1 .
+
+lg:DE-DSK-KP6-zentrales-recht-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "b6a6eada818e858a7df6adf8e29e6dc98cec289184f9a7f71c568b451ff2d14b" ;
+    lgo:text "As under the previous law, data subjects have the right to demand from a controller, by means of an informal request and without giving reasons, information about personal data stored there. The information can, for example, make it easier to assert further rights in a targeted manner, such as rectification, erasure or restriction of processing ('blocking')."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-DSK-KP6-zentrales-recht-q1 .
 
 lg:DE-EGBGB-a246a-s1-1-1-q1-en
     a lgo:Translation ;
@@ -7485,6 +8550,26 @@ lg:DE-TDDDG-source-legalStatus-ed6f2bd42558-en
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-TDDDG-source .
 
+lg:DE-UStG-s1-1-nr1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "90322717af13d6293a2b2b7ce9f5c3c78501507f69fae33423c4756ed94fc23d" ;
+    lgo:text "the supplies of goods and other services that an entrepreneur performs in Germany for consideration within the business. Taxability is not lost where the supply is made on the basis of a statutory or official order or is deemed to have been made under a statutory provision;"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UStG-s1-1-nr1-q1 .
+
+lg:DE-UStG-s13a-1-nr1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "57ac0988abbc485d4ed57262b7aac554dbfb5650e67ed4022cef0e36f758ba46" ;
+    lgo:text "of § 1(1) no. 1 and of § 14c(1): the entrepreneur;"@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UStG-s13a-1-nr1-q1 .
+
 lg:DE-UStG-s14b-1-q1-en
     a lgo:Translation ;
     lgo:reviewStatus lgv:Draft ;
@@ -7500,6 +8585,39 @@ In the cases of § 14(2) sentence 2 number 3, the recipient of the supply must k
     lgo:translatedOn "2026-12-16"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-UStG-s14b-1-q1 .
+
+lg:DE-UStG-s18j-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "cc3494d97b441a53d0aab5d54c067118585e7c17c9d85b028900a43dcf0217a6" ;
+    lgo:text """(1) An entrepreneur who
+1. after 30 June 2021 supplies goods under § 3(3a) sentence 1 within a member state or makes intra-Community distance sales under § 3c(1) sentences 2 and 3 in the Community, or
+2. is established in the Community and after 30 June 2021 performs other services in another member state of the European Union for recipients within § 3a(5) sentence 1,
+for which it owes the tax there and must file VAT returns, must notify when it participates in the special taxation procedure corresponding to Title XII Chapter 6 Section 3 of Council Directive 2006/112/EC as amended by Article 1 numbers 8 to 13 of Council Directive (EU) 2019/1995 of 21 November 2019 amending Council Directive 2006/112/EC of 28 November 2006 as regards provisions on distance sales of goods and certain domestic supplies of goods (OJ L 310 of 2.12.2019, p. 1). The notification must be submitted, by means of the officially prescribed data set via the officially determined interface, to the competent tax authority of the member state of the European Union responsible under Article 369a number 2 of Council Directive 2006/112/EC as amended by Article 1 number 9 of Directive (EU) 2019/1995; the competent tax authority in Germany for this purpose is the Federal Central Tax Office. The notification must be made before the start of the taxation period (§ 16(1d) sentence 1) from whose beginning the entrepreneur makes use of the special taxation procedure. Participation in the special taxation procedure is possible for the entrepreneur only uniformly for all member states of the European Union and all supplies under sentence 1; as regards other services for recipients within § 3a(5) sentence 1, this applies only to the member states of the European Union in which the entrepreneur has neither a seat nor an establishment. The application of the special taxation procedure may be revoked only with effect from the start of a taxation period. The revocation must be declared to the tax authority under sentence 2, by means of the officially prescribed data set via the officially determined interface, before the start of the taxation period for which it is to apply."""@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UStG-s18j-1-q1 .
+
+lg:DE-UStG-s18j-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "ab6380eaffdeb0ba30485fa486ed722e0948ae92a2144dae63a75e20d0bfd5a4" ;
+    lgo:text "(4) An entrepreneur who applies the special taxation procedure referred to in paragraph 1 must submit a VAT return to the tax authority under paragraph 1 sentence 2 in conjunction with paragraph 2 within one month of the end of each taxation period (§ 16(1d) sentence 1) by means of the officially prescribed data set via the officially determined interface. In the return the entrepreneur must calculate the tax for the taxation period itself. The calculated tax is due on the last day of the month following the taxation period and must be paid by the entrepreneur to the tax authority under paragraph 1 sentence 2 by then. Insofar as the entrepreneur performs supplies in Germany within the meaning of paragraph 1 sentence 1, § 18(1) to (4) do not apply. Corrections of a VAT return made within three years of the last day of the period under sentence 1 must be indicated in a later VAT return, stating the taxation period to be corrected."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UStG-s18j-4-q1 .
+
+lg:DE-UStG-s2-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "212a4f8e3edcb669336d096669fd50dbe673f15bd2d4f8eb104818ee036802c7" ;
+    lgo:text "(1) An entrepreneur is anyone who carries on a commercial or professional activity independently, regardless of whether they have legal capacity under other provisions. The business comprises the entrepreneur's entire commercial or professional activity. Commercial or professional is any sustained activity carried on to obtain income, even if the intention to make a profit is absent or an association of persons acts only towards its members."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UStG-s2-1-q1 .
 
 lg:DE-UStG-s27-40-q1-en
     a lgo:Translation ;
@@ -7524,6 +8642,26 @@ lg:DE-UStG-s27a-1-q1-en
     lgo:translatedOn "2026-10-31"^^xsd:date ;
     lgo:translationMethod lgv:MachineTranslation ;
     lgo:translationOf lg:DE-UStG-s27a-1-q1 .
+
+lg:DE-UStG-s3c-1-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "2b6f7016f4a00c04dd0b30eee0a706fb06f56698798ce040b772626083298196" ;
+    lgo:text "(1) The place of supply of an intra-Community distance sale is where the goods are when the transport or dispatch to the customer ends. An intra-Community distance sale is a supply of goods that is transported or dispatched by the supplier or for the supplier's account from the territory of one member state to the territory of another member state or from the rest of the Community to the territories referred to in § 1(3), to a customer, including any supply in which the supplier is indirectly involved in the transport or dispatch. A customer within the meaning of sentence 2 is a recipient referred to in § 3a(5) sentence 1 or a person referred to in § 1a(3) no. 1 who neither exceeds the relevant acquisition threshold nor waives its application; where the transport or dispatch ends in the territory of another member state, the acquisition threshold set by that member state applies."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UStG-s3c-1-q1 .
+
+lg:DE-UStG-s3c-4-q1-en
+    a lgo:Translation ;
+    lgo:reviewStatus lgv:Draft ;
+    lgo:sourceTextSha256 "8c15c35c5c7179c459ff1bc10f082f9d9400c320cbe9f01838a90b2e4de61326" ;
+    lgo:text "(4) Paragraph 1 does not apply where the supplying entrepreneur has its seat, place of management, an establishment or, failing a seat, place of management or establishment, its residence or habitual abode in only one member state and the total amount of the consideration for the other services referred to in § 3a(5) sentence 2 supplied to recipients referred to in § 3a(5) sentence 1 resident, habitually residing or seated in other member states, together with the intra-Community distance sales under paragraph 1 sentences 2 and 3, does not exceed EUR 10,000 in the preceding calendar year and does not exceed it in the current calendar year. The supplying entrepreneur may declare to the tax office that it waives the application of sentence 1. The declaration binds the entrepreneur for at least two calendar years."@en ;
+    lgo:translatedBy "devin-subagent" ;
+    lgo:translatedOn "2026-12-22"^^xsd:date ;
+    lgo:translationMethod lgv:MachineTranslation ;
+    lgo:translationOf lg:DE-UStG-s3c-4-q1 .
 
 lg:DE-UStG-source-legalStatus-6cc485885509-en
     a lgo:Translation ;

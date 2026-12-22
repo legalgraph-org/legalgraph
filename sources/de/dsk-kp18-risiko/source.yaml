@@ -1,0 +1,24 @@
+# DSK Kurzpapier Nr. 18 "Risiko für die Rechte und Freiheiten natürlicher Personen", Stand 26.04.2018
+# (6 pages). The paragraphs the graph quotes are transcribed in schemas/law.xsd
+# (dsk-kp18-risiko.law.xml) and `legalgraph sources verify` checks each, letter for letter,
+# against the PDF's text. Reuse is allowed, also commercially, if the DSK is credited — the paper
+# itself carries the DL-DE-BY-2.0 notice on its last page ("Datenlizenz Deutschland –
+# Namensnennung – Version 2.0", www.govdata.de/dl-de/by-2-0). Guidance does not bind courts; it
+# shows how the German supervisory authorities read the GDPR.
+id: de/dsk-kp18-risiko
+title: "DSK Kurzpapier Nr. 18 – Risiko für die Rechte und Freiheiten natürlicher Personen"
+jurisdiction: DE
+language: de
+publisher: Konferenz der unabhängigen Datenschutzaufsichtsbehörden des Bundes und der Länder (DSK)
+kind: authored-xml
+licence: reuse-with-attribution
+licence_basis: "The Kurzpapier's own 'Anmerkung zur Nutzung dieses Kurzpapiers' (last page) permits commercial and non-commercial reuse, including reproduction and adaptation, if the source 'Konferenz der unabhängigen Datenschutzbehörden des Bundes und der Länder (Datenschutzkonferenz)' is credited; Datenlizenz Deutschland – Namensnennung – Version 2.0 (www.govdata.de/dl-de/by-2-0)"
+originals:
+  - file: dsk_kpnr_18.pdf
+    url: https://www.datenschutzkonferenz-online.de/media/kp/dsk_kpnr_18.pdf
+    page: https://www.datenschutzkonferenz-online.de/kurzpapiere.html
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-12-22
+    sha256: b114ce7e19087ed530e79974804c0bff36c2a3e2dff7209b904b30e93ae07f83
+annotated: dsk-kp18-risiko.law.xml

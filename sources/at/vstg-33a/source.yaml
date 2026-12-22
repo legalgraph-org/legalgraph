@@ -1,0 +1,27 @@
+# Verwaltungsstrafgesetz 1991 (VStG), § 33a "Beratung" — the "Beraten statt strafen" principle of
+# Austrian administrative penal procedure. Where the authority finds an offence and the
+# significance of the protected interest, the intensity of its impairment and the offender's
+# culpability are all minor, it must advise the person and require in writing that the lawful
+# state be restored within a reasonable time; compliance makes further prosecution
+# inadmissible. Abs. 5 excludes offences whose statute requires intent for punishability —
+# which is why it can apply to the negligent ECG § 26 Verwaltungsübertretungen: the ECG penalty
+# section has no advice-first rule of its own (§ 26 Abs. 2 only rules out the offence where the
+# act is criminal or punished more severely elsewhere). RIS paragraph view; the text is
+# transcribed in schemas/law.xsd and `legalgraph sources verify` checks it word for word.
+id: at/vstg-33a
+title: Verwaltungsstrafgesetz 1991, § 33a (Beratung — „Beraten statt strafen“)
+jurisdiction: AT
+language: de
+publisher: Rechtsinformationssystem des Bundes (ris.bka.gv.at)
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 7 Abs. 1 UrhG (Austria): laws, ordinances and official decrees are free works"
+originals:
+  - file: vstg-33a.html
+    url: "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005770&Paragraf=33a"
+    fetch: file
+    media_type: text/html
+    text_ignore: [".sr-only", ".onlyScreenreader"]
+    retrieved_on: 2026-12-22
+    sha256: 883988ca57118fd7a141a6bb71c26364763d685905e63be4d09b15bca3a5d637
+annotated: vstg-33a.law.xml

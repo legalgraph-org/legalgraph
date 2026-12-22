@@ -31,13 +31,17 @@ export async function sha256OfFile(file: string): Promise<string> {
 }
 
 /** Runs the work on every item, at most `limit` at a time; stops starting new work after a failure. */
-export async function forEachParallel<T>(items: Iterable<T>, limit: number, work: (item: T) => Promise<void>): Promise<void> {
+export async function forEachParallel<T>(
+  items: Iterable<T>,
+  limit: number,
+  work: (item: T) => Promise<void>,
+): Promise<void> {
   const queue = [...items];
   let next = 0;
   let failed = false;
   const worker = async () => {
     while (!failed && next < queue.length) {
-      const item = queue[next++]!;
+      const item = queue[next++];
       try {
         await work(item);
       } catch (error) {

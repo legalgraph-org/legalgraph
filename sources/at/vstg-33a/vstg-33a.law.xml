@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Verwaltungsstrafgesetz 1991 (VStG), § 33a, written in schemas/law.xsd from the RIS paragraph
+  view. The words are the Federal Chancellery's (ris.bka.gv.at, consolidated version of
+  22.12.2026); only the structure is ours. `legalgraph sources verify` checks every paragraph
+  word for word against the downloaded page.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="AT-VStG" lga:jurisdiction="AT" lga:act-type="Statute"
+     lga:url="https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=10005770">
+  <meta>
+    <title>Bundesgesetz über das Verwaltungsstrafverfahren (Verwaltungsstrafgesetz 1991)</title>
+  </meta>
+
+  <section num="§ 33a" title="Beratung" source="vstg-33a.html">
+    <paragraph num="(1)" lga:provision="AT-VStG-s33a-1" lga:citation="§ 33a Abs. 1 VStG" lga:url="https://www.ris.bka.gv.at/eli/bgbl/1991/52/P33a/NOR40205663" lga:regulates="FineAuthority">Stellt die Behörde eine Übertretung fest und sind die Bedeutung des strafrechtlich geschützten Rechtsgutes und die Intensität seiner Beeinträchtigung durch die Tat und das Verschulden des Beschuldigten gering, so hat ihn die Behörde, soweit die Verwaltungsvorschriften nicht anderes bestimmen, mit dem Ziel einer möglichst wirksamen Beendigung des strafbaren Verhaltens oder der strafbaren Tätigkeiten zu beraten und ihn schriftlich unter Angabe der festgestellten Sachverhalte aufzufordern, innerhalb einer angemessenen Frist den den Verwaltungsvorschriften und behördlichen Verfügungen entsprechenden Zustand herzustellen.</paragraph>
+    <paragraph num="(2)" lga:provision="AT-VStG-s33a-2" lga:citation="§ 33a Abs. 2 VStG" lga:url="https://www.ris.bka.gv.at/eli/bgbl/1991/52/P33a/NOR40205663" lga:regulates="FineAuthority">Wird der schriftlichen Aufforderung innerhalb der von der Behörde festgelegten oder erstreckten Frist entsprochen, dann ist die weitere Verfolgung einer Person wegen jener Übertretungen, betreffend welche der den Rechtsvorschriften und behördlichen Verfügungen entsprechende Zustand hergestellt worden ist, unzulässig.</paragraph>
+    <paragraph num="(3)" lga:provision="AT-VStG-s33a-3" lga:citation="§ 33a Abs. 3 VStG" lga:url="https://www.ris.bka.gv.at/eli/bgbl/1991/52/P33a/NOR40205663" lga:regulates="FineAuthority">Die Intensität der Beeinträchtigung des strafrechtlich geschützten Rechtsgutes ist jedenfalls nicht gering, wenn die Übertretung nachteilige Auswirkungen auf Personen oder Sachgüter bewirkt hat oder das Auftreten solcher Auswirkungen bei auch nur kurzem Andauern des strafbaren Verhaltens oder der strafbaren Tätigkeiten zu erwarten ist.</paragraph>
+    <paragraph num="(4)" lga:provision="AT-VStG-s33a-4" lga:citation="§ 33a Abs. 4 VStG" lga:url="https://www.ris.bka.gv.at/eli/bgbl/1991/52/P33a/NOR40205663" lga:regulates="FineAuthority">Die Intensität der Beeinträchtigung des strafrechtlich geschützten Rechtsgutes gilt als gering, wenn geringfügige Abweichungen von technischen Maßen festgestellt wurden und keine der im Abs. 3 genannten Umstände vorliegen.</paragraph>
+    <paragraph num="(5)" lga:provision="AT-VStG-s33a-5" lga:citation="§ 33a Abs. 5 VStG" lga:url="https://www.ris.bka.gv.at/eli/bgbl/1991/52/P33a/NOR40205663" lga:regulates="FineAuthority">Abs. 1 und 2 sind jedenfalls nicht anzuwenden auf
+      <list>
+        <item num="1.">Übertretungen von Verwaltungsvorschriften, die zur Strafbarkeit vorsätzliches Verhalten erfordern;</item>
+        <item num="2.">Übertretungen, die innerhalb der letzten drei Jahre vor Feststellung der Übertretung bereits Gegenstand einer Beratung und schriftlichen Aufforderung durch die Behörde waren oder zu denen einschlägige noch nicht getilgte Verwaltungsstrafen bei der Behörde aufscheinen;</item>
+        <item num="3.">Übertretungen, die Anlass zu in den Verwaltungsvorschriften vorgesehenen einstweiligen Zwangs- und Sicherungsmaßnahmen geben;</item>
+        <item num="4.">Übertretungen, für welche die Verwaltungsvorschriften die Maßnahme der Entziehung von Berechtigungen vorsehen.</item>
+      </list>
+    </paragraph>
+  </section>
+</law>

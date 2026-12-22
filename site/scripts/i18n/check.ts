@@ -22,9 +22,7 @@ for (const path of translatableSources(root)) {
 const pot = readPo(join(LOCALES_DIR, "messages.pot"));
 const problems: CheckProblem[] = [
   ...checkTemplate(pot, extractedKeys),
-  ...TRANSLATED_LOCALES.flatMap((locale) =>
-    checkCatalog(locale, pot, readPo(join(LOCALES_DIR, `${locale}.po`))),
-  ),
+  ...TRANSLATED_LOCALES.flatMap((locale) => checkCatalog(locale, pot, readPo(join(LOCALES_DIR, `${locale}.po`)))),
 ];
 
 for (const problem of problems) {
@@ -36,6 +34,4 @@ if (problems.length > 0) {
   console.error(`i18n-check: ${problems.length} problem(s)`);
   process.exit(1);
 }
-console.log(
-  `i18n-check: ${pot.entries.length} messages, ${TRANSLATED_LOCALES.join(", ")} complete`,
-);
+console.log(`i18n-check: ${pot.entries.length} messages, ${TRANSLATED_LOCALES.join(", ")} complete`);

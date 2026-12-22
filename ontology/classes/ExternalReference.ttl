@@ -4,12 +4,14 @@
 @prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
 
-# Material that may not be kept: someone else's writing (news, law-firm articles, databases). The
-# graph records the link and at most one short verbatim excerpt.
+# Official material that is not kept as a source: an authority's guidance or press release, a
+# chamber's rules, a law portal's page, an archived copy of an official publication. The graph
+# records the link and at most one short verbatim excerpt. It cites official publishers only: no
+# law firm, company, news site or individual author.
 
 lgo:ExternalReference a owl:Class ;
     rdfs:label "External reference"@en ;
-    rdfs:comment "A page by someone else that supports a statement in the graph but may not be copied: a news report, a law firm's summary, an enforcement database. Kept as a link with at most one short excerpt."@en .
+    rdfs:comment "An official page that supports a statement in the graph but is not kept as a source: guidance or a press release of an authority, a chamber's rules, a law portal's page, an archived copy of an official publication. Kept as a link with at most one short excerpt. Only official publishers: legislatures, courts, authorities, public-law chambers, EU and international bodies."@en .
 
 lgo:supports a owl:ObjectProperty ;
     rdfs:label "supports"@en ;
@@ -30,6 +32,6 @@ lgo:excerptLocator a owl:DatatypeProperty ;
 
 lgo:linkOnlyReason a owl:DatatypeProperty ;
     rdfs:label "why link only"@en ;
-    rdfs:comment "Why the reference is linked rather than kept: 'law-firm database; third-party work'."@en ;
+    rdfs:comment "Why the reference is linked rather than kept: 'authority guidance without a reuse notice'."@en ;
     rdfs:domain lgo:ExternalReference ;
     rdfs:range xsd:string .

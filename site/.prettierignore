@@ -1,0 +1,12 @@
+locales/
+public/
+src/data/
+build/
+dist/
+dist-r2/
+.astro/
+tests/i18n/fixtures/
+bun.lock
+# Authored content (blog posts, legal pages, glossary): kept as written, not formatted.
+src/content/
+*.md

@@ -1,0 +1,59 @@
+# Judgment of the Court of Justice of the EU, Case C-340/21 (Natsionalna agentsia za prihodite),
+# 14 December 2023 (ECLI:EU:C:2023:986, Third Chamber): unauthorised disclosure of, or access to,
+# personal data by a third party is not sufficient, in itself, to hold that the controller's
+# technical and organisational measures were not appropriate (Arts 24 and 32 GDPR); and the fear
+# of possible misuse of personal data can, in itself, constitute non-material damage under
+# Art. 82(1) GDPR, provided the data subject demonstrates it and the court verifies it is well
+# founded. Language of the case: Bulgarian (the authentic version, kept as a parallel original);
+# English is the Court's translation, annotated for the paragraphs and the operative part.
+id: eu/cjeu-c340-21
+title: "CJEU C-340/21, Natsionalna agentsia za prihodite (14 December 2023)"
+jurisdiction: EU
+language: en
+publisher: Court of Justice of the European Union, via the Publications Office (Cellar, EUR-Lex)
+kind: official-xml
+licence: reuse-with-attribution
+licence_basis: "Commission Decision 2011/833/EU and the EUR-Lex legal notice: reuse is authorised provided the source is acknowledged"
+authentic: bg
+originals:
+  - file: ECR_62021CJ0340_EN_01.xml
+    page: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0340
+    url: https://publications.europa.eu/resource/celex/62021CJ0340
+    fetch: zip-member
+    member: ECR_62021CJ0340_EN_01.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: eng
+    media_type: application/xml
+    authentic: false
+    notes:
+      - "Language of the case: Bulgarian. This English text is the Court's translation; the authentic version is the Bulgarian one (kept as a parallel original)."
+    retrieved_on: 2026-12-22
+    sha256: 7bd3cb1407075f3c04e8c532699b3fad25a39f77def0a3e08471de4fe1b7d251
+  - file: ECR_62021CJ0340_BG_01.xml
+    role: parallel
+    language: bg
+    page: https://eur-lex.europa.eu/legal-content/BG/TXT/?uri=CELEX:62021CJ0340
+    url: https://publications.europa.eu/resource/celex/62021CJ0340
+    fetch: zip-member
+    member: ECR_62021CJ0340_BG_01.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: bul
+    media_type: application/xml
+    retrieved_on: 2026-12-22
+    sha256: 4368bf9edcd5d241bcfc6a9770c7fda1fd9ec0f837c8f06be0e07f3c0f2f3697
+  - file: ECR_62021CJ0340_DE_01.xml
+    role: parallel
+    language: de
+    page: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62021CJ0340
+    url: https://publications.europa.eu/resource/celex/62021CJ0340
+    fetch: zip-member
+    member: ECR_62021CJ0340_DE_01.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: deu
+    media_type: application/xml
+    retrieved_on: 2026-12-22
+    sha256: 0dd1a11eeb5f13be09355f3c5f2a2f94f042e3145dd93bb1d34709b9ce52f2b1
+annotated: ECR_62021CJ0340_EN_01.annotated.xml

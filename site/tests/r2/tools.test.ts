@@ -3,10 +3,18 @@ import type { AddressInfo } from "node:net";
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-import { beforeEach, describe, expect, it } from "vitest";
+import { beforeEach, describe, expect, it } from "bun:test";
 
 import { describeError } from "../../scripts/r2/cli";
-import { DEPLOYED_LOG, getManifest, manifestKey, NO_COMMIT, putManifest, readDeploys, recordDeploy } from "../../scripts/r2/deploys";
+import {
+  DEPLOYED_LOG,
+  getManifest,
+  manifestKey,
+  NO_COMMIT,
+  putManifest,
+  readDeploys,
+  recordDeploy,
+} from "../../scripts/r2/deploys";
 import { diffManifests, formatDiff, isMassRemoval } from "../../scripts/r2/diff";
 import { sha256 } from "../../scripts/r2/files";
 import { deleteBlobs, planGc } from "../../scripts/r2/gc";
@@ -15,7 +23,7 @@ import { buildManifest, split } from "../../scripts/r2/package";
 import { accessHeaders, checksFor, checksForKeyUrl, runChecks, sample } from "../../scripts/r2/parity";
 import { configuredBucket, r2Store } from "../../scripts/r2/store";
 import { missingBlobs, uploadBlobs } from "../../scripts/r2/upload";
-import { blobKey, type ManifestFiles } from "../../src/lib/manifest-shard";
+import { blobKey } from "../../src/lib/manifest-shard";
 import { MemoryStore, parseJsonc, SITE, writeSite } from "./fixture";
 
 const commit = (n: number) => n.toString(16).padStart(40, "0");
@@ -31,7 +39,7 @@ describe("r2-upload", () => {
   let distR2: string;
   let manifest: Manifest;
   beforeEach(async () => {
-    const root = writeSite({ ...SITE, "id/COPY.ttl": SITE["id/DE-DDG.ttl"]! });
+    const root = writeSite({ ...SITE, "id/COPY.ttl": SITE["id/DE-DDG.ttl"] });
     distR2 = join(root, "dist-r2");
     split(join(root, "dist"), distR2);
     manifest = { files: await buildManifest(distR2) };
@@ -40,14 +48,14 @@ describe("r2-upload", () => {
   it("stores each content once, under its hash, with its type", async () => {
     const uploaded = await uploadBlobs(manifest, distR2, store, quiet);
     expect(uploaded).toBe(Object.keys(manifest.files).length - 1);
-    expect(store.objects.get(blobKey(sha256(SITE["id/DE-DDG.ttl"]!)))).toMatchObject({
+    expect(store.objects.get(blobKey(sha256(SITE["id/DE-DDG.ttl"])))).toMatchObject({
       text: SITE["id/DE-DDG.ttl"],
       type: "text/turtle; charset=utf-8",
     });
   });
 
   it("leaves what is there alone", async () => {
-    const key = blobKey(sha256(SITE["id/DE-DDG.html"]!));
+    const key = blobKey(sha256(SITE["id/DE-DDG.html"]));
     await store.create(key, "already here", "text/plain");
     await uploadBlobs(manifest, distR2, store, quiet);
     expect(store.objects.get(key)!.text).toBe("already here");
@@ -55,8 +63,8 @@ describe("r2-upload", () => {
   });
 
   it("finds what the bucket lacks with one listing, not a request per file", async () => {
-    const present = sha256(SITE["id/DE-DDG.html"]!);
-    await store.create(blobKey(present), SITE["id/DE-DDG.html"]!, "text/html");
+    const present = sha256(SITE["id/DE-DDG.html"]);
+    await store.create(blobKey(present), SITE["id/DE-DDG.html"], "text/html");
     await store.create(`manifests/${present}`, "not a blob", "text/plain");
     let asked = 0;
     const counting = Object.assign(Object.create(store), { exists: async () => (asked++, false) }) as typeof store;
@@ -148,7 +156,7 @@ describe("r2-gc", () => {
 
 describe("manifest-diff", () => {
   const manifest = (paths: string[], hash = "1"): Manifest => ({
-    files: Object.fromEntries(paths.map((path) => [path, [hash, 1, "x"]])) as ManifestFiles,
+    files: Object.fromEntries(paths.map((path) => [path, [hash, 1, "x"]])),
   });
 
   it("finds added, changed and removed files", () => {
@@ -190,8 +198,8 @@ describe("url-parity", () => {
     (async () => new Response(body, { status, headers: { "Content-Type": type } })) as unknown as typeof fetch;
 
   it("asks for pages without .html and for Turtle both ways", () => {
-    expect(checksFor("id/BÄ.html", manifest.files["id/BÄ.html"]!).map((c) => c.path)).toEqual(["/id/B%C3%84"]);
-    const turtle = checksFor("id/BÄ.ttl", manifest.files["id/BÄ.ttl"]!);
+    expect(checksFor("id/BÄ.html", manifest.files["id/BÄ.html"]).map((c) => c.path)).toEqual(["/id/B%C3%84"]);
+    const turtle = checksFor("id/BÄ.ttl", manifest.files["id/BÄ.ttl"]);
     expect(turtle.map((c) => [c.path, c.accept.split(",")[0]])).toEqual([
       ["/id/B%C3%84.ttl", "text/html"],
       ["/id/B%C3%84", "text/turtle"],
@@ -201,7 +209,7 @@ describe("url-parity", () => {
   });
 
   it("finds a wrong status, type or content", async () => {
-    const checks = checksFor("id/BÄ.html", manifest.files["id/BÄ.html"]!);
+    const checks = checksFor("id/BÄ.html", manifest.files["id/BÄ.html"]);
     const problem = async (get: typeof fetch) =>
       (await runChecks("https://x", checks, { get, retries: 0 })).map((mismatch) => mismatch.problem).join();
     expect(await problem(answer(200, "text/html; charset=utf-8", page))).toBe("");
@@ -211,18 +219,28 @@ describe("url-parity", () => {
   });
 
   it("checks bytes on a candidate, and on legalgraph.org which file the Worker served", async () => {
-    const entry = manifest.files["id/BÄ.html"]!;
+    const entry = manifest.files["id/BÄ.html"];
     const checks = checksFor("id/BÄ.html", entry);
     const run = async (content: "bytes" | "identity", body: string, served?: string) => {
-      const headers: Record<string, string> = { "Content-Type": entry[2], ...(served ? { "X-Content-Sha256": served } : {}) };
+      const headers: Record<string, string> = {
+        "Content-Type": entry[2],
+        ...(served ? { "X-Content-Sha256": served } : {}),
+      };
       const get = (async () => new Response(body, { headers })) as unknown as typeof fetch;
       const changed: number[] = [];
-      const problems = await runChecks("https://x", checks, { get, retries: 0, content, onChanged: (_, size) => changed.push(size) });
+      const problems = await runChecks("https://x", checks, {
+        get,
+        retries: 0,
+        content,
+        onChanged: (_, size) => changed.push(size),
+      });
       return { problems: problems.map((m) => m.problem).join(), changed };
     };
     const changedBody = `<script>beacon</script>${page}`;
     expect(await run("bytes", page)).toEqual({ problems: "", changed: [] });
-    expect((await run("bytes", changedBody, entry[0])).problems).toMatch(/^other content than in the build \(\d+ bytes\)$/);
+    expect((await run("bytes", changedBody, entry[0])).problems).toMatch(
+      /^other content than in the build \(\d+ bytes\)$/,
+    );
     expect(await run("identity", page, entry[0])).toEqual({ problems: "", changed: [] });
     expect(await run("identity", changedBody, entry[0])).toEqual({ problems: "", changed: [changedBody.length] });
     expect((await run("identity", page)).problems).toBe("no X-Content-Sha256");
@@ -245,7 +263,7 @@ describe("url-parity", () => {
   });
 
   it("samples without repeating", () => {
-    expect(sample([1, 2, 3], 5).sort()).toEqual([1, 2, 3]);
+    expect(sample([1, 2, 3], 5).sort((a, b) => a - b)).toEqual([1, 2, 3]);
     expect(new Set(sample([1, 2, 3, 4], 2)).size).toBe(2);
   });
 });
@@ -258,13 +276,14 @@ describe("the R2 client", () => {
       const chunks: Buffer[] = [];
       request.on("data", (chunk) => chunks.push(chunk));
       request.on("end", () => {
-        const key = request.url!.split("?")[0]!;
+        const key = request.url!.split("?")[0];
         const found = objects.get(key);
         const etag = `"${sha256(found ?? "")}"`;
         const { "if-none-match": ifNone, "if-match": ifMatch } = request.headers;
         if (key.endsWith("/forbidden")) return response.writeHead(403).end();
         if (request.method === "PUT") {
-          if ((ifNone === "*" && found !== undefined) || (ifMatch && ifMatch !== etag)) return response.writeHead(412).end();
+          if ((ifNone === "*" && found !== undefined) || (ifMatch && ifMatch !== etag))
+            return response.writeHead(412).end();
           objects.set(key, Buffer.concat(chunks).toString());
           return response.writeHead(200).end();
         }
@@ -275,7 +294,7 @@ describe("the R2 client", () => {
     await new Promise<void>((resolve) => server.listen(0, "127.0.0.1", resolve));
     try {
       const env = { CLOUDFLARE_ACCOUNT_ID: "a", R2_ACCESS_KEY_ID: "b", R2_SECRET_ACCESS_KEY: "c", R2_BUCKET: "bucket" };
-      const r2 = r2Store(env as unknown as NodeJS.ProcessEnv, `http://127.0.0.1:${(server.address() as AddressInfo).port}`);
+      const r2 = r2Store(env, `http://127.0.0.1:${(server.address() as AddressInfo).port}`);
       expect(await r2.exists("blobs/1")).toBe(false);
       expect(await r2.read("blobs/1")).toBeUndefined();
       expect(await r2.create("blobs/1", "one", "text/plain")).toBe(true);
@@ -298,11 +317,13 @@ describe("the R2 client", () => {
   });
 
   it("uses the bucket the Worker reads from", () => {
-    expect(configuredBucket("wrangler.jsonc")).toBe(parseJsonc(readFileSync("wrangler.jsonc", "utf8")).r2_buckets[0].bucket_name);
+    expect(configuredBucket("wrangler.jsonc")).toBe(
+      parseJsonc(readFileSync("wrangler.jsonc", "utf8")).r2_buckets[0].bucket_name,
+    );
   });
 
   it("names missing variables, never their values", () => {
-    expect(() => r2Store({ R2_BUCKET: "secret-name" } as unknown as NodeJS.ProcessEnv)).toThrow(
+    expect(() => r2Store({ R2_BUCKET: "secret-name" })).toThrow(
       /^set CLOUDFLARE_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY$/,
     );
   });

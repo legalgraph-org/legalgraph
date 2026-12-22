@@ -11,13 +11,19 @@ the information items each line names as labels on that line, and the annotated 
 
 ## Run and build
 
-Requires [bun](https://bun.sh).
+Requires [bun](https://bun.sh) 1.5 (the version in `site/package.json`) and Node.js 24: the Worker tests
+run Wrangler's local Worker under Node, which Bun cannot host yet.
 
 ```sh
 make serve       # http://localhost:4321, reloads on changes to site/ (rerun after data changes)
 make site        # data + Astro build, split as it is deployed
-make site-check  # translations, tests (of the built site too, after make site), type check
+make site-lint   # bun fmt --check and bun lint (type-aware, no warnings); cd site && bun run format fixes layout
+make site-check  # translations, format and lint, type check, tests (of the built site too, after make site)
 ```
+
+Bun does all the TypeScript tooling: `bun fmt` (configured in `bunfig.toml`, 120 columns like ruff),
+`bun lint` (rules in `.oxlintrc.json`), `bun check` for the `.ts` files with `astro check` for the
+components, and `bun test`.
 
 Python writes the data (`site/src/data/*.json`, one Turtle file per resource in `site/public/id/`
 and `site/public/vocab/`, downloads, and copies of the law texts); Astro loads it as content

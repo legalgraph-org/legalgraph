@@ -119,7 +119,7 @@ lg:EU-2016-679-art12-1
     a lgo:Provision ;
     eli:is_part_of lg:EU-2016-679 ;
     lgo:citation "Art. 12(1) GDPR" ;
-    lgo:refersTo lg:EU-2016-679-art13-1 , lg:EU-2016-679-art13-2 , lg:EU-2016-679-art14-1 , lg:EU-2016-679-art14-2 , lg:EU-2016-679-art15-1 , lg:EU-2016-679-art15-3 , lg:EU-2016-679-art15-4 , lg:EU-2016-679-art22-1 , lg:EU-2016-679-art22-2 , lg:EU-2016-679-art22-3 , lg:EU-2016-679-art22-4 , lg:EU-2016-679-art34-1 ;
+    lgo:refersTo lg:EU-2016-679-art13-1 , lg:EU-2016-679-art13-2 , lg:EU-2016-679-art14-1 , lg:EU-2016-679-art14-2 , lg:EU-2016-679-art15-1 , lg:EU-2016-679-art15-3 , lg:EU-2016-679-art15-4 , lg:EU-2016-679-art22-1 , lg:EU-2016-679-art22-2 , lg:EU-2016-679-art22-3 , lg:EU-2016-679-art22-4 , lg:EU-2016-679-art34-1 , lg:EU-2016-679-art34-2 , lg:EU-2016-679-art34-3 , lg:EU-2016-679-art34-4 ;
     lgo:regulates lgv:PrivacyInformation ;
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:EU-2016-679-source ;
@@ -178,6 +178,38 @@ lg:EU-2016-679-art12-3-q1-de
     lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[3]/DIVISION[1]/ARTICLE[1]/PARAG[3]" ;
     lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
     lgo:text "(3) Der Verantwortliche stellt der betroffenen Person Informationen über die auf Antrag gemäß den Artikeln 15 bis 22 ergriffenen Maßnahmen unverzüglich, in jedem Fall aber innerhalb eines Monats nach Eingang des Antrags zur Verfügung. Diese Frist kann um weitere zwei Monate verlängert werden, wenn dies unter Berücksichtigung der Komplexität und der Anzahl von Anträgen erforderlich ist. Der Verantwortliche unterrichtet die betroffene Person innerhalb eines Monats nach Eingang des Antrags über eine Fristverlängerung, zusammen mit den Gründen für die Verzögerung. Stellt die betroffene Person den Antrag elektronisch, so ist sie nach Möglichkeit auf elektronischem Weg zu unterrichten, sofern sie nichts anderes angibt."@de .
+
+lg:EU-2016-679-art12-6
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 12(6) GDPR" ;
+    lgo:refersTo lg:EU-2016-679-art11-1 , lg:EU-2016-679-art11-2 , lg:EU-2016-679-art15-1 , lg:EU-2016-679-art15-3 , lg:EU-2016-679-art15-4 , lg:EU-2016-679-art16 , lg:EU-2016-679-art17-1 , lg:EU-2016-679-art17-3 , lg:EU-2016-679-art18-1 , lg:EU-2016-679-art18-2 , lg:EU-2016-679-art19 , lg:EU-2016-679-art20-1 , lg:EU-2016-679-art21-1 , lg:EU-2016-679-art21-2 , lg:EU-2016-679-art21-3 , lg:EU-2016-679-art21-4 , lg:EU-2016-679-art21-5 ;
+    lgo:regulates lgv:DataSubjectRight ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[3]/DIVISION[1]/ARTICLE[1]/PARAG[6]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art12-6-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art12-6 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[3]/DIVISION[1]/ARTICLE[1]/PARAG[6]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "6. Without prejudice to Article 11, where the controller has reasonable doubts concerning the identity of the natural person making the request referred to in Articles 15 to 21, the controller may request the provision of additional information necessary to confirm the identity of the data subject."@en .
+
+lg:EU-2016-679-art12-6-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art12-6-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art12-6 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[3]/DIVISION[1]/ARTICLE[1]/PARAG[6]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(6) Hat der Verantwortliche begründete Zweifel an der Identität der natürlichen Person, die den Antrag gemäß den Artikeln 15 bis 21 stellt, so kann er unbeschadet des Artikels 11 zusätzliche Informationen anfordern, die zur Bestätigung der Identität der betroffenen Person erforderlich sind."@de .
 
 lg:EU-2016-679-art13-1
     a lgo:Provision ;
@@ -1085,7 +1117,7 @@ lg:EU-2016-679-art23-1
     a lgo:Provision ;
     eli:is_part_of lg:EU-2016-679 ;
     lgo:citation "Art. 23(1) GDPR" ;
-    lgo:refersTo lg:EU-2016-679-art12-1 , lg:EU-2016-679-art12-3 , lg:EU-2016-679-art13-1 , lg:EU-2016-679-art13-2 , lg:EU-2016-679-art14-1 , lg:EU-2016-679-art14-2 , lg:EU-2016-679-art15-1 , lg:EU-2016-679-art15-3 , lg:EU-2016-679-art15-4 , lg:EU-2016-679-art16 , lg:EU-2016-679-art17-1 , lg:EU-2016-679-art17-3 , lg:EU-2016-679-art18-1 , lg:EU-2016-679-art18-2 , lg:EU-2016-679-art19 , lg:EU-2016-679-art20-1 , lg:EU-2016-679-art21-1 , lg:EU-2016-679-art21-2 , lg:EU-2016-679-art21-3 , lg:EU-2016-679-art21-4 , lg:EU-2016-679-art21-5 , lg:EU-2016-679-art22-1 , lg:EU-2016-679-art22-2 , lg:EU-2016-679-art22-3 , lg:EU-2016-679-art22-4 , lg:EU-2016-679-art34-1 , lg:EU-2016-679-art5-2 ;
+    lgo:refersTo lg:EU-2016-679-art12-1 , lg:EU-2016-679-art12-3 , lg:EU-2016-679-art12-6 , lg:EU-2016-679-art13-1 , lg:EU-2016-679-art13-2 , lg:EU-2016-679-art14-1 , lg:EU-2016-679-art14-2 , lg:EU-2016-679-art15-1 , lg:EU-2016-679-art15-3 , lg:EU-2016-679-art15-4 , lg:EU-2016-679-art16 , lg:EU-2016-679-art17-1 , lg:EU-2016-679-art17-3 , lg:EU-2016-679-art18-1 , lg:EU-2016-679-art18-2 , lg:EU-2016-679-art19 , lg:EU-2016-679-art20-1 , lg:EU-2016-679-art21-1 , lg:EU-2016-679-art21-2 , lg:EU-2016-679-art21-3 , lg:EU-2016-679-art21-4 , lg:EU-2016-679-art21-5 , lg:EU-2016-679-art22-1 , lg:EU-2016-679-art22-2 , lg:EU-2016-679-art22-3 , lg:EU-2016-679-art22-4 , lg:EU-2016-679-art34-1 , lg:EU-2016-679-art34-2 , lg:EU-2016-679-art34-3 , lg:EU-2016-679-art34-4 , lg:EU-2016-679-art5-2 ;
     lgo:regulates lgv:RestrictionOfRights ;
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:EU-2016-679-source ;
@@ -1536,7 +1568,7 @@ lg:EU-2016-679-art28-3
     a lgo:Provision ;
     eli:is_part_of lg:EU-2016-679 ;
     lgo:citation "Art. 28(3) GDPR" ;
-    lgo:refersTo lg:EU-2016-679-art32-1 , lg:EU-2016-679-art33-1 , lg:EU-2016-679-art34-1 , lg:EU-2016-679-art35-1 , lg:EU-2016-679-art35-10 , lg:EU-2016-679-art35-11 , lg:EU-2016-679-art35-2 , lg:EU-2016-679-art35-3 , lg:EU-2016-679-art35-4 , lg:EU-2016-679-art35-5 , lg:EU-2016-679-art35-7 , lg:EU-2016-679-art35-8 , lg:EU-2016-679-art35-9 , lg:EU-2016-679-art36-1 , lg:EU-2016-679-art36-2 , lg:EU-2016-679-art36-3 , lg:EU-2016-679-art36-5 ;
+    lgo:refersTo lg:EU-2016-679-art32-1 , lg:EU-2016-679-art33-1 , lg:EU-2016-679-art33-2 , lg:EU-2016-679-art33-3 , lg:EU-2016-679-art33-4 , lg:EU-2016-679-art33-5 , lg:EU-2016-679-art34-1 , lg:EU-2016-679-art34-2 , lg:EU-2016-679-art34-3 , lg:EU-2016-679-art34-4 , lg:EU-2016-679-art35-1 , lg:EU-2016-679-art35-10 , lg:EU-2016-679-art35-11 , lg:EU-2016-679-art35-2 , lg:EU-2016-679-art35-3 , lg:EU-2016-679-art35-4 , lg:EU-2016-679-art35-5 , lg:EU-2016-679-art35-7 , lg:EU-2016-679-art35-8 , lg:EU-2016-679-art35-9 , lg:EU-2016-679-art36-1 , lg:EU-2016-679-art36-2 , lg:EU-2016-679-art36-3 , lg:EU-2016-679-art36-5 ;
     lgo:regulates lgv:Processor ;
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:EU-2016-679-source ;
@@ -1858,6 +1890,101 @@ b) die Kategorien von Verarbeitungen, die im Auftrag jedes Verantwortlichen durc
 c) gegebenenfalls Übermittlungen von personenbezogenen Daten an ein Drittland oder an eine internationale Organisation, einschließlich der Angabe des betreffenden Drittlands oder der betreffenden internationalen Organisation, sowie bei den in Artikel 49 Absatz 1 Unterabsatz 2 genannten Datenübermittlungen die Dokumentierung geeigneter Garantien;
 d) wenn möglich, eine allgemeine Beschreibung der technischen und organisatorischen Maßnahmen gemäß Artikel 32 Absatz 1."""@de .
 
+lg:EU-2016-679-art30-3
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 30(3) GDPR" ;
+    lgo:refersTo lg:EU-2016-679-art30-1 , lg:EU-2016-679-art30-2 ;
+    lgo:regulates lgv:ProcessingRecord ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[1]/ARTICLE[7]/PARAG[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art30-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art30-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[1]/ARTICLE[7]/PARAG[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "3. The records referred to in paragraphs 1 and 2 shall be in writing, including in electronic form."@en .
+
+lg:EU-2016-679-art30-3-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art30-3-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art30-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[1]/ARTICLE[7]/PARAG[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(3) Das in den Absätzen 1 und 2 genannte Verzeichnis ist schriftlich zu führen, was auch in einem elektronischen Format erfolgen kann."@de .
+
+lg:EU-2016-679-art30-4
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 30(4) GDPR" ;
+    lgo:regulates lgv:ProcessingRecord ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[1]/ARTICLE[7]/PARAG[4]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art30-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art30-4 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[1]/ARTICLE[7]/PARAG[4]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "4. The controller or the processor and, where applicable, the controller's or the processor's representative, shall make the record available to the supervisory authority on request."@en .
+
+lg:EU-2016-679-art30-4-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art30-4-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art30-4 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[1]/ARTICLE[7]/PARAG[4]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(4) Der Verantwortliche oder der Auftragsverarbeiter sowie gegebenenfalls der Vertreter des Verantwortlichen oder des Auftragsverarbeiters stellen der Aufsichtsbehörde das Verzeichnis auf Anfrage zur Verfügung."@de .
+
+lg:EU-2016-679-art30-5
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 30(5) GDPR" ;
+    lgo:refersTo lg:EU-2016-679-art10 , lg:EU-2016-679-art30-1 , lg:EU-2016-679-art30-2 , lg:EU-2016-679-art9-1 ;
+    lgo:regulates lgv:ProcessingRecord ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[1]/ARTICLE[7]/PARAG[5]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art30-5-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art30-5 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[1]/ARTICLE[7]/PARAG[5]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "5. The obligations referred to in paragraphs 1 and 2 shall not apply to an enterprise or an organisation employing fewer than 250 persons unless the processing it carries out is likely to result in a risk to the rights and freedoms of data subjects, the processing is not occasional, or the processing includes special categories of data as referred to in Article 9(1) or personal data relating to criminal convictions and offences referred to in Article 10."@en .
+
+lg:EU-2016-679-art30-5-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art30-5-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art30-5 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[1]/ARTICLE[7]/PARAG[5]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(5) Die in den Absätzen 1 und 2 genannten Pflichten gelten nicht für Unternehmen oder Einrichtungen, die weniger als 250 Mitarbeiter beschäftigen, es sei denn, die von ihnen vorgenommene Verarbeitung birgt ein Risiko für die Rechte und Freiheiten der betroffenen Personen, die Verarbeitung erfolgt nicht nur gelegentlich oder es erfolgt eine Verarbeitung besonderer Datenkategorien gemäß Artikel 9 Absatz 1 bzw. die Verarbeitung von personenbezogenen Daten über strafrechtliche Verurteilungen und Straftaten im Sinne des Artikels 10."@de .
+
 lg:EU-2016-679-art31
     a lgo:Provision ;
     eli:is_part_of lg:EU-2016-679 ;
@@ -1959,6 +2086,139 @@ lg:EU-2016-679-art33-1-q1-de
     lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
     lgo:text "(1) Im Falle einer Verletzung des Schutzes personenbezogener Daten meldet der Verantwortliche unverzüglich und möglichst binnen 72 Stunden, nachdem ihm die Verletzung bekannt wurde, diese der gemäß Artikel 55 zuständigen Aufsichtsbehörde, es sei denn, dass die Verletzung des Schutzes personenbezogener Daten voraussichtlich nicht zu einem Risiko für die Rechte und Freiheiten natürlicher Personen führt. Erfolgt die Meldung an die Aufsichtsbehörde nicht binnen 72 Stunden, so ist ihr eine Begründung für die Verzögerung beizufügen."@de .
 
+lg:EU-2016-679-art33-2
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 33(2) GDPR" ;
+    lgo:regulates lgv:PersonalDataBreach ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[2]/PARAG[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art33-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art33-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[2]/PARAG[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "2. The processor shall notify the controller without undue delay after becoming aware of a personal data breach."@en .
+
+lg:EU-2016-679-art33-2-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art33-2-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art33-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[2]/PARAG[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(2) Wenn dem Auftragsverarbeiter eine Verletzung des Schutzes personenbezogener Daten bekannt wird, meldet er diese dem Verantwortlichen unverzüglich."@de .
+
+lg:EU-2016-679-art33-3
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 33(3) GDPR" ;
+    lgo:refersTo lg:EU-2016-679-art33-1 ;
+    lgo:regulates lgv:PersonalDataBreach ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[2]/PARAG[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art33-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art33-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[2]/PARAG[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text """3. The notification referred to in paragraph 1 shall at least:
+(a) describe the nature of the personal data breach including where possible, the categories and approximate number of data subjects concerned and the categories and approximate number of personal data records concerned;
+(b) communicate the name and contact details of the data protection officer or other contact point where more information can be obtained;
+(c) describe the likely consequences of the personal data breach;
+(d) describe the measures taken or proposed to be taken by the controller to address the personal data breach, including, where appropriate, measures to mitigate its possible adverse effects."""@en .
+
+lg:EU-2016-679-art33-3-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art33-3-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art33-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[2]/PARAG[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text """(3) Die Meldung gemäß Absatz 1 enthält zumindest folgende Informationen:
+a) eine Beschreibung der Art der Verletzung des Schutzes personenbezogener Daten, soweit möglich mit Angabe der Kategorien und der ungefähren Zahl der betroffenen Personen, der betroffenen Kategorien und der ungefähren Zahl der betroffenen personenbezogenen Datensätze;
+b) den Namen und die Kontaktdaten des Datenschutzbeauftragten oder einer sonstigen Anlaufstelle für weitere Informationen;
+c) eine Beschreibung der wahrscheinlichen Folgen der Verletzung des Schutzes personenbezogener Daten;
+d) eine Beschreibung der von dem Verantwortlichen ergriffenen oder vorgeschlagenen Maßnahmen zur Behebung der Verletzung des Schutzes personenbezogener Daten und gegebenenfalls Maßnahmen zur Abmilderung ihrer möglichen nachteiligen Auswirkungen."""@de .
+
+lg:EU-2016-679-art33-4
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 33(4) GDPR" ;
+    lgo:regulates lgv:PersonalDataBreach ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[2]/PARAG[4]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art33-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art33-4 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[2]/PARAG[4]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "4. Where, and in so far as, it is not possible to provide the information at the same time, the information may be provided in phases without undue further delay."@en .
+
+lg:EU-2016-679-art33-4-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art33-4-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art33-4 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[2]/PARAG[4]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(4) Wenn und soweit die Informationen nicht zur gleichen Zeit bereitgestellt werden können, kann der Verantwortliche diese Informationen ohne unangemessene weitere Verzögerung schrittweise zur Verfügung stellen."@de .
+
+lg:EU-2016-679-art33-5
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 33(5) GDPR" ;
+    lgo:regulates lgv:PersonalDataBreach ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[2]/PARAG[5]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art33-5-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art33-5 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[2]/PARAG[5]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "5. The controller shall document any personal data breaches, comprising the facts relating to the personal data breach, its effects and the remedial action taken. That documentation shall enable the supervisory authority to verify compliance with this Article."@en .
+
+lg:EU-2016-679-art33-5-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art33-5-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art33-5 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[2]/PARAG[5]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(5) Der Verantwortliche dokumentiert Verletzungen des Schutzes personenbezogener Daten einschließlich aller im Zusammenhang mit der Verletzung des Schutzes personenbezogener Daten stehenden Fakten, ihrer Auswirkungen und der ergriffenen Abhilfemaßnahmen. Diese Dokumentation muss der Aufsichtsbehörde die Überprüfung der Einhaltung der Bestimmungen dieses Artikels ermöglichen."@de .
+
 lg:EU-2016-679-art34-1
     a lgo:Provision ;
     eli:is_part_of lg:EU-2016-679 ;
@@ -1989,6 +2249,108 @@ lg:EU-2016-679-art34-1-q1-de
     lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[3]/PARAG[1]" ;
     lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
     lgo:text "(1) Hat die Verletzung des Schutzes personenbezogener Daten voraussichtlich ein hohes Risiko für die persönlichen Rechte und Freiheiten natürlicher Personen zur Folge, so benachrichtigt der Verantwortliche die betroffene Person unverzüglich von der Verletzung."@de .
+
+lg:EU-2016-679-art34-2
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 34(2) GDPR" ;
+    lgo:refersTo lg:EU-2016-679-art33-3 , lg:EU-2016-679-art34-1 ;
+    lgo:regulates lgv:PersonalDataBreach ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[3]/PARAG[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art34-2-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art34-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[3]/PARAG[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "2. The communication to the data subject referred to in paragraph 1 of this Article shall describe in clear and plain language the nature of the personal data breach and contain at least the information and measures referred to in points (b), (c) and (d) of Article 33(3)."@en .
+
+lg:EU-2016-679-art34-2-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art34-2-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art34-2 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[3]/PARAG[2]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(2) Die in Absatz 1 genannte Benachrichtigung der betroffenen Person beschreibt in klarer und einfacher Sprache die Art der Verletzung des Schutzes personenbezogener Daten und enthält zumindest die in Artikel 33 Absatz 3 Buchstaben b, c und d genannten Informationen und Maßnahmen."@de .
+
+lg:EU-2016-679-art34-3
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 34(3) GDPR" ;
+    lgo:refersTo lg:EU-2016-679-art34-1 ;
+    lgo:regulates lgv:PersonalDataBreach ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[3]/PARAG[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art34-3-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art34-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[3]/PARAG[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text """3. The communication to the data subject referred to in paragraph 1 shall not be required if any of the following conditions are met:
+(a) the controller has implemented appropriate technical and organisational protection measures, and those measures were applied to the personal data affected by the personal data breach, in particular those that render the personal data unintelligible to any person who is not authorised to access it, such as encryption;
+(b) the controller has taken subsequent measures which ensure that the high risk to the rights and freedoms of data subjects referred to in paragraph 1 is no longer likely to materialise;
+(c) it would involve disproportionate effort. In such a case, there shall instead be a public communication or similar measure whereby the data subjects are informed in an equally effective manner."""@en .
+
+lg:EU-2016-679-art34-3-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art34-3-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art34-3 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[3]/PARAG[3]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text """(3) Die Benachrichtigung der betroffenen Person gemäß Absatz 1 ist nicht erforderlich, wenn eine der folgenden Bedingungen erfüllt ist:
+a) der Verantwortliche hat geeignete technische und organisatorische Sicherheitsvorkehrungen getroffen und diese Vorkehrungen wurden auf die von der Verletzung betroffenen personenbezogenen Daten angewandt, insbesondere solche, durch die die personenbezogenen Daten für alle Personen, die nicht zum Zugang zu den personenbezogenen Daten befugt sind, unzugänglich gemacht werden, etwa durch Verschlüsselung;
+b) der Verantwortliche hat durch nachfolgende Maßnahmen sichergestellt, dass das hohe Risiko für die Rechte und Freiheiten der betroffenen Personen gemäß Absatz 1 aller Wahrscheinlichkeit nach nicht mehr besteht;
+c) die Benachrichtigung wäre mit einem unverhältnismäßigen Aufwand verbunden. In diesem Fall hat stattdessen eine öffentliche Bekanntmachung oder eine ähnliche Maßnahme zu erfolgen, durch die die betroffenen Personen vergleichbar wirksam informiert werden."""@de .
+
+lg:EU-2016-679-art34-4
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 34(4) GDPR" ;
+    lgo:refersTo lg:EU-2016-679-art34-3 ;
+    lgo:regulates lgv:PersonalDataBreach ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[3]/PARAG[4]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art34-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art34-4 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[3]/PARAG[4]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "4. If the controller has not already communicated the personal data breach to the data subject, the supervisory authority, having considered the likelihood of the personal data breach resulting in a high risk, may require it to do so or may decide that any of the conditions referred to in paragraph 3 are met."@en .
+
+lg:EU-2016-679-art34-4-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art34-4-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art34-4 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[4]/DIVISION[2]/ARTICLE[3]/PARAG[4]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(4) Wenn der Verantwortliche die betroffene Person nicht bereits über die Verletzung des Schutzes personenbezogener Daten benachrichtigt hat, kann die Aufsichtsbehörde unter Berücksichtigung der Wahrscheinlichkeit, mit der die Verletzung des Schutzes personenbezogener Daten zu einem hohen Risiko führt, von dem Verantwortlichen verlangen, dies nachzuholen, oder sie kann mit einem Beschluss feststellen, dass bestimmte der in Absatz 3 genannten Voraussetzungen erfüllt sind."@de .
 
 lg:EU-2016-679-art35-1
     a lgo:Provision ;
@@ -2883,6 +3245,130 @@ lg:EU-2016-679-art4-11-q1-de
     lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
     lgo:text "11. „Einwilligung“ der betroffenen Person jede freiwillig für den bestimmten Fall, in informierter Weise und unmissverständlich abgegebene Willensbekundung in Form einer Erklärung oder einer sonstigen eindeutigen bestätigenden Handlung, mit der die betroffene Person zu verstehen gibt, dass sie mit der Verarbeitung der sie betreffenden personenbezogenen Daten einverstanden ist;"@de .
 
+lg:EU-2016-679-art4-12
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 4(12) GDPR" ;
+    lgo:defines lgv:PersonalDataBreach ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[1]/ARTICLE[4]/ALINEA[1]/LIST[1]/ITEM[12]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art4-12-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art4-12 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[1]/ARTICLE[4]/ALINEA[1]/LIST[1]/ITEM[12]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(12) ‘personal data breach’ means a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data transmitted, stored or otherwise processed;"@en .
+
+lg:EU-2016-679-art4-12-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art4-12-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art4-12 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[1]/ARTICLE[4]/ALINEA[1]/LIST[1]/ITEM[12]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "12. „Verletzung des Schutzes personenbezogener Daten“ eine Verletzung der Sicherheit, die, ob unbeabsichtigt oder unrechtmäßig, zur Vernichtung, zum Verlust, zur Veränderung, oder zur unbefugten Offenlegung von beziehungsweise zum unbefugten Zugang zu personenbezogenen Daten führt, die übermittelt, gespeichert oder auf sonstige Weise verarbeitet wurden;"@de .
+
+lg:EU-2016-679-art4-13
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 4(13) GDPR" ;
+    lgo:defines lgv:GeneticData ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[1]/ARTICLE[4]/ALINEA[1]/LIST[1]/ITEM[13]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art4-13-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art4-13 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[1]/ARTICLE[4]/ALINEA[1]/LIST[1]/ITEM[13]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(13) ‘genetic data’ means personal data relating to the inherited or acquired genetic characteristics of a natural person which give unique information about the physiology or the health of that natural person and which result, in particular, from an analysis of a biological sample from the natural person in question;"@en .
+
+lg:EU-2016-679-art4-13-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art4-13-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art4-13 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[1]/ARTICLE[4]/ALINEA[1]/LIST[1]/ITEM[13]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "13. „genetische Daten“ personenbezogene Daten zu den ererbten oder erworbenen genetischen Eigenschaften einer natürlichen Person, die eindeutige Informationen über die Physiologie oder die Gesundheit dieser natürlichen Person liefern und insbesondere aus der Analyse einer biologischen Probe der betreffenden natürlichen Person gewonnen wurden;"@de .
+
+lg:EU-2016-679-art4-14
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 4(14) GDPR" ;
+    lgo:defines lgv:BiometricData ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[1]/ARTICLE[4]/ALINEA[1]/LIST[1]/ITEM[14]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art4-14-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art4-14 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[1]/ARTICLE[4]/ALINEA[1]/LIST[1]/ITEM[14]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(14) ‘biometric data’ means personal data resulting from specific technical processing relating to the physical, physiological or behavioural characteristics of a natural person, which allow or confirm the unique identification of that natural person, such as facial images or dactyloscopic data;"@en .
+
+lg:EU-2016-679-art4-14-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art4-14-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art4-14 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[1]/ARTICLE[4]/ALINEA[1]/LIST[1]/ITEM[14]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "14. „biometrische Daten“ mit speziellen technischen Verfahren gewonnene personenbezogene Daten zu den physischen, physiologischen oder verhaltenstypischen Merkmalen einer natürlichen Person, die die eindeutige Identifizierung dieser natürlichen Person ermöglichen oder bestätigen, wie Gesichtsbilder oder daktyloskopische Daten;"@de .
+
+lg:EU-2016-679-art4-15
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 4(15) GDPR" ;
+    lgo:defines lgv:HealthData ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[1]/ARTICLE[4]/ALINEA[1]/LIST[1]/ITEM[15]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art4-15-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art4-15 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[1]/ARTICLE[4]/ALINEA[1]/LIST[1]/ITEM[15]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(15) ‘data concerning health’ means personal data related to the physical or mental health of a natural person, including the provision of health care services, which reveal information about his or her health status;"@en .
+
+lg:EU-2016-679-art4-15-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art4-15-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art4-15 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[1]/ARTICLE[4]/ALINEA[1]/LIST[1]/ITEM[15]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "15. „Gesundheitsdaten“ personenbezogene Daten, die sich auf die körperliche oder geistige Gesundheit einer natürlichen Person, einschließlich der Erbringung von Gesundheitsdienstleistungen, beziehen und aus denen Informationen über deren Gesundheitszustand hervorgehen;"@de .
+
 lg:EU-2016-679-art4-2
     a lgo:Provision ;
     eli:is_part_of lg:EU-2016-679 ;
@@ -2913,6 +3399,37 @@ lg:EU-2016-679-art4-2-q1-de
     lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[1]/ARTICLE[4]/ALINEA[1]/LIST[1]/ITEM[2]" ;
     lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
     lgo:text "2. „Verarbeitung“ jeden mit oder ohne Hilfe automatisierter Verfahren ausgeführten Vorgang oder jede solche Vorgangsreihe im Zusammenhang mit personenbezogenen Daten wie das Erheben, das Erfassen, die Organisation, das Ordnen, die Speicherung, die Anpassung oder Veränderung, das Auslesen, das Abfragen, die Verwendung, die Offenlegung durch Übermittlung, Verbreitung oder eine andere Form der Bereitstellung, den Abgleich oder die Verknüpfung, die Einschränkung, das Löschen oder die Vernichtung;"@de .
+
+lg:EU-2016-679-art4-5
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Art. 4(5) GDPR" ;
+    lgo:defines lgv:Pseudonymisation ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[1]/ARTICLE[4]/ALINEA[1]/LIST[1]/ITEM[5]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-art4-5-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art4-5 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[1]/ARTICLE[4]/ALINEA[1]/LIST[1]/ITEM[5]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(5) ‘pseudonymisation’ means the processing of personal data in such a manner that the personal data can no longer be attributed to a specific data subject without the use of additional information, provided that such additional information is kept separately and is subject to technical and organisational measures to ensure that the personal data are not attributed to an identified or identifiable natural person;"@en .
+
+lg:EU-2016-679-art4-5-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-art4-5-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-art4-5 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-source-de ;
+    lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[1]/ARTICLE[4]/ALINEA[1]/LIST[1]/ITEM[5]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "5. „Pseudonymisierung“ die Verarbeitung personenbezogener Daten in einer Weise, dass die personenbezogenen Daten ohne Hinzuziehung zusätzlicher Informationen nicht mehr einer spezifischen betroffenen Person zugeordnet werden können, sofern diese zusätzlichen Informationen gesondert aufbewahrt werden und technischen und organisatorischen Maßnahmen unterliegen, die gewährleisten, dass die personenbezogenen Daten nicht einer identifizierten oder identifizierbaren natürlichen Person zugewiesen werden;"@de .
 
 lg:EU-2016-679-art4-7
     a lgo:Provision ;
@@ -3688,7 +4205,7 @@ lg:EU-2016-679-art83-5
     eli:is_part_of lg:EU-2016-679 ;
     lgo:citation "Art. 83(5) GDPR" ;
     lgo:penalises lg:EU-2016-679-art12-1 , lg:EU-2016-679-art13-1 , lg:EU-2016-679-art13-2 , lg:EU-2016-679-art14-1 , lg:EU-2016-679-art14-2 , lg:EU-2016-679-art15-1 , lg:EU-2016-679-art16 , lg:EU-2016-679-art17-1 , lg:EU-2016-679-art18-1 , lg:EU-2016-679-art20-1 , lg:EU-2016-679-art21-1 , lg:EU-2016-679-art21-2 , lg:EU-2016-679-art21-3 , lg:EU-2016-679-art21-4 , lg:EU-2016-679-art21-5 , lg:EU-2016-679-art44 , lg:EU-2016-679-art45-1 , lg:EU-2016-679-art46-1 , lg:EU-2016-679-art49-1-a , lg:EU-2016-679-art6-1 , lg:EU-2016-679-art7-1 , lg:EU-2016-679-art7-2 , lg:EU-2016-679-art7-3 , lg:EU-2016-679-art7-4 ;
-    lgo:refersTo lg:EU-2016-679-art12-1 , lg:EU-2016-679-art12-3 , lg:EU-2016-679-art13-1 , lg:EU-2016-679-art13-2 , lg:EU-2016-679-art14-1 , lg:EU-2016-679-art14-2 , lg:EU-2016-679-art15-1 , lg:EU-2016-679-art15-3 , lg:EU-2016-679-art15-4 , lg:EU-2016-679-art16 , lg:EU-2016-679-art17-1 , lg:EU-2016-679-art17-3 , lg:EU-2016-679-art18-1 , lg:EU-2016-679-art18-2 , lg:EU-2016-679-art19 , lg:EU-2016-679-art20-1 , lg:EU-2016-679-art21-1 , lg:EU-2016-679-art21-2 , lg:EU-2016-679-art21-3 , lg:EU-2016-679-art21-4 , lg:EU-2016-679-art21-5 , lg:EU-2016-679-art22-1 , lg:EU-2016-679-art22-2 , lg:EU-2016-679-art22-3 , lg:EU-2016-679-art22-4 , lg:EU-2016-679-art44 , lg:EU-2016-679-art45-1 , lg:EU-2016-679-art46-1 , lg:EU-2016-679-art5-2 , lg:EU-2016-679-art6-1 , lg:EU-2016-679-art7-1 , lg:EU-2016-679-art7-2 , lg:EU-2016-679-art7-3 , lg:EU-2016-679-art7-4 , lg:EU-2016-679-art9-1 , lg:EU-2016-679-art9-2 , lg:EU-2016-679-art9-3 , lg:EU-2016-679-art9-4 ;
+    lgo:refersTo lg:EU-2016-679-art12-1 , lg:EU-2016-679-art12-3 , lg:EU-2016-679-art12-6 , lg:EU-2016-679-art13-1 , lg:EU-2016-679-art13-2 , lg:EU-2016-679-art14-1 , lg:EU-2016-679-art14-2 , lg:EU-2016-679-art15-1 , lg:EU-2016-679-art15-3 , lg:EU-2016-679-art15-4 , lg:EU-2016-679-art16 , lg:EU-2016-679-art17-1 , lg:EU-2016-679-art17-3 , lg:EU-2016-679-art18-1 , lg:EU-2016-679-art18-2 , lg:EU-2016-679-art19 , lg:EU-2016-679-art20-1 , lg:EU-2016-679-art21-1 , lg:EU-2016-679-art21-2 , lg:EU-2016-679-art21-3 , lg:EU-2016-679-art21-4 , lg:EU-2016-679-art21-5 , lg:EU-2016-679-art22-1 , lg:EU-2016-679-art22-2 , lg:EU-2016-679-art22-3 , lg:EU-2016-679-art22-4 , lg:EU-2016-679-art44 , lg:EU-2016-679-art45-1 , lg:EU-2016-679-art46-1 , lg:EU-2016-679-art5-2 , lg:EU-2016-679-art6-1 , lg:EU-2016-679-art7-1 , lg:EU-2016-679-art7-2 , lg:EU-2016-679-art7-3 , lg:EU-2016-679-art7-4 , lg:EU-2016-679-art9-1 , lg:EU-2016-679-art9-2 , lg:EU-2016-679-art9-3 , lg:EU-2016-679-art9-4 ;
     lgo:reviewStatus lgv:SourceChecked ;
     lgo:sourceDocument lg:EU-2016-679-source ;
     lgo:sourceElement "/CONS.ACT/CONS.DOC[1]/ENACTING.TERMS[1]/DIVISION[8]/ARTICLE[7]/PARAG[5]" ;

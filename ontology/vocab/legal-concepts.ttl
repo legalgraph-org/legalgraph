@@ -550,6 +550,38 @@ lgv:PenaltyMitigation a lgo:LegalConcept ;
     skos:prefLabel "Penalty mitigation"@en ;
     skos:definition "A court or the agency considers a violator's good faith cooperation in setting an administrative fine or civil penalty, and no one is required to pay both an administrative fine and a civil penalty for the same violation (Cal. Civ. Code § 1798.199.100)."@en .
 
+# --- United States: COPPA -----------------------------------------------------------------
+
+lgv:CoppaChildDefinition a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Child under the COPPA"@en , "Kind im Sinne des COPPA"@de ;
+    skos:definition "For the Children's Online Privacy Protection Act, a 'child' is an individual under the age of 13 (15 U.S.C. § 6501(1))."@en .
+
+lgv:CoppaOperatorDefinition a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Operator under the COPPA"@en , "Betreiber im Sinne des COPPA"@de ;
+    skos:definition "A person who operates a website located on the Internet or an online service, collects or maintains personal information from or about its users or visitors (or on whose behalf it is collected), and operates it for commercial purposes involving commerce among the several States or with foreign nations; a nonprofit entity exempt under section 45 of title 15 is not an operator (15 U.S.C. § 6501(2))."@en .
+
+lgv:CoppaPersonalInformationDefinition a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Personal information under the COPPA"@en ;
+    skos:definition "Individually identifiable information about an individual collected online, including a first and last name, a home or other physical address, an e-mail address, a telephone number, a Social Security number, any other identifier permitting physical or online contact with a specific individual, and information about the child or its parents that the website collects online and combines with such an identifier (15 U.S.C. § 6501(8))."@en .
+
+lgv:VerifiableParentalConsent a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Verifiable parental consent"@en , "Nachprüfbare elterliche Einwilligung"@de ;
+    skos:definition "Any reasonable effort, taking into consideration available technology, to ensure that a parent of a child receives notice of the operator's personal information collection, use and disclosure practices and authorises them — including a request for authorisation for future collection, use and disclosure described in the notice — before that information is collected from the child (15 U.S.C. § 6501(9))."@en .
+
+lgv:WebsiteDirectedToChildren a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Website or online service directed to children"@en ;
+    skos:definition "A commercial website or online service, or that portion of one, that is targeted to children; a site is not deemed directed to children solely for referring or linking to a children's site through information location tools such as a directory, index, reference, pointer or hypertext link (15 U.S.C. § 6501(10))."@en .
+
+lgv:ChildDataCollection a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:prefLabel "Collection of personal information from children"@en ;
+    skos:definition "Collecting personal information from a child online. Under 15 U.S.C. § 6502(a)(1) it is unlawful for an operator of a website or online service directed to children, or for any operator that has actual knowledge that it is collecting personal information from a child, to do so in a manner that violates the regulations prescribed under § 6502(b)."@en .
+
 # --- United Kingdom ------------------------------------------------------------------
 
 lgv:UkScopeCriteria a skos:ConceptScheme ;
@@ -736,6 +768,24 @@ lgv:SpecialCategoriesOfData a lgo:LegalConcept ;
     skos:prefLabel "Special categories of personal data"@en , "Besondere Kategorien personenbezogener Daten"@de ;
     skos:definition "Data revealing racial or ethnic origin, political opinions, religious or philosophical beliefs or trade union membership, genetic and biometric data for identification, health data and data on sex life or sexual orientation: processing them is prohibited unless an exception of Article 9(2) GDPR applies."@en .
 
+lgv:GeneticData a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:broader lgv:SpecialCategoriesOfData ;
+    skos:prefLabel "Genetic data"@en , "Genetische Daten"@de ;
+    skos:definition "Personal data relating to the inherited or acquired genetic characteristics of a natural person which give unique information about the physiology or the health of that person and which result, in particular, from an analysis of a biological sample (Article 4(13) GDPR)."@en .
+
+lgv:BiometricData a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:broader lgv:SpecialCategoriesOfData ;
+    skos:prefLabel "Biometric data"@en , "Biometrische Daten"@de ;
+    skos:definition "Personal data resulting from specific technical processing relating to the physical, physiological or behavioural characteristics of a natural person which allow or confirm the unique identification of that person, such as facial images or dactyloscopic data (Article 4(14) GDPR); a special category under Article 9(1) only for the purpose of uniquely identifying a natural person."@en .
+
+lgv:HealthData a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:broader lgv:SpecialCategoriesOfData ;
+    skos:prefLabel "Data concerning health"@en , "Gesundheitsdaten"@de ;
+    skos:definition "Personal data related to the physical or mental health of a natural person, including the provision of health care services, which reveal information about the person's health status (Article 4(15) GDPR)."@en .
+
 lgv:CriminalOffenceData a lgo:LegalConcept ;
     skos:inScheme lgv:DataProtectionConcepts ;
     skos:prefLabel "Data on criminal convictions and offences"@en , "Daten über strafrechtliche Verurteilungen und Straftaten"@de ;
@@ -785,6 +835,12 @@ lgv:ServiceableAddress a lgo:LegalConcept ;
     skos:inScheme lgv:ConsumerLawConcepts ;
     skos:prefLabel "Serviceable address"@en , "Ladungsfähige Anschrift"@de ;
     skos:definition "An address at which a person can actually be reached and served with documents. German courts read the imprint's address (§ 5 DDG, formerly § 5 TMG) as such an address; the BGH holds for § 253 ZPO that a mere mail-forwarding address is not one."@en .
+
+lgv:Pseudonymisation a lgo:LegalConcept ;
+    skos:inScheme lgv:DataProtectionConcepts ;
+    skos:broader lgv:Processing ;
+    skos:prefLabel "Pseudonymisation"@en , "Pseudonymisierung"@de ;
+    skos:definition "The processing of personal data in such a manner that the personal data can no longer be attributed to a specific data subject without the use of additional information kept separately under technical and organisational measures; pseudonymised data remain personal data (Article 4(5) GDPR)."@en .
 
 lgv:SecurityOfProcessing a lgo:LegalConcept ;
     skos:inScheme lgv:DataProtectionConcepts ;
@@ -854,3 +910,38 @@ lgv:PreclusivePeriod a lgo:LegalConcept ;
     skos:inScheme lgv:EmploymentLawConcepts ;
     skos:prefLabel "Preclusive period"@en , "Ausschlussfrist"@de ;
     skos:definition "A deadline within which a claim or action must be asserted or brought, failing which the right is lost — not the ordinary limitation period. AGG § 15(4) requires the compensation claim to be asserted in writing within two months; ArbGG § 61b(1) requires the action to be filed within three months of that assertion."@en .
+
+# --- Tax law: German VAT (UStG) ----------------------------------------------
+
+lgv:TaxLawConcepts a skos:ConceptScheme ;
+    skos:prefLabel "Tax law concepts"@en , "Steuerrechtliche Begriffe"@de .
+
+lgv:Entrepreneur a lgo:LegalConcept ;
+    skos:inScheme lgv:TaxLawConcepts ;
+    skos:prefLabel "Entrepreneur (VAT)"@en , "Unternehmer im Sinne des UStG"@de ;
+    skos:definition "Anyone who carries on a commercial or professional activity independently, whether or not aiming at profit (§ 2(1) UStG). Being an entrepreneur makes VAT apply: taxable supplies bring returns, registration and a VAT identification number."@en .
+
+lgv:DomesticSupply a lgo:LegalConcept ;
+    skos:inScheme lgv:TaxLawConcepts ;
+    skos:prefLabel "Supply taxed in Germany"@en , "Inlandslieferung"@de ;
+    skos:definition "Supplies of goods or services that an entrepreneur performs in Germany ('im Inland') for consideration within the business are subject to German VAT (§ 1(1) Nr. 1 UStG). Where the goods are when the supply is made decides: inventory stored in Germany makes the supply a German one even for a seller established abroad."@en .
+
+lgv:DistanceSelling a lgo:LegalConcept ;
+    skos:inScheme lgv:TaxLawConcepts ;
+    skos:prefLabel "Distance selling"@en , "Fernverkauf"@de ;
+    skos:definition "A supply of goods dispatched or transported by the supplier or for the supplier's account from one member state to another, or from the rest of the Community to the territories of § 1(3) UStG, to a customer within § 3a(5); the place of supply is where the goods are when transport ends (§ 3c(1) UStG), unless the small-supplier rule of § 3c(4) applies."@en .
+
+lgv:CrossBorderSalesThreshold a lgo:LegalConcept ;
+    skos:inScheme lgv:TaxLawConcepts ;
+    skos:prefLabel "EU-wide €10,000 cross-border sales threshold"@en ;
+    skos:definition "For a supplier established in only one member state, cross-border distance sales and B2C services keep their place of supply at origin — taxed in Germany — while their combined total stays at or below €10,000 in both the previous and current calendar year; above it, or with establishments in two member states, destination taxation applies (§§ 3a(5), 3c(4) UStG). The supplier may declare an opt-out that binds for at least two calendar years."@en .
+
+lgv:VatDebtor a lgo:LegalConcept ;
+    skos:inScheme lgv:TaxLawConcepts ;
+    skos:prefLabel "VAT debtor"@en , "Steuerschuldner"@de ;
+    skos:definition "Who owes VAT for a taxable event: for supplies under § 1(1) Nr. 1 UStG the entrepreneur who made the supply, for intra-Community acquisitions the acquirer (§ 13a(1) UStG). Owing VAT means filing returns and being registered for it."@en .
+
+lgv:VatSpecialScheme a lgo:LegalConcept ;
+    skos:inScheme lgv:TaxLawConcepts ;
+    skos:prefLabel "VAT special scheme (OSS)"@en , "Besonderes Besteuerungsverfahren (OSS)"@de ;
+    skos:definition "The optional scheme of §§ 18i–18k UStG implementing Title XII Chapter 6 of Directive 2006/112/EC: one return to the member state of identification covers cross-border distance sales, deemed domestic supplies via electronic interfaces and B2C services in other member states; it does not replace the ordinary German VAT return for supplies taxed in Germany."@en .

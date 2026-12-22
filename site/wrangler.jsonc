@@ -9,7 +9,7 @@
     "not_found_handling": "404-page",
     // The graph's files are in R2, and the Worker serves them (R2_FOLDERS in src/lib/manifest-shard.ts).
     // Everything else is a static asset and does not count towards the plan's Worker requests.
-    "run_worker_first": ["/id/*", "/vocab/*", "/graph-node/*", "/graph-text/*", "/sources/*", "/downloads/*"]
+    "run_worker_first": ["/id/*", "/vocab/*", "/graph-node/*", "/graph-text/*", "/sources/*", "/downloads/*"],
   },
   "r2_buckets": [{ "binding": "DATA", "bucket_name": "legalgraph" }],
   // The deploy sets it to the commit (--var BUILD_ID:<sha>); sent as X-Build-Id with the graph's files.
@@ -23,6 +23,6 @@
   // logs of our own. The Worker logs a file it could not read, never the request.
   "observability": {
     "logs": { "enabled": true, "invocation_logs": false, "head_sampling_rate": 1, "persist": true },
-    "traces": { "enabled": false }
-  }
+    "traces": { "enabled": false },
+  },
 }

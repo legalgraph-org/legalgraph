@@ -79,9 +79,11 @@ jobs:
         run: |
           uv sync --locked
           cd site && bun install --frozen-lockfile
+      - name: Format and lint (bun fmt, bun lint)
+        run: make site-lint
       - name: Build
         run: uv run legalgraph generate-site
-      - name: Translations, unit tests, the built site behind its Worker, type check
+      - name: Translations, type check, unit tests, the built site behind its Worker
         run: make site-check
       - name: Compare with production
         working-directory: site

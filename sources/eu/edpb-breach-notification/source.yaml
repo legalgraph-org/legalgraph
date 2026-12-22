@@ -1,0 +1,23 @@
+# EDPB Guidelines 9/2022 on personal data breach notification under Regulation 2016/679, version 2.0:
+# adopted 28 March 2023, published 4 April 2023. Published only as PDF. The paragraphs the graph
+# quotes are transcribed in schemas/law.xsd (edpb-breach-notification.law.xml) and
+# `legalgraph sources verify` checks each, letter for letter, against the PDF's text. Reuse is allowed,
+# also commercially, if the EDPB is credited and the meaning is not altered
+# (https://edpb.europa.eu/copyright_en). Guidance does not bind courts; it shows how the
+# supervisory authorities read the GDPR.
+id: eu/edpb-breach-notification
+title: EDPB Guidelines 9/2022 on personal data breach notification under Regulation 2016/679
+jurisdiction: EU
+language: en
+publisher: European Data Protection Board
+kind: authored-xml
+licence: reuse-with-attribution
+licence_basis: "EDPB Copyright page (edpb.europa.eu/copyright_en): reuse of website information is authorised for commercial and non-commercial purposes provided the source is acknowledged and the meaning is not distorted"
+originals:
+  - file: edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf
+    url: https://www.edpb.europa.eu/system/files/documents/2023-04/edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-12-22
+    sha256: 063f63d2b78a669b9af4b45fec2e16c7e6e1442989bf7d70c756361824306e6e
+annotated: edpb-breach-notification.law.xml

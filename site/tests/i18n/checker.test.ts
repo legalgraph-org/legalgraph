@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "bun:test";
 
 import { checkCatalog, checkTemplate } from "../../scripts/i18n/checker";
 import { parsePo } from "../../src/i18n/po";
@@ -75,9 +75,6 @@ msgstr "In {minuten} Minuten erstellt"
 describe("checkTemplate", () => {
   it("reports a stale messages.pot in both directions", () => {
     const used = new Set(["Monthly", "Created in {minutes} minutes", "New message"]);
-    expect(checkTemplate(POT, used).map((p) => p.msgid)).toEqual([
-      "New message",
-      "Read our <0>Privacy Policy</0>.",
-    ]);
+    expect(checkTemplate(POT, used).map((p) => p.msgid)).toEqual(["New message", "Read our <0>Privacy Policy</0>."]);
   });
 });

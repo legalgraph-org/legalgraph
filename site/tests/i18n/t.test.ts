@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "bun:test";
 
 import { requireLocale } from "../../src/i18n/locales";
 import { messageKey, placeholdersOf, tagsOf } from "../../src/i18n/message";

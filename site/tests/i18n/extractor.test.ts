@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "bun:test";
 
 import { extractMessages, type ExtractionProblem } from "../../scripts/i18n/extractor";
 import { translatableSources } from "../../scripts/i18n/sources";
@@ -11,9 +11,14 @@ const fixture = (name: string) => {
   return { path, source: readFileSync(path, "utf8") };
 };
 
-describe("extractMessages (.astro)", async () => {
-  const { path, source } = fixture("Page.astro");
-  const { messages, problems } = await extractMessages(path, source);
+// Extraction is async, and describe() does not wait for its callback: each block's input is extracted
+// at the top level of the module, before the blocks are collected.
+const page = fixture("Page.astro");
+const extractedPage = await extractMessages(page.path, page.source);
+
+describe("extractMessages (.astro)", () => {
+  const { path } = page;
+  const { messages, problems } = extractedPage;
 
   it("finds calls in frontmatter and template, with context and source lines", () => {
     expect(messages).toEqual([
@@ -37,21 +42,17 @@ describe("extractMessages (.astro)", async () => {
   });
 });
 
-describe("extractMessages (rule violations)", async () => {
-  const { path, source } = fixture("violations.ts");
-  const { messages, problems } = await extractMessages(path, source);
-  const errors = problems
-    .filter((p) => p.severity === "error")
-    .map((p) => `${p.reference} ${p.message}`);
+const violations = fixture("violations.ts");
+const extractedViolations = await extractMessages(violations.path, violations.source);
+
+describe("extractMessages (rule violations)", () => {
+  const { path } = violations;
+  const { messages, problems } = extractedViolations;
+  const errors = problems.filter((p) => p.severity === "error").map((p) => `${p.reference} ${p.message}`);
 
   it("reports non-literal arguments", () => {
     const literalErrors = errors.filter((e) => e.includes("must be string literals"));
-    expect(literalErrors.map((e) => e.split(" ")[0])).toEqual([
-      `${path}:8`,
-      `${path}:9`,
-      `${path}:10`,
-      `${path}:14`,
-    ]);
+    expect(literalErrors.map((e) => e.split(" ")[0])).toEqual([`${path}:8`, `${path}:9`, `${path}:10`, `${path}:14`]);
   });
 
   it("reports every way of renaming t", () => {
@@ -65,9 +66,11 @@ describe("extractMessages (rule violations)", async () => {
   });
 });
 
-describe("extractMessages (length)", async () => {
-  const { path, source } = fixture("long.ts");
-  const { messages, problems } = await extractMessages(path, source);
+const long = fixture("long.ts");
+const extractedLong = await extractMessages(long.path, long.source);
+
+describe("extractMessages (length)", () => {
+  const { messages, problems } = extractedLong;
 
   it("extracts a long message but warns", () => {
     expect(messages).toHaveLength(1);
@@ -75,21 +78,23 @@ describe("extractMessages (length)", async () => {
   });
 });
 
-describe("extractMessages (edge whitespace)", async () => {
-  const path = "src/Spacing.ts";
-  const { messages, problems } = await extractMessages(path, 'const s = t(" (translation)");\n');
+const spacingPath = "src/Spacing.ts";
+const extractedSpacing = await extractMessages(spacingPath, 'const s = t(" (translation)");\n');
+
+describe("extractMessages (edge whitespace)", () => {
+  const path = spacingPath;
+  const { messages, problems } = extractedSpacing;
 
   it("rejects a message that starts or ends with whitespace", () => {
     expect(messages).toEqual([]);
-    expect(problems).toEqual([
-      expect.objectContaining({ severity: "error", reference: `${path}:1` }),
-    ]);
+    expect(problems).toEqual([expect.objectContaining({ severity: "error", reference: `${path}:1` })]);
   });
 });
 
-describe("extractMessages (client script with top-level await)", async () => {
-  const path = "tests/i18n/fixtures/AwaitScript.astro";
-  const source = [
+const awaitScriptPath = "tests/i18n/fixtures/AwaitScript.astro";
+const extractedAwaitScript = await extractMessages(
+  awaitScriptPath,
+  [
     "---",
     'const title = t("Graph");',
     "---",
@@ -99,8 +104,12 @@ describe("extractMessages (client script with top-level await)", async () => {
     "  console.log(data);",
     "</script>",
     "",
-  ].join("\n");
-  const { messages, problems } = await extractMessages(path, source);
+  ].join("\n"),
+);
+
+describe("extractMessages (client script with top-level await)", () => {
+  const path = awaitScriptPath;
+  const { messages, problems } = extractedAwaitScript;
 
   it("parses a module script that awaits at its top level", () => {
     expect(problems).toEqual([]);
@@ -108,12 +117,14 @@ describe("extractMessages (client script with top-level await)", async () => {
   });
 });
 
-describe("extractMessages (every site source)", async () => {
-  const errors: ExtractionProblem[] = [];
-  for (const path of translatableSources(process.cwd())) {
-    const { problems } = await extractMessages(path, readFileSync(path, "utf8"));
-    errors.push(...problems.filter((problem) => problem.severity === "error"));
-  }
+const sourceErrors: ExtractionProblem[] = [];
+for (const path of translatableSources(process.cwd())) {
+  const { problems } = await extractMessages(path, readFileSync(path, "utf8"));
+  sourceErrors.push(...problems.filter((problem) => problem.severity === "error"));
+}
+
+describe("extractMessages (every site source)", () => {
+  const errors = sourceErrors;
 
   it("extracts every .astro and .ts file under src/ without an error", () => {
     expect(errors).toEqual([]);

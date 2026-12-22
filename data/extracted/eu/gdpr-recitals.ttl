@@ -46,6 +46,37 @@ lg:EU-2016-679-oj-de
     lgo:sha256 "64aca27ead020cf06c40730251ac627359bfb12096b8f723de881d01c3810ab3" ;
     lgo:sourceUrl "https://publications.europa.eu/resource/celex/32016R0679"^^xsd:anyURI .
 
+lg:EU-2016-679-rec26
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Recital 26 GDPR" ;
+    lgo:explains lgv:PersonalData ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[26]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-rec26-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec26 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[26]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(26) The principles of data protection should apply to any information concerning an identified or identifiable natural person. Personal data which have undergone pseudonymisation, which could be attributed to a natural person by the use of additional information should be considered to be information on an identifiable natural person. To determine whether a natural person is identifiable, account should be taken of all the means reasonably likely to be used, such as singling out, either by the controller or by another person to identify the natural person directly or indirectly. To ascertain whether means are reasonably likely to be used to identify the natural person, account should be taken of all objective factors, such as the costs of and the amount of time required for identification, taking into consideration the available technology at the time of the processing and technological developments. The principles of data protection should therefore not apply to anonymous information, namely information which does not relate to an identified or identifiable natural person or to personal data rendered anonymous in such a manner that the data subject is not or no longer identifiable. This Regulation does not therefore concern the processing of such anonymous information, including for statistical or research purposes."@en .
+
+lg:EU-2016-679-rec26-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-rec26-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec26 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj-de ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[26]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(26) Die Grundsätze des Datenschutzes sollten für alle Informationen gelten, die sich auf eine identifizierte oder identifizierbare natürliche Person beziehen. Einer Pseudonymisierung unterzogene personenbezogene Daten, die durch Heranziehung zusätzlicher Informationen einer natürlichen Person zugeordnet werden könnten, sollten als Informationen über eine identifizierbare natürliche Person betrachtet werden. Um festzustellen, ob eine natürliche Person identifizierbar ist, sollten alle Mittel berücksichtigt werden, die von dem Verantwortlichen oder einer anderen Person nach allgemeinem Ermessen wahrscheinlich genutzt werden, um die natürliche Person direkt oder indirekt zu identifizieren, wie beispielsweise das Aussondern. Bei der Feststellung, ob Mittel nach allgemeinem Ermessen wahrscheinlich zur Identifizierung der natürlichen Person genutzt werden, sollten alle objektiven Faktoren, wie die Kosten der Identifizierung und der dafür erforderliche Zeitaufwand, herangezogen werden, wobei die zum Zeitpunkt der Verarbeitung verfügbare Technologie und technologische Entwicklungen zu berücksichtigen sind. Die Grundsätze des Datenschutzes sollten daher nicht für anonyme Informationen gelten, d.h. für Informationen, die sich nicht auf eine identifizierte oder identifizierbare natürliche Person beziehen, oder personenbezogene Daten, die in einer Weise anonymisiert worden sind, dass die betroffene Person nicht oder nicht mehr identifiziert werden kann. Diese Verordnung betrifft somit nicht die Verarbeitung solcher anonymer Daten, auch für statistische oder für Forschungszwecke."@de .
+
 lg:EU-2016-679-rec30
     a lgo:Provision ;
     eli:is_part_of lg:EU-2016-679 ;
@@ -107,6 +138,37 @@ lg:EU-2016-679-rec32-q1-de
     lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[32]" ;
     lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
     lgo:text "(32) Die Einwilligung sollte durch eine eindeutige bestätigende Handlung erfolgen, mit der freiwillig, für den konkreten Fall, in informierter Weise und unmissverständlich bekundet wird, dass die betroffene Person mit der Verarbeitung der sie betreffenden personenbezogenen Daten einverstanden ist, etwa in Form einer schriftlichen Erklärung, die auch elektronisch erfolgen kann, oder einer mündlichen Erklärung. Dies könnte etwa durch Anklicken eines Kästchens beim Besuch einer Internetseite, durch die Auswahl technischer Einstellungen für Dienste der Informationsgesellschaft oder durch eine andere Erklärung oder Verhaltensweise geschehen, mit der die betroffene Person in dem jeweiligen Kontext eindeutig ihr Einverständnis mit der beabsichtigten Verarbeitung ihrer personenbezogenen Daten signalisiert. Stillschweigen, bereits angekreuzte Kästchen oder Untätigkeit der betroffenen Person sollten daher keine Einwilligung darstellen. Die Einwilligung sollte sich auf alle zu demselben Zweck oder denselben Zwecken vorgenommenen Verarbeitungsvorgänge beziehen. Wenn die Verarbeitung mehreren Zwecken dient, sollte für alle diese Verarbeitungszwecke eine Einwilligung gegeben werden. Wird die betroffene Person auf elektronischem Weg zur Einwilligung aufgefordert, so muss die Aufforderung in klarer und knapper Form und ohne unnötige Unterbrechung des Dienstes, für den die Einwilligung gegeben wird, erfolgen."@de .
+
+lg:EU-2016-679-rec35
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Recital 35 GDPR" ;
+    lgo:explains lgv:HealthData ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[35]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-rec35-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec35 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[35]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(35) Personal data concerning health should include all data pertaining to the health status of a data subject which reveal information relating to the past, current or future physical or mental health status of the data subject. This includes information about the natural person collected in the course of the registration for, or the provision of, health care services as referred to in Directive 2011/24/EU of the European Parliament and of the Council to that natural person; a number, symbol or particular assigned to a natural person to uniquely identify the natural person for health purposes; information derived from the testing or examination of a body part or bodily substance, including from genetic data and biological samples; and any information on, for example, a disease, disability, disease risk, medical history, clinical treatment or the physiological or biomedical state of the data subject independent of its source, for example from a physician or other health professional, a hospital, a medical device or an in vitro diagnostic test."@en .
+
+lg:EU-2016-679-rec35-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-rec35-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec35 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj-de ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[35]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(35) Zu den personenbezogenen Gesundheitsdaten sollten alle Daten zählen, die sich auf den Gesundheitszustand einer betroffenen Person beziehen und aus denen Informationen über den früheren, gegenwärtigen und künftigen körperlichen oder geistigen Gesundheitszustand der betroffenen Person hervorgehen. Dazu gehören auch Informationen über die natürliche Person, die im Zuge der Anmeldung für sowie der Erbringung von Gesundheitsdienstleistungen im Sinne der Richtlinie 2011/24/EU des Europäischen Parlaments und des Rates für die natürliche Person erhoben werden, Nummern, Symbole oder Kennzeichen, die einer natürlichen Person zugeteilt wurden, um diese natürliche Person für gesundheitliche Zwecke eindeutig zu identifizieren, Informationen, die von der Prüfung oder Untersuchung eines Körperteils oder einer körpereigenen Substanz, auch aus genetischen Daten und biologischen Proben, abgeleitet wurden, und Informationen etwa über Krankheiten, Behinderungen, Krankheitsrisiken, Vorerkrankungen, klinische Behandlungen oder den physiologischen oder biomedizinischen Zustand der betroffenen Person unabhängig von der Herkunft der Daten, ob sie nun von einem Arzt oder sonstigem Angehörigen eines Gesundheitsberufes, einem Krankenhaus, einem Medizinprodukt oder einem In-Vitro-Diagnostikum stammen."@de .
 
 lg:EU-2016-679-rec42
     a lgo:Provision ;
@@ -170,6 +232,37 @@ lg:EU-2016-679-rec43-q1-de
     lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
     lgo:text "(43) Um sicherzustellen, dass die Einwilligung freiwillig erfolgt ist, sollte diese in besonderen Fällen, wenn zwischen der betroffenen Person und dem Verantwortlichen ein klares Ungleichgewicht besteht, insbesondere wenn es sich bei dem Verantwortlichen um eine Behörde handelt, und es deshalb in Anbetracht aller Umstände in dem speziellen Fall unwahrscheinlich ist, dass die Einwilligung freiwillig gegeben wurde, keine gültige Rechtsgrundlage liefern. Die Einwilligung gilt nicht als freiwillig erteilt, wenn zu verschiedenen Verarbeitungsvorgängen von personenbezogenen Daten nicht gesondert eine Einwilligung erteilt werden kann, obwohl dies im Einzelfall angebracht ist, oder wenn die Erfüllung eines Vertrags, einschließlich der Erbringung einer Dienstleistung, von der Einwilligung abhängig ist, obwohl diese Einwilligung für die Erfüllung nicht erforderlich ist."@de .
 
+lg:EU-2016-679-rec51
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Recital 51 GDPR" ;
+    lgo:explains lgv:BiometricData , lgv:SpecialCategoriesOfData ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[51]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-rec51-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec51 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[51]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(51) Personal data which are, by their nature, particularly sensitive in relation to fundamental rights and freedoms merit specific protection as the context of their processing could create significant risks to the fundamental rights and freedoms. Those personal data should include personal data revealing racial or ethnic origin, whereby the use of the term ‘racial origin’ in this Regulation does not imply an acceptance by the Union of theories which attempt to determine the existence of separate human races. The processing of photographs should not systematically be considered to be processing of special categories of personal data as they are covered by the definition of biometric data only when processed through a specific technical means allowing the unique identification or authentication of a natural person. Such personal data should not be processed, unless processing is allowed in specific cases set out in this Regulation, taking into account that Member States law may lay down specific provisions on data protection in order to adapt the application of the rules of this Regulation for compliance with a legal obligation or for the performance of a task carried out in the public interest or in the exercise of official authority vested in the controller. In addition to the specific requirements for such processing, the general principles and other rules of this Regulation should apply, in particular as regards the conditions for lawful processing. Derogations from the general prohibition for processing such special categories of personal data should be explicitly provided, inter alia, where the data subject gives his or her explicit consent or in respect of specific needs in particular where the processing is carried out in the course of legitimate activities by certain associations or foundations the purpose of which is to permit the exercise of fundamental freedoms."@en .
+
+lg:EU-2016-679-rec51-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-rec51-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec51 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj-de ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[51]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(51) Personenbezogene Daten, die ihrem Wesen nach hinsichtlich der Grundrechte und Grundfreiheiten besonders sensibel sind, verdienen einen besonderen Schutz, da im Zusammenhang mit ihrer Verarbeitung erhebliche Risiken für die Grundrechte und Grundfreiheiten auftreten können. Diese personenbezogenen Daten sollten personenbezogene Daten umfassen, aus denen die rassische oder ethnische Herkunft hervorgeht, wobei die Verwendung des Begriffs „rassische Herkunft“ in dieser Verordnung nicht bedeutet, dass die Union Theorien, mit denen versucht wird, die Existenz verschiedener menschlicher Rassen zu belegen, gutheißt. Die Verarbeitung von Lichtbildern sollte nicht grundsätzlich als Verarbeitung besonderer Kategorien von personenbezogenen Daten angesehen werden, da Lichtbilder nur dann von der Definition des Begriffs „biometrische Daten“ erfasst werden, wenn sie mit speziellen technischen Mitteln verarbeitet werden, die die eindeutige Identifizierung oder Authentifizierung einer natürlichen Person ermöglichen. Derartige personenbezogene Daten sollten nicht verarbeitet werden, es sei denn, die Verarbeitung ist in den in dieser Verordnung dargelegten besonderen Fällen zulässig, wobei zu berücksichtigen ist, dass im Recht der Mitgliedstaaten besondere Datenschutzbestimmungen festgelegt sein können, um die Anwendung der Bestimmungen dieser Verordnung anzupassen, damit die Einhaltung einer rechtlichen Verpflichtung oder die Wahrnehmung einer Aufgabe im öffentlichen Interesse oder die Ausübung öffentlicher Gewalt, die dem Verantwortlichen übertragen wurde, möglich ist. Zusätzlich zu den speziellen Anforderungen an eine derartige Verarbeitung sollten die allgemeinen Grundsätze und andere Bestimmungen dieser Verordnung, insbesondere hinsichtlich der Bedingungen für eine rechtmäßige Verarbeitung, gelten. Ausnahmen von dem allgemeinen Verbot der Verarbeitung dieser besonderen Kategorien personenbezogener Daten sollten ausdrücklich vorgesehen werden, unter anderem bei ausdrücklicher Einwilligung der betroffenen Person oder bei bestimmten Notwendigkeiten, insbesondere wenn die Verarbeitung im Rahmen rechtmäßiger Tätigkeiten bestimmter Vereinigungen oder Stiftungen vorgenommen wird, die sich für die Ausübung von Grundfreiheiten einsetzen."@de .
+
 lg:EU-2016-679-rec63
     a lgo:Provision ;
     eli:is_part_of lg:EU-2016-679 ;
@@ -200,3 +293,282 @@ lg:EU-2016-679-rec63-q1-de
     lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[63]" ;
     lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
     lgo:text "(63) Eine betroffene Person sollte ein Auskunftsrecht hinsichtlich der sie betreffenden personenbezogenen Daten, die erhoben worden sind, besitzen und dieses Recht problemlos und in angemessenen Abständen wahrnehmen können, um sich der Verarbeitung bewusst zu sein und deren Rechtmäßigkeit überprüfen zu können. Dies schließt das Recht betroffene Personen auf Auskunft über ihre eigenen gesundheitsbezogenen Daten ein, etwa Daten in ihren Patientenakten, die Informationen wie beispielsweise Diagnosen, Untersuchungsergebnisse, Befunde der behandelnden Ärzte und Angaben zu Behandlungen oder Eingriffen enthalten. Jede betroffene Person sollte daher ein Anrecht darauf haben zu wissen und zu erfahren, insbesondere zu welchen Zwecken die personenbezogenen Daten verarbeitet werden und, wenn möglich, wie lange sie gespeichert werden, wer die Empfänger der personenbezogenen Daten sind, nach welcher Logik die automatische Verarbeitung personenbezogener Daten erfolgt und welche Folgen eine solche Verarbeitung haben kann, zumindest in Fällen, in denen die Verarbeitung auf Profiling beruht. Nach Möglichkeit sollte der Verantwortliche den Fernzugang zu einem sicheren System bereitstellen können, der der betroffenen Person direkten Zugang zu ihren personenbezogenen Daten ermöglichen würde. Dieses Recht sollte die Rechte und Freiheiten anderer Personen, etwa Geschäftsgeheimnisse oder Rechte des geistigen Eigentums und insbesondere das Urheberrecht an Software, nicht beeinträchtigen. Dies darf jedoch nicht dazu führen, dass der betroffenen Person jegliche Auskunft verweigert wird. Verarbeitet der Verantwortliche eine große Menge von Informationen über die betroffene Person, so sollte er verlangen können, dass die betroffene Person präzisiert, auf welche Information oder welche Verarbeitungsvorgänge sich ihr Auskunftsersuchen bezieht, bevor er ihr Auskunft erteilt."@de .
+
+lg:EU-2016-679-rec64
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Recital 64 GDPR" ;
+    lgo:explains lgv:RightOfAccess ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[64]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-rec64-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec64 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[64]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(64) The controller should use all reasonable measures to verify the identity of a data subject who requests access, in particular in the context of online services and online identifiers. A controller should not retain personal data for the sole purpose of being able to react to potential requests."@en .
+
+lg:EU-2016-679-rec64-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-rec64-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec64 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj-de ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[64]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(64) Der Verantwortliche sollte alle vertretbaren Mittel nutzen, um die Identität einer Auskunft suchenden betroffenen Person zu überprüfen, insbesondere im Rahmen von Online-Diensten und im Fall von Online-Kennungen. Ein Verantwortlicher sollte personenbezogene Daten nicht allein zu dem Zweck speichern, auf mögliche Auskunftsersuchen reagieren zu können."@de .
+
+lg:EU-2016-679-rec70
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Recital 70 GDPR" ;
+    lgo:explains lgv:RightToObject ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[70]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-rec70-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec70 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[70]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(70) Where personal data are processed for the purposes of direct marketing, the data subject should have the right to object to such processing, including profiling to the extent that it is related to such direct marketing, whether with regard to initial or further processing, at any time and free of charge. That right should be explicitly brought to the attention of the data subject and presented clearly and separately from any other information."@en .
+
+lg:EU-2016-679-rec70-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-rec70-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec70 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj-de ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[70]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(70) Werden personenbezogene Daten verarbeitet, um Direktwerbung zu betreiben, so sollte die betroffene Person jederzeit unentgeltlich insoweit Widerspruch gegen eine solche — ursprüngliche oder spätere — Verarbeitung einschließlich des Profilings einlegen können, als sie mit dieser Direktwerbung zusammenhängt. Die betroffene Person sollte ausdrücklich auf dieses Recht hingewiesen werden; dieser Hinweis sollte in einer verständlichen und von anderen Informationen getrennten Form erfolgen."@de .
+
+lg:EU-2016-679-rec75
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Recital 75 GDPR" ;
+    lgo:explains lgv:PersonalDataBreach ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[75]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-rec75-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec75 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[75]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(75) The risk to the rights and freedoms of natural persons, of varying likelihood and severity, may result from personal data processing which could lead to physical, material or non-material damage, in particular: where the processing may give rise to discrimination, identity theft or fraud, financial loss, damage to the reputation, loss of confidentiality of personal data protected by professional secrecy, unauthorised reversal of pseudonymisation, or any other significant economic or social disadvantage; where data subjects might be deprived of their rights and freedoms or prevented from exercising control over their personal data; where personal data are processed which reveal racial or ethnic origin, political opinions, religion or philosophical beliefs, trade union membership, and the processing of genetic data, data concerning health or data concerning sex life or criminal convictions and offences or related security measures; where personal aspects are evaluated, in particular analysing or predicting aspects concerning performance at work, economic situation, health, personal preferences or interests, reliability or behaviour, location or movements, in order to create or use personal profiles; where personal data of vulnerable natural persons, in particular of children, are processed; or where processing involves a large amount of personal data and affects a large number of data subjects."@en .
+
+lg:EU-2016-679-rec75-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-rec75-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec75 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj-de ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[75]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(75) Die Risiken für die Rechte und Freiheiten natürlicher Personen — mit unterschiedlicher Eintrittswahrscheinlichkeit und Schwere — können aus einer Verarbeitung personenbezogener Daten hervorgehen, die zu einem physischen, materiellen oder immateriellen Schaden führen könnte, insbesondere wenn die Verarbeitung zu einer Diskriminierung, einem Identitätsdiebstahl oder -betrug, einem finanziellen Verlust, einer Rufschädigung, einem Verlust der Vertraulichkeit von dem Berufsgeheimnis unterliegenden personenbezogenen Daten, der unbefugten Aufhebung der Pseudonymisierung oder anderen erheblichen wirtschaftlichen oder gesellschaftlichen Nachteilen führen kann, wenn die betroffenen Personen um ihre Rechte und Freiheiten gebracht oder daran gehindert werden, die sie betreffenden personenbezogenen Daten zu kontrollieren, wenn personenbezogene Daten, aus denen die rassische oder ethnische Herkunft, politische Meinungen, religiöse oder weltanschauliche Überzeugungen oder die Zugehörigkeit zu einer Gewerkschaft hervorgehen, und genetische Daten, Gesundheitsdaten oder das Sexualleben oder strafrechtliche Verurteilungen und Straftaten oder damit zusammenhängende Sicherungsmaßregeln betreffende Daten verarbeitet werden, wenn persönliche Aspekte bewertet werden, insbesondere wenn Aspekte, die die Arbeitsleistung, wirtschaftliche Lage, Gesundheit, persönliche Vorlieben oder Interessen, die Zuverlässigkeit oder das Verhalten, den Aufenthaltsort oder Ortswechsel betreffen, analysiert oder prognostiziert werden, um persönliche Profile zu erstellen oder zu nutzen, wenn personenbezogene Daten schutzbedürftiger natürlicher Personen, insbesondere Daten von Kindern, verarbeitet werden oder wenn die Verarbeitung eine große Menge personenbezogener Daten und eine große Anzahl von betroffenen Personen betrifft."@de .
+
+lg:EU-2016-679-rec76
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Recital 76 GDPR" ;
+    lgo:explains lgv:PersonalDataBreach ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[76]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-rec76-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec76 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[76]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(76) The likelihood and severity of the risk to the rights and freedoms of the data subject should be determined by reference to the nature, scope, context and purposes of the processing. Risk should be evaluated on the basis of an objective assessment, by which it is established whether data processing operations involve a risk or a high risk."@en .
+
+lg:EU-2016-679-rec76-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-rec76-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec76 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj-de ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[76]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(76) Eintrittswahrscheinlichkeit und Schwere des Risikos für die Rechte und Freiheiten der betroffenen Person sollten in Bezug auf die Art, den Umfang, die Umstände und die Zwecke der Verarbeitung bestimmt werden. Das Risiko sollte anhand einer objektiven Bewertung beurteilt werden, bei der festgestellt wird, ob die Datenverarbeitung ein Risiko oder ein hohes Risiko birgt."@de .
+
+lg:EU-2016-679-rec85
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Recital 85 GDPR" ;
+    lgo:explains lgv:PersonalDataBreach ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[85]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-rec85-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec85 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[85]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(85) A personal data breach may, if not addressed in an appropriate and timely manner, result in physical, material or non-material damage to natural persons such as loss of control over their personal data or limitation of their rights, discrimination, identity theft or fraud, financial loss, unauthorised reversal of pseudonymisation, damage to reputation, loss of confidentiality of personal data protected by professional secrecy or any other significant economic or social disadvantage to the natural person concerned. Therefore, as soon as the controller becomes aware that a personal data breach has occurred, the controller should notify the personal data breach to the supervisory authority without undue delay and, where feasible, not later than 72 hours after having become aware of it, unless the controller is able to demonstrate, in accordance with the accountability principle, that the personal data breach is unlikely to result in a risk to the rights and freedoms of natural persons. Where such notification cannot be achieved within 72 hours, the reasons for the delay should accompany the notification and information may be provided in phases without undue further delay."@en .
+
+lg:EU-2016-679-rec85-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-rec85-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec85 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj-de ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[85]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(85) Eine Verletzung des Schutzes personenbezogener Daten kann — wenn nicht rechtzeitig und angemessen reagiert wird — einen physischen, materiellen oder immateriellen Schaden für natürliche Personen nach sich ziehen, wie etwa Verlust der Kontrolle über ihre personenbezogenen Daten oder Einschränkung ihrer Rechte, Diskriminierung, Identitätsdiebstahl oder -betrug, finanzielle Verluste, unbefugte Aufhebung der Pseudonymisierung, Rufschädigung, Verlust der Vertraulichkeit von dem Berufsgeheimnis unterliegenden Daten oder andere erhebliche wirtschaftliche oder gesellschaftliche Nachteile für die betroffene natürliche Person. Deshalb sollte der Verantwortliche, sobald ihm eine Verletzung des Schutzes personenbezogener Daten bekannt wird, die Aufsichtsbehörde von der Verletzung des Schutzes personenbezogener Daten unverzüglich und, falls möglich, binnen höchstens 72 Stunden, nachdem ihm die Verletzung bekannt wurde, unterrichten, es sei denn, der Verantwortliche kann im Einklang mit dem Grundsatz der Rechenschaftspflicht nachweisen, dass die Verletzung des Schutzes personenbezogener Daten voraussichtlich nicht zu einem Risiko für die persönlichen Rechte und Freiheiten natürlicher Personen führt. Falls diese Benachrichtigung nicht binnen 72 Stunden erfolgen kann, sollten in ihr die Gründe für die Verzögerung angegeben werden müssen, und die Informationen können schrittweise ohne unangemessene weitere Verzögerung bereitgestellt werden."@de .
+
+lg:EU-2016-679-rec86
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Recital 86 GDPR" ;
+    lgo:explains lgv:PersonalDataBreach ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[86]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-rec86-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec86 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[86]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(86) The controller should communicate to the data subject a personal data breach, without undue delay, where that personal data breach is likely to result in a high risk to the rights and freedoms of the natural person in order to allow him or her to take the necessary precautions. The communication should describe the nature of the personal data breach as well as recommendations for the natural person concerned to mitigate potential adverse effects. Such communications to data subjects should be made as soon as reasonably feasible and in close cooperation with the supervisory authority, respecting guidance provided by it or by other relevant authorities such as law-enforcement authorities. For example, the need to mitigate an immediate risk of damage would call for prompt communication with data subjects whereas the need to implement appropriate measures against continuing or similar personal data breaches may justify more time for communication."@en .
+
+lg:EU-2016-679-rec86-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-rec86-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec86 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj-de ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[86]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(86) Der für die Verarbeitung Verantwortliche sollte die betroffene Person unverzüglich von der Verletzung des Schutzes personenbezogener Daten benachrichtigen, wenn diese Verletzung des Schutzes personenbezogener Daten voraussichtlich zu einem hohen Risiko für die persönlichen Rechte und Freiheiten natürlicher Personen führt, damit diese die erforderlichen Vorkehrungen treffen können. Die Benachrichtigung sollte eine Beschreibung der Art der Verletzung des Schutzes personenbezogener Daten sowie an die betroffene natürliche Person gerichtete Empfehlungen zur Minderung etwaiger nachteiliger Auswirkungen dieser Verletzung enthalten. Solche Benachrichtigungen der betroffenen Person sollten stets so rasch wie nach allgemeinem Ermessen möglich, in enger Absprache mit der Aufsichtsbehörde und nach Maßgabe der von dieser oder von anderen zuständigen Behörden wie beispielsweise Strafverfolgungsbehörden erteilten Weisungen erfolgen. Um beispielsweise das Risiko eines unmittelbaren Schadens mindern zu können, müssten betroffene Personen sofort benachrichtigt werden, wohingegen eine längere Benachrichtigungsfrist gerechtfertigt sein kann, wenn es darum geht, geeignete Maßnahmen gegen fortlaufende oder vergleichbare Verletzungen des Schutzes personenbezogener Daten zu treffen."@de .
+
+lg:EU-2016-679-rec87
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Recital 87 GDPR" ;
+    lgo:explains lgv:PersonalDataBreach ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[87]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-rec87-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec87 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[87]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(87) It should be ascertained whether all appropriate technological protection and organisational measures have been implemented to establish immediately whether a personal data breach has taken place and to inform promptly the supervisory authority and the data subject. The fact that the notification was made without undue delay should be established taking into account in particular the nature and gravity of the personal data breach and its consequences and adverse effects for the data subject. Such notification may result in an intervention of the supervisory authority in accordance with its tasks and powers laid down in this Regulation."@en .
+
+lg:EU-2016-679-rec87-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-rec87-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec87 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj-de ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[87]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(87) Es sollte festgestellt werden, ob alle geeigneten technischen Schutz- sowie organisatorischen Maßnahmen getroffen wurden, um sofort feststellen zu können, ob eine Verletzung des Schutzes personenbezogener Daten aufgetreten ist, und um die Aufsichtsbehörde und die betroffene Person umgehend unterrichten zu können. Bei der Feststellung, ob die Meldung unverzüglich erfolgt ist, sollten die Art und Schwere der Verletzung des Schutzes personenbezogener Daten sowie deren Folgen und nachteilige Auswirkungen für die betroffene Person berücksichtigt werden. Die entsprechende Meldung kann zu einem Tätigwerden der Aufsichtsbehörde im Einklang mit ihren in dieser Verordnung festgelegten Aufgaben und Befugnissen führen."@de .
+
+lg:EU-2016-679-rec88
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Recital 88 GDPR" ;
+    lgo:explains lgv:PersonalDataBreach ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[88]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-rec88-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec88 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[88]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(88) In setting detailed rules concerning the format and procedures applicable to the notification of personal data breaches, due consideration should be given to the circumstances of that breach, including whether or not personal data had been protected by appropriate technical protection measures, effectively limiting the likelihood of identity fraud or other forms of misuse. Moreover, such rules and procedures should take into account the legitimate interests of law-enforcement authorities where early disclosure could unnecessarily hamper the investigation of the circumstances of a personal data breach."@en .
+
+lg:EU-2016-679-rec88-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-rec88-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec88 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj-de ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[88]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(88) Bei der detaillierten Regelung des Formats und der Verfahren für die Meldung von Verletzungen des Schutzes personenbezogener Daten sollten die Umstände der Verletzung hinreichend berücksichtigt werden, beispielsweise ob personenbezogene Daten durch geeignete technische Sicherheitsvorkehrungen geschützt waren, die die Wahrscheinlichkeit eines Identitätsbetrugs oder anderer Formen des Datenmissbrauchs wirksam verringern. Überdies sollten solche Regeln und Verfahren den berechtigten Interessen der Strafverfolgungsbehörden in Fällen Rechnung tragen, in denen die Untersuchung der Umstände einer Verletzung des Schutzes personenbezogener Daten durch eine frühzeitige Offenlegung in unnötiger Weise behindert würde."@de .
+
+lg:EU-2016-679-rec91
+    a lgo:Provision ;
+    eli:is_part_of lg:EU-2016-679 ;
+    lgo:citation "Recital 91 GDPR" ;
+    lgo:explains lgv:DataProtectionImpactAssessment , lgv:LargeScaleMonitoring , lgv:LargeScaleSpecialCategories ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[91]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI .
+
+lg:EU-2016-679-rec91-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec91 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[91]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"^^xsd:anyURI ;
+    lgo:text "(91) This should in particular apply to large-scale processing operations which aim to process a considerable amount of personal data at regional, national or supranational level and which could affect a large number of data subjects and which are likely to result in a high risk, for example, on account of their sensitivity, where in accordance with the achieved state of technological knowledge a new technology is used on a large scale as well as to other processing operations which result in a high risk to the rights and freedoms of data subjects, in particular where those operations render it more difficult for data subjects to exercise their rights. A data protection impact assessment should also be made where personal data are processed for taking decisions regarding specific natural persons following any systematic and extensive evaluation of personal aspects relating to natural persons based on profiling those data or following the processing of special categories of personal data, biometric data, or data on criminal convictions and offences or related security measures. A data protection impact assessment is equally required for monitoring publicly accessible areas on a large scale, especially when using optic-electronic devices or for any other operations where the competent supervisory authority considers that the processing is likely to result in a high risk to the rights and freedoms of data subjects, in particular because they prevent data subjects from exercising a right or using a service or a contract, or because they are carried out systematically on a large scale. The processing of personal data should not be considered to be on a large scale if the processing concerns personal data from patients or clients by an individual physician, other health care professional or lawyer. In such cases, a data protection impact assessment should not be mandatory."@en .
+
+lg:EU-2016-679-rec91-q1-de
+    a lgo:Quote ;
+    lgo:languageVersionOf lg:EU-2016-679-rec91-q1 ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:EU-2016-679-rec91 ;
+    lgo:retrievedOn "2026-11-02"^^xsd:date ;
+    lgo:sourceDocument lg:EU-2016-679-oj-de ;
+    lgo:sourceElement "/ACT/PREAMBLE[1]/GR.CONSID[1]/CONSID[91]" ;
+    lgo:sourceUrl "https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu"^^xsd:anyURI ;
+    lgo:text "(91) Dies sollte insbesondere für umfangreiche Verarbeitungsvorgänge gelten, die dazu dienen, große Mengen personenbezogener Daten auf regionaler, nationaler oder supranationaler Ebene zu verarbeiten, eine große Zahl von Personen betreffen könnten und — beispielsweise aufgrund ihrer Sensibilität — wahrscheinlich ein hohes Risiko mit sich bringen und bei denen entsprechend dem jeweils aktuellen Stand der Technik in großem Umfang eine neue Technologie eingesetzt wird, sowie für andere Verarbeitungsvorgänge, die ein hohes Risiko für die Rechte und Freiheiten der betroffenen Personen mit sich bringen, insbesondere dann, wenn diese Verarbeitungsvorgänge den betroffenen Personen die Ausübung ihrer Rechte erschweren. Eine Datenschutz-Folgenabschätzung sollte auch durchgeführt werden, wenn die personenbezogenen Daten für das Treffen von Entscheidungen in Bezug auf bestimmte natürliche Personen im Anschluss an eine systematische und eingehende Bewertung persönlicher Aspekte natürlicher Personen auf der Grundlage eines Profilings dieser Daten oder im Anschluss an die Verarbeitung besonderer Kategorien von personenbezogenen Daten, biometrischen Daten oder von Daten über strafrechtliche Verurteilungen und Straftaten sowie damit zusammenhängende Sicherungsmaßregeln verarbeitet werden. Gleichermaßen erforderlich ist eine Datenschutz-Folgenabschätzung für die weiträumige Überwachung öffentlich zugänglicher Bereiche, insbesondere mittels optoelektronischer Vorrichtungen, oder für alle anderen Vorgänge, bei denen nach Auffassung der zuständigen Aufsichtsbehörde die Verarbeitung wahrscheinlich ein hohes Risiko für die Rechte und Freiheiten der betroffenen Personen mit sich bringt, insbesondere weil sie die betroffenen Personen an der Ausübung eines Rechts oder der Nutzung einer Dienstleistung bzw. Durchführung eines Vertrags hindern oder weil sie systematisch in großem Umfang erfolgen. Die Verarbeitung personenbezogener Daten sollte nicht als umfangreich gelten, wenn die Verarbeitung personenbezogene Daten von Patienten oder von Mandanten betrifft und durch einen einzelnen Arzt, sonstigen Angehörigen eines Gesundheitsberufes oder Rechtsanwalt erfolgt. In diesen Fällen sollte eine Datenschutz-Folgenabschätzung nicht zwingend vorgeschrieben sein."@de .

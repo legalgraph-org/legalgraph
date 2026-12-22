@@ -5,7 +5,7 @@ import { chmodSync, existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileS
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "bun:test";
 
 const OLD = "00000000-0000-4000-8000-000000000001";
 const NEW = "00000000-0000-4000-8000-000000000002";
@@ -43,7 +43,11 @@ esac
 
 function run(script: string, env: Record<string, string>) {
   const cwd = mkdtempSync(join(tmpdir(), "legalgraph-live-"));
-  for (const [file, text] of [["node_modules/.bin/wrangler", WRANGLER], ["bin/bun", BUN], ["bin/curl", CURL]] as const) {
+  for (const [file, text] of [
+    ["node_modules/.bin/wrangler", WRANGLER],
+    ["bin/bun", BUN],
+    ["bin/curl", CURL],
+  ] as const) {
     mkdirSync(join(cwd, file, ".."), { recursive: true });
     writeFileSync(join(cwd, file), text);
     chmodSync(join(cwd, file), 0o755);
@@ -69,7 +73,9 @@ describe.skipIf(!hasJq && !process.env.CI)("go-live.sh", () => {
   it("puts the version live, checks it and records it", () => {
     const { status, live, calls } = go({ CHANGED: "changed.txt" });
     expect([status, live]).toEqual([0, NEW]);
-    expect(calls).toContain(`url-parity.ts https://legalgraph.org m.json --identity --report /dev/null --wait-build ${COMMIT} --paths changed.txt --max-paths 50`);
+    expect(calls).toContain(
+      `url-parity.ts https://legalgraph.org m.json --identity --report /dev/null --wait-build ${COMMIT} --paths changed.txt --max-paths 50`,
+    );
     expect(calls).toContain(`r2-manifest.ts log ${COMMIT} ${NEW}`);
   });
 
@@ -105,7 +111,10 @@ describe.skipIf(!hasJq && !process.env.CI)("switch-version.sh", () => {
   });
 
   it("changes nothing when R2 no longer has the version's files", () => {
-    expect(run("switch-version.sh", { LIVE: NEW, VERSION_ID: OLD, MESSAGE: COMMIT, GET: "1" })).toMatchObject({ status: 1, live: NEW });
+    expect(run("switch-version.sh", { LIVE: NEW, VERSION_ID: OLD, MESSAGE: COMMIT, GET: "1" })).toMatchObject({
+      status: 1,
+      live: NEW,
+    });
   });
 
   it("can go back to a version from before the files moved to R2", () => {
@@ -116,13 +125,19 @@ describe.skipIf(!hasJq && !process.env.CI)("switch-version.sh", () => {
   });
 
   it("takes nothing but a version ID", () => {
-    expect(run("switch-version.sh", { LIVE: NEW, VERSION_ID: "x; rm -rf /", MESSAGE: "" })).toMatchObject({ status: 1, live: NEW });
+    expect(run("switch-version.sh", { LIVE: NEW, VERSION_ID: "x; rm -rf /", MESSAGE: "" })).toMatchObject({
+      status: 1,
+      live: NEW,
+    });
   });
 });
 
 describe.skipIf(!hasJq && !process.env.CI)("upload-candidate.sh", () => {
-  const version = (id: string, commit: string, created: string) =>
-    ({ id, annotations: { "workers/message": commit }, metadata: { created_on: created } });
+  const version = (id: string, commit: string, created: string) => ({
+    id,
+    annotations: { "workers/message": commit },
+    metadata: { created_on: created },
+  });
   const upload = (versions: unknown[], env: Record<string, string> = {}) =>
     run("upload-candidate.sh", {
       COMMIT,
@@ -139,10 +154,14 @@ describe.skipIf(!hasJq && !process.env.CI)("upload-candidate.sh", () => {
   it("uploads a new version that serves no traffic, and checks it at its own address", () => {
     const { status, stdout, calls, live } = upload([version(OLD, "d".repeat(40), "2026-12-01")]);
     expect([status, live]).toEqual([0, OLD]);
-    expect(calls).toContain(`wrangler versions upload --var BUILD_ID:${COMMIT} --message ${COMMIT} --preview-alias candidate`);
+    expect(calls).toContain(
+      `wrangler versions upload --var BUILD_ID:${COMMIT} --message ${COMMIT} --preview-alias candidate`,
+    );
     expect(calls).not.toContain("versions deploy");
     expect(stdout).toContain(`version_id=${NEW}`);
-    expect(calls).toContain(`url-parity.ts https://${NEW.slice(0, 8)}-legalgraph.example.workers.dev m.json --wait-build ${COMMIT}`);
+    expect(calls).toContain(
+      `url-parity.ts https://${NEW.slice(0, 8)}-legalgraph.example.workers.dev m.json --wait-build ${COMMIT}`,
+    );
     expect(calls.indexOf("r2-upload.ts")).toBeLessThan(calls.indexOf("versions upload"));
   });
 
@@ -162,9 +181,12 @@ describe.skipIf(!hasJq && !process.env.CI)("upload-candidate.sh", () => {
   it("reuses the candidate of a commit with the same files, such as the one a pull request merged", () => {
     const merged = "e".repeat(40);
     const tested = "00000000-0000-4000-8000-00000000000b";
-    const { status, stdout, calls } = upload([version(tested, merged, "2026-12-02"), version(OLD, "d".repeat(40), "2026-12-03")], {
-      SAME_TREE: merged,
-    });
+    const { status, stdout, calls } = upload(
+      [version(tested, merged, "2026-12-02"), version(OLD, "d".repeat(40), "2026-12-03")],
+      {
+        SAME_TREE: merged,
+      },
+    );
     expect(status).toBe(0);
     expect(calls).not.toContain("versions upload");
     expect(stdout).toContain(`version_id=${tested}`);

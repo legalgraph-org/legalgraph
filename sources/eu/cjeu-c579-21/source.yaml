@@ -1,0 +1,62 @@
+# Judgment of the Court of Justice of the EU, Case C-579/21 (Pankki S), 22 June 2023
+# (ECLI:EU:C:2023:501, First Chamber): Article 15(1) GDPR gives a data subject the right to
+# information on consultation operations carried out on his or her personal data — the dates and
+# purposes of those operations — but not, in principle, the identity of the controller's employees
+# who carried them out, unless that identity is essential to exercise the GDPR rights and the
+# employees' rights and freedoms are taken into account; the right applies also to processing
+# carried out before the GDPR's applicability where the request was made after it; and the
+# controller's regulated activity or the data subject's dual customer-employee status does not
+# narrow the scope of access. Language of the case: Finnish (the authentic version, kept as a
+# parallel original); English is the Court's translation, annotated for the reasoning paragraphs
+# and the operative part.
+id: eu/cjeu-c579-21
+title: "CJEU C-579/21, Pankki S (22 June 2023)"
+jurisdiction: EU
+language: en
+publisher: Court of Justice of the European Union, via the Publications Office (Cellar, EUR-Lex)
+kind: official-xml
+licence: reuse-with-attribution
+licence_basis: "Commission Decision 2011/833/EU and the EUR-Lex legal notice: reuse is authorised provided the source is acknowledged"
+authentic: fi
+originals:
+  - file: ECR_62021CJ0579_EN_01.xml
+    page: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0579
+    url: https://publications.europa.eu/resource/celex/62021CJ0579
+    fetch: zip-member
+    member: ECR_62021CJ0579_EN_01.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: eng
+    media_type: application/xml
+    authentic: false
+    notes:
+      - "Language of the case: Finnish. This English text is the Court's translation; the authentic version is the Finnish one (kept as a parallel original)."
+    retrieved_on: 2026-12-22
+    sha256: 9bb2e8f9826052104c46bc75d111a9109bd20ade85cb913ea2a5b72cb95fed99
+  - file: ECR_62021CJ0579_FI_01.xml
+    role: parallel
+    language: fi
+    page: https://eur-lex.europa.eu/legal-content/FI/TXT/?uri=CELEX:62021CJ0579
+    url: https://publications.europa.eu/resource/celex/62021CJ0579
+    fetch: zip-member
+    member: ECR_62021CJ0579_FI_01.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: fin
+    media_type: application/xml
+    retrieved_on: 2026-12-22
+    sha256: fdb21a679d8516f902b697c551de2d9b02fc4ddbc6c84a09d70480806d5081c3
+  - file: ECR_62021CJ0579_DE_01.xml
+    role: parallel
+    language: de
+    page: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:62021CJ0579
+    url: https://publications.europa.eu/resource/celex/62021CJ0579
+    fetch: zip-member
+    member: ECR_62021CJ0579_DE_01.xml
+    headers:
+      Accept: "application/zip;mtype=fmx4"
+      Accept-Language: deu
+    media_type: application/xml
+    retrieved_on: 2026-12-22
+    sha256: 2280a69493faecebee0f76aae4ada8f6cb7eacdd1144a1e88474773c726b5c97
+annotated: ECR_62021CJ0579_EN_01.annotated.xml

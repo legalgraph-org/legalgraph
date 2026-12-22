@@ -1,0 +1,28 @@
+# BGH, Urteil vom 15. Juni 2021 – VI ZR 576/19
+# (ECLI:DE:BGH:2021:150621UVIZR576.19.0): the scope of the data subject's right of
+# access under Art. 15(1) GDPR. "Personenbezogene Daten" is read broadly (Art. 4(1)
+# GDPR; CJEU C-434/16): it covers the parties' correspondence, the premium account,
+# data of the insurance policy and the controller's internal notes and communications;
+# letters already known to the data subject are not excluded, and the right is not
+# limited to data the subject does not yet know. Art. 15(3) sentence 1 GDPR obliges
+# the controller to provide a copy of the data undergoing processing. The case went
+# back to the OLG: whether the access claim had been fully performed was not decided.
+# The BGH publishes the decision as a PDF only; the file is kept whole and the
+# paragraphs the graph quotes are transcribed in schemas/law.xsd, checked word for
+# word.
+id: de/bgh-vizr576-19
+title: BGH, Urteil vom 15.06.2021 – VI ZR 576/19
+jurisdiction: DE
+language: de
+publisher: Bundesgerichtshof, bundesgerichtshof.de
+kind: authored-xml
+licence: official-work
+licence_basis: "§ 5 Abs. 1 UrhG: Gerichtsentscheidungen sind amtliche Werke und damit urheberrechtsfrei"
+originals:
+  - file: bgh-vizr576-19.pdf
+    url: https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VI_ZS/2019/VI_ZR_576-19.pdf?__blob=publicationFile&v=1
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-12-21
+    sha256: 4438f8501a55918f950861f075988e0d7f2df6421535e77d851f49047735daf3
+annotated: bgh-vizr576-19.law.xml

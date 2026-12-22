@@ -63,19 +63,19 @@ lgv:InLiquidation lgo:basedOn lg:DE-DDG-s5-1 .
 lgv:SellsToConsumers lgo:basedOn lg:DE-VSBG-s36-1 .
 lgv:TenOrFewerEmployees lgo:basedOn lg:DE-VSBG-s36-3 .
 lgv:TakesPartInConsumerDisputeResolution lgo:basedOn lg:EU-2013-11-art13-1 , lg:DE-VSBG-s36-1 .
-lgv:ProcessesPersonalData lgo:basedOn lg:EU-2016-679-art4-1 , lg:EU-2016-679-art4-2 , lg:EU-2016-679-rec30 .
+lgv:ProcessesPersonalData lgo:basedOn lg:EU-2016-679-art4-1 , lg:EU-2016-679-art4-2 , lg:EU-2016-679-art4-5 , lg:EU-2016-679-rec26 , lg:EU-2016-679-rec30 .
 lgv:CollectsDataFromDataSubjects lgo:basedOn lg:EU-2016-679-art13-1 .
 lgv:ObtainsDataFromOtherSources lgo:basedOn lg:EU-2016-679-art14-1 .
 lgv:ReliesOnConsent lgo:basedOn lg:EU-2016-679-art6-1 .
 lgv:ReliesOnLegitimateInterests lgo:basedOn lg:EU-2016-679-art6-1 .
 lgv:TransfersOutsideEEA lgo:basedOn lg:EU-2016-679-art13-1 .
 lgv:UsesAutomatedDecisionMaking lgo:basedOn lg:EU-2016-679-art13-2 , lg:EU-2016-679-art22-1 .
-lgv:ProcessesSpecialCategories lgo:basedOn lg:EU-2016-679-art9-1 .
-lgv:HighRiskProcessing lgo:basedOn lg:EU-2016-679-art35-1 , lg:EU-2016-679-art35-3 .
+lgv:ProcessesSpecialCategories lgo:basedOn lg:EU-2016-679-art4-13 , lg:EU-2016-679-art4-14 , lg:EU-2016-679-art4-15 , lg:EU-2016-679-art9-1 , lg:EU-2016-679-rec35 , lg:EU-2016-679-rec51 .
+lgv:HighRiskProcessing lgo:basedOn lg:EU-2016-679-art35-1 , lg:EU-2016-679-art35-3 , lg:EU-2016-679-rec91 .
 lgv:UnmitigatedHighRisk lgo:basedOn lg:EU-2016-679-art36-1 .
 lgv:PublicAuthorityProcessing lgo:basedOn lg:EU-2016-679-art37-1 .
-lgv:LargeScaleMonitoring lgo:basedOn lg:EU-2016-679-art37-1 .
-lgv:LargeScaleSpecialCategories lgo:basedOn lg:EU-2016-679-art37-1 .
+lgv:LargeScaleMonitoring lgo:basedOn lg:EU-2016-679-art37-1 , lg:EU-2016-679-rec91 .
+lgv:LargeScaleSpecialCategories lgo:basedOn lg:EU-2016-679-art37-1 , lg:EU-2016-679-rec91 .
 lgv:DataProtectionOfficerRequiredByGdpr lgo:basedOn lg:EU-2016-679-art37-1 .
 lgv:TwentyOrMoreProcessPersonalData lgo:basedOn lg:DE-BDSG-s38-1 .
 lgv:ImpactAssessmentOrDataTrading lgo:basedOn lg:DE-BDSG-s38-1 .

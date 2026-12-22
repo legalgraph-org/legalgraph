@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  DSK Kurzpapier Nr. 18 "Risiko für die Rechte und Freiheiten natürlicher Personen" (Stand 26.04.2018),
+  the paragraphs the graph quotes, written in schemas/law.xsd from the DSK's PDF (6 pages). The
+  words are the DSK's; only the structure is ours — the paper's headings become the sections, its
+  unnumbered paragraphs are quoted as they stand. `legalgraph sources verify` checks each
+  paragraph against the PDF's text.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-DSK-KP18" lga:jurisdiction="DE" lga:act-type="Guidelines"
+     lga:url="https://www.datenschutzkonferenz-online.de/media/kp/dsk_kpnr_18.pdf">
+  <meta>
+    <title>Kurzpapier Nr. 18: Risiko für die Rechte und Freiheiten natürlicher Personen</title>
+    <short>DSK Kurzpapier Nr. 18</short>
+    <date>2018-04-26</date>
+  </meta>
+
+  <section num="I" title="Rechte und Freiheiten natürlicher Personen nach der DS-GVO (Begriffsklärung)" source="dsk_kpnr_18.pdf">
+    <paragraph lga:provision="DE-DSK-KP18-rechte-begriff"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'I. Rechte und Freiheiten natürlicher Personen'"
+               lga:interprets="EU-2016-679-rec75" lga:regulates="Processing">„Rechte und Freiheiten natürlicher Personen“ ist ein zentraler Begriff in der DS-GVO. Ziel der
+DS-GVO ist es gem. Art. 1 Abs. 2 DS-GVO, die Grundrechte und Grundfreiheiten natürlicher
+Personen zu schützen. Diese bestimmen sich nach der Charta der Grundrechte und Grundfreiheiten
+der Europäischen Union (Grundrechtecharta – GrCh) und der Europäischen
+Menschenrechtskonvention (EMRK). Der Begriff Rechte und Freiheiten natürlicher Personen
+umfasst zudem einfachgesetzliche individuelle Rechte. Er ist im Rahmen des
+europarechtlichen Kontextes und nicht nach rein nationalem Verständnis auszulegen.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-rechte-auslegung"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'I. Rechte und Freiheiten natürlicher Personen'"
+               lga:interprets="EU-2016-679-art12-1" lga:regulates="RightOfAccess">Ausgangspunkt der Auslegung dieses Begriffes ist das Grundrecht auf Schutz personenbezogener
+Daten nach Art. 8 GrCh, er umfasst aber grundsätzlich alle Grundrechte, die durch das
+Datenschutzrecht zumindest mittelbar geschützt werden. In besonderem Maße dienen auch die in
+Art. 5 DS-GVO normierten Grundsätze für die Verarbeitung personenbezogener Daten sowie die
+Vorschriften über die Betroffenenrechte (Art. 12 ff. DS-GVO) diesem Schutz</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-rechte-zentral"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'I. Rechte und Freiheiten natürlicher Personen'"
+               lga:interprets="EU-2016-679-rec75 EU-2016-679-rec76" lga:regulates="DataProtectionImpactAssessment">Die Rechte und Freiheiten natürlicher Personen sind zentral bei der Abschätzung eines Risikos
+gemäß der DS-GVO. Jede Verarbeitung personenbezogener Daten ist mindestens eine
+Beeinträchtigung des Grundrechts auf den Schutz personenbezogener Daten, die durch eine
+Rechtsgrundlage gerechtfertigt werden muss (Art. 8 GrCh und Art. 6 DS-GVO).</paragraph>
+  </section>
+
+  <section num="II" title="Risiko nach der DS-GVO (Begriffsklärung)" source="dsk_kpnr_18.pdf">
+    <paragraph lga:provision="DE-DSK-KP18-risiko-definition"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'II. Risiko nach der DS-GVO'"
+               lga:interprets="EU-2016-679-rec75" lga:regulates="DataProtectionImpactAssessment">Der Begriff des Risikos ist in der DS-GVO nicht ausdrücklich definiert. Aus den ErwGr. 75 und 94
+Satz 2 DS-GVO kann folgende Definition hergeleitet werden:</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-risiko-begriff"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'II. Risiko nach der DS-GVO'"
+               lga:interprets="EU-2016-679-rec75 EU-2016-679-rec76" lga:regulates="DataProtectionImpactAssessment PersonalDataBreach">Ein Risiko im Sinne der DS-GVO ist das Bestehen der Möglichkeit des Eintritts eines
+Ereignisses, das selbst einen Schaden (einschließlich ungerechtfertigter Beeinträchtigung von
+Rechten und Freiheiten natürlicher Personen) darstellt oder zu einem weiteren Schaden für eine
+oder mehrere natürliche Personen führen kann. Es hat zwei Dimensionen: Erstens die Schwere des
+Schadens und zweitens die Wahrscheinlichkeit, dass das Ereignis und die Folgeschäden
+eintreten.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-schaeden-arten"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'II. Risiko nach der DS-GVO'"
+               lga:interprets="EU-2016-679-rec75" lga:regulates="PersonalDataBreach">Gemäß ErwGr 75 sind unter die möglichen Schäden physische, materielle und immaterielle Schäden
+einzuordnen. Ungerechtfertigte Beeinträchtigungen der Rechte und Freiheiten von
+natürlichen Personen (Grundrechtsverletzungen) sind unter die immateriellen Schäden zu
+rechnen.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-schadensereignis"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'II. Risiko nach der DS-GVO'"
+               lga:interprets="EU-2016-679-rec75" lga:regulates="PersonalDataBreach">Dementsprechend wird im Folgenden allgemein von Schadensereignissen gesprochen und hierunter auch
+der Eintritt einer<page num="2"/>ungerechtfertigten Beeinträchtigung von Rechten und Freiheiten
+natürlicher Personen gefasst.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-weitere-risiken"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'II. Risiko nach der DS-GVO'"
+               lga:interprets="EU-2016-679-rec75" lga:regulates="PersonalDataBreach">Ein Schadensereignis kann das Entstehen weiterer Risiken nach sich ziehen. Unrechtmäßige
+Verarbeitungstätigkeiten oder Verarbeitungstätigkeiten, die nicht den Grundsätzen des Art. 5
+DS-GVO entsprechen, sind in sich Beeinträchtigungen des Grundrechts auf Datenschutz und
+stellen daher bereits ein Schadensereignis dar. Zudem können sie zusätzliche Risiken, etwa
+der Diskriminierung natürlicher Personen, nach sich ziehen.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-beispiel-kreditwuerdigkeit"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'II. Risiko nach der DS-GVO'"
+               lga:interprets="EU-2016-679-rec75" lga:regulates="PersonalDataBreach">Als Beispiel hierfür kann ein fehlerhafter Eintrag in einer Datei für Hausverbote oder eine falsche
+Ein-stufung der Kreditwürdigkeit dienen – ein Verstoß gegen das Prinzip der Richtigkeit gemäß
+Art. 5 Abs. 1 lit. d DS-GVO –, die darüber hinaus zu finanziellen Folgeschäden und
+Rufschädigungen führen können.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-schaeden-aus"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'II. Risiko nach der DS-GVO'"
+               lga:interprets="EU-2016-679-rec75" lga:regulates="PersonalDataBreach">Schäden können sich grundsätzlich ergeben aus:
+      <list>
+        <item num="a)">der geplanten Verarbeitung selbst,</item>
+        <item num="b)">eigenverantworteten und</item>
+        <item num="c)">fremdverursachten Abweichungen von der geplanten Verarbeitung (z. B.
+        Drittwirkung, Naturkatastrophen, Hardwaredefekte, …)</item>
+      </list></paragraph>
+  </section>
+
+  <section num="III" title="Risiko und Rechtsfolgen" source="dsk_kpnr_18.pdf">
+    <paragraph lga:provision="DE-DSK-KP18-rechtsfolgen"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'III. Risiko und Rechtsfolgen'"
+               lga:interprets="EU-2016-679-rec76 EU-2016-679-art33-1" lga:regulates="PersonalDataBreach DataProtectionImpactAssessment">Die DS-GVO verwendet die Unterscheidungen „Risiko“ und „hohes Risiko“ (z. B. ErwGr. 76).
+Daneben wird die Formulierung „voraussichtlich nicht zu einem Risiko“ führend verwendet (Art.
+27 Abs. 2 lit. a und Art. 33 Abs. 1 DS-GVO). Da es vollständig risikolose Verarbeitungen
+nicht geben kann, wird die Formulierung „nicht zu einem Risiko“ von ihrem Sinn und Zweck
+ausgehend als „nur zu einem geringen Risiko“ führend verstanden. Ziel der Risikobeurteilung
+ist es daher, die Risiken nach den Abstufungen „geringes Risiko“, „Risiko“ und „hohes
+Risiko“ zu bestimmen.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-rechtsfolgen-bei"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'III. Risiko und Rechtsfolgen'"
+               lga:interprets="EU-2016-679-art24-1 EU-2016-679-art32-1 EU-2016-679-art33-1 EU-2016-679-art34-1 EU-2016-679-art35-1 EU-2016-679-art36-1" lga:regulates="PersonalDataBreach DataProtectionImpactAssessment PriorConsultation SecurityOfProcessing ControllerResponsibility">Das Risiko mit Blick auf Rechtsfolgen unter der DS-GVO ist relevant insbesondere bei:
+      <list>
+        <item num="-">Verantwortung des für die Verarbeitung Verantwortlichen (Art. 24 Abs. 1
+        DS-GVO)</item>
+        <item num="-">Datenschutz durch Technikgestaltung (Art. 25 Abs. 1 DS-GVO)</item>
+        <item num="-">Sicherheit der Verarbeitung (Art. 32 DS-GVO)</item>
+        <item num="-">Umgang mit einer Verletzung des Schutzes personenbezogener Daten (Artt. 33,
+        34 DS-GVO)</item>
+        <item num="-">Datenschutz-Folgenabschätzung und vorherige Konsultation (Artt. 35, 36
+        DS-GVO)</item>
+      </list></paragraph>
+  </section>
+
+  <section num="IV" title="Risikobeurteilung" source="dsk_kpnr_18.pdf">
+    <paragraph lga:provision="DE-DSK-KP18-phasen"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'IV. Risikobeurteilung'"
+               lga:interprets="EU-2016-679-rec76" lga:regulates="DataProtectionImpactAssessment">Zur Risikobeurteilung sind die im Folgenden beschriebenen Phasen zu durchlaufen:
+      <list>
+        <item num="1.">Risikoidentifikation</item>
+        <item num="2.">Abschätzung von Eintrittswahrscheinlichkeit und Schwere möglicher
+        Schäden</item>
+        <item num="3.">Zuordnung zu Risikoabstufungen</item>
+      </list></paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-beschreibung"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'IV. Risikobeurteilung'"
+               lga:interprets="EU-2016-679-rec76" lga:regulates="DataProtectionImpactAssessment">Grundlage einer Risikobeurteilung muss eine konkrete Beschreibung des zugrunde gelegten
+Sachverhalts sein, für den das Risiko abgeschätzt werden soll.</paragraph>
+  </section>
+
+  <section num="IV.1" title="Risikoidentifikation" source="dsk_kpnr_18.pdf">
+    <paragraph lga:provision="DE-DSK-KP18-fragen"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt '1. Risikoidentifikation'"
+               lga:interprets="EU-2016-679-rec75" lga:regulates="DataProtectionImpactAssessment">Zur Identifikation von Datenschutzrisiken bietet es sich an, von folgenden Fragen auszugehen:
+      <list>
+        <item num="a.">Welche Schäden können für die natürlichen Personen auf der Grundlage der zu
+        verarbeitenden Daten bewirkt werden?</item>
+        <item num="b.">Wodurch, d. h. durch welche Ereignisse kann es zu dem Schaden kommen?</item>
+        <item num="c.">Durch welche Handlungen und Umstände kann es zum Eintritt dieser Ereignisse
+        kommen?</item>
+      </list></paragraph>
+  </section>
+
+  <section num="IV.1.a" title="Schäden für natürliche Personen" source="dsk_kpnr_18.pdf">
+    <paragraph lga:provision="DE-DSK-KP18-schaeden-natur"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'Zu a.) Schäden für natürliche Personen'"
+               lga:interprets="EU-2016-679-rec75" lga:regulates="PersonalDataBreach">Schäden können nach der DS-GVO physischer, materieller oder immaterieller Natur sein (ErwGr. 75
+Satz 1). Der Schadensbegriff ist somit in einem umfassenden Sinne zu verstehen und nicht auf
+monetär bezifferbare Schäden begrenzt.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-negative-folgen"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'Zu a.) Schäden für natürliche Personen'"
+               lga:interprets="EU-2016-679-rec75" lga:regulates="PersonalDataBreach">Es müssen die negativen Folgen der geplanten Verarbeitung selbst betrachtet werden. Dazu gehören
+auch Einschränkungen von Rechten und Freiheiten, beispielsweise wenn betroffene Personen aus
+Angst vor Nachteilen auf die Ausübung ihrer Rechte verzichten (z. B. Verzicht auf Teilnahme an
+einer Demonstration aufgrund umfangreicher Überwachung). Auch negative Folgen von
+Abweichungen von der geplanten Verarbeitung müssen betrachtet werden (z. B. Datenzugang
+durch unbefugte Personen oder Stellen, unbefugte Offenlegung oder Verknüpfung von Daten,
+zufällige Vernichtung von Daten, Ausfall oder Einschränkungen von vorgesehenen Prozessen,
+unbeabsichtigte oder vorsätzliche unbefugte Veränderung der Daten, Nichterfüllung eines
+Auskunftsanspruchs). Die Abweichungen können zu einer unrechtmäßigen oder einer die
+Datenschutzgrundsätze verletzenden Verarbeitung führen.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-grundrechte"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'Zu a.) Schäden für natürliche Personen'"
+               lga:interprets="EU-2016-679-art6-1 EU-2016-679-rec75" lga:regulates="LawfulBasis PersonalDataBreach">Durch jede Verarbeitung personenbezogener Daten erfolgt mindestens eine
+Beeinträchtigung des Grundrechts auf Schutz personenbezogener Daten (vgl. Art. 8 GrCh).
+Daneben können weitere Grundrechte betroffen sein, wie z. B. die Achtung des Familienlebens
+in Art. 7 GrCh oder die Meinungs- und Versammlungsfreiheit in Artt. 11 und 12 GrCh oder das
+Recht auf Nichtdiskriminierung in Art. 21 GrCh. Diese Beeinträchtigungen führen zu Schäden,
+wenn Sie nicht gerechtfertigt sind.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-denkbare-folgen"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'Zu a.) Schäden für natürliche Personen'"
+               lga:interprets="EU-2016-679-rec75" lga:regulates="PersonalDataBreach">Letztlich müssen alle denkbaren negativen Folgen der Datenverarbeitung für die Rechte und
+Freiheiten natürlicher Personen, ihre wirtschaftlichen, finanziellen und immateriellen
+Interessen, ihren Zugang zu Gütern oder Dienstleistungen, für ihr berufliches und
+gesellschaftliches Ansehen, für ihren gesundheitlichen Zustand und für alle ihre sonstigen
+legitimen Interessen betrachtet werden.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-beispiele-schaeden"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'Zu a.) Schäden für natürliche Personen'"
+               lga:interprets="EU-2016-679-rec75" lga:regulates="PersonalDataBreach">Beispiele möglicher Schäden sind unter anderem:
+      <list>
+        <item num="-">Diskriminierung</item>
+        <item num="-">Identitätsdiebstahl oder -betrug</item>
+        <item num="-">finanzieller Verlust</item>
+        <item num="-">Rufschädigung</item>
+        <item num="-">wirtschaftliche oder gesellschaftliche Nachteile</item>
+        <item num="-">Erschwerung der Rechtsausübung und Verhinderung der Kontrolle durch
+        betroffene Personen</item>
+        <item num="-">Ausschluss oder Einschränkung der Ausübung von Rechten und
+        Freiheiten</item>
+        <item num="-">Profilerstellung oder -nutzung durch Bewertung persönlicher
+        Aspekte</item>
+        <item num="-">körperliche Schäden infolge von Handlungen auf der Grundlage
+        fehlerhafter oder offengelegter Daten</item>
+      </list></paragraph>
+  </section>
+
+  <section num="IV.1.b" title="Ereignisse" source="dsk_kpnr_18.pdf">
+    <paragraph lga:provision="DE-DSK-KP18-er-eintritt"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'Zu b.) Ereignisse'"
+               lga:interprets="EU-2016-679-art12-1" lga:regulates="PersonalDataBreach">Für jeden bereits identifizierten möglichen Schaden werden die Ereignisse ermittelt, die zu seiner
+Verwirklichung führen können. Diese bestehen in der Nichteinhaltung der Datenschutzgrundsätze
+nach Art. 5 Abs. 1 DS-GVO sowie der Nichtgewährung der Betroffenenrechte nach Artt. 12 ff
+DS-GVO, insbesondere:
+      <list>
+        <item num="-">Unbefugte oder unrechtmäßige Verarbeitung</item>
+        <item num="-">Verarbeitung wider Treu und Glauben</item>
+        <item num="-">Für den Betroffenen intransparente Verarbeitung</item>
+        <item num="-">Unbefugte Offenlegung von und Zugang zu Daten</item>
+        <item num="-">Unbeabsichtigter Verlust, Zerstörung oder Schädigung von Daten</item>
+        <item num="-">Verweigerung der Betroffenenrechte</item>
+        <item num="-">Verwendung der Daten durch den Verantwortlichen zu inkompatiblen
+        Zwecken</item>
+        <item num="-">Verarbeitung nicht vorhergesehener Daten</item>
+        <item num="-">Verarbeitung nicht richtiger Daten</item>
+        <item num="-">Verarbeitung über die Speicherfrist hinaus</item>
+      </list></paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-ereignis-verarbeitung"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'Zu b.) Ereignisse'"
+               lga:interprets="EU-2016-679-rec75" lga:regulates="PersonalDataBreach">Bei Schäden, die sich aus der Verarbeitung selbst ergeben, besteht das Ereignis in eben dieser
+Verarbeitung.</paragraph>
+  </section>
+
+  <section num="IV.1.c" title="Risikoquellen" source="dsk_kpnr_18.pdf">
+    <paragraph lga:provision="DE-DSK-KP18-risikoquellen-interner"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'Zu c.) Risikoquellen'"
+               lga:interprets="EU-2016-679-art24-1" lga:regulates="ControllerResponsibility">Ein relevanter Teil der Risikoquellen ist dem Bereich des Verantwortlichen oder
+Auftragsverarbeiters und der von diesen plangemäß durchgeführten Verarbeitung zuzuordnen.
+Dabei ist auch in Betracht zu ziehen, inwieweit Personen im Bereich des Verantwortlichen oder
+etwaiger Auftragsverarbeiter bewusst oder unbeabsichtigt den für die Verarbeitung vorgesehenen
+Rahmen überschreiten könnten (z. B. eine Vertriebsabteilung, die die Zweckbindung von
+Kundendaten ändern könnte, etwa um eine Zielvorgabe zum Umsatz zu erfüllen).</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-risikoquellen-beschaeftigte"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'Zu c.) Risikoquellen'"
+               lga:interprets="EU-2016-679-rec75" lga:regulates="ControllerResponsibility">Ein weiteres Beispiel sind Beschäftigte, die vorsätzlich gegen Anweisungen zum Umgang mit
+personenbezogenen Daten verstoßen oder vorsätzlich in Verfolgung eigener Interessen unbefugt
+handeln.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-risikoquellen-externe"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'Zu c.) Risikoquellen'"
+               lga:interprets="EU-2016-679-rec75" lga:regulates="PersonalDataBreach SecurityOfProcessing">Des Weiteren sind Risiken durch unbefugte Angreifer wie Cyberkriminelle zu berücksichtigen.
+Risikoquellen können ggf. auch staatliche Stellen sein, die sich unbefugt Zugang
+verschaffen können. Schließlich können Risikoquellen bei Kommunikationspartnern liegen, mit
+denen personenbezogene Daten befugt ausgetauscht werden, oder bei Herstellern und
+Dienstleistern, die Informationstechnik einschließlich der mit ihr verwendeten Software, die für
+die Verarbeitung personenbezogener Daten oder in ihrem Umfeld eingesetzt wird, bereitstellen
+oder warten. Schließlich sind technische Fehlfunktionen und äußere Einflüsse, z.B. durch
+höhere Gewalt, als Risikoquellen zu berücksichtigen.</paragraph>
+  </section>
+
+  <section num="IV.2" title="Abschätzung von Eintrittswahrscheinlichkeit und Schwere möglicher Schäden" source="dsk_kpnr_18.pdf">
+    <paragraph lga:provision="DE-DSK-KP18-abschaetzung"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt '2. Abschätzung von Eintrittswahrscheinlichkeit und Schwere'"
+               lga:interprets="EU-2016-679-rec76" lga:regulates="DataProtectionImpactAssessment">Für jeden möglichen Schaden werden die Eintrittswahrscheinlichkeit und Schwere abgeschätzt. Diese
+lassen sich nur in ganz wenigen Ausnahmefällen mathematisch fassen. Dennoch verlangt die
+DS-GVO, das Risiko anhand objektiver Kriterien zu beurteilen (ErwGr. 76). Insbesondere in
+Fällen immaterieller Schäden, wie z. B. einer Rufschädigung, muss auch – auf Basis objekti-
+ver Kriterien – beurteilt werden, als wie schwerwiegend die möglichen negativen Folgen für
+die Lebensführung der betroffenen Personen einzustufen sind.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-skala"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt '2. Abschätzung von Eintrittswahrscheinlichkeit und Schwere'"
+               lga:interprets="EU-2016-679-rec76" lga:regulates="DataProtectionImpactAssessment">Eine Möglichkeit für die Bemessung eines Risikos besteht darin, eine Abstufung der
+Ausprägungen von Schwere und Eintrittswahrscheinlichkeit eines möglichen Schadens auf
+einer Skala – mit beispielsweise vier Ausprägungen – darzustellen. Sowohl für die
+Differenzierung der Eintrittswahrscheinlichkeit als auch für mögliche Schäden könnten
+jeweils folgende Abstufungen verwendet werden:
+      <list>
+        <item num="-">geringfügig</item>
+        <item num="-">überschaubar</item>
+        <item num="-">substanziell</item>
+        <item num="-">groß</item>
+      </list>Die Einordnung in die Stufen ist zu begründen.</paragraph>
+  </section>
+
+  <section num="IV.2.a" title="Eintrittswahrscheinlichkeit" source="dsk_kpnr_18.pdf">
+    <paragraph lga:provision="DE-DSK-KP18-eintrittswahrscheinlichkeit"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'Eintrittswahrscheinlichkeit'"
+               lga:interprets="EU-2016-679-rec76" lga:regulates="DataProtectionImpactAssessment">Die Eintrittswahrscheinlichkeit eines Risikos beschreibt, mit welcher Wahrscheinlichkeit ein be-
+stimmtes Ereignis (das selbst auch ein Schaden sein kann) eintritt und mit welcher weiteren
+Wahrscheinlichkeit es zu Folgeschäden kommen kann.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-beispiel-offenlegung"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'Eintrittswahrscheinlichkeit'"
+               lga:interprets="EU-2016-679-rec75 EU-2016-679-rec76" lga:regulates="DataProtectionImpactAssessment SpecialCategoriesOfData">Handelt es sich zum Beispiel bei dem Schadensereignis um die ungewollte Offenlegung der sexuellen
+Orientierung einer Person, so ist die Wahrscheinlichkeit sowohl dieser Offenlegung, als auch der
+hieraus resultierenden weiteren Schäden einzuschätzen. Die Wahrscheinlichkeiten der
+verschiedenen Wege, die zu einer solchen Offenlegung führen können, summieren sich hierbei. Im
+genannten Beispiel<page num="5"/>gehören unzureichende Vorkehrungen des Verant- wortlichen,
+sorgloser Umgang von Beschäftigten unter seiner direkten Verantwortung mit der Information,
+technische Fehlfunktionen oder Ausspähung durch Dritte zu den zu betrachtenden Wegen.</paragraph>
+  </section>
+
+  <section num="IV.2.b" title="Die Schwere des möglichen Schadens" source="dsk_kpnr_18.pdf">
+    <paragraph lga:provision="DE-DSK-KP18-schwere"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'Die Schwere des möglichen Schadens'"
+               lga:interprets="EU-2016-679-rec76 EU-2016-679-art35-3" lga:regulates="DataProtectionImpactAssessment SpecialCategoriesOfData">Die Schwere eines möglichen Schadens muss in jedem Einzelfall insbesondere unter
+Berücksichtigung von Art, Umfang, Umständen und Zwecken der Verarbeitung bestimmt werden
+(ErwGr. 76). Wesentliche Faktoren sind insbesondere:
+      <list>
+        <item num="-">Die Verarbeitung besonders geschützter Daten im Sinne von Art. 9 und 10
+        DS-GVO, bei denen die DS-GVO ausdrücklich eine gesteigerte Schutzbedürftigkeit
+        vorsieht.</item>
+        <item num="-">Verarbeitung von Daten schützenswerter Personengruppen (z. B. Kinder,
+        Beschäftigte).</item>
+        <item num="-">Verarbeitung nicht veränderbarer und eindeutig identifizierenden Daten wie z.
+        B. eindeutigen Personenkennzahlen im Vergleich zu pseudonymisierten Daten.</item>
+        <item num="-">Automatisierte Verarbeitungen, die eine systematische und umfassende
+        Bewertung persönlicher Aspekte (z. B. Profiling) beinhalten und auf deren Grundlage
+        dann Entscheidungen mit erheblichen Rechtswirkungen für betroffene Personen
+        getroffen werden (vgl. Art. 35 Abs. 3 lit. a DS-GVO).</item>
+        <item num="-">Wenn der Schaden nicht oder kaum reversibel ist oder die betroffene Person nur
+        wenige oder beschränkte Möglichkeiten hat, die Verarbeitung selbst zu prüfen oder
+        gerichtlich prüfen zu lassen oder sich dieser Verarbeitung zu entziehen, etwa, weil sie
+        von der Verarbeitung gar keine Kenntnis hat.</item>
+        <item num="-">Wenn die Verarbeitung eine systematische Überwachung ermöglicht.</item>
+        <item num="-">Die Anzahl der betroffenen Personen, die Anzahl der Datensätze und die
+        Anzahl der Merkmale in einem Datensatz sowie die geographische Abdeckung, die mit
+        den verarbeiteten Daten erreicht wird.</item>
+      </list></paragraph>
+  </section>
+
+  <section num="IV.3" title="Zuordnung zu Risikoabstufungen" source="dsk_kpnr_18.pdf">
+    <paragraph lga:provision="DE-DSK-KP18-zuordnung"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt '3. Zuordnung zu Risikoabstufungen'"
+               lga:interprets="EU-2016-679-rec76" lga:regulates="DataProtectionImpactAssessment">Nachdem die Eintrittswahrscheinlichkeit und die Schwere möglicher Schäden bestimmt wurden,
+müssen diese den Risikoabstufungen „geringes Risiko“ „Risiko“ und „hohes Risiko“ zugeordnet
+werden. Wie diese Abbildung konkret erfolgt, wird in der DS- GVO nicht näher beschrieben – es
+besteht daher grundsätzlich Spielraum für verschiedene Modelle.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-hoechste-klasse"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt '3. Zuordnung zu Risikoabstufungen'"
+               lga:interprets="EU-2016-679-rec76" lga:regulates="DataProtectionImpactAssessment">Als Risiko der Verarbeitung insgesamt ist grundsätzlich die höchste Risikoklasse der
+Einzelrisiken anzunehmen. Sollten in dieser Risikoklasse viele Einzelrisiken vorhanden sein,
+kann es jedoch im Einzelfall erforderlich sein, eine höhere Risikoklasse anzunehmen.</paragraph>
+  </section>
+
+  <section num="IV.3.a" title="Risikomatrix" source="dsk_kpnr_18.pdf">
+    <paragraph lga:provision="DE-DSK-KP18-risikomatrix"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'Risikomatrix'"
+               lga:interprets="EU-2016-679-rec76" lga:regulates="DataProtectionImpactAssessment">Für die Abschätzung des Risikos der Verarbeitung gemäß der Eintrittswahrscheinlichkei
+<page num="6"/>t und der Schwere des möglichen Schadens kann die folgende Matrix verwendet werden:</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-grenzfaelle"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'Risikomatrix'"
+               lga:interprets="EU-2016-679-rec76" lga:regulates="DataProtectionImpactAssessment PersonalDataBreach">Bei der Abschätzung des Risikos anhand der Matrix können Fälle eintreten, in denen der
+Eintritt des Schadens relativ wahrscheinlich ist oder der potentielle Schaden besonders schwer
+wiegen würde und somit Grenzbereiche zwischen den Risikobereichen betroffen sein können.
+Hier sind in den Feldern der Matrix zwei Farben eingetragen. Dies macht deutlich, dass in
+diesen Grenzfällen eine Einzelfallbetrachtung notwendig ist. Diese kann im Zweifel zu dem
+Schluss kommen, dass trotz des Ergebnisses der generischen Abschätzung anhand der Matrix,
+der Einzelfall als so schwerwiegend erscheint, dass dennoch ein hohes Risiko gegeben ist.
+Umgekehrt kann im Einzelfall z. B. auch ein geringfügiger möglicher Schaden, der eine
+überschaubare Eintrittswahrscheinlichkeit hat, ein geringes Risiko darstellen.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-ausgangsrisiko"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'Risikomatrix'"
+               lga:interprets="EU-2016-679-rec76" lga:regulates="DataProtectionImpactAssessment">Mit der bis zu diesem Punkt beschriebenen Vorgehensweise wird das Ausgangsrisiko einer
+Datenverarbeitung unter Berücksichtigung der Umstände der Verarbeitung bestimmt.</paragraph>
+  </section>
+
+  <section num="V" title="Eindämmung des Risikos" source="dsk_kpnr_18.pdf">
+    <paragraph lga:provision="DE-DSK-KP18-eindaemmung"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'V. Eindämmung des Risikos'"
+               lga:interprets="EU-2016-679-art35-1 EU-2016-679-art32-1" lga:regulates="DataProtectionImpactAssessment SecurityOfProcessing">Im Wege der Datenschutz-Folgeabschätzung oder – falls voraussichtlich kein hohes Risiko vorliegt – in
+einem vereinfachten Verfahren sind als nächster Schritt die Maßnahmen zur angemessenen Ein-
+dämmung der Risiken zu ermitteln.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-abhilfemassnahmen"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'V. Eindämmung des Risikos'"
+               lga:interprets="EU-2016-679-art32-1" lga:regulates="SecurityOfProcessing">Grundsätzlich ist das Risiko einer Verarbeitung mittels Abhilfemaßnahmen einzudämmen. Oft wird
+dies mit dem Stand der Technik entsprechenden technischen und organisatorischen Maßnahmen
+(TOMs) zu erreichen sein, die geeignet sind, die Rechte und Freiheiten der betroffenen
+natürlichen Personen angemessen zu gewährleisten, indem die Eintrittswahrscheinlichkeit
+und/oder die Schwere des möglichen Schadens eingedämmt werden. Dazu gehören auch
+Maßnahmen zur Eindämmung unerwünschter Ereignisse (z. B. Angriffe von Cyberkriminellen),
+wie die klassischen Security-Maßnahmen aus der Informationssicherheit, die jedoch im Hin-
+blick auf den Schutz der betroffenen Personen und nicht der Verantwortlichen zu bewerten
+sind.</paragraph>
+  </section>
+
+  <section num="VI" title="Restrisiko" source="dsk_kpnr_18.pdf">
+    <paragraph lga:provision="DE-DSK-KP18-restrisiko"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'VI. Restrisiko'"
+               lga:interprets="EU-2016-679-art36-1" lga:regulates="PriorConsultation DataProtectionImpactAssessment">Das nach Umsetzung dieser Maßnahmen verbleibende Risiko wird als Restrisiko bezeichnet. Wenn
+dieses Restrisiko als hoch einzustufen ist, besteht die Pflicht zur vorherigen Konsultation
+gemäß Art. 36 DS-GVO.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-pruefung"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'VI. Restrisiko'"
+               lga:interprets="EU-2016-679-art5-2 EU-2016-679-art36-1" lga:regulates="PriorConsultation Accountability">Der Verantwortliche muss genau prüfen (und gem. Art. 5 Abs. 2 DS-GVO als Nachweis für die
+Erfüllung der Anforderungen der DS-GVO dokumentiert haben), ob er alle ihm nach dem Grundsatz
+der Verhältnismäßigkeit möglichen Maßnahmen zur Eindämmung des Risikos ergriffen hat, bevor er mit
+einer Verarbeitung beginnt.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP18-ueberwachung"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'VI. Restrisiko'"
+               lga:interprets="EU-2016-679-art32-1 EU-2016-679-art5-2" lga:regulates="SecurityOfProcessing">Nach Umsetzung der Abhilfemaßnahmen müssen diese auf ihre Wirksamkeit getestet und
+kontinuierlich überwacht werden. Möglicherweise zeigt sich bei der Umsetzung der Maßnahmen,
+dass weitere Risiken bestehen, die ebenfalls zu behandeln sind.</paragraph>
+  </section>
+
+  <section num="VII" title="Fazit" source="dsk_kpnr_18.pdf">
+    <paragraph lga:provision="DE-DSK-KP18-fazit"
+               lga:citation="DSK Kurzpapier Nr. 18, Abschnitt 'Fazit'"
+               lga:interprets="EU-2016-679-rec76" lga:regulates="DataProtectionImpactAssessment">Die objektive Ermittlung und Beurteilung des Risikos einer Verarbeitung personenbezogener
+Daten im o.g. Sinn ist erforderlich, um festzustellen, wie d ie Rechte und Freiheiten
+natürlicher Personen wirksam geschützt werden.</paragraph>
+  </section>
+</law>

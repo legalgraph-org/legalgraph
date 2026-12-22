@@ -143,7 +143,11 @@ export const nodeColor = (node: GraphNode) => NODE_COLORS[node.type] ?? "current
 function elements(data: GraphData, ids: Set<string>, context: ReadonlySet<string> = new Set()): ElementDefinition[] {
   const nodes = [...ids]
     .filter((id) => data.nodes.has(id))
-    .map((id) => ({ group: "nodes" as const, data: { ...data.nodes.get(id)! }, classes: context.has(id) ? "context" : "" }));
+    .map((id) => ({
+      group: "nodes" as const,
+      data: { ...data.nodes.get(id)! },
+      classes: context.has(id) ? "context" : "",
+    }));
   const edges = data.edgesAmong(ids).map((edge) => ({ group: "edges" as const, data: { id: edgeKey(edge), ...edge } }));
   return [...nodes, ...edges];
 }
@@ -193,7 +197,11 @@ export function mountGraph(container: HTMLElement, options: GraphOptions): Core 
     // A drawn diagram shows exactly its nodes; a computed view adds the laws its provisions share.
     elements: options.positions
       ? elements(options.data, options.ids)
-      : elements(options.data, withParents(options.data, options.ids), new Set(options.data.sharedParents(options.ids))),
+      : elements(
+          options.data,
+          withParents(options.data, options.ids),
+          new Set(options.data.sharedParents(options.ids)),
+        ),
     // Small neighbourhoods would otherwise be zoomed in until labels collide.
     maxZoom: options.compact ? 1.3 : 2.5,
     style: [
@@ -263,7 +271,13 @@ export function mountGraph(container: HTMLElement, options: GraphOptions): Core 
       },
       {
         selector: "node.context",
-        style: { opacity: 0.8, "border-width": 2, "border-style": "dashed", "border-color": text2, "background-opacity": 0.55 },
+        style: {
+          opacity: 0.8,
+          "border-width": 2,
+          "border-style": "dashed",
+          "border-color": text2,
+          "background-opacity": 0.55,
+        },
       },
       { selector: "node:selected", style: { "border-width": 3, "border-color": text, "border-style": "solid" } },
       { selector: "node.focus", style: { "border-width": 3, "border-color": primary } },
@@ -305,7 +319,11 @@ export function focusLayout(focus?: string, animate = false) {
 function layoutFor(options: { focus?: string; ids: Set<string>; positions?: GraphOptions["positions"] }) {
   if (options.positions) {
     const positions = options.positions;
-    return { name: "preset" as const, positions: (node: NodeSingular) => positions[node.id()] ?? { x: 0, y: 0 }, padding: 24 };
+    return {
+      name: "preset" as const,
+      positions: (node: NodeSingular) => positions[node.id()] ?? { x: 0, y: 0 },
+      padding: 24,
+    };
   }
   return options.focus
     ? focusLayout(options.focus)
@@ -358,7 +376,10 @@ export async function trimTo(cy: Core, data: GraphData, id: string): Promise<num
   if (node.empty()) return 0;
   const near = node.closedNeighborhood().nodes();
   const shared = new Set(data.sharedParents(near.map((n) => n.id())));
-  const removed = cy.nodes().not(near).filter((other) => !shared.has(other.id()));
+  const removed = cy
+    .nodes()
+    .not(near)
+    .filter((other) => !shared.has(other.id()));
   const count = removed.length;
   removed.remove();
   await addSharedParents(cy, data);
@@ -373,7 +394,11 @@ export async function trimTo(cy: Core, data: GraphData, id: string): Promise<num
  * or provinces next to their country. No country is put in the middle; everything else is a click away.
  */
 export function jurisdictionIds(data: GraphData): Set<string> {
-  return new Set([...data.nodes.values()].filter((node) => node.type === "country" || node.type === "organisation").map((node) => node.id));
+  return new Set(
+    [...data.nodes.values()]
+      .filter((node) => node.type === "country" || node.type === "organisation")
+      .map((node) => node.id),
+  );
 }
 
 /** Replaces the view with every jurisdiction (see jurisdictionIds; their edges come with the index). */
@@ -382,10 +407,16 @@ export function showJurisdictions(cy: Core, data: GraphData): void {
   const ids = jurisdictionIds(data);
   // Every EU member is in the EEA too; drawing both links pulls the two hubs into one. Here an EU
   // member hangs on the EU only, and the EEA keeps the members that are not in the EU.
-  const inEu = new Set(data.edgesAmong(ids).filter((e) => e.label === "member of" && e.target === "EU").map((e) => e.source));
+  const inEu = new Set(
+    data
+      .edgesAmong(ids)
+      .filter((e) => e.label === "member of" && e.target === "EU")
+      .map((e) => e.source),
+  );
   cy.add(
     elements(data, ids).filter(
-      (element) => !(element.group === "edges" && element.data.target === "EEA" && inEu.has(element.data.source as string)),
+      (element) =>
+        !(element.group === "edges" && element.data.target === "EEA" && inEu.has(element.data.source as string)),
     ),
   );
   cy.nodes().removeClass("focus");
@@ -419,7 +450,10 @@ export function hiddenNeighbours(cy: Core, data: GraphData, id: string): number 
  */
 export async function expand(cy: Core, data: GraphData, id: string, limit: number): Promise<number> {
   await data.ensure([id]);
-  const candidates = data.neighbours(id).filter((other) => cy.getElementById(other).empty()).slice(0, limit);
+  const candidates = data
+    .neighbours(id)
+    .filter((other) => cy.getElementById(other).empty())
+    .slice(0, limit);
   await data.ensure(candidates);
   const node = cy.getElementById(id);
   // The view may have changed while the neighbours were fetched.
@@ -471,7 +505,12 @@ export async function expand(cy: Core, data: GraphData, id: string, limit: numbe
  * Adds one node next to another (or anywhere), with its edges to the nodes in the view and the laws
  * it now shares with them. Returns false if it is not in the graph.
  */
-export async function addNode(cy: Core, data: GraphData, id: string, near?: { x: number; y: number }): Promise<boolean> {
+export async function addNode(
+  cy: Core,
+  data: GraphData,
+  id: string,
+  near?: { x: number; y: number },
+): Promise<boolean> {
   const node = data.nodes.get(id);
   if (!node) return false;
   await data.ensure([id]);
@@ -479,7 +518,11 @@ export async function addNode(cy: Core, data: GraphData, id: string, near?: { x:
   cy.add({ group: "nodes", data: { ...node }, position: near ? { x: near.x + 80, y: near.y + 40 } : { x: 0, y: 0 } });
   for (const edge of data.edgesOf(id)) {
     const key = edgeKey(edge);
-    if (cy.getElementById(edge.source).nonempty() && cy.getElementById(edge.target).nonempty() && cy.getElementById(key).empty()) {
+    if (
+      cy.getElementById(edge.source).nonempty() &&
+      cy.getElementById(edge.target).nonempty() &&
+      cy.getElementById(key).empty()
+    ) {
       cy.add({ group: "edges", data: { id: key, ...edge } });
     }
   }

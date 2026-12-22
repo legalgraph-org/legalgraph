@@ -118,10 +118,11 @@ def test_link_only_list_becomes_external_references(tmp_path: Path) -> None:
         """
 - id: example-report
   title: "Regulator fines a shop"
-  publisher: "Example News"
+  publisher: "Example Data Protection Authority"
+  publisher_kind: authority
   url: "https://example.org/report"
   date: 2022-01-06
-  why_link_only: "news report; third-party work"
+  why_link_only: "official press release"
   claim: "A shop was fined for its cookie banner"
   supports: [DE-OLGK-2024-0119]
   quote:
@@ -139,6 +140,24 @@ def test_link_only_list_becomes_external_references(tmp_path: Path) -> None:
     )
 
 
+def test_link_only_refuses_a_publisher_that_is_not_official(tmp_path: Path) -> None:
+    """The graph cites official publishers only: a law firm, company or news site is refused."""
+    path = tmp_path / "link-only.yaml"
+    entry = """
+- id: firm-article
+  title: "t"
+  publisher: "Example Law Firm"
+  {kind}url: "https://example.org"
+  why_link_only: "third-party work"
+  claim: "c"
+  supports: [DE-OLGK-2024-0119]
+"""
+    for kind in ("", "publisher_kind: law-firm\n  "):
+        path.write_text(entry.replace("{kind}", kind))
+        with pytest.raises(law_sources.SourceError, match="publisher_kind"):
+            law_sources.extract_link_only(path)
+
+
 def test_link_only_refuses_a_long_quote(tmp_path: Path) -> None:
     path = tmp_path / "link-only.yaml"
     path.write_text(
@@ -146,6 +165,7 @@ def test_link_only_refuses_a_long_quote(tmp_path: Path) -> None:
 - id: too-long
   title: "t"
   publisher: "p"
+  publisher_kind: authority
   url: "https://example.org"
   why_link_only: "third-party work"
   quote: {{text: "{"word " * 80}", locator: "para. 1", language: en}}
@@ -162,6 +182,7 @@ def test_guidance_we_may_not_republish_keeps_its_findings_not_its_words(tmp_path
 - id: xx-guide
   title: "Guía de cookies"
   publisher: "A regulator"
+  publisher_kind: authority
   url: "https://example.org/guide"
   why_link_only: "no reuse notice"
   supports: [ES-LSSI-art22-2]

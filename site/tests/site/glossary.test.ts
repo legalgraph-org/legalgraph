@@ -1,10 +1,10 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "bun:test";
 
 import { markAbbreviations, type GlossaryEntry } from "../../src/lib/glossary-markup";
 
 const entry = (id: string, match: string[]): GlossaryEntry => ({
   id,
-  term: match[0]!,
+  term: match[0],
   kind: "standard",
   seeAlso: [],
   match,
@@ -12,7 +12,12 @@ const entry = (id: string, match: string[]): GlossaryEntry => ({
   short: `${id} in one sentence.`,
   body: [],
 });
-const entries = [entry("eu", ["EU"]), entry("json", ["JSON"]), entry("json-ld", ["JSON-LD"]), entry("eur-lex", ["EUR-Lex"])];
+const entries = [
+  entry("eu", ["EU"]),
+  entry("json", ["JSON"]),
+  entry("json-ld", ["JSON-LD"]),
+  entry("eur-lex", ["EUR-Lex"]),
+];
 const marked = (html: string) => markAbbreviations(html, entries, "en");
 const ids = (html: string) => [...html.matchAll(/glossary#([\w-]+)/g)].map((match) => match[1]);
 

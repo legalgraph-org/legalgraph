@@ -89,7 +89,13 @@ export function startFilterLists(): void {
     let page = Math.max(0, Number(url.searchParams.get("page") ?? 1) - 1);
     const asked = url.searchParams.get("per") ?? localStorage.getItem(stored);
     // Lists without a pager (no data-page-size) always show everything.
-    let pageSize = !paged ? 0 : asked === "all" ? 0 : asked !== null && SIZES.includes(Number(asked)) ? Number(asked) : defaultSize;
+    let pageSize = !paged
+      ? 0
+      : asked === "all"
+        ? 0
+        : asked !== null && SIZES.includes(Number(asked))
+          ? Number(asked)
+          : defaultSize;
 
     const matching = () => {
       const option = radios.find((radio) => radio.checked)?.dataset.option ?? "";
@@ -128,7 +134,11 @@ export function startFilterLists(): void {
       for (const entry of entries) entry.hidden = !visible.has(entry);
       if (empty) empty.hidden = shown.length > 0;
       const words = search.value.trim();
-      if (status) status.textContent = words || shown.length !== entries.length ? fill(labels.matching, { shown: shown.length, total: entries.length }) : "";
+      if (status)
+        status.textContent =
+          words || shown.length !== entries.length
+            ? fill(labels.matching, { shown: shown.length, total: entries.length })
+            : "";
 
       if (pager && paged) {
         pager.hidden = shown.length === 0;

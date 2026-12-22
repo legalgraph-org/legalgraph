@@ -2,14 +2,18 @@
   "name": "legalgraph-site",
   "private": true,
   "type": "module",
-  "packageManager": "bun@1.4.3",
+  "packageManager": "bun@1.5.0",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
     "package": "bun scripts/package-build.ts",
     "preview": "astro preview",
-    "check": "astro check",
-    "test": "vitest run",
+    "typecheck": "bun check --no-script -p tsconfig.json && astro check",
+    "format": "bun fmt --no-script .",
+    "format:check": "bun fmt --no-script --check .",
+    "lint": "bun lint --no-script --type-aware --report-unused-disable-directives --deny-warnings .",
+    "lint:fix": "bun lint --no-script --type-aware --report-unused-disable-directives --fix .",
+    "test": "bun test --parallel tests",
     "i18n:extract": "bun scripts/i18n/extract.ts",
     "i18n:check": "bun scripts/i18n/check.ts"
   },
@@ -29,9 +33,9 @@
     "@types/cytoscape": "3.31.0",
     "@types/gettext-parser": "9.0.0",
     "@types/node": "26.6.5",
+    "bun-types": "1.5.0",
     "oxc-parser": "0.154.0",
     "typescript": "6.0.3",
-    "vitest": "4.1.12",
     "wrangler": "4.175.0"
   }
 }

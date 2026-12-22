@@ -21,6 +21,46 @@ lg:DE-UStG
     lgo:sourceDocument lg:DE-UStG-source ;
     lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/"^^xsd:anyURI .
 
+lg:DE-UStG-s1-1-nr1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UStG ;
+    lgo:citation "§ 1 Abs. 1 Nr. 1 UStG" ;
+    lgo:defines lgv:DomesticSupply ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UStG-source ;
+    lgo:sourceElement "/dokumente/norm[4]/textdaten[1]/text[1]/Content[1]/P[1]/DL[1]/DD[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/__1.html"^^xsd:anyURI .
+
+lg:DE-UStG-s1-1-nr1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UStG-s1-1-nr1 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UStG-source ;
+    lgo:sourceElement "/dokumente/norm[4]/textdaten[1]/text[1]/Content[1]/P[1]/DL[1]/DD[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/__1.html"^^xsd:anyURI ;
+    lgo:text "die Lieferungen und sonstigen Leistungen, die ein Unternehmer im Inland gegen Entgelt im Rahmen seines Unternehmens ausführt. Die Steuerbarkeit entfällt nicht, wenn der Umsatz auf Grund gesetzlicher oder behördlicher Anordnung ausgeführt wird oder nach gesetzlicher Vorschrift als ausgeführt gilt;"@de .
+
+lg:DE-UStG-s13a-1-nr1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UStG ;
+    lgo:citation "§ 13a Abs. 1 Nr. 1 UStG" ;
+    lgo:regulates lgv:VatDebtor ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UStG-source ;
+    lgo:sourceElement "/dokumente/norm[37]/textdaten[1]/text[1]/Content[1]/P[1]/DL[1]/DD[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/__13a.html"^^xsd:anyURI .
+
+lg:DE-UStG-s13a-1-nr1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UStG-s13a-1-nr1 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UStG-source ;
+    lgo:sourceElement "/dokumente/norm[37]/textdaten[1]/text[1]/Content[1]/P[1]/DL[1]/DD[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/__13a.html"^^xsd:anyURI ;
+    lgo:text "des § 1 Abs. 1 Nr. 1 und des § 14c Abs. 1 der Unternehmer;"@de .
+
 lg:DE-UStG-s14b-1
     a lgo:Provision ;
     eli:is_part_of lg:DE-UStG ;
@@ -46,6 +86,69 @@ lg:DE-UStG-s14b-1-q1
 In den Fällen des § 14 Absatz 2 Satz 2 Nummer 3 hat der Leistungsempfänger die Rechnung, einen Zahlungsbeleg oder eine andere beweiskräftige Unterlage zwei Jahre gemäß den Sätzen 2 und 3 aufzubewahren, soweit er
 1. nicht Unternehmer ist oder
 2. Unternehmer ist, aber die Leistung für seinen nichtunternehmerischen Bereich verwendet."""@de .
+
+lg:DE-UStG-s18j-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UStG ;
+    lgo:citation "§ 18j Abs. 1 UStG" ;
+    lgo:regulates lgv:VatSpecialScheme ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UStG-source ;
+    lgo:sourceElement "/dokumente/norm[60]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/__18j.html"^^xsd:anyURI .
+
+lg:DE-UStG-s18j-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UStG-s18j-1 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UStG-source ;
+    lgo:sourceElement "/dokumente/norm[60]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/__18j.html"^^xsd:anyURI ;
+    lgo:text """(1) Ein Unternehmer, der
+1. nach dem 30. Juni 2021 Lieferungen nach § 3 Absatz 3a Satz 1 innerhalb eines Mitgliedstaates oder innergemeinschaftliche Fernverkäufe nach § 3c Absatz 1 Satz 2 und 3 im Gemeinschaftsgebiet erbringt oder
+2. im Gemeinschaftsgebiet ansässig ist und nach dem 30. Juni 2021 in einem anderen Mitgliedstaat der Europäischen Union sonstige Leistungen an Empfänger nach § 3a Absatz 5 Satz 1 ausführt,
+für die er dort die Steuer schuldet und Umsatzsteuererklärungen abzugeben hat, hat anzuzeigen, wenn er an dem besonderen Besteuerungsverfahren entsprechend Titel XII Kapitel 6 Abschnitt 3 der Richtlinie 2006/112/EG des Rates in der Fassung von Artikel 1 Nummer 8 bis 13 der Richtlinie (EU) 2019/1995 des Rates vom 21. November 2019 zur Änderung der Richtlinie 2006/112/EG des Rates vom 28. November 2006 in Bezug auf Vorschriften für Fernverkäufe von Gegenständen und bestimmte inländische Lieferungen von Gegenständen (ABl.L 310 vom 2.12.2019, S. 1) teilnimmt. Die Anzeige ist der zuständigen Finanzbehörde des nach Artikel 369a Nummer 2 der Richtlinie 2006/112/EG des Rates in der Fassung von Artikel 1 Nummer 9 der Richtlinie (EU) 2019/1995 zuständigen Mitgliedstaates der Europäischen Union nach amtlich vorgeschriebenem Datensatz über die amtlich bestimmte Schnittstelle zu übermitteln; zuständige Finanzbehörde im Inland ist insoweit das Bundeszentralamt für Steuern. Die Anzeige hat vor Beginn des Besteuerungszeitraums (§ 16 Absatz 1d Satz 1) zu erfolgen, ab dessen Beginn der Unternehmer von dem besonderen Besteuerungsverfahren Gebrauch macht. Eine Teilnahme an dem besonderen Besteuerungsverfahren ist dem Unternehmer nur einheitlich für alle Mitgliedstaaten der Europäischen Union und alle Umsätze nach Satz 1 möglich; dies gilt hinsichtlich sonstiger Leistungen an Empfänger nach § 3a Absatz 5 Satz 1 nur für die Mitgliedstaaten der Europäischen Union, in denen der Unternehmer weder einen Sitz noch eine Betriebsstätte hat. Die Anwendung des besonderen Besteuerungsverfahrens kann nur mit Wirkung vom Beginn eines Besteuerungszeitraums an widerrufen werden. Der Widerruf ist vor Beginn des Besteuerungszeitraums, für den er gelten soll, gegenüber der Finanzbehörde nach Satz 2 nach amtlich vorgeschriebenem Datensatz über die amtlich bestimmte Schnittstelle zu erklären."""@de .
+
+lg:DE-UStG-s18j-4
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UStG ;
+    lgo:citation "§ 18j Abs. 4 UStG" ;
+    lgo:regulates lgv:VatSpecialScheme ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UStG-source ;
+    lgo:sourceElement "/dokumente/norm[60]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/__18j.html"^^xsd:anyURI .
+
+lg:DE-UStG-s18j-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UStG-s18j-4 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UStG-source ;
+    lgo:sourceElement "/dokumente/norm[60]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/__18j.html"^^xsd:anyURI ;
+    lgo:text "(4) Ein Unternehmer, der das in Absatz 1 genannte besondere Besteuerungsverfahren anwendet, hat der Finanzbehörde nach Absatz 1 Satz 2 in Verbindung mit Absatz 2 eine Steuererklärung innerhalb eines Monats nach Ablauf jedes Besteuerungszeitraums (§ 16 Absatz 1d Satz 1) nach amtlich vorgeschriebenem Datensatz über die amtlich bestimmte Schnittstelle zu übermitteln. In der Steuererklärung hat er die Steuer für den Besteuerungszeitraum selbst zu berechnen. Die berechnete Steuer ist am letzten Tag des auf den Besteuerungszeitraum folgenden Monats fällig und bis dahin vom Unternehmer an die Finanzbehörde nach Absatz 1 Satz 2 zu entrichten. Soweit der Unternehmer im Inland Leistungen nach Absatz 1 Satz 1 erbringt, ist § 18 Absatz 1 bis 4 nicht anzuwenden. Berichtigungen einer Steuererklärung, die innerhalb von drei Jahren nach dem letzten Tag des Zeitraums nach Satz 1 vorgenommen werden, sind mit einer späteren Steuererklärung unter Angabe des zu berichtigenden Besteuerungszeitraums anzuzeigen."@de .
+
+lg:DE-UStG-s2-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UStG ;
+    lgo:citation "§ 2 Abs. 1 UStG" ;
+    lgo:defines lgv:Entrepreneur ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UStG-source ;
+    lgo:sourceElement "/dokumente/norm[8]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/__2.html"^^xsd:anyURI .
+
+lg:DE-UStG-s2-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UStG-s2-1 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UStG-source ;
+    lgo:sourceElement "/dokumente/norm[8]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/__2.html"^^xsd:anyURI ;
+    lgo:text "(1) Unternehmer ist, wer eine gewerbliche oder berufliche Tätigkeit selbstständig ausübt, unabhängig davon, ob er nach anderen Vorschriften rechtsfähig ist. Das Unternehmen umfasst die gesamte gewerbliche oder berufliche Tätigkeit des Unternehmers. Gewerblich oder beruflich ist jede nachhaltige Tätigkeit zur Erzielung von Einnahmen, auch wenn die Absicht, Gewinn zu erzielen, fehlt oder eine Personenvereinigung nur gegenüber ihren Mitgliedern tätig wird."@de .
 
 lg:DE-UStG-s27-40
     a lgo:Provision ;
@@ -90,6 +193,46 @@ lg:DE-UStG-s27a-1-q1
     lgo:sourceElement "/dokumente/norm[93]/textdaten[1]/text[1]/Content[1]/P[1]" ;
     lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/__27a.html"^^xsd:anyURI ;
     lgo:text "(1) Das Bundeszentralamt für Steuern erteilt Unternehmern im Sinne des § 2 auf Antrag eine Umsatzsteuer-Identifikationsnummer. Das Bundeszentralamt für Steuern erteilt auch juristischen Personen, die nicht Unternehmer sind oder die Gegenstände nicht für ihr Unternehmen erwerben, eine Umsatzsteuer-Identifikationsnummer, wenn sie diese für innergemeinschaftliche Erwerbe benötigen. Im Fall der Organschaft wird auf Antrag für jede juristische Person eine eigene Umsatzsteuer-Identifikationsnummer erteilt. Der Antrag auf Erteilung einer Umsatzsteuer-Identifikationsnummer nach den Sätzen 1 bis 3 ist schriftlich zu stellen. In dem Antrag sind Name, Anschrift und Steuernummer, unter der der Antragsteller umsatzsteuerlich geführt wird, anzugeben."@de .
+
+lg:DE-UStG-s3c-1
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UStG ;
+    lgo:citation "§ 3c Abs. 1 UStG" ;
+    lgo:defines lgv:DistanceSelling ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UStG-source ;
+    lgo:sourceElement "/dokumente/norm[14]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/__3c.html"^^xsd:anyURI .
+
+lg:DE-UStG-s3c-1-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UStG-s3c-1 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UStG-source ;
+    lgo:sourceElement "/dokumente/norm[14]/textdaten[1]/text[1]/Content[1]/P[1]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/__3c.html"^^xsd:anyURI ;
+    lgo:text "(1) Als Ort der Lieferung eines innergemeinschaftlichen Fernverkaufs gilt der Ort, an dem sich der Gegenstand bei Beendigung der Beförderung oder Versendung an den Erwerber befindet. Ein innergemeinschaftlicher Fernverkauf ist die Lieferung eines Gegenstands, der durch den Lieferer oder für dessen Rechnung aus dem Gebiet eines Mitgliedstaates in das Gebiet eines anderen Mitgliedstaates oder aus dem übrigen Gemeinschaftsgebiet in die in § 1 Absatz 3 bezeichneten Gebiete an den Erwerber befördert oder versandt wird, einschließlich jener Lieferung, an deren Beförderung oder Versendung der Lieferer indirekt beteiligt ist. Erwerber im Sinne des Satzes 2 ist ein in § 3a Absatz 5 Satz 1 bezeichneter Empfänger oder eine in § 1a Absatz 3 Nummer 1 genannte Person, die weder die maßgebende Erwerbsschwelle überschreitet noch auf ihre Anwendung verzichtet; im Fall der Beendigung der Beförderung oder Versendung im Gebiet eines anderen Mitgliedstaates ist die von diesem Mitgliedstaat festgesetzte Erwerbsschwelle maßgebend."@de .
+
+lg:DE-UStG-s3c-4
+    a lgo:Provision ;
+    eli:is_part_of lg:DE-UStG ;
+    lgo:citation "§ 3c Abs. 4 UStG" ;
+    lgo:regulates lgv:CrossBorderSalesThreshold ;
+    lgo:reviewStatus lgv:SourceChecked ;
+    lgo:sourceDocument lg:DE-UStG-source ;
+    lgo:sourceElement "/dokumente/norm[14]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/__3c.html"^^xsd:anyURI .
+
+lg:DE-UStG-s3c-4-q1
+    a lgo:Quote ;
+    lgo:officialLanguageVersion true ;
+    lgo:quoteOf lg:DE-UStG-s3c-4 ;
+    lgo:retrievedOn "2026-10-31"^^xsd:date ;
+    lgo:sourceDocument lg:DE-UStG-source ;
+    lgo:sourceElement "/dokumente/norm[14]/textdaten[1]/text[1]/Content[1]/P[4]" ;
+    lgo:sourceUrl "https://www.gesetze-im-internet.de/ustg_1980/__3c.html"^^xsd:anyURI ;
+    lgo:text "(4) Absatz 1 ist nicht anzuwenden, wenn der leistende Unternehmer seinen Sitz, seine Geschäftsleitung, eine Betriebsstätte oder in Ermangelung eines Sitzes, einer Geschäftsleitung oder einer Betriebsstätte seinen Wohnsitz oder gewöhnlichen Aufenthalt in nur einem Mitgliedstaat hat und der Gesamtbetrag der Entgelte der in § 3a Absatz 5 Satz 2 bezeichneten sonstigen Leistungen an in § 3a Absatz 5 Satz 1 bezeichnete Empfänger mit Wohnsitz, gewöhnlichem Aufenthalt oder Sitz in anderen Mitgliedstaaten sowie der innergemeinschaftlichen Fernverkäufe nach Absatz 1 Satz 2 und 3 insgesamt 10 000 Euro im vorangegangenen Kalenderjahr nicht überschritten hat und im laufenden Kalenderjahr nicht überschreitet. Der leistende Unternehmer kann dem Finanzamt erklären, dass er auf die Anwendung des Satzes 1 verzichtet. Die Erklärung bindet den Unternehmer mindestens für zwei Kalenderjahre."@de .
 
 lg:DE-UStG-source
     a lgo:SourceDocument ;

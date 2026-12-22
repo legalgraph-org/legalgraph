@@ -1,0 +1,26 @@
+# Article 29 Working Party position paper "The General Data Protection Regulation provides for
+# possibilities to take account of the specific situation of micro, small and medium-sized
+# enterprises in some respects" (19 April 2018), endorsed by the EDPB, which reads the Art. 30(5)
+# derogation from the record-keeping duty. Published only as PDF (ec.europa.eu newsroom archive).
+# The paragraphs the graph quotes are transcribed in schemas/law.xsd
+# (wp29-records-art30-5.law.xml) and `legalgraph sources verify` checks each, letter for letter,
+# against the PDF's text. EU content on europa.eu is licensed under CC BY 4.0 with the Decision
+# 2011/833/EU reuse policy (https://commission.europa.eu/legal-notice_en): reuse is allowed with
+# appropriate credit and indication of changes. Guidance does not bind courts; it shows how the
+# data protection authorities read the GDPR.
+id: eu/wp29-records-art30-5
+title: Article 29 Working Party position paper on the derogations from Article 30(5) GDPR for micro, small and medium-sized enterprises
+jurisdiction: EU
+language: en
+publisher: Article 29 Working Party (endorsed by the EDPB)
+kind: authored-xml
+licence: reuse-with-attribution
+licence_basis: "European Commission legal notice (commission.europa.eu/legal-notice_en): EU-owned content on europa.eu is licensed under CC BY 4.0 implementing Decision 2011/833/EU — reuse allowed with appropriate credit and indication of changes"
+originals:
+  - file: wp29_position_paper_art30_5_records_en.pdf
+    url: https://ec.europa.eu/newsroom/article29/redirection/document/51422
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-12-22
+    sha256: 4758dabbe7fd67ce5fceb864cb266e24ab939e8df4861dada1a5e3595570f7aa
+annotated: wp29-records-art30-5.law.xml

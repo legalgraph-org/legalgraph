@@ -12,7 +12,13 @@ lg:GB-SI-2015-17
 
 lg:GB-SI-2003-2426
     lgo:shortName "PECR" ;
-    rdfs:comment "Regulation 6, the UK cookie rule, was substituted by the Data (Use and Access) Act 2025 from 5 February 2026: storing or reading information on a device is prohibited unless an exception in Schedule A1 applies, such as consent, strict necessity, or certain analytics and functionality purposes. The exceptions are not quoted here yet."@en .
+    rdfs:comment "Regulation 6, the UK cookie rule, was substituted by the Data (Use and Access) Act 2025 (ss. 112(2), 142(1); S.I. 2026/82 reg. 2(w)) and Schedule A1 inserted (s. 142(1), Sch. 12; S.I. 2026/82 reg. 2(z13)), both in force 5 February 2026: storing or reading information on a device is prohibited unless a Schedule A1 exception applies — consent (para. 2), transmission-only (para. 3), strict necessity (para. 4), statistical purposes such as first-party analytics to improve the service or website (para. 5), website appearance or functionality (para. 6), and emergency assistance (para. 7). The statistics exception also bars sharing the collected information beyond those helping to improve the service; the EU ePrivacy rule (Directive 2002/58/EC Art. 5(3)) has no equivalents for the two new exceptions."@en .
+
+lg:GB-SI-2003-2426-schA1-p5-1
+    rdfs:comment "The analytics exception: an information-society-service provider may store or access device information without consent where the sole purpose is collecting statistics about how the service or website is used to improve it, the information is not shared with anyone except to help make those improvements, users get clear and comprehensive information, and they are given a simple means of objecting, free of charge, which they have not used. Para. 5(2) excludes collecting or monitoring information automatically emitted by the terminal equipment."@en .
+
+lg:GB-SI-2003-2426-schA1-p6-1
+    rdfs:comment "The appearance exception: storage or access whose sole purpose is adapting how a website appears or functions to the user's preferences, or otherwise enhancing its appearance or functionality, needs no consent where users get clear and comprehensive information and a simple means of objecting, free of charge, which they have not used — unlike para. 5 there is no no-sharing condition."@en .
 
 lg:GB-SI-2002-2013
     lgo:shortName "Electronic Commerce Regulations 2002" ;

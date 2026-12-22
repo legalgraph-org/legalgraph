@@ -57,11 +57,19 @@ function manifestPath(pathname: string): string | undefined {
 
 /** The address a file is served at: pages without .html, as static assets are. */
 function address(path: string): string {
-  return `/${path.replace(/\.html$/, "").split("/").map(encodeURIComponent).join("/")}`;
+  return `/${path
+    .replace(/\.html$/, "")
+    .split("/")
+    .map(encodeURIComponent)
+    .join("/")}`;
 }
 
 /** The blob's bytes, from this data centre's cache or from R2. A blob never changes, so neither does its cache entry. */
-async function readBlob([sha256, size, contentType]: ManifestEntry, env: Env, ctx: Context): Promise<ReadableStream | null> {
+async function readBlob(
+  [sha256, size, contentType]: ManifestEntry,
+  env: Env,
+  ctx: Context,
+): Promise<ReadableStream | null> {
   const cache = (caches as unknown as { default: Cache }).default;
   const key = new Request(`https://blob.cache/${sha256}?t=${encodeURIComponent(contentType)}`);
   const cached = await cache.match(key);
@@ -97,7 +105,13 @@ function unavailable(reason: string): Response {
   });
 }
 
-async function serve(entry: ManifestEntry, extra: HeadersInit, request: Request, env: Env, ctx: Context): Promise<Response> {
+async function serve(
+  entry: ManifestEntry,
+  extra: HeadersInit,
+  request: Request,
+  env: Env,
+  ctx: Context,
+): Promise<Response> {
   const [sha256, size, contentType] = entry;
   const etag = `"${sha256}"`;
   const headers = new Headers(extra);
@@ -122,9 +136,7 @@ async function serve(entry: ManifestEntry, extra: HeadersInit, request: Request,
     headers.set("Content-Range", `bytes */${size}`);
     return new Response(null, { status: 416, headers });
   }
-  const body = range
-    ? (await env.DATA.get(blobKey(sha256), { range }))?.body
-    : await readBlob(entry, env, ctx);
+  const body = range ? (await env.DATA.get(blobKey(sha256), { range }))?.body : await readBlob(entry, env, ctx);
   if (!body) {
     return unavailable(`blob ${sha256} is in the manifest but not in R2`);
   }

@@ -3,7 +3,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { extname, join } from "node:path";
 
-import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { afterAll, beforeAll, describe, expect, it } from "bun:test";
 
 import { listFiles } from "../../scripts/r2/files";
 import { readManifest, type Manifest } from "../../scripts/r2/manifest";
@@ -36,9 +36,14 @@ describe.skipIf(!built && !process.env.CI)("the built site", () => {
 
   it("has 256 shards that hold the whole manifest", () => {
     const shards = new Map<string, Record<string, unknown>>();
-    for (const { path } of listFiles("dist/_m")) shards.set(`_m/${path}`, JSON.parse(readFileSync(`dist/_m/${path}`, "utf8")));
+    for (const { path } of listFiles("dist/_m"))
+      shards.set(`_m/${path}`, JSON.parse(readFileSync(`dist/_m/${path}`, "utf8")));
     expect(shards.size).toBe(256);
-    expect(paths.filter((path) => JSON.stringify(shards.get(shardFile(path))?.[path]) !== JSON.stringify(manifest.files[path]))).toEqual([]);
+    expect(
+      paths.filter(
+        (path) => JSON.stringify(shards.get(shardFile(path))?.[path]) !== JSON.stringify(manifest.files[path]),
+      ),
+    ).toEqual([]);
     expect([...shards.values()].reduce((sum, shard) => sum + Object.keys(shard).length, 0)).toBe(paths.length);
   });
 
@@ -47,20 +52,25 @@ describe.skipIf(!built && !process.env.CI)("the built site", () => {
     beforeAll(async () => {
       worker = await startWorker(join(process.cwd(), "dist"));
     }, 60_000);
-    afterAll(() => worker?.server.close());
+    afterAll(() => worker?.close());
 
     it("returns the key addresses and a sample of each kind of file as built", async () => {
       const kinds = Map.groupBy(paths, (path) => `${path.slice(0, path.indexOf("/"))} ${extname(path)}`);
-      const chosen = [...kinds.values()].flatMap((kind) => kind.filter((_, i) => i % Math.ceil(kind.length / 10) === 0));
+      const chosen = [...kinds.values()].flatMap((kind) =>
+        kind.filter((_, i) => i % Math.ceil(kind.length / 10) === 0),
+      );
       const key = readFileSync("scripts/key-urls.txt", "utf8")
         .split("\n")
         .filter((line) => line !== "" && !line.startsWith("#"))
         .flatMap((line) => checksForKeyUrl(line, manifest));
-      const checks = [...key, ...chosen.flatMap((path) => checksFor(path, manifest.files[path]!))];
+      const checks = [...key, ...chosen.flatMap((path) => checksFor(path, manifest.files[path]))];
       const wanted = new Set(checks.map((check) => check.sha256));
-      await worker.seed(manifest.files, "dist-r2", paths.filter((path) => wanted.has(manifest.files[path]![0])));
-      const { url } = await worker.server.listen();
-      expect(await runChecks(url.href, checks, { retries: 0 })).toEqual([]);
+      await worker.seed(
+        manifest.files,
+        "dist-r2",
+        paths.filter((path) => wanted.has(manifest.files[path][0])),
+      );
+      expect(await runChecks(worker.url.href, checks, { retries: 0 })).toEqual([]);
     }, 60_000);
   });
 });

@@ -140,6 +140,9 @@ lg:DE-UWG-s5a-4
 lg:DE-UWG-s5b-4
     rdfs:comment "Information a consumer may not be denied under EU regulations or under national rules transposing EU directives for commercial communication, including advertising and marketing, counts as essential under § 5a Abs. 1 UWG — so omitting it is a misleading omission. Our reading: this is the bridge under which an EU transparency duty (for example Art. 50 AI Act labelling) can become material information in German unfair-competition law. A search in December 2026 found no German decision on whether Art. 50 breaches are actionable under § 3a or § 5b Abs. 4 UWG."@en .
 
+lg:DE-UWG-s7-2
+    rdfs:comment "The provision requires a prior express consent (Nr. 2 for electronic post); it prescribes no proof method. BGH I ZR 164/09 (10 February 2011) holds that proof needs the concrete consent declaration of each addressee fully documented — stored and printable for electronic declarations (Rn. 31) — and that an electronic double-opt-in procedure is a sufficient way to document it (Rn. 37), but neither the statute nor the judgment names it as the only admissible proof. The judgment also says that procedures leaving it unclear whether the declaration really came from the addressee are unsuitable as proof (Rn. 30), which is the weakness of a single opt-in. Our reading: double opt-in is not legally required as such, but for e-mail consent it is the method the BGH accepts, and any other method has to show just as reliably who gave the consent."@en .
+
 # --- KI-MIG (additions to data/extracted/de/ki-mig.ttl) ------------------------
 
 lg:DE-KIMIG
@@ -262,6 +265,15 @@ lg:DE-TDDDG-s25-1
 lg:DE-BDSG
     eli:title "Federal Data Protection Act"@en ;
     eli:first_date_entry_in_force "2018-05-25"^^xsd:date .
+
+lg:DE-BDSG-s35-1
+    rdfs:comment "Germany's use of the Article 23(1) GDPR opening clause to restrict the right to erasure: where, in non-automated processing, erasure is impossible or possible only with disproportionate effort because of the special nature of the storage, and the data subject's interest in erasure is minor, the Article 17(1) right and the controller's duty to erase do not exist — restriction of processing under Article 18 GDPR takes the place of erasure. The rule does not apply to unlawfully processed data. The DSK doubts whether the § 35 restrictions are permissible under Article 23 GDPR and can actually be applied given the GDPR's primacy; if applied at all they are to be read narrowly (lg:DE-DSK-KP11-anwendbarkeit)."@en .
+
+lg:DE-BDSG-s35-2
+    rdfs:comment "Extends § 35 Abs. 1 correspondingly to the Article 17(1)(a) and (d) GDPR cases that parallel the Article 18(1)(b) and (c) restriction grounds, while the controller has reason to assume erasure would impair the data subject's protectable interests; the controller must inform the data subject of the restriction unless that is impossible or would require disproportionate effort. Same DSK reservation as for Abs. 1 (lg:DE-DSK-KP11-anwendbarkeit)."@en .
+
+lg:DE-BDSG-s35-3
+    rdfs:comment "Abs. 1 applies correspondingly to the Article 17(1)(a) GDPR case — erasure of data no longer necessary for the purposes — where statutory or contractual retention periods stand in the way of erasure, complementing the Article 17(3)(b) exception. Same DSK reservation as for Abs. 1 (lg:DE-DSK-KP11-anwendbarkeit)."@en .
 
 lg:DE-BDSG-s38-1
     rdfs:comment "Germany uses the opening clause of Article 37(4) GDPR: a data protection officer is required from 20 people regularly processing personal data by automated means, in addition to the cases of Article 37(1)."@en .
@@ -395,6 +407,9 @@ lg:DE-GenG
     lgo:shortName "GenG" ;
     lgo:reviewStatus lgv:SourceChecked ;
     rdfs:comment "§ 25a requires the cooperative's legal form and seat, the register court of its seat and the cooperative-register number, and all managing directors (plus the supervisory-board chair where one exists) on every business letter directed at a specific addressee, in any form; capital details are mandatory whenever capital is mentioned. The Abs. 2 exemption (pre-printed forms in an existing business relationship only) and the Abs. 3 order-form rule mirror § 37a HGB."@en .
+
+lg:DE-HGB-s37a-2
+    rdfs:comment "The exemption is conjunctive: it covers only Mitteilungen oder Berichte that (i) are issued within an existing business relationship AND (ii) are of a kind for which forms are customarily used, needing only the case-specific particulars inserted. An existing business relationship alone is not enough — an individually composed reply e-mail is not a 'Vordruck'. Our reading of the statutory text; no BGH or OLG decision on the scope of this paragraph and no Begründung passage on it was found (searched December 2026)."@en .
 
 # --- DDG § 5 Abs. 1 Nr. 3 and Nr. 5 sub-provisions (additions to data/extracted/de/ddg.ttl) ----
 
@@ -713,3 +728,28 @@ lg:DE-ArbGG-s61b-1
 
 lg:DE-UStG-s27-40
     rdfs:comment "Transition rule for the BEG IV alignment of the invoice-retention period: § 14b Abs. 1 Satz 1 UStG in the version in force from 1 January 2025 applies to all invoices whose retention period had not expired on 31 December 2024; for credit institutions, supervised insurers and securities institutions it first applies to documents whose old period had not expired on 1 January 2026."@en .
+
+# --- UStG VAT scope for e-commerce (additions to data/extracted/de/ustg.ttl) ----------
+# The VAT half of cross-border selling: when a foreign seller storing goods in Germany owes
+# German VAT, how the €10,000 distance-selling threshold works, and what the OSS covers.
+
+lg:DE-UStG-s2-1
+    rdfs:comment "Unternehmer is anyone who carries on a commercial or professional activity independently — any sustained activity to obtain income, even without the intention to make a profit. Cross-border sellers of any size fall under it, which is what makes the VAT provisions below apply to them."@en .
+
+lg:DE-UStG-s1-1-nr1
+    rdfs:comment "The taxable event: supplies of goods or services an entrepreneur performs in Germany ('im Inland') for consideration within the business are subject to German VAT — no German seat or establishment is needed. Goods stored in a German warehouse make the supply domestic German, so a foreign seller with stock there owes German VAT on those sales."@en .
+
+lg:DE-UStG-s13a-1-nr1
+    rdfs:comment "For supplies under § 1(1) Nr. 1 the entrepreneur who made the supply is the Steuerschuldner — it owes the VAT itself and must be registered and file returns for it; the customer does not pay it on the supplier's behalf."@en .
+
+lg:DE-UStG-s3c-1
+    rdfs:comment "Place of supply for an intra-Community distance sale is where the goods are when transport or dispatch ends; the provision also defines Fernverkauf — goods moved by or for the supplier from one member state to another, including supplies in which the supplier is only indirectly involved in transport."@en .
+
+lg:DE-UStG-s3c-4
+    rdfs:comment "The €10,000 small-supplier rule: a supplier established in only one member state keeps the place of supply at origin — i.e. taxed in Germany for German stock — for cross-border distance sales and B2C services while their combined total stays at or below €10,000 in the previous and current calendar year; above it, or with establishments in two member states, destination taxation applies. An opt-out declaration binds for at least two calendar years."@en .
+
+lg:DE-UStG-s18j-1
+    rdfs:comment "The Union scheme (OSS): an optional special taxation procedure under Title XII Chapter 6 Section 3 of Directive 2006/112/EC covering intra-state deemed supplies via electronic interfaces, intra-Community distance sales and B2C services in other member states — notified to the Bundeszentralamt für Steuern, usable only uniformly for all member states and all covered supplies."@en .
+
+lg:DE-UStG-s18j-4
+    rdfs:comment "Under the OSS the entrepreneur files one VAT return per taxation period to the member state of identification instead of the ordinary § 18 returns — but only 'soweit' for the covered supplies: where it also performs supplies taxed in Germany the normal German filing under § 18 Abs. 1–4 continues to apply, so OSS never replaces the German return for German-taxed sales."@en .

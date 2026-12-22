@@ -1,4 +1,4 @@
-.PHONY: help install sources validate test lint hygiene check stats quotes export translations upstream render-install site serve site-check i18n-extract i18n-check export-full sparql
+.PHONY: help install sources validate test lint hygiene check stats quotes export translations upstream render-install site serve site-lint site-check i18n-extract i18n-check export-full sparql
 
 help: ## Show targets
 	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk -F ':.*## ' '{printf "  %-12s %s\n", $$1, $$2}'
@@ -57,8 +57,12 @@ amendments: ## Do portals show newer amendments than the graph records? (network
 site: i18n-check ## Build the site, split as it is deployed: site/dist, site/dist-r2 (needs bun)
 	uv run legalgraph generate-site
 
-site-check: i18n-check ## Site: translations, tests (vitest; of the built site too, after make site), type check
-	cd site && bun run test && bun run check
+site-lint: ## Site and renderer: bun fmt --check, bun lint (type-aware, no warnings); `bun run format` fixes the layout
+	cd site && bun run format:check && bun run lint
+	cd tools/render && bun fmt --no-script --check . && bun lint --no-script --deny-warnings .
+
+site-check: i18n-check site-lint ## Site: translations, format and lint, type check (bun check, astro check), tests (bun test; of the built site too, after make site)
+	cd site && bun run typecheck && bun run test
 
 i18n-extract: ## Site: src/ -> locales/messages.pot -> msgmerge into locales/<locale>.po (needs GNU gettext)
 	cd site && bun run i18n:extract

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  DSK Kurzpapier Nr. 1 "Verzeichnis von Verarbeitungstätigkeiten – Art. 30 DS-GVO" (Stand 17.12.2018),
+  the paragraphs the graph quotes, written in schemas/law.xsd from the DSK's PDF (3 pages). The
+  words are the DSK's; only the structure is ours — the paper's headings become the sections, its
+  unnumbered paragraphs are quoted as they stand. `legalgraph sources verify` checks each
+  paragraph against the PDF's text.
+-->
+<law xmlns="https://legalgraph.org/ns/law#"
+     xmlns:lga="https://legalgraph.org/ns/annotation#"
+     lang="de"
+     lga:act="DE-DSK-KP1" lga:jurisdiction="DE" lga:act-type="Guidelines"
+     lga:url="https://www.datenschutzkonferenz-online.de/media/kp/dsk_kpnr_1.pdf">
+  <meta>
+    <title>Kurzpapier Nr. 1: Verzeichnis von Verarbeitungstätigkeiten – Art. 30 DS-GVO</title>
+    <short>DSK Kurzpapier Nr. 1</short>
+    <date>2018-12-17</date>
+  </meta>
+
+  <section num="1" title="Altes Recht = neues Recht?" source="dsk_kpnr_1.pdf">
+    <paragraph lga:provision="DE-DSK-KP1-altes-recht"
+               lga:citation="DSK Kurzpapier Nr. 1, Abschnitt 'Altes Recht = neues Recht?'"
+               lga:interprets="EU-2016-679-art30-1 EU-2016-679-art30-2" lga:regulates="ProcessingRecord">Das aus dem BDSG bekannte Verfahrensverzeichnis (§ 4g Abs. 2 und 2a BDSG; dort „Übersicht“ genannt)
+wird mit der DS-GVO abgelöst durch ein (schriftliches oder elektronisches) Verzeichnis aller
+Verarbeitungstätigkeiten mit personenbezogenen Daten. Dieses Verzeichnis betrifft sämtliche – auch
+teilweise – automatisierte Verarbeitungen sowie nichtautomatisierte Verarbeitungen
+personenbezogener Daten, die in einem Dateisystem gespeichert sind oder gespeichert werden
+sollen.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP1-verpflichtet"
+               lga:citation="DSK Kurzpapier Nr. 1, Abschnitt 'Altes Recht = neues Recht?'"
+               lga:interprets="EU-2016-679-art30-1 EU-2016-679-art30-2" lga:regulates="ProcessingRecord ProcessorResponsibility">Grundsätzlich ist jeder Verantwortliche (z. B. Unternehmen, Freiberufler, Verein) und – neu – auch jeder
+Auftragsverarbeiter zur Erstellung und Führung eines solchen Verzeichnisses verpflichtet. Es
+wird in der Praxis wegen der Unterschiede bei den eingesetzten Verfahren notwendigerweise oft
+aus einer Reihe von Einzelbeiträgen bestehen müssen. Das Verfahrensverzeichnis wird somit die
+Summe der einzelnen Verfahrensbeschreibungen sein.</paragraph>
+  </section>
+
+  <section num="2" title="Stellen mit weniger als 250 Mitarbeitern" source="dsk_kpnr_1.pdf">
+    <paragraph lga:provision="DE-DSK-KP1-unter-250"
+               lga:citation="DSK Kurzpapier Nr. 1, Abschnitt 'Stellen mit weniger als 250 Mitarbeitern'"
+               lga:interprets="EU-2016-679-art30-5 EU-2016-679-art30-3" lga:regulates="ProcessingRecord SpecialCategoriesOfData">Unternehmen und Einrichtungen mit weniger als 250 Mitarbeitern müssen kein Verzeichnis von
+Verarbeitungstätigkeiten führen, es sei denn, der Verantwortliche bzw. Auftragsverarbeiter führt
+Verarbeitungen personenbezogener Daten durch,
+      <list>
+        <item num="-">die ein Risiko für die Rechte und Freiheiten der betroffenen Personen bergen (dazu gehören
+regelmäßig Fälle von Scoring und Überwachungsmaßnahmen) oder</item>
+        <item num="-">die nicht nur gelegentlich erfolgen (z.B. die regelmäßige Verarbeitung von
+Kunden- oder Beschäftigtendaten) oder</item>
+        <item num="-">die besondere Datenkategorien gemäß Art. 9 Abs. 1 DS-GVO (Religionsdaten,
+Gesundheitsdaten, usw.) oder strafrechtliche Verurteilungen und Straftaten im Sinne des Art. 10
+DS-GVO betreffen.</item>
+      </list></paragraph>
+    <paragraph lga:provision="DE-DSK-KP1-fallgruppen"
+               lga:citation="DSK Kurzpapier Nr. 1, Abschnitt 'Stellen mit weniger als 250 Mitarbeitern'"
+               lga:interprets="EU-2016-679-art30-5 EU-2016-679-art35-1" lga:regulates="ProcessingRecord">Die Pflicht zur Führung eines Verzeichnisses von Verarbeitungstätigkeiten besteht also bereits dann,
+wenn mindestens eine der genannten Fallgruppen erfüllt ist. Da es anders als in Art. 35 DS-GVO
+(Datenschutz-Folgenabschätzung) nicht darauf ankommt, dass es sich voraussichtlich um ein
+hohes Risiko für die Rechte und Freiheiten natürlicher Personen handelt, sondern jedes Risiko
+für die Rechte und Freiheiten bezüglich der Verarbeitung zu betrachten ist, wird vielfach das
+Erstellen eines Verzeichnisses von Verarbeitungstätigkeiten geboten sein.</paragraph>
+  </section>
+
+  <section num="3" title="Kein öffentliches Verzeichnis und keine Meldepflicht mehr" source="dsk_kpnr_1.pdf">
+    <paragraph lga:provision="DE-DSK-KP1-kein-oeffentlich"
+               lga:citation="DSK Kurzpapier Nr. 1, Abschnitt 'Kein öffentliches Verzeichnis und keine Meldepflicht mehr'"
+               lga:interprets="EU-2016-679-art30-4" lga:regulates="ProcessingRecord">Anders als im bisherigen BDSG ist eine Möglichkeit für jedermann, in das Verzeichnis von
+Verarbeitungstätigkeiten Einsicht zu nehmen, nach der DS-GVO nicht vorgesehen. Ebenso entfallen
+mit der DS-GVO die bisher in § 4d und § 4e BDSG geregelten Meldepflichten von manchen
+Unternehmen an die Aufsichtsbehörde.</paragraph>
+    <paragraph lga:provision="DE-DSK-KP1-vorlage"
+               lga:citation="DSK Kurzpapier Nr. 1, Abschnitt 'Kein öffentliches Verzeichnis und keine Meldepflicht mehr'"
+               lga:interprets="EU-2016-679-art30-4" lga:regulates="ProcessingRecord CooperationWithSupervisoryAuthority">Erstellt und vorgehalten werden müssen die Verzeichnisse dennoch, da sie den Aufsichtsbehörden
+jederzeit auf Anfrage zur Verfügung<page num="2"/>zu stellen sind (siehe Art. 30 Abs. 4 DS-GVO und
+ErwGr. 82).</paragraph>
+  </section>
+
+  <section num="4" title="Inhalt des Verzeichnisses für Verantwortliche (Art. 30 Abs. 1 DS-GVO)" source="dsk_kpnr_1.pdf">
+    <paragraph lga:provision="DE-DSK-KP1-inhalt-verantwortliche"
+               lga:citation="DSK Kurzpapier Nr. 1, Abschnitt 'Inhalt des Verzeichnisses für Verantwortliche'"
+               lga:interprets="EU-2016-679-art30-1" lga:regulates="ProcessingRecord">Das Verzeichnis der Verantwortlichen muss nach Art. 30 Abs. 1 DS-GVO wesentliche Angaben zur
+Verarbeitung beinhalten wie z. B. die Zwecke der Verarbeitung und eine Beschreibung der
+Kategorien der personenbezogenen Daten, der betroffenen Personen und der Empfänger.
+Verantwortliche Stellen, die bereits jetzt über ein strukturiertes Verfahrensverzeichnis oder eine
+strukturierte Datenschutzdokumentation zu den Verfahren verfügen, sollten mit den geforderten
+Pflichtangaben des neuen Artikels aus der DS-GVO keine Probleme haben.</paragraph>
+  </section>
+
+  <section num="5" title="Inhalt des Verzeichnisses für Auftragsverarbeiter (Art. 30 Abs. 2 DS-GVO)" source="dsk_kpnr_1.pdf">
+    <paragraph lga:provision="DE-DSK-KP1-inhalt-auftragsverarbeiter"
+               lga:citation="DSK Kurzpapier Nr. 1, Abschnitt 'Inhalt des Verzeichnisses für Auftragsverarbeiter'"
+               lga:interprets="EU-2016-679-art30-2" lga:regulates="ProcessingRecord ProcessorResponsibility">Ein Verzeichnis beim Auftragsverarbeiter zu allen Kategorien der von ihm im Auftrag eines
+Verantwortlichen durchgeführten Tätigkeiten der Verarbeitung war vom BDSG bislang nicht
+vorgeschrieben. Nach Art. 30 Abs. 2 DS-GVO ist ein solches Verzeichnis jedoch künftig zu
+erstellen. Auch hier sind die Pflichtangaben überschaubar, so dass der Aufwand, dieses
+Verzeichnis zu erstellen, als eher gering einzustufen sein wird.</paragraph>
+  </section>
+
+  <section num="6" title="Beschreibung technischer und organisatorischer Maßnahmen" source="dsk_kpnr_1.pdf">
+    <paragraph lga:provision="DE-DSK-KP1-tom"
+               lga:citation="DSK Kurzpapier Nr. 1, Abschnitt 'Beschreibung technischer und organisatorischer Maßnahmen'"
+               lga:interprets="EU-2016-679-art30-1 EU-2016-679-art32-1" lga:regulates="ProcessingRecord SecurityOfProcessing">Art. 30 Abs. 1 lit. g und Art. 30 Abs. 2 lit. d DS-GVO geben vor, dass das Verzeichnis,
+wenn möglich, eine allgemeine Beschreibung der technischen und organisatorischen Maßnahmen
+gemäß Artikel 32 Absatz 1 DS-GVO enthalten soll. Wie detailliert diese Beschreibung sein muss,
+lässt sich der DS-GVO nicht unmittelbar entnehmen. Jedenfalls sollte die Beschreibung der
+Maßnahmen nach Art. 32 DS-GVO so konkret erfolgen, dass die Aufsichtsbehörden eine erste
+Rechtmäßigkeitsüberprüfung vornehmen können.</paragraph>
+  </section>
+
+  <section num="7" title="Rechtsfolgen bei Verstoß" source="dsk_kpnr_1.pdf">
+    <paragraph lga:provision="DE-DSK-KP1-rechtsfolgen"
+               lga:citation="DSK Kurzpapier Nr. 1, Abschnitt 'Rechtsfolgen bei Verstoß'"
+               lga:interprets="EU-2016-679-art83-4" lga:regulates="ProcessingRecord FineAuthority">Verstöße durch eine fehlende oder nicht vollständige Führung eines Verzeichnisses oder das
+Nichtvorlegen des Verzeichnisses nach Aufforderung durch die Aufsichtsbehörde können nach
+Art. 83 Abs. 4 lit. a DS-GVO mit einer Geldbuße sanktioniert werden.</paragraph>
+  </section>
+
+  <section num="8" title="Das Verzeichnis als Teil der Rechenschaftspflicht" source="dsk_kpnr_1.pdf">
+    <paragraph lga:provision="DE-DSK-KP1-rechenschaft"
+               lga:citation="DSK Kurzpapier Nr. 1, Abschnitt 'Das Verzeichnis als Teil der Rechenschaftspflicht'"
+               lga:interprets="EU-2016-679-art5-2 EU-2016-679-art7-1 EU-2016-679-art24-1 EU-2016-679-art35-7" lga:regulates="ProcessingRecord Accountability DataProtectionImpactAssessment">Mit der Erstellung des Verzeichnisses der Verarbeitungstätigkeiten sind keinesfalls alle von der
+DS-GVO geforderten Dokumentationspflichten erfüllt. Das Verzeichnis ist nur ein Baustein, um
+der in Art. 5 Abs. 2 normierten Rechenschaftspflicht zu genügen. So müssen beispielsweise auch
+das Vorhandensein von Einwilligungen (Art. 7 Abs. 1), die Ordnungsmäßigkeit der gesamten
+Verarbeitung (Art. 24 Abs. 1) und das Ergebnis von Datenschutz-Folgenabschätzungen
+(Art. 35 Abs. 7) durch entsprechende Dokumentationen nachgewiesen werden.</paragraph>
+  </section>
+
+  <section num="9" title="Ausblick: Wesentliche Rolle des Verzeichnisses und Muster-Vorlage der Datenschutzaufsichtsbehörden" source="dsk_kpnr_1.pdf">
+    <paragraph lga:provision="DE-DSK-KP1-ausblick"
+               lga:citation="DSK Kurzpapier Nr. 1, Abschnitt 'Ausblick: Wesentliche Rolle des Verzeichnisses'"
+               lga:interprets="EU-2016-679-art30-1" lga:regulates="ProcessingRecord Accountability">Das Verzeichnis von Verarbeitungstätigkeiten nach der DS-GVO wird wie die bisherigen internen
+Verfahrensverzeichnisse eine wesentliche Rolle spielen, um datenschutzrechtliche Vorgaben
+überhaupt einhalten zu können. Nur wer die eigenen Verarbeitungsprozesse kennt, kann gezielt
+Maßnahmen ergreifen, um eine rechtmäßige Verarbeitung personenbezogener Daten sicherstellen
+zu können. Die deutschen Aufsichtsbehörden werden im Jahr 2017 eine Muster-Vorlage sowie
+weitere Hinweise für ein Verzeichnis von Verarbeitungstätigkeiten nach Art. 30 DS-GVO
+bereitstellen.</paragraph>
+  </section>
+
+  <section num="10" title="Unsere Empfehlung" source="dsk_kpnr_1.pdf">
+    <paragraph lga:provision="DE-DSK-KP1-empfehlung"
+               lga:citation="DSK Kurzpapier Nr. 1, Abschnitt 'Unsere Empfehlung'"
+               lga:interprets="EU-2016-679-art5-2" lga:regulates="ProcessingRecord Accountability">Es ist ratsam, rechtzeitig im eigenen Interesse ein vollständiges Verzeichnis von
+Verarbeitungstätigkeiten zu erstellen. Das Verzeichnis von Verarbeitungstätigkeiten dient als
+wesentliche Grundlage für eine strukturierte Datenschutzdokumentation und hilft dem
+Verantwortlichen dabei, gemäß Art. 5 Abs. 2 DS-GVO nachzuweisen, dass die Vorgaben aus der
+DS-GVO eingehalten werden (Rechenschaftspflicht). Die Übergangszeit bis zur Geltung der
+DS-GVO am 25.05.2018 sollte dazu genutzt werden, die bereits bestehende
+Verfahrensdokumentation an die neuen Anforderungen anzupassen.</paragraph>
+  </section>
+</law>

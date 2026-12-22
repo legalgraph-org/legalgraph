@@ -120,7 +120,13 @@ export class GraphSearch {
       let best = 0;
       for (const name of entry.names) {
         const bonus =
-          name.phrase === phrase ? 100 : name.phrase.startsWith(phrase) ? 40 : name.phrase.includes(` ${phrase}`) ? 15 : 0;
+          name.phrase === phrase
+            ? 100
+            : name.phrase.startsWith(phrase)
+              ? 40
+              : name.phrase.includes(` ${phrase}`)
+                ? 15
+                : 0;
         if (bonus > best) {
           best = bonus;
           alias = name.alias ? name.text : undefined;

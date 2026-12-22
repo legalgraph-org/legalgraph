@@ -1,0 +1,23 @@
+# EDPB Guidelines 01/2022 on data subject rights – right of access under Regulation 2016/679,
+# version 2.1: adopted 28 March 2023 with minor corrections of 30 May 2024, published 17 April 2023.
+# Published only as PDF. The paragraphs the graph quotes are transcribed in schemas/law.xsd
+# (edpb-access-right.law.xml) and `legalgraph sources verify` checks each, letter for letter,
+# against the PDF's text. Reuse is allowed, also commercially, if the EDPB is credited and the
+# meaning is not altered (https://edpb.europa.eu/copyright_en). Guidance does not bind courts; it
+# shows how the supervisory authorities read the GDPR.
+id: eu/edpb-access-right
+title: EDPB Guidelines 01/2022 on data subject rights – right of access under Regulation 2016/679
+jurisdiction: EU
+language: en
+publisher: European Data Protection Board
+kind: authored-xml
+licence: reuse-with-attribution
+licence_basis: "EDPB Copyright page (edpb.europa.eu/copyright_en): reuse of website information is authorised for commercial and non-commercial purposes provided the source is acknowledged and the meaning is not distorted"
+originals:
+  - file: edpb_guidelines_202201_data_subject_rights_access_v2_en.pdf
+    url: https://www.edpb.europa.eu/system/files/documents/2023-04/edpb_guidelines_202201_data_subject_rights_access_v2_en.pdf
+    fetch: file
+    media_type: application/pdf
+    retrieved_on: 2026-12-22
+    sha256: b399b25634b379576378d725284d5ed2b1a81c93c34ade9ee8eb48ef5eb75032
+annotated: edpb-access-right.law.xml

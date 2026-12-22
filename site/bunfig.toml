@@ -1,0 +1,3 @@
+[fmt]
+# Matches ruff's line-length for the Python side (../pyproject.toml).
+printWidth = 120

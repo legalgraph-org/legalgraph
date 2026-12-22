@@ -105,7 +105,13 @@ const quote = z.object({
   translation: translation.nullable(),
   // The same provision in the other official languages (EU acts): equally authentic, not translations.
   versions: z.array(
-    z.object({ id: z.string(), lang: z.string(), text: z.string(), sourceUrl: z.string().nullable(), official: z.boolean() }),
+    z.object({
+      id: z.string(),
+      lang: z.string(),
+      text: z.string(),
+      sourceUrl: z.string().nullable(),
+      official: z.boolean(),
+    }),
   ),
 });
 

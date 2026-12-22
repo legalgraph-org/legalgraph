@@ -1,8 +1,12 @@
-"""Link-only references: someone else's writing (news, law-firm summaries, enforcement databases) is
-not kept in sources/. sources/link-only.yaml lists the page, why it is only linked, the claim it backs
-up and at most one short verbatim excerpt; `extract` turns it into lgo:ExternalReference resources."""
+"""Link-only references: official pages that are not kept in sources/ (guidance without a reuse
+notice, press releases, chamber rules, law portals, archived copies of official publications).
+sources/link-only.yaml lists the page, its publisher and the kind of publisher, why it is only
+linked, the claim it backs up and at most one short verbatim excerpt; `extract` turns it into
+lgo:ExternalReference resources. Only official publishers: the graph cites no law firm, company,
+news site or individual author, so `publisher_kind` admits none."""
 
 import datetime as dt
+import typing
 from pathlib import Path
 
 import yaml
@@ -56,6 +60,8 @@ class LinkOnly(BaseModel):
     id: str = Field(pattern=r"^[a-z0-9][a-z0-9-]*$")
     title: str
     publisher: str
+    # Who published it: official publishers only (see the module docstring).
+    publisher_kind: typing.Literal["legislation", "court", "authority", "chamber", "eu-body", "archive"]
     url: str
     date: dt.date | None = None
     why_link_only: str

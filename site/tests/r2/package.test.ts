@@ -1,7 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
-import { describe, expect, it } from "vitest";
+import { describe, expect, it } from "bun:test";
 
 import { listFiles, sha256 } from "../../scripts/r2/files";
 import { contentTypeOf, formatManifest, parseManifest } from "../../scripts/r2/manifest";
@@ -17,8 +17,12 @@ describe("packaging a build", () => {
     const assets = listFiles(join(root, "dist")).map((file) => file.path);
     expect([...assets, ...Object.keys(files)].sort()).toEqual(Object.keys(SITE).sort());
     expect(assets.some(isInR2)).toBe(false);
-    const turtle = SITE["id/DE-BÄO-s2a.ttl"]!;
-    expect(files["id/DE-BÄO-s2a.ttl"]).toEqual([sha256(turtle), Buffer.byteLength(turtle), "text/turtle; charset=utf-8"]);
+    const turtle = SITE["id/DE-BÄO-s2a.ttl"];
+    expect(files["id/DE-BÄO-s2a.ttl"]).toEqual([
+      sha256(turtle),
+      Buffer.byteLength(turtle),
+      "text/turtle; charset=utf-8",
+    ]);
   });
 
   it("refuses a build that is already split", () => {
