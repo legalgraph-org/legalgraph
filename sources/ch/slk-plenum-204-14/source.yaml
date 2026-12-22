@@ -16,10 +16,10 @@
 # 2026-11-28. The SLK's site states that its published decisions may be
 # reproduced by third parties in full or in part provided the wording is
 # unaltered and the decision is cited with the SLK's name and case number —
-# hence `reuse-with-attribution`. The PDF's fonts carry no Unicode map, so the
-# original declares `pdf_encoding: mac_roman`. `legalgraph sources verify`
-# checks each transcribed paragraph word for word against the decoded text
-# layer.
+# hence `reuse-with-attribution`. The PDF's fonts carry no Unicode map, but
+# their encoding is Mac Roman, which the text extractor applies, so no
+# `pdf_encoding` is declared. `legalgraph sources verify` checks each
+# transcribed paragraph word for word against the text layer.
 #
 # CONTEXT: this upholds the Kammer's view that a contact form can satisfy the
 # e-mail-contact requirement of Art. 3 Abs. 1 lit. s UWG — a view the
@@ -40,5 +40,4 @@ originals:
     media_type: application/pdf
     retrieved_on: 2026-11-28
     sha256: 764d7536e5a34c23c96f22aaf8095a33ac2f1cc0148300cc99f0fd6d6548eed3
-    pdf_encoding: mac_roman
 annotated: slk-plenum-204-14.law.xml

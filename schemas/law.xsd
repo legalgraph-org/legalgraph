@@ -50,6 +50,7 @@
       <xs:element name="list" type="List"/>
       <xs:element name="note" type="Note"/>
       <xs:element name="page" type="Page"/>
+      <xs:element name="aside" type="Aside"/>
     </xs:choice>
     <xs:attribute name="num" type="xs:string"/>
     <xs:anyAttribute namespace="https://legalgraph.org/ns/annotation#" processContents="skip"/>
@@ -67,6 +68,7 @@
       <xs:element name="list" type="List"/>
       <xs:element name="note" type="Note"/>
       <xs:element name="page" type="Page"/>
+      <xs:element name="aside" type="Aside"/>
     </xs:choice>
     <xs:attribute name="num" type="xs:string" use="required"/>
     <xs:anyAttribute namespace="https://legalgraph.org/ns/annotation#" processContents="skip"/>
@@ -80,5 +82,9 @@
   <xs:complexType name="Page">
     <xs:annotation><xs:documentation>Where a page of a PDF original ends inside the text, e.g. 15. Its header and footer are not part of the text; the word check compares the text on either side.</xs:documentation></xs:annotation>
     <xs:attribute name="num" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="Aside">
+    <xs:annotation><xs:documentation>Where something printed beside the text, such as a margin note, a margin number, footnotes or the next column, is read into it by the PDF text extractor. Not part of the text; the word check compares the text on either side.</xs:documentation></xs:annotation>
   </xs:complexType>
 </xs:schema>

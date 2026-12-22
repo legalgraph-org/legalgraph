@@ -52,6 +52,16 @@ def test_a_changed_word_in_authored_xml_is_caught(all_sources: list[Source], tmp
     assert any("does not occur word for word" in error for error in errors)
 
 
+def test_a_changed_word_in_xml_authored_from_a_pdf_is_caught(all_sources: list[Source], tmp_path: Path) -> None:
+    # PDF text is compared on letters only, line by line, and on either side of each <aside/>: a
+    # changed word must still be reported.
+    source = by_id(all_sources, "de/dsk-kp1-verzeichnis")
+    tampered = source.annotated.read_bytes().replace(b"wie die bisherigen internen", b"wie die alten internen", 1)
+    assert tampered != source.annotated.read_bytes()
+    errors = sources.verify(with_annotated(source, tmp_path, tampered))
+    assert any("does not occur word for word in dsk_kpnr_1.pdf" in error for error in errors)
+
+
 def test_authored_xml_must_follow_the_schema(all_sources: list[Source], tmp_path: Path) -> None:
     source = by_id(all_sources, "de/mstv")
     tampered = source.annotated.read_bytes().replace(b"<list>", b"<bullets>", 1).replace(b"</list>", b"</bullets>", 1)

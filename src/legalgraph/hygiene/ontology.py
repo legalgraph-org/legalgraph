@@ -9,6 +9,7 @@ from rdflib.namespace import SH
 
 from legalgraph import LGO
 from legalgraph.hygiene.model import Finding, Rule, line_of
+from legalgraph.load import parse_turtle
 
 LGS = "https://legalgraph.org/shapes#"
 LAYOUT = {
@@ -26,7 +27,7 @@ PROPERTY_TYPES = (OWL.ObjectProperty, OWL.DatatypeProperty, OWL.AnnotationProper
 
 
 def turtle(path: Path) -> Graph:
-    return Graph().parse(path, format="turtle")
+    return parse_turtle(path, Graph())
 
 
 def local(node: URIRef) -> str:
